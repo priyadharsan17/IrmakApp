@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_24",
+  "title": "Vocabulary Test 24",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_24_q001",
+      "type": "single",
+      "question": "Early astronomers made significant contributions to our understanding of celestial movements, although they relied chiefly on personal ---- and basic tools.",
+      "options": {
+        "A": "belongings",
+        "B": "commitments",
+        "C": "distinctions",
+        "D": "observations",
+        "E": "receptions"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 1,
+      "source_page": 57,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q002",
+      "type": "single",
+      "question": "In order for your scientific research project to be successful, you need a team that is totally ---- to their work and pays close attention to every little detail.",
+      "options": {
+        "A": "identical",
+        "B": "opposed",
+        "C": "unwilling",
+        "D": "devoted",
+        "E": "unfamiliar"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 2,
+      "source_page": 57,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q003",
+      "type": "single",
+      "question": "In many cultures, people believe that one should dress ---- when attending formal events, as it shows respect for the occasion and conformity to social norms.",
+      "options": {
+        "A": "flexibly",
+        "B": "decently",
+        "C": "formerly",
+        "D": "initially",
+        "E": "casually"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 3,
+      "source_page": 57,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q004",
+      "type": "single",
+      "question": "Seeing that even minimal exposure to gluten can ---- symptoms in individuals with coeliac disease, sufferers of this condition must stick firmly to a gluten-free diet.",
+      "options": {
+        "A": "cause",
+        "B": "treat",
+        "C": "obtain",
+        "D": "spread",
+        "E": "alter"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 4,
+      "source_page": 57,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q005",
+      "type": "single",
+      "question": "Human rights organisations work hard to ---- injustices globally and ensure that everyone receives fair treatment and protection under the law.",
+      "options": {
+        "A": "switch off",
+        "B": "divide up",
+        "C": "wear out",
+        "D": "deal with",
+        "E": "give away"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 5,
+      "source_page": 57,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q006",
+      "type": "single",
+      "question": "Marine ---- help researchers gather important data on ecosystems that allow us to understand and protect the oceans' delicate balance and biodiversity.",
+      "options": {
+        "A": "impressions",
+        "B": "expeditions",
+        "C": "estimates",
+        "D": "conflicts",
+        "E": "expenses"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 6,
+      "source_page": 57,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q007",
+      "type": "single",
+      "question": "---- medication is critical before and after surgery to prevent possible problems and support the body's healing process strongly over the long term.",
+      "options": {
+        "A": "Limiting",
+        "B": "Profitable",
+        "C": "Virtual",
+        "D": "Domestic",
+        "E": "Proper"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 7,
+      "source_page": 57,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q008",
+      "type": "single",
+      "question": "Applying digital transformation strategies ---- enables businesses to improve productivity and stay competitive in a rapidly changing technological environment.",
+      "options": {
+        "A": "efficiently",
+        "B": "gently",
+        "C": "suddenly",
+        "D": "fluently",
+        "E": "loyally"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 8,
+      "source_page": 57,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q009",
+      "type": "single",
+      "question": "Since any prejudice can negatively ---- decision-making in various situations, it can force individuals to make choices that do not reflect their true values or interests.",
+      "options": {
+        "A": "assess",
+        "B": "distract",
+        "C": "influence",
+        "D": "reject",
+        "E": "suspend"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 9,
+      "source_page": 58,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q010",
+      "type": "single",
+      "question": "The research team at Stanford University ---- a report last month that revealed significant changes in ocean temperatures over the past decade.",
+      "options": {
+        "A": "fell into",
+        "B": "depended upon",
+        "C": "took apart",
+        "D": "watched over",
+        "E": "put out"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 10,
+      "source_page": 58,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q011",
+      "type": "single",
+      "question": "It is well known that ---- made to the educational curriculum improve children's learning experiences and increase their engagement in the classroom.",
+      "options": {
+        "A": "enhancements",
+        "B": "consequences",
+        "C": "obstructions",
+        "D": "punishments",
+        "E": "designations"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 11,
+      "source_page": 58,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q012",
+      "type": "single",
+      "question": "Today, many people prefer travelling abroad, with the ---- goal of exploring new cultures and gaining experiences that broaden their horizons and awareness.",
+      "options": {
+        "A": "useful",
+        "B": "sufficient",
+        "C": "debatable",
+        "D": "primary",
+        "E": "necessary"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 12,
+      "source_page": 58,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q013",
+      "type": "single",
+      "question": "The Amazon River, the second-longest river in the world, flows ---- through a dense rainforest where colourful flora and diverse wildlife grow in perfect harmony.",
+      "options": {
+        "A": "artificially",
+        "B": "smoothly",
+        "C": "potentially",
+        "D": "alternatively",
+        "E": "immediately"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 13,
+      "source_page": 58,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q014",
+      "type": "single",
+      "question": "Consulting a psychologist is essential for people with emotional eating disorders so as to learn appropriate coping strategies and ---- the condition more easily.",
+      "options": {
+        "A": "illustrate",
+        "B": "examine",
+        "C": "overcome",
+        "D": "accompany",
+        "E": "multiply"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 14,
+      "source_page": 58,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q015",
+      "type": "single",
+      "question": "When buying an artwork, it is important to choose a reputable art gallery, verify the authenticity, and research the market price, or it can ---- to be a disappointment.",
+      "options": {
+        "A": "rest on",
+        "B": "turn out",
+        "C": "run into",
+        "D": "go over",
+        "E": "stand by"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 15,
+      "source_page": 58,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_24_q016",
+      "type": "single",
+      "question": "The ney, a traditional wind instrument ---- Middle Eastern origin, was widely used ---- the Ottoman Empire, and it still remains a notable part of Turkish musical heritage.",
+      "options": {
+        "A": "from / among",
+        "B": "across / beneath",
+        "C": "outside / by",
+        "D": "for / beyond",
+        "E": "of / throughout"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_24",
+      "source_question": 16,
+      "source_page": 58,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

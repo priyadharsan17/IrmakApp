@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_03",
+  "title": "Vocabulary Test 3",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_03_q001",
+      "type": "single",
+      "question": "Your energy bill could rise in the winter due to air leakage caused by improper installation, extreme ---- changes, or low-quality windows.",
+      "options": {
+        "A": "temperature",
+        "B": "election",
+        "C": "forecast",
+        "D": "complaint",
+        "E": "prescription"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 1,
+      "source_page": 15,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q002",
+      "type": "single",
+      "question": "The development of writing is a ---- turning point, as one of the main differences between prehistoric and historic societies is surely the presence of written records.",
+      "options": {
+        "A": "temporary",
+        "B": "great",
+        "C": "strict",
+        "D": "frequent",
+        "E": "humid"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 2,
+      "source_page": 15,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q003",
+      "type": "single",
+      "question": "In addition to reducing food waste and preserving the nutrients and flavour of the products, learning how to ---- store your food will also help you save money.",
+      "options": {
+        "A": "occasionally",
+        "B": "completely",
+        "C": "typically",
+        "D": "properly",
+        "E": "approximately"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 3,
+      "source_page": 15,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q004",
+      "type": "single",
+      "question": "Road signs provide useful information about traffic laws, directions, and distances to help you travel more safely or ---- getting lost in unfamiliar places.",
+      "options": {
+        "A": "postpone",
+        "B": "explore",
+        "C": "interrupt",
+        "D": "avoid",
+        "E": "remove"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 4,
+      "source_page": 15,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q005",
+      "type": "single",
+      "question": "When pilots prepare for departure, they have to conduct a series of final checks before an aeroplane can safely ---- from the runway and rise into the sky.",
+      "options": {
+        "A": "divide up",
+        "B": "come in",
+        "C": "put out",
+        "D": "take off",
+        "E": "get back"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 5,
+      "source_page": 15,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q006",
+      "type": "single",
+      "question": "In competitive sports, having a talented coach provides the team with a significant ---- since the coach offers expert guidance, strategy, and motivation.",
+      "options": {
+        "A": "advantage",
+        "B": "mystery",
+        "C": "memory",
+        "D": "challenge",
+        "E": "attraction"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 6,
+      "source_page": 15,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q007",
+      "type": "single",
+      "question": "It is essential to recognise whether a patient's condition is ---- and requires immediate medical attention to prevent serious complications.",
+      "options": {
+        "A": "regular",
+        "B": "public",
+        "C": "relative",
+        "D": "frozen",
+        "E": "urgent"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 7,
+      "source_page": 15,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q008",
+      "type": "single",
+      "question": "To ensure that a machine performs properly and satisfies quality requirements, it is critical to follow the detailed instructions ----.",
+      "options": {
+        "A": "hardly",
+        "B": "suddenly",
+        "C": "correctly",
+        "D": "kindly",
+        "E": "hopefully"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 8,
+      "source_page": 15,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q009",
+      "type": "single",
+      "question": "During the Ottoman Empire, leatherwork was highly valued; skilled artisans produced a variety of leather products, which ---- ceremonial items.",
+      "options": {
+        "A": "attracted",
+        "B": "preferred",
+        "C": "explained",
+        "D": "included",
+        "E": "destroyed"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 9,
+      "source_page": 16,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q010",
+      "type": "single",
+      "question": "While ---- their children, parents play a key role by guiding them through the challenges of life and providing them with the tools and values necessary for personal growth.",
+      "options": {
+        "A": "bringing up",
+        "B": "calling back",
+        "C": "taking apart",
+        "D": "carrying out",
+        "E": "tidying away"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 10,
+      "source_page": 16,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q011",
+      "type": "single",
+      "question": "Renewable energy presents an effective ---- to the growing concerns about climate change by generating clean and sustainable power.",
+      "options": {
+        "A": "delay",
+        "B": "solution",
+        "C": "excuse",
+        "D": "result",
+        "E": "ambition"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 11,
+      "source_page": 16,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q012",
+      "type": "single",
+      "question": "Psychological studies suggest that the development of an ---- sense of self is significant, as it allows individuals to form their own opinions and make decisions.",
+      "options": {
+        "A": "increasing",
+        "B": "opposite",
+        "C": "irregular",
+        "D": "embarrassing",
+        "E": "independent"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 12,
+      "source_page": 16,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q013",
+      "type": "single",
+      "question": "Creating detailed grading rubrics enables teachers to evaluate students' work ---- by providing clear criteria and uniform standards.",
+      "options": {
+        "A": "gently",
+        "B": "mainly",
+        "C": "rarely",
+        "D": "partly",
+        "E": "fairly"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 13,
+      "source_page": 16,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q014",
+      "type": "single",
+      "question": "In scientific research, choosing the best approach is important, so researchers need to ---- which methods to use before experiments to get accurate results.",
+      "options": {
+        "A": "raise",
+        "B": "contain",
+        "C": "decide",
+        "D": "expect",
+        "E": "perform"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 14,
+      "source_page": 16,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q015",
+      "type": "single",
+      "question": "Actors and actresses are trained to ---- no matter what unexpected issues arise to keep the show running in theatrical productions.",
+      "options": {
+        "A": "carry on",
+        "B": "get along",
+        "C": "take up",
+        "D": "work out",
+        "E": "turn back"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 15,
+      "source_page": 16,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_03_q016",
+      "type": "single",
+      "question": "---- various discoveries, human-made artefacts like tools, clothes, and decorations provide valuable information ---- academics studying ancient cultures.",
+      "options": {
+        "A": "Without / to",
+        "B": "Within / about",
+        "C": "Underneath / by",
+        "D": "Among / for",
+        "E": "Of / upon"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_03",
+      "source_question": 16,
+      "source_page": 16,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_26",
+  "title": "Reading Test 26",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_26_q001",
+      "type": "single",
+      "question": "According to the passage, users with digital identities ----.",
+      "options": {
+        "A": "completely guarantee the safety of their data when they use a single sign-on system",
+        "B": "can log in to social media platforms solely if their identity is biometrically confirmed",
+        "C": "share full responsibility for protecting their personal information from hacking attempts",
+        "D": "may face risks of unauthorised access even when using multi-factor authentication methods",
+        "E": "benefit from the usage of all online services without needing to verify their identity regularly"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "135 TEST 26 Digital identity refers to the collection of data points, such as usernames, passwords, social media profiles, and online activities, that represent an individual in the digital realm. While it simplifies access to online services and personalises user experiences, it also raises critical issues regarding privacy and security. Unlike traditional forms of identity that rely on tangible documentation like identification cards, digital identity exists entirely in virtual spaces. One key component of digital identity is authentication, which ensures that individuals are who they claim to be. Methods such as passwords, biometrics, or multi-factor authentication are commonly used for that purpose. Although these systems provide security, they are not flawless. Moreover, digital identity often creates a paradox. On the one hand, it enhances convenience by allowing users to perform tasks like logging into multiple accounts with a single sign-on system. On the other hand, systems that store identity data can be vulnerable to hacking, which causes users to lose trust in the platforms that store their sensitive information. All in all, digital identity is both a necessity and a risk. To ensure a secure and equitable future, governments, businesses, and individuals must collaborate to create systems balancing comfort with privacy and security.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 1,
+      "source_page": 137,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q002",
+      "type": "single",
+      "question": "The underlined word ‘tangible’ is closest in meaning to ----.",
+      "options": {
+        "A": "touchable",
+        "B": "limited",
+        "C": "flexible",
+        "D": "complex",
+        "E": "adequate"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "135 TEST 26 Digital identity refers to the collection of data points, such as usernames, passwords, social media profiles, and online activities, that represent an individual in the digital realm. While it simplifies access to online services and personalises user experiences, it also raises critical issues regarding privacy and security. Unlike traditional forms of identity that rely on tangible documentation like identification cards, digital identity exists entirely in virtual spaces. One key component of digital identity is authentication, which ensures that individuals are who they claim to be. Methods such as passwords, biometrics, or multi-factor authentication are commonly used for that purpose. Although these systems provide security, they are not flawless. Moreover, digital identity often creates a paradox. On the one hand, it enhances convenience by allowing users to perform tasks like logging into multiple accounts with a single sign-on system. On the other hand, systems that store identity data can be vulnerable to hacking, which causes users to lose trust in the platforms that store their sensitive information. All in all, digital identity is both a necessity and a risk. To ensure a secure and equitable future, governments, businesses, and individuals must collaborate to create systems balancing comfort with privacy and security.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 2,
+      "source_page": 137,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q003",
+      "type": "single",
+      "question": "Based on the passage, which of the following statements is likely to be supported by the author'",
+      "options": {
+        "A": "Digital identity offers no substantial benefits to individuals compared to traditional forms of identity.",
+        "B": "While digital identity is essential in modern society, it demands ongoing efforts for the protection of personal details.",
+        "C": "Users will eventually abandon digital identity systems since they fail to fully protect data from potential vulnerabilities.",
+        "D": "Digital identification systems must prioritise convenience over safeguarding personal information.",
+        "E": "The growth of digital identity systems derives from the increased online interaction of specific professional fields."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "135 TEST 26 Digital identity refers to the collection of data points, such as usernames, passwords, social media profiles, and online activities, that represent an individual in the digital realm. While it simplifies access to online services and personalises user experiences, it also raises critical issues regarding privacy and security. Unlike traditional forms of identity that rely on tangible documentation like identification cards, digital identity exists entirely in virtual spaces. One key component of digital identity is authentication, which ensures that individuals are who they claim to be. Methods such as passwords, biometrics, or multi-factor authentication are commonly used for that purpose. Although these systems provide security, they are not flawless. Moreover, digital identity often creates a paradox. On the one hand, it enhances convenience by allowing users to perform tasks like logging into multiple accounts with a single sign-on system. On the other hand, systems that store identity data can be vulnerable to hacking, which causes users to lose trust in the platforms that store their sensitive information. All in all, digital identity is both a necessity and a risk. To ensure a secure and equitable future, governments, businesses, and individuals must collaborate to create systems balancing comfort with privacy and security.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 3,
+      "source_page": 137,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q004",
+      "type": "single",
+      "question": "Which statement is true about voice acting'",
+      "options": {
+        "A": "The technical side of the art has advanced tremendously, driven purely by artificial intelligence technology.",
+        "B": "Since the audience is expected to infer the meaning from other elements, clear diction is less crucial in voice acting.",
+        "C": "The art is only relevant in traditional forms of media, with little to no impact on modern digital platforms.",
+        "D": "Voice acting focuses on conveying information rather than bringing fictional characters or stories to life.",
+        "E": "A certain branch of the art necessitates a combination of language proficiency and cultural expertise."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "136 Voice acting is the art of using one’s voice to perform characters, narrate stories, or communicate information across various media. It is performed in areas like animation, television, video games, radio dramas, audiobooks, educational materials, and automated announcements in daily life. It requires voice actors who possess vocal control and flexibility to adjust their tone, tempo, and emphasis as required by a text. Clear diction is also essential to effectively communicate with the audience. The art has distinct fields of specialisation; narrators, for instance, guide audiences through stories by providing context and commentary, which can enhance the listener’s understanding of complex plots. In commercial voice acting, actors must deliver messages that resonate with target audiences. The dub artists must consider cultural nuances to maintain the work’s original intent. With advanced microphones and tools for sound editing and effects, voice acting has evolved significantly. Artificial intelligence has contributed to this as well. However, its generated voices are only effective for simple applications, lacking the human touch required in projects that demand greater authenticity. To conclude, this art form is constantly developing, and the actors stand as storytellers, shaping how audiences connect with characters, narratives, and ideas.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 4,
+      "source_page": 138,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q005",
+      "type": "single",
+      "question": "It can be understood from the passage that ----.",
+      "options": {
+        "A": "dub artists prioritise the accuracy of literal translations over capturing the essence of the work",
+        "B": "without making any interpretation of the stories, narrators concentrate exclusively on delivering content",
+        "C": "voice actors typically maintain a steady vocal style, avoiding alterations while voicing diverse texts",
+        "D": "actors are essential in tasks needing a more genuine performance than automated voices can offer",
+        "E": "commercial voice actors transmit globally relevant messages instead of addressing specific groups"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "136 Voice acting is the art of using one’s voice to perform characters, narrate stories, or communicate information across various media. It is performed in areas like animation, television, video games, radio dramas, audiobooks, educational materials, and automated announcements in daily life. It requires voice actors who possess vocal control and flexibility to adjust their tone, tempo, and emphasis as required by a text. Clear diction is also essential to effectively communicate with the audience. The art has distinct fields of specialisation; narrators, for instance, guide audiences through stories by providing context and commentary, which can enhance the listener’s understanding of complex plots. In commercial voice acting, actors must deliver messages that resonate with target audiences. The dub artists must consider cultural nuances to maintain the work’s original intent. With advanced microphones and tools for sound editing and effects, voice acting has evolved significantly. Artificial intelligence has contributed to this as well. However, its generated voices are only effective for simple applications, lacking the human touch required in projects that demand greater authenticity. To conclude, this art form is constantly developing, and the actors stand as storytellers, shaping how audiences connect with characters, narratives, and ideas.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 5,
+      "source_page": 138,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q006",
+      "type": "single",
+      "question": "The author’s primary purpose is to ----.",
+      "options": {
+        "A": "outline the roles of voice actors in creating authentic narratives across various media",
+        "B": "explain how voice acting has developed as an indispensable tool in storytelling",
+        "C": "inform the reader about the art of voice acting and its diverse areas of expertise",
+        "D": "explore the range of resources used in voice acting and their impact on performance",
+        "E": "discuss the areas in which voice acting is employed and their respective demands"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "136 Voice acting is the art of using one’s voice to perform characters, narrate stories, or communicate information across various media. It is performed in areas like animation, television, video games, radio dramas, audiobooks, educational materials, and automated announcements in daily life. It requires voice actors who possess vocal control and flexibility to adjust their tone, tempo, and emphasis as required by a text. Clear diction is also essential to effectively communicate with the audience. The art has distinct fields of specialisation; narrators, for instance, guide audiences through stories by providing context and commentary, which can enhance the listener’s understanding of complex plots. In commercial voice acting, actors must deliver messages that resonate with target audiences. The dub artists must consider cultural nuances to maintain the work’s original intent. With advanced microphones and tools for sound editing and effects, voice acting has evolved significantly. Artificial intelligence has contributed to this as well. However, its generated voices are only effective for simple applications, lacking the human touch required in projects that demand greater authenticity. To conclude, this art form is constantly developing, and the actors stand as storytellers, shaping how audiences connect with characters, narratives, and ideas.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 6,
+      "source_page": 138,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q007",
+      "type": "single",
+      "question": "What cannot be inferred from the passage'",
+      "options": {
+        "A": "The heart has been found to possess a far more intricate system than was previously thought.",
+        "B": "The heart’s pumping action is influenced by signals both from the brain and the intrinsic nervous system.",
+        "C": "The tiny brain of the heart contributes to sustaining some of the heart’s general functions.",
+        "D": "The research challenges earlier assumptions about the simplicity of the heart’s own nervous system.",
+        "E": "The heart’s independent neural network also has an effect on the brain’s psychological processes."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "137 The heart and brain are in constant communication; the brain affects the rhythm and speed of the heart, while signals from the heart to the brain influence the brain’s psychological processes. It was once thought that the heart was controlled solely by the nervous system, which transmits signals from the brain. The nerve network embedded in the outer layers of the heart wall was also believed to be a simple structure. However, a recent study has revealed that the heart is not an organ controlled only by the brain but also has its own independent nervous system. The study was conducted on the zebrafish, whose heart exhibits strong similarities to the general function and rate of the human heart. It was found that this newly discovered system, called the ‘intrinsic nervous system’ or ‘heart’s mini-brain’, plays a role in managing rhythmic activities, just as the brain maintains functions such as movement and breathing. It helps regulate heart rate and control heart contractions as well. The scientists particularly noted that this study could contribute to the development of new treatment methods for diseases like irregular heartbeat. In addition, studies are ongoing to understand how disruptions in the heart’s nerve network may lead to diverse cardiovascular issues.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 7,
+      "source_page": 139,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q008",
+      "type": "single",
+      "question": "One can understand from the passage that ----.",
+      "options": {
+        "A": "rhythmic activities of the heart, such as heartbeat, are controlled only by signals from the brain",
+        "B": "the two-way interaction between the heart and brain involves both physical and mental functions",
+        "C": "a marine animal was used to examine the resemblances between human and animal hearts",
+        "D": "it has turned out that the neural network outside the heart wall has a less complex structure",
+        "E": "processes, including heart contractions and movement, are maintained by the heart’s mini-brain"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "137 The heart and brain are in constant communication; the brain affects the rhythm and speed of the heart, while signals from the heart to the brain influence the brain’s psychological processes. It was once thought that the heart was controlled solely by the nervous system, which transmits signals from the brain. The nerve network embedded in the outer layers of the heart wall was also believed to be a simple structure. However, a recent study has revealed that the heart is not an organ controlled only by the brain but also has its own independent nervous system. The study was conducted on the zebrafish, whose heart exhibits strong similarities to the general function and rate of the human heart. It was found that this newly discovered system, called the ‘intrinsic nervous system’ or ‘heart’s mini-brain’, plays a role in managing rhythmic activities, just as the brain maintains functions such as movement and breathing. It helps regulate heart rate and control heart contractions as well. The scientists particularly noted that this study could contribute to the development of new treatment methods for diseases like irregular heartbeat. In addition, studies are ongoing to understand how disruptions in the heart’s nerve network may lead to diverse cardiovascular issues.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 8,
+      "source_page": 139,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q009",
+      "type": "single",
+      "question": "According to the passage, the findings of the research ----.",
+      "options": {
+        "A": "provide an understanding of how the heart’s nerve network affects mental health",
+        "B": "eliminate the requirement for further research into the mini-brain of the heart",
+        "C": "are expected to aid in finding medical solutions for various heart-related conditions",
+        "D": "prove that cardiovascular issues are caused solely by disruptions in signals from the brain",
+        "E": "indicate that the heart’s outer wall is a minor structure in regulating heart functions"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "137 The heart and brain are in constant communication; the brain affects the rhythm and speed of the heart, while signals from the heart to the brain influence the brain’s psychological processes. It was once thought that the heart was controlled solely by the nervous system, which transmits signals from the brain. The nerve network embedded in the outer layers of the heart wall was also believed to be a simple structure. However, a recent study has revealed that the heart is not an organ controlled only by the brain but also has its own independent nervous system. The study was conducted on the zebrafish, whose heart exhibits strong similarities to the general function and rate of the human heart. It was found that this newly discovered system, called the ‘intrinsic nervous system’ or ‘heart’s mini-brain’, plays a role in managing rhythmic activities, just as the brain maintains functions such as movement and breathing. It helps regulate heart rate and control heart contractions as well. The scientists particularly noted that this study could contribute to the development of new treatment methods for diseases like irregular heartbeat. In addition, studies are ongoing to understand how disruptions in the heart’s nerve network may lead to diverse cardiovascular issues.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 9,
+      "source_page": 139,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q010",
+      "type": "single",
+      "question": "It is clear from the passage that ----.",
+      "options": {
+        "A": "Pergamon was primarily known for its political power, although it surpassed other ancient cities in size and influence",
+        "B": "politicians’ initiatives prioritising knowledge, new ideas, and methods increased intellectuals’ interest in Pergamon",
+        "C": "Pergamon’s decline was exclusively due to its inability to compete with the power of the Roman Empire",
+        "D": "despite its contributions, Pergamon’s cultural impact was limited when compared to other cities in the Mediterranean",
+        "E": "among its many achievements, the invention of parchment was the main driver of Pergamon’s scholarly eminence"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "138 The ancient city of Pergamon, located in İzmir, Türkiye, stands as a testament to the architectural and cultural achievements of Hellenistic civilisation. Although it was not as large as cities like Ephesus or Alexandria, Pergamon distinguished itself through its intellectual and artistic contributions. Its library, once rivalling the famous Library of Alexandria, contained over 200,000 scrolls and was considered one of the most significant centres of learning in the ancient world. Because Pergamon’s rulers valued knowledge and innovation, the city became a hub for scholars, artists, and engineers. The development of parchment, a writing surface made from processed animal hides, contributed to that role, facilitating the creation of more durable and portable texts. Furthermore, the city boasted architectural marvels, including the Great Altar of Zeus, which is celebrated for its intricate reliefs depicting mythological battles. In comparison to cities such as Rome, which symbolised political dominance, Pergamon reflected a balance of cultural and scientific progress. Although its prominence eventually declined under Roman rule, its legacy endures as a UNESCO World Heritage Site, reminding us of the great impact it had on shaping the ancient Mediterranean world.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 10,
+      "source_page": 140,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q011",
+      "type": "single",
+      "question": "It can be understood from the passage that ----.",
+      "options": {
+        "A": "the development of intellectual pursuits in ancient cities was often a secondary concern compared to their military and political ambitions",
+        "B": "Pergamon’s library, though comparatively small, might have included more scientific or philosophical works than the Library of Alexandria",
+        "C": "parchment, being more robust and movable than earlier materials, must have greatly aided in the preservation and dissemination of texts",
+        "D": "the intellectual progress of cities in the ancient world was generally confined to specialised areas, with limited impact on the broader Mediterranean",
+        "E": "rather than depicting legendary themes, the elaborate reliefs on the Great Altar of Zeus mostly portrayed historical conflicts"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "138 The ancient city of Pergamon, located in İzmir, Türkiye, stands as a testament to the architectural and cultural achievements of Hellenistic civilisation. Although it was not as large as cities like Ephesus or Alexandria, Pergamon distinguished itself through its intellectual and artistic contributions. Its library, once rivalling the famous Library of Alexandria, contained over 200,000 scrolls and was considered one of the most significant centres of learning in the ancient world. Because Pergamon’s rulers valued knowledge and innovation, the city became a hub for scholars, artists, and engineers. The development of parchment, a writing surface made from processed animal hides, contributed to that role, facilitating the creation of more durable and portable texts. Furthermore, the city boasted architectural marvels, including the Great Altar of Zeus, which is celebrated for its intricate reliefs depicting mythological battles. In comparison to cities such as Rome, which symbolised political dominance, Pergamon reflected a balance of cultural and scientific progress. Although its prominence eventually declined under Roman rule, its legacy endures as a UNESCO World Heritage Site, reminding us of the great impact it had on shaping the ancient Mediterranean world.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 11,
+      "source_page": 140,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q012",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The development of Pergamon as a prominent hub for technological advancements after Ephesus",
+        "B": "The role of Pergamon’s rulers in fostering scientific and engineering innovations in the Mediterranean region",
+        "C": "The contributions of Pergamon’s library to the development of written knowledge in the Hellenistic period",
+        "D": "The intellectual and cultural achievements of Pergamon and its importance in the ancient world",
+        "E": "The significance of Pergamon’s architectural and artistic achievements in defining its historical legacy"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "138 The ancient city of Pergamon, located in İzmir, Türkiye, stands as a testament to the architectural and cultural achievements of Hellenistic civilisation. Although it was not as large as cities like Ephesus or Alexandria, Pergamon distinguished itself through its intellectual and artistic contributions. Its library, once rivalling the famous Library of Alexandria, contained over 200,000 scrolls and was considered one of the most significant centres of learning in the ancient world. Because Pergamon’s rulers valued knowledge and innovation, the city became a hub for scholars, artists, and engineers. The development of parchment, a writing surface made from processed animal hides, contributed to that role, facilitating the creation of more durable and portable texts. Furthermore, the city boasted architectural marvels, including the Great Altar of Zeus, which is celebrated for its intricate reliefs depicting mythological battles. In comparison to cities such as Rome, which symbolised political dominance, Pergamon reflected a balance of cultural and scientific progress. Although its prominence eventually declined under Roman rule, its legacy endures as a UNESCO World Heritage Site, reminding us of the great impact it had on shaping the ancient Mediterranean world.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 12,
+      "source_page": 140,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q013",
+      "type": "single",
+      "question": "It is pointed out in the passage that plants ----.",
+      "options": {
+        "A": "can trigger collective defence mechanisms within their own species through certain biochemical processes",
+        "B": "respond to environmental stimuli in the same way animals perceive and react to external factors",
+        "C": "may sense solely large-scale shifts, such as humidity changes, which force them to regulate their adaptive strategies",
+        "D": "communicate using signals to warn nearby plants about shifts in conditions affecting their consciousness",
+        "E": "exhibit instinctual behaviour via sensory receptors, allowing them to avoid dangers to their survival"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "139 Far from being passive organisms, plants sense and adjust to the things around them in astonishing ways, even without organs or sensory receptors akin to those of animals. For instance, they can detect alterations in light, temperature, and humidity, modifying their development patterns accordingly. Such behaviours may appear to indicate emotions, yet they are better explained as adaptive mechanisms to ensure survival. Unlike animals, plants do not act in ways that are associated with consciousness or subjective experiences. However, when faced with stressors, such as being eaten by herbivores, they not only display defensive actions but also emit chemical signals. These signals alert neighbouring plants to activate their defence systems, which has also led some researchers to propose that plants can communicate. In fact, plants have evolved remarkable sensitivity to their environment, as they rely on external conditions for growth and their very existence. This ability allows them to notice even minor changes in their surroundings and react in ways that maximise their chances of staying alive. Although these responses are often mistaken for emotions, they are actually instinctive reactions to external stimuli, as plants operate without the capacity for emotions or feelings found in humans and more complex animals.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 13,
+      "source_page": 141,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q014",
+      "type": "single",
+      "question": "Which of the following cannot be an example of a response that a plant may give'",
+      "options": {
+        "A": "Changing the direction of its leaves dynamically according to light intensity to maximise exposure",
+        "B": "Enhancing the protective systems of surrounding plants with signals it sends against insect invasion",
+        "C": "Adjusting its physiological processes, such as developmental rate, in reaction to variations in temperature",
+        "D": "Folding its leaves immediately as a defence mechanism when it is threatened by a herbivore",
+        "E": "Deliberately selecting certain locations for optimal growth based on meticulous considerations"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "139 Far from being passive organisms, plants sense and adjust to the things around them in astonishing ways, even without organs or sensory receptors akin to those of animals. For instance, they can detect alterations in light, temperature, and humidity, modifying their development patterns accordingly. Such behaviours may appear to indicate emotions, yet they are better explained as adaptive mechanisms to ensure survival. Unlike animals, plants do not act in ways that are associated with consciousness or subjective experiences. However, when faced with stressors, such as being eaten by herbivores, they not only display defensive actions but also emit chemical signals. These signals alert neighbouring plants to activate their defence systems, which has also led some researchers to propose that plants can communicate. In fact, plants have evolved remarkable sensitivity to their environment, as they rely on external conditions for growth and their very existence. This ability allows them to notice even minor changes in their surroundings and react in ways that maximise their chances of staying alive. Although these responses are often mistaken for emotions, they are actually instinctive reactions to external stimuli, as plants operate without the capacity for emotions or feelings found in humans and more complex animals.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 14,
+      "source_page": 141,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_26_q015",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "The Mechanisms Behind Plant Growth and Development",
+        "B": "The Adaptive Strategies and Environmental Sensitivity of Plants",
+        "C": "How Plants Communicate Through Chemical Signals",
+        "D": "The Emotional Responses of Plants to Environmental Changes",
+        "E": "Plant Survival: The Role of Consciousness in Adaptation"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "139 Far from being passive organisms, plants sense and adjust to the things around them in astonishing ways, even without organs or sensory receptors akin to those of animals. For instance, they can detect alterations in light, temperature, and humidity, modifying their development patterns accordingly. Such behaviours may appear to indicate emotions, yet they are better explained as adaptive mechanisms to ensure survival. Unlike animals, plants do not act in ways that are associated with consciousness or subjective experiences. However, when faced with stressors, such as being eaten by herbivores, they not only display defensive actions but also emit chemical signals. These signals alert neighbouring plants to activate their defence systems, which has also led some researchers to propose that plants can communicate. In fact, plants have evolved remarkable sensitivity to their environment, as they rely on external conditions for growth and their very existence. This ability allows them to notice even minor changes in their surroundings and react in ways that maximise their chances of staying alive. Although these responses are often mistaken for emotions, they are actually instinctive reactions to external stimuli, as plants operate without the capacity for emotions or feelings found in humans and more complex animals.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_26",
+      "source_question": 15,
+      "source_page": 141,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

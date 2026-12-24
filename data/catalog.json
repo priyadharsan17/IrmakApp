@@ -1,0 +1,115 @@
+{
+  "catalog_version": 2,
+  "sources": [
+    {
+      "id": "ogm_grammar_2026",
+      "title": "English Grammar for YDT Grade 12",
+      "file": "book_ogmStatic_ogm-static_778095475.pdf",
+      "content_shape": "11 units with explanations, exercises, tests and answer keys"
+    },
+    {
+      "id": "ogm_vocabulary_2026",
+      "title": "Vocabulary for YDT Grade 12",
+      "file": "book_ogmStatic_ogm-static_578613988.pdf",
+      "content_shape": "Vocabulary and preposition question sets with answer keys"
+    },
+    {
+      "id": "ogm_reading_2026",
+      "title": "Reading Comprehension for YDT Grade 12",
+      "file": "book_ogmStatic_ogm-static_1794547924.pdf",
+      "content_shape": "12 reading tests with multiple passages and questions"
+    },
+    {
+      "id": "ogm_practice_exams_2024",
+      "title": "Practice Exams for YDT",
+      "file": "book_ogmStatic_ogm-static_336507346.pdf",
+      "content_shape": "10 ordered full-length practice tests of 80 questions each"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "english",
+      "name": "English",
+      "icon": "book",
+      "description": "YDT grammar, vocabulary and reading practice",
+      "categories": [
+        {
+          "id": "practice_exams",
+          "name": "Full Practice Exams",
+          "activities": [
+            {
+              "id": "ydt_test_01",
+              "name": "YDT Practice Test 1",
+              "file": "questions/english/exams/test_01.json",
+              "kind": "exam",
+              "expected_questions": 80
+            },
+            {
+              "id": "ydt_test_02",
+              "name": "YDT Practice Test 2",
+              "file": "questions/english/exams/test_02.json",
+              "kind": "exam",
+              "expected_questions": 80
+            },
+            {
+              "id": "ydt_test_03",
+              "name": "YDT Practice Test 3",
+              "file": "questions/english/exams/test_03.json",
+              "kind": "exam",
+              "expected_questions": 80
+            },
+            {
+              "id": "ydt_test_04",
+              "name": "YDT Practice Test 4",
+              "file": "questions/english/exams/test_04.json",
+              "kind": "exam",
+              "expected_questions": 80
+            },
+            {
+              "id": "ydt_test_05",
+              "name": "YDT Practice Test 5",
+              "file": "questions/english/exams/test_05.json",
+              "kind": "exam",
+              "expected_questions": 80
+            },
+            {
+              "id": "ydt_test_06",
+              "name": "YDT Practice Test 6",
+              "file": "questions/english/exams/test_06.json",
+              "kind": "exam",
+              "expected_questions": 80
+            },
+            {
+              "id": "ydt_test_07",
+              "name": "YDT Practice Test 7",
+              "file": "questions/english/exams/test_07.json",
+              "kind": "exam",
+              "expected_questions": 80
+            },
+            {
+              "id": "ydt_test_08",
+              "name": "YDT Practice Test 8",
+              "file": "questions/english/exams/test_08.json",
+              "kind": "exam",
+              "expected_questions": 80
+            },
+            {
+              "id": "ydt_test_09",
+              "name": "YDT Practice Test 9",
+              "file": "questions/english/exams/test_09.json",
+              "kind": "exam",
+              "expected_questions": 80
+            },
+            {
+              "id": "ydt_test_10",
+              "name": "YDT Practice Test 10",
+              "file": "questions/english/exams/test_10.json",
+              "kind": "exam",
+              "expected_questions": 80
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

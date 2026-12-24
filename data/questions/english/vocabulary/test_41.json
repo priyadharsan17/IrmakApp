@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_41",
+  "title": "Vocabulary Test 41",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_41_q001",
+      "type": "single",
+      "question": "In complex legal disputes, ---- facilitates discussions between parties to reach a mutually acceptable resolution while avoiding the prolonged and expensive process of going to court.",
+      "options": {
+        "A": "endurance",
+        "B": "deception",
+        "C": "mediation",
+        "D": "inferiority",
+        "E": "elimination"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 1,
+      "source_page": 91,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q002",
+      "type": "single",
+      "question": "The reliability of online information sources is becoming increasingly ---- as the unchecked spread of misinformation and biased content continues to be distributed across many platforms.",
+      "options": {
+        "A": "preliminary",
+        "B": "simultaneous",
+        "C": "observable",
+        "D": "questionable",
+        "E": "meticulous"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 2,
+      "source_page": 91,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q003",
+      "type": "single",
+      "question": "Individuals who ---- set aside time for exercise report considerable decreases in stress, anxiety, and symptoms of depression; thus, including physical activity in daily routines is highly important.",
+      "options": {
+        "A": "intentionally",
+        "B": "notoriously",
+        "C": "offensively",
+        "D": "peculiarly",
+        "E": "respectively"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 3,
+      "source_page": 91,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q004",
+      "type": "single",
+      "question": "The potential safety benefits of smart cars may ---- concerns over privacy and data security when assessing their impact, which, in turn, shapes the direction of innovations in transport.",
+      "options": {
+        "A": "inherit",
+        "B": "contradict",
+        "C": "consult",
+        "D": "allocate",
+        "E": "outweigh"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 4,
+      "source_page": 91,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q005",
+      "type": "single",
+      "question": "In fashion today, trends often ---- the preferences of younger generations, who prioritise comfort and a sense of freedom, leading to the growing popularity of loose, casual, and sporty styles of clothing.",
+      "options": {
+        "A": "bring about",
+        "B": "pertain to",
+        "C": "put forward",
+        "D": "rush into",
+        "E": "wear down"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 5,
+      "source_page": 91,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q006",
+      "type": "single",
+      "question": "Counselling services at schools provide students with assistance in achieving ---- aligned with their interests, navigating challenges, and developing a clear path for their future.",
+      "options": {
+        "A": "speculations",
+        "B": "rejections",
+        "C": "inhibitions",
+        "D": "aspirations",
+        "E": "expenditures"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 6,
+      "source_page": 91,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q007",
+      "type": "single",
+      "question": "The concept of mind and body is regarded as ---- in certain philosophical doctrines, like phenomenology, suggesting that they are fundamentally interconnected in the experience of being in the world.",
+      "options": {
+        "A": "inseparable",
+        "B": "unremarkable",
+        "C": "immeasurable",
+        "D": "undesirable",
+        "E": "irreversible"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 7,
+      "source_page": 91,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q008",
+      "type": "single",
+      "question": "Unlike explicit learning, where individuals are aware of what knowledge they are gaining and can articulate it, implicit learning refers to the process of ---- acquiring knowledge or skills.",
+      "options": {
+        "A": "conventionally",
+        "B": "ineffectively",
+        "C": "unconsciously",
+        "D": "inadequately",
+        "E": "ambiguously"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 8,
+      "source_page": 91,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q009",
+      "type": "single",
+      "question": "Due to their high risk or legal restrictions, some extreme sports, such as wingsuit flying and cave diving, may require special permission in certain locations; otherwise, regulations can ---- one's participation.",
+      "options": {
+        "A": "derive",
+        "B": "hinder",
+        "C": "appoint",
+        "D": "conceal",
+        "E": "attribute"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 9,
+      "source_page": 92,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q010",
+      "type": "single",
+      "question": "Cultural heritage encompasses various aspects of life, including art, cuisine, and social practices that provide insight into the past, values, and traditions ---- through generations.",
+      "options": {
+        "A": "urged on",
+        "B": "passed into",
+        "C": "handed down",
+        "D": "looked over",
+        "E": "phased out"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 10,
+      "source_page": 92,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q011",
+      "type": "single",
+      "question": "The construction of the Eiffel Tower for the 1889 World's Fair in Paris sparked numerous ----, with some arguing that it did not harmonise with the historical and aesthetic character of the city.",
+      "options": {
+        "A": "refinements",
+        "B": "settlements",
+        "C": "compliments",
+        "D": "predispositions",
+        "E": "controversies"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 11,
+      "source_page": 92,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q012",
+      "type": "single",
+      "question": "Debates about robots frequently revolve around several key concerns, the most ---- of which are their role in society and potential implications for jobs, ethics, safety, and human relationships.",
+      "options": {
+        "A": "prominent",
+        "B": "disposable",
+        "C": "equivalent",
+        "D": "inaccessible",
+        "E": "arbitrary"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 12,
+      "source_page": 92,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q013",
+      "type": "single",
+      "question": "Global warming differs from climate change in that it is ---- related to the increase in the Earth's average surface temperature because of large amounts of carbon dioxide and other greenhouse gases in the atmosphere.",
+      "options": {
+        "A": "overtly",
+        "B": "preciously",
+        "C": "deniably",
+        "D": "coherently",
+        "E": "specifically"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 13,
+      "source_page": 92,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q014",
+      "type": "single",
+      "question": "Recent robotics experiments have revealed that autonomous machines may ---- basic abilities such as traversing simple environments, copying hand movements, and responding to certain verbal commands.",
+      "options": {
+        "A": "attain",
+        "B": "convey",
+        "C": "deteriorate",
+        "D": "modify",
+        "E": "induce"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 14,
+      "source_page": 92,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q015",
+      "type": "single",
+      "question": "Cryptozoology, a pseudoscience studying animals whose existence is not yet proven by mainstream science, does not follow the scientific method; therefore, the field is generally ---- with scepticism.",
+      "options": {
+        "A": "resulted in",
+        "B": "sent out",
+        "C": "likened to",
+        "D": "settled up",
+        "E": "looked upon"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 15,
+      "source_page": 92,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_41_q016",
+      "type": "single",
+      "question": "---- improvements in machine learning algorithms, many artificial intelligence-generated images, videos, and audios have become so realistic that they are often indistinguishable ---- human-created content.",
+      "options": {
+        "A": "By / of",
+        "B": "For / between",
+        "C": "With / from",
+        "D": "Over / to",
+        "E": "Upon / about"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_41",
+      "source_question": 16,
+      "source_page": 92,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

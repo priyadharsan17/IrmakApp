@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_26",
+  "title": "Vocabulary Test 26",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_26_q001",
+      "type": "single",
+      "question": "Scientists must make precise ---- when sending rockets to space because even a minor error could cause a rocket to enter an incorrect orbit and fail its mission.",
+      "options": {
+        "A": "associations",
+        "B": "commands",
+        "C": "features",
+        "D": "calculations",
+        "E": "deformities"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 1,
+      "source_page": 61,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q002",
+      "type": "single",
+      "question": "Türkiye offers ---- archaeological tourism experiences, where visitors can explore historical sites and gain insights into the rich cultural heritage of the region.",
+      "options": {
+        "A": "exceptional",
+        "B": "artificial",
+        "C": "descriptive",
+        "D": "risky",
+        "E": "peculiar"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 2,
+      "source_page": 61,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q003",
+      "type": "single",
+      "question": "In a chemical reaction, two different solutions combine to form a new compound, and this process can trigger the formation of an ---- new and unique material.",
+      "options": {
+        "A": "adversely",
+        "B": "increasingly",
+        "C": "entirely",
+        "D": "unfairly",
+        "E": "only"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 3,
+      "source_page": 61,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q004",
+      "type": "single",
+      "question": "In attempts to stop climate change, there is a growing emphasis on methods that might potentially ---- the damage caused by years of environmental neglect.",
+      "options": {
+        "A": "suspect",
+        "B": "tackle",
+        "C": "pollute",
+        "D": "repair",
+        "E": "disrupt"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 4,
+      "source_page": 61,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q005",
+      "type": "single",
+      "question": "In times of disaster, an effective emergency response ---- immediate action and collaboration among various agencies to provide rapid aid to affected populations.",
+      "options": {
+        "A": "builds on",
+        "B": "calls for",
+        "C": "splits up",
+        "D": "sets off",
+        "E": "deals with"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 5,
+      "source_page": 61,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q006",
+      "type": "single",
+      "question": "Before the compass was invented, sailors relied heavily on the ---- of ocean water and the position of celestial bodies to find their way over the open seas.",
+      "options": {
+        "A": "coincidence",
+        "B": "approval",
+        "C": "conservation",
+        "D": "fallacy",
+        "E": "movement"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 6,
+      "source_page": 61,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q007",
+      "type": "single",
+      "question": "A carefully designed plant-based diet should include ---- amounts of nutrients and calories, in addition to the necessary supplements such as vitamin B12 and omega-3 fatty acids.",
+      "options": {
+        "A": "relative",
+        "B": "sufficient",
+        "C": "demanding",
+        "D": "intentional",
+        "E": "limiting"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 7,
+      "source_page": 61,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q008",
+      "type": "single",
+      "question": "In Singapore, littering in public areas is ---- prohibited; offenders face heavy fines as part of the country's policy to maintain cleanliness and hygiene in urban spaces.",
+      "options": {
+        "A": "strictly",
+        "B": "kindly",
+        "C": "ideally",
+        "D": "frankly",
+        "E": "mutually"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 8,
+      "source_page": 61,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q009",
+      "type": "single",
+      "question": "Many individuals ---- that their mental health is affected by constant stress and anxiety, which highlights the urgent need for better coping strategies and support.",
+      "options": {
+        "A": "postpone",
+        "B": "confuse",
+        "C": "distract",
+        "D": "abuse",
+        "E": "complain"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 9,
+      "source_page": 62,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q010",
+      "type": "single",
+      "question": "People should ---- efforts to improve disability rights by ensuring that effective legal protections and community resources are in place for those who need them.",
+      "options": {
+        "A": "bring down",
+        "B": "cut off",
+        "C": "get over",
+        "D": "back up",
+        "E": "hand in"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 10,
+      "source_page": 62,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q011",
+      "type": "single",
+      "question": "Social media platforms can often create problems about ----, so it is important to confirm information before sharing it to avoid spreading misleading content.",
+      "options": {
+        "A": "appreciation",
+        "B": "abundance",
+        "C": "growth",
+        "D": "jeopardy",
+        "E": "accuracy"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 11,
+      "source_page": 62,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q012",
+      "type": "single",
+      "question": "Smart devices have made a ---- impact on our daily lives, making it easier to stay connected, manage tasks, and access information quickly at any moment.",
+      "options": {
+        "A": "current",
+        "B": "brief",
+        "C": "tremendous",
+        "D": "sophisticated",
+        "E": "decisive"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 12,
+      "source_page": 62,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q013",
+      "type": "single",
+      "question": "Some researchers have suggested that intelligence is ---- influenced by the environment rather than genetics, and this proposition has started debates among experts.",
+      "options": {
+        "A": "primarily",
+        "B": "familiarly",
+        "C": "annually",
+        "D": "gently",
+        "E": "admirably"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 13,
+      "source_page": 62,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q014",
+      "type": "single",
+      "question": "Athletes need to ---- their muscles before exercising so that they can reduce the risk of injuries and enhance their flexibility, which will result in a safer and more efficient workout.",
+      "options": {
+        "A": "handle",
+        "B": "stretch",
+        "C": "fasten",
+        "D": "recycle",
+        "E": "narrow"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 14,
+      "source_page": 62,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q015",
+      "type": "single",
+      "question": "Due to the global economic downturn, some companies across varied industries have decided to ---- their operations to cut costs and sustain profitability.",
+      "options": {
+        "A": "scale down",
+        "B": "turn to",
+        "C": "make up",
+        "D": "count on",
+        "E": "throw away"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 15,
+      "source_page": 62,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_26_q016",
+      "type": "single",
+      "question": "Geophysicists studying Mars' interior have discovered evidence ---- a huge underground reservoir of liquid water that is enough to fill seas ---- the planet's surface.",
+      "options": {
+        "A": "in / beneath",
+        "B": "under / at",
+        "C": "of / above",
+        "D": "for / on",
+        "E": "as / from"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_26",
+      "source_question": 16,
+      "source_page": 62,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

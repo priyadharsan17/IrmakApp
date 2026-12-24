@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_22",
+  "title": "Vocabulary Test 22",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_22_q001",
+      "type": "single",
+      "question": "Successful research and innovation often require ---- of strategies and techniques to overcome challenges and incorporate new discoveries effectively.",
+      "options": {
+        "A": "difficulty",
+        "B": "adjustment",
+        "C": "election",
+        "D": "dimension",
+        "E": "insurance"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 1,
+      "source_page": 53,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q002",
+      "type": "single",
+      "question": "Iconic landmarks and destinations often offer ---- experiences, such as special tours or events, which attract visitors looking for unforgettable moments.",
+      "options": {
+        "A": "artificial",
+        "B": "predictable",
+        "C": "exclusive",
+        "D": "spiritual",
+        "E": "massive"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 2,
+      "source_page": 53,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q003",
+      "type": "single",
+      "question": "Air pollution has been ---- studied by scientists who have found that it significantly impacts human health and leads to environmental problems like climate change.",
+      "options": {
+        "A": "gently",
+        "B": "extensively",
+        "C": "ideally",
+        "D": "loyally",
+        "E": "instinctively"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 3,
+      "source_page": 53,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q004",
+      "type": "single",
+      "question": "---- a healthy diet means choosing nutritious foods like fruits, vegetables, and whole grains while limiting sugary snacks and drinks to support overall well-being.",
+      "options": {
+        "A": "Maintaining",
+        "B": "Refusing",
+        "C": "Ignoring",
+        "D": "Stimulating",
+        "E": "Overcoming"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 4,
+      "source_page": 53,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q005",
+      "type": "single",
+      "question": "Throughout history, numerous empires have faced defeat by their adversaries due to their incapacity to ---- with the advances in technology and military strength.",
+      "options": {
+        "A": "come down",
+        "B": "fall behind",
+        "C": "get away",
+        "D": "hang around",
+        "E": "keep up"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 5,
+      "source_page": 53,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q006",
+      "type": "single",
+      "question": "Although improving education and job opportunities is believed to be a key part of finding a ---- for poverty, a combination of efforts is necessary to address the root causes.",
+      "options": {
+        "A": "reject",
+        "B": "degree",
+        "C": "cure",
+        "D": "task",
+        "E": "search"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 6,
+      "source_page": 53,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q007",
+      "type": "single",
+      "question": "Participating in discussions about a story can greatly improve children's use of ---- language because it encourages them to think critically about the details.",
+      "options": {
+        "A": "definite",
+        "B": "deliberate",
+        "C": "demanding",
+        "D": "descriptive",
+        "E": "desirable"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 7,
+      "source_page": 53,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q008",
+      "type": "single",
+      "question": "Smart home devices can ---- offer homeowners many useful features and energy management options, and they can simplify daily life while increasing functionality.",
+      "options": {
+        "A": "conveniently",
+        "B": "passively",
+        "C": "unfortunately",
+        "D": "accurately",
+        "E": "politely"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 8,
+      "source_page": 53,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q009",
+      "type": "single",
+      "question": "The expansion of Euro-American settlements and the policies of the U.S. government forced many Native Americans to ---- their ancestral lands in the late 19th century.",
+      "options": {
+        "A": "wander",
+        "B": "possess",
+        "C": "abandon",
+        "D": "remove",
+        "E": "persuade"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 9,
+      "source_page": 54,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q010",
+      "type": "single",
+      "question": "Children often take time to ---- a new school environment, and this can affect their confidence, social skills, and overall learning progress.",
+      "options": {
+        "A": "pull up",
+        "B": "settle into",
+        "C": "make out",
+        "D": "turn over",
+        "E": "deal with"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 10,
+      "source_page": 54,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q011",
+      "type": "single",
+      "question": "Political leaders are supposed to raise ---- to each other's policies when they genuinely believe those policies threaten national interests or democratic values.",
+      "options": {
+        "A": "expectations",
+        "B": "concerns",
+        "C": "assessments",
+        "D": "resources",
+        "E": "objections"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 11,
+      "source_page": 54,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q012",
+      "type": "single",
+      "question": "In many nations, military service is ---- for all eligible citizens so that the country is able to defend itself against possible threats and keep up national security.",
+      "options": {
+        "A": "compulsory",
+        "B": "memorable",
+        "C": "exhausting",
+        "D": "exceptional",
+        "E": "avoidable"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 12,
+      "source_page": 54,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q013",
+      "type": "single",
+      "question": "To manage customer complaints more ----, many companies use live chat support systems that allow for faster response times and better tackling of issues.",
+      "options": {
+        "A": "endlessly",
+        "B": "sincerely",
+        "C": "globally",
+        "D": "efficiently",
+        "E": "daringly"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 13,
+      "source_page": 54,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q014",
+      "type": "single",
+      "question": "The Perseid meteor shower, occurring annually in August, can be ---- with the naked eye as long as the weather is clear and the sky is free from light pollution.",
+      "options": {
+        "A": "displayed",
+        "B": "observed",
+        "C": "operated",
+        "D": "provided",
+        "E": "installed"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 14,
+      "source_page": 54,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q015",
+      "type": "single",
+      "question": "Technology has ---- numerous benefits for communication and productivity, but its misuse has exposed significant risks to personal privacy and data security.",
+      "options": {
+        "A": "brought on",
+        "B": "amounted to",
+        "C": "got along",
+        "D": "taken away",
+        "E": "turned into"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 15,
+      "source_page": 54,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_22_q016",
+      "type": "single",
+      "question": "---- leading the Turkish War of Independence, Atatürk established a new nation, introduced social reforms, and modernised the government ---- the military.",
+      "options": {
+        "A": "Upon / behind",
+        "B": "From / alongside",
+        "C": "After / besides",
+        "D": "Beyond / towards",
+        "E": "Until / above"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_22",
+      "source_question": 16,
+      "source_page": 54,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

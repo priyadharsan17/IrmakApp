@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_39",
+  "title": "Vocabulary Test 39",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_39_q001",
+      "type": "single",
+      "question": "Solenodons have withstood countless environmental changes over millions of years, but despite their ----, they are becoming critically endangered due to habitat destruction and predation by other species.",
+      "options": {
+        "A": "alteration",
+        "B": "inferiority",
+        "C": "extinction",
+        "D": "vulnerability",
+        "E": "resilience"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 1,
+      "source_page": 87,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q002",
+      "type": "single",
+      "question": "Scuba diver training is a ---- programme in which you are taught not only how to dive safely but also how to handle potential emergencies, communicate underwater, and protect the marine environment.",
+      "options": {
+        "A": "notorious",
+        "B": "simultaneous",
+        "C": "comprehensive",
+        "D": "frustrating",
+        "E": "speculative"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 2,
+      "source_page": 87,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q003",
+      "type": "single",
+      "question": "The terms ‘organic' and ‘natural' are often used ---- in marketing and product labelling, but in reality, they have distinct meanings, particularly in the context of food and agriculture.",
+      "options": {
+        "A": "confidentially",
+        "B": "unconsciously",
+        "C": "exaggeratedly",
+        "D": "interchangeably",
+        "E": "irresponsibly"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 3,
+      "source_page": 87,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q004",
+      "type": "single",
+      "question": "While studying ancient polar ecosystems, scientists discovered that the harsh, icy environment often ---- the development of diverse flora, leading to a landscape dominated by only a few species.",
+      "options": {
+        "A": "restrained",
+        "B": "inhabited",
+        "C": "nourished",
+        "D": "eradicated",
+        "E": "unearthed"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 4,
+      "source_page": 87,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q005",
+      "type": "single",
+      "question": "In the event of a volcanic eruption, authorities must ---- possible hazards before implementing prohibitions and restricting access to dangerous zones in order to prioritise residents' protection.",
+      "options": {
+        "A": "result in",
+        "B": "rule out",
+        "C": "pass for",
+        "D": "rush into",
+        "E": "adhere to"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 5,
+      "source_page": 87,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q006",
+      "type": "single",
+      "question": "The art and science of perfumery involves carefully balancing some ----, such as oils, aroma essences, and water, to create a pleasant and lasting fragrance that makes each perfume distinct.",
+      "options": {
+        "A": "resolutions",
+        "B": "drawbacks",
+        "C": "deterrents",
+        "D": "components",
+        "E": "expenditures"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 6,
+      "source_page": 87,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q007",
+      "type": "single",
+      "question": "Birdwatching, an observational activity that aims to learn about various bird species, offers a peaceful escape into nature, revealing the beauty of avian life and providing ---- joy and fulfilment.",
+      "options": {
+        "A": "immense",
+        "B": "obsolete",
+        "C": "penetrable",
+        "D": "dampening",
+        "E": "indifferent"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 7,
+      "source_page": 87,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q008",
+      "type": "single",
+      "question": "People ---- refer to serotonin as a feel-good neurotransmitter because it promotes a sense of well-being, and low serotonin levels are associated with mood disorders such as depression and anxiety.",
+      "options": {
+        "A": "scarcely",
+        "B": "objectively",
+        "C": "commonly",
+        "D": "drastically",
+        "E": "convertibly"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 8,
+      "source_page": 87,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q009",
+      "type": "single",
+      "question": "The lack of rigorous and standardised regulation to prevent fake news and misinformation content on social media platforms makes it difficult for individuals to accurately ---- what is true or false.",
+      "options": {
+        "A": "curtail",
+        "B": "discern",
+        "C": "outweigh",
+        "D": "acknowledge",
+        "E": "collaborate"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 9,
+      "source_page": 88,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q010",
+      "type": "single",
+      "question": "The Antarctic ozone hole has been gradually healing over the past few decades, thanks to the world leaders who agreed in the 1980s to ---- the use of harmful ozone-depleting chemicals.",
+      "options": {
+        "A": "come through",
+        "B": "phase out",
+        "C": "clean up",
+        "D": "turn to",
+        "E": "rest on"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 10,
+      "source_page": 88,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q011",
+      "type": "single",
+      "question": "Without human ----, some natural factors, including solar energy output, the Earth's orbital oscillations, the ocean's cooling and warming cycles, and volcanic eruptions cause the climate to change.",
+      "options": {
+        "A": "validation",
+        "B": "rebellion",
+        "C": "convention",
+        "D": "interference",
+        "E": "distraction"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 11,
+      "source_page": 88,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q012",
+      "type": "single",
+      "question": "In today's digital world, smartphones are the preferred devices for everything from banking to online search, playing games, and shopping; in other words, they have turned into ---- tools of everyday life.",
+      "options": {
+        "A": "inconvenient",
+        "B": "unreasonable",
+        "C": "indispensable",
+        "D": "immeasurable",
+        "E": "unsophisticated"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 12,
+      "source_page": 88,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q013",
+      "type": "single",
+      "question": "Medical laboratories need to neutralise liquid chemical waste ---- before they release it into the city sewage system.",
+      "options": {
+        "A": "deliberately",
+        "B": "appropriately",
+        "C": "exclusively",
+        "D": "randomly",
+        "E": "tremendously"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 13,
+      "source_page": 88,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q014",
+      "type": "single",
+      "question": "Many people who are interested in self-development believe that they can ---- significant progress towards their objectives and see great improvements in their lives by focusing on positive thoughts.",
+      "options": {
+        "A": "constrain",
+        "B": "appoint",
+        "C": "excavate",
+        "D": "manifest",
+        "E": "provoke"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 14,
+      "source_page": 88,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q015",
+      "type": "single",
+      "question": "When we see certain meals or beverages in specific containers, our brain begins to create expectations about how they will taste, smell, and feel, so using a different container may ---- the overall experience.",
+      "options": {
+        "A": "come across",
+        "B": "throw off",
+        "C": "settle up",
+        "D": "take in",
+        "E": "hand over"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 15,
+      "source_page": 88,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_39_q016",
+      "type": "single",
+      "question": "Position your bed so that it is not ---- the electronic devices in the room to improve your sleep quality, as the blue light emitted ---- screens can disturb your sleep pattern and lead to increased fatigue.",
+      "options": {
+        "A": "past / from",
+        "B": "behind / over",
+        "C": "beside / by",
+        "D": "within / out of",
+        "E": "onto / through"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_39",
+      "source_question": 16,
+      "source_page": 88,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

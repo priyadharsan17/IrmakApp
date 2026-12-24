@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_01",
+  "title": "Vocabulary Test 1",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_01_q001",
+      "type": "single",
+      "question": "To determine students' progress, schools organise a comprehensive ---- at the end of each term, and this covers all subjects they have studied.",
+      "options": {
+        "A": "achievement",
+        "B": "examination",
+        "C": "invitation",
+        "D": "composition",
+        "E": "application"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 1,
+      "source_page": 11,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q002",
+      "type": "single",
+      "question": "Each visit to an art museum is unique and educational, as they feature ---- exhibits that highlight different styles from artists around the world.",
+      "options": {
+        "A": "crowded",
+        "B": "missing",
+        "C": "repeating",
+        "D": "various",
+        "E": "strange"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 2,
+      "source_page": 11,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q003",
+      "type": "single",
+      "question": "When interacting with others in a community, it is important to express disagreements ---- to maintain harmony and have mutual respect.",
+      "options": {
+        "A": "quickly",
+        "B": "monthly",
+        "C": "regularly",
+        "D": "urgently",
+        "E": "politely"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 3,
+      "source_page": 11,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q004",
+      "type": "single",
+      "question": "In many cases, if an item is needed temporarily, individuals choose to ---- it from someone they know rather than purchase it.",
+      "options": {
+        "A": "collect",
+        "B": "leave",
+        "C": "borrow",
+        "D": "attach",
+        "E": "allow"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 4,
+      "source_page": 11,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q005",
+      "type": "single",
+      "question": "Scientists are collecting atmospheric data by using advanced satellite technologies to ---- the underlying causes of climate change.",
+      "options": {
+        "A": "give away",
+        "B": "fill in",
+        "C": "find out",
+        "D": "turn off",
+        "E": "put down"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 5,
+      "source_page": 11,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q006",
+      "type": "single",
+      "question": "People can enhance their earning potential and their total income if they choose an ---- that matches their interests, abilities, and goals.",
+      "options": {
+        "A": "instruction",
+        "B": "occupation",
+        "C": "appearance",
+        "D": "identification",
+        "E": "invention"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 6,
+      "source_page": 11,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q007",
+      "type": "single",
+      "question": "In order to ensure that a research study is ----, scientists carefully collect data, carry out detailed analyses, and think about all the different factors.",
+      "options": {
+        "A": "modern",
+        "B": "natural",
+        "C": "similar",
+        "D": "exhausted",
+        "E": "complete"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 7,
+      "source_page": 11,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q008",
+      "type": "single",
+      "question": "An American crow is ---- confused with the common raven; however, it is smaller than a raven and has a beak that is shaped differently.",
+      "options": {
+        "A": "frequently",
+        "B": "exactly",
+        "C": "dangerously",
+        "D": "fortunately",
+        "E": "especially"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 8,
+      "source_page": 11,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q009",
+      "type": "single",
+      "question": "Airlines often ---- flights worldwide due to bad weather conditions or technical issues, which can significantly impact passengers' travel plans.",
+      "options": {
+        "A": "arrange",
+        "B": "confirm",
+        "C": "offer",
+        "D": "delay",
+        "E": "handle"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 9,
+      "source_page": 12,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q010",
+      "type": "single",
+      "question": "In the professional world, it is thought to be kind to ---- clients to address their needs and concerns soon after they have contacted you.",
+      "options": {
+        "A": "call back",
+        "B": "put away",
+        "C": "pass on",
+        "D": "bring up",
+        "E": "carry out"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 10,
+      "source_page": 12,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q011",
+      "type": "single",
+      "question": "University libraries provide students with ---- to a variety of materials, including books, journals, electronic databases, and websites.",
+      "options": {
+        "A": "practice",
+        "B": "access",
+        "C": "description",
+        "D": "demand",
+        "E": "benefit"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 11,
+      "source_page": 12,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q012",
+      "type": "single",
+      "question": "Modern solar panels can be considered more ---- than earlier models, as they produce more electricity while occupying less space.",
+      "options": {
+        "A": "efficient",
+        "B": "familiar",
+        "C": "affordable",
+        "D": "reserved",
+        "E": "separate"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 12,
+      "source_page": 12,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q013",
+      "type": "single",
+      "question": "As people get older, they often have difficulty in ---- retaining information that they have just seen, such as phone numbers or shopping lists.",
+      "options": {
+        "A": "fairly",
+        "B": "briefly",
+        "C": "heavily",
+        "D": "lately",
+        "E": "curiously"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 13,
+      "source_page": 12,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q014",
+      "type": "single",
+      "question": "Since rising atmospheric carbon dioxide levels increase photosynthesis, they could ---- the growth of tropical forests.",
+      "options": {
+        "A": "install",
+        "B": "spoil",
+        "C": "improve",
+        "D": "destroy",
+        "E": "beat"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 14,
+      "source_page": 12,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q015",
+      "type": "single",
+      "question": "Even though many people are aware of the environmental benefits of recycling, some still ---- items that could be easily sorted and reused.",
+      "options": {
+        "A": "throw away",
+        "B": "bring back",
+        "C": "divide up",
+        "D": "put out",
+        "E": "switch off"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 15,
+      "source_page": 12,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_01_q016",
+      "type": "single",
+      "question": "New research shows that students who can see green landscapes ---- their classroom windows perform better ---- tests requiring focused attention.",
+      "options": {
+        "A": "across / for",
+        "B": "towards / at",
+        "C": "out of / through",
+        "D": "with / in",
+        "E": "from / on"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_01",
+      "source_question": 16,
+      "source_page": 12,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

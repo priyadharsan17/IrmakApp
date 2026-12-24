@@ -1,0 +1,75 @@
+{
+  "test_id": "english_practice_001",
+  "title": "English Practice — Sample Test",
+  "questions": [
+    {
+      "group_id": "reading_001",
+      "type": "passage",
+      "passage": "Technology has changed the way people communicate. Although it provides many benefits, it also creates certain challenges for modern society.",
+      "sub_questions": [
+        {
+          "id": "Q1",
+          "question": "What is the main topic of the passage?",
+          "options": {
+            "A": "Education",
+            "B": "Technology and communication",
+            "C": "Healthcare",
+            "D": "Transportation"
+          },
+          "correct_answer": "B",
+          "explanation": "The passage discusses technology and its impact on communication."
+        },
+        {
+          "id": "Q2",
+          "question": "What has technology changed?",
+          "options": {
+            "A": "The way people communicate",
+            "B": "The weather",
+            "C": "The environment",
+            "D": "The population"
+          },
+          "correct_answer": "A",
+          "explanation": "The first sentence directly mentions communication."
+        },
+        {
+          "id": "Q3",
+          "question": "Does technology have disadvantages?",
+          "options": {
+            "A": "No",
+            "B": "Only in education",
+            "C": "Yes",
+            "D": "Not mentioned"
+          },
+          "correct_answer": "C",
+          "explanation": "The passage mentions challenges created by technology."
+        },
+        {
+          "id": "Q4",
+          "question": "Which statement is correct?",
+          "options": {
+            "A": "Technology has no benefits",
+            "B": "Technology only creates problems",
+            "C": "Technology has both benefits and challenges",
+            "D": "Technology has no impact"
+          },
+          "correct_answer": "C",
+          "explanation": "The passage mentions both benefits and challenges."
+        }
+      ]
+    },
+    {
+      "group_id": "grammar_001",
+      "type": "single",
+      "id": "Q5",
+      "question": "Choose the correct word: She _____ to school every day.",
+      "options": {
+        "A": "go",
+        "B": "goes",
+        "C": "going",
+        "D": "gone"
+      },
+      "correct_answer": "B",
+      "explanation": "Third-person singular subjects use 'goes' in the simple present."
+    }
+  ]
+}

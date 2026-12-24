@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_06",
+  "title": "Vocabulary Test 6",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_06_q001",
+      "type": "single",
+      "question": "Sir Edmund Hillary, who was a mountaineer and explorer, overcame numerous challenges to reach the summit of Mount Everest on his second ----.",
+      "options": {
+        "A": "access",
+        "B": "rescue",
+        "C": "attempt",
+        "D": "delay",
+        "E": "pattern"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 1,
+      "source_page": 21,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q002",
+      "type": "single",
+      "question": "Although research on hydrogen engines is still in its ---- stages and requires more functional experiments, the results so far appear promising.",
+      "options": {
+        "A": "successful",
+        "B": "neat",
+        "C": "permanent",
+        "D": "early",
+        "E": "giant"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 2,
+      "source_page": 21,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q003",
+      "type": "single",
+      "question": "When ---- thrown away, electronic waste may release harmful substances into the land and water, which can have serious health and ecological consequences.",
+      "options": {
+        "A": "incompletely",
+        "B": "unclearly",
+        "C": "suitably",
+        "D": "improperly",
+        "E": "gently"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 3,
+      "source_page": 21,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q004",
+      "type": "single",
+      "question": "Historians ---- a variety of methods to understand how people lived and what their daily lives were like during different periods of history.",
+      "options": {
+        "A": "realise",
+        "B": "use",
+        "C": "deliver",
+        "D": "provide",
+        "E": "inform"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 4,
+      "source_page": 21,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q005",
+      "type": "single",
+      "question": "In 1492, Christopher Columbus ---- on a voyage across the Atlantic Ocean to find a new route to Asia, but he accidentally discovered the Americas.",
+      "options": {
+        "A": "came in",
+        "B": "ran up",
+        "C": "put out",
+        "D": "turned into",
+        "E": "set off"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 5,
+      "source_page": 21,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q006",
+      "type": "single",
+      "question": "As technology and job expectations change rapidly, the ---- of new solutions becomes critical for solving the various problems we face in our daily lives.",
+      "options": {
+        "A": "instruction",
+        "B": "description",
+        "C": "range",
+        "D": "development",
+        "E": "condition"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 6,
+      "source_page": 21,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q007",
+      "type": "single",
+      "question": "A study of some species of fish has shown that the majority of them will face extensive losses of ---- environments and migration from their present locations.",
+      "options": {
+        "A": "suitable",
+        "B": "crowded",
+        "C": "unlikely",
+        "D": "inconvenient",
+        "E": "affordable"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 7,
+      "source_page": 21,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q008",
+      "type": "single",
+      "question": "A computer interface that can ---- read people's thoughts may help those who are non-verbal or have severe communication barriers.",
+      "options": {
+        "A": "carefully",
+        "B": "normally",
+        "C": "accurately",
+        "D": "typically",
+        "E": "heavily"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 8,
+      "source_page": 21,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q009",
+      "type": "single",
+      "question": "City security cameras, which operate 24/7, provide crucial data for law enforcement to help them efficiently monitor urban areas and ---- illegal activities.",
+      "options": {
+        "A": "allow",
+        "B": "create",
+        "C": "prevent",
+        "D": "consider",
+        "E": "delete"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 9,
+      "source_page": 22,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q010",
+      "type": "single",
+      "question": "Researchers frequently ---- new methods with the aim of improving the technology that converts wave energy into electricity and making it more budget-friendly.",
+      "options": {
+        "A": "carry on",
+        "B": "give in",
+        "C": "put back",
+        "D": "take up",
+        "E": "look into"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 10,
+      "source_page": 22,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q011",
+      "type": "single",
+      "question": "A high level of ---- with the character being played is essential for good acting since this deep understanding greatly enhances the quality of the performance.",
+      "options": {
+        "A": "difference",
+        "B": "ability",
+        "C": "support",
+        "D": "familiarity",
+        "E": "discussion"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 11,
+      "source_page": 22,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q012",
+      "type": "single",
+      "question": "Exploring diverse literary genres can be a ---- yet rewarding experience for readers aiming to gain a better comprehension of different styles and themes.",
+      "options": {
+        "A": "simple",
+        "B": "challenging",
+        "C": "necessary",
+        "D": "brief",
+        "E": "common"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 12,
+      "source_page": 22,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q013",
+      "type": "single",
+      "question": "Though excavation teams carefully document findings, some historical records are ---- understood due to the incomplete nature of the artefacts discovered.",
+      "options": {
+        "A": "totally",
+        "B": "obviously",
+        "C": "easily",
+        "D": "quickly",
+        "E": "partly"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 13,
+      "source_page": 22,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q014",
+      "type": "single",
+      "question": "The Romans ---- the great architect Vitruvius for his contributions to architecture, especially his usage of long-lasting materials.",
+      "options": {
+        "A": "admired",
+        "B": "persuaded",
+        "C": "defeated",
+        "D": "received",
+        "E": "displayed"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 14,
+      "source_page": 22,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q015",
+      "type": "single",
+      "question": "To achieve proficiency in a new musical instrument and ensure steady improvement over time, it is important to ---- practising regularly.",
+      "options": {
+        "A": "go off",
+        "B": "take away",
+        "C": "put down",
+        "D": "keep on",
+        "E": "split up"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 15,
+      "source_page": 22,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_06_q016",
+      "type": "single",
+      "question": "Medical technology has had a big impact ---- the effectiveness of treatments for chronic diseases and patient outcomes ---- the past decade.",
+      "options": {
+        "A": "of / in",
+        "B": "by / throughout",
+        "C": "on / over",
+        "D": "from / until",
+        "E": "among / before"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_06",
+      "source_question": 16,
+      "source_page": 22,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

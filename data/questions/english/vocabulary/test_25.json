@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_25",
+  "title": "Vocabulary Test 25",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_25_q001",
+      "type": "single",
+      "question": "Many schools work with various local ---- that provide programmes and assistance to students and their families to solve community involvement challenges.",
+      "options": {
+        "A": "competitions",
+        "B": "manipulations",
+        "C": "expectations",
+        "D": "associations",
+        "E": "consequences"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 1,
+      "source_page": 59,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q002",
+      "type": "single",
+      "question": "When individuals are given conflicting advice from experts, they often find themselves in a ---- position, uncertain about which course of action to take.",
+      "options": {
+        "A": "doubtful",
+        "B": "memorable",
+        "C": "sensitive",
+        "D": "beneficial",
+        "E": "practical"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 2,
+      "source_page": 59,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q003",
+      "type": "single",
+      "question": "New architectural designs are ---- created to break traditional norms and embrace bright, innovative buildings that have never been attempted before.",
+      "options": {
+        "A": "equally",
+        "B": "fluently",
+        "C": "daringly",
+        "D": "miserably",
+        "E": "externally"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 3,
+      "source_page": 59,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q004",
+      "type": "single",
+      "question": "Researchers have chosen to ---- air quality levels over the coming months to identify any changes and precisely analyse the effect of the new environmental laws.",
+      "options": {
+        "A": "pretend",
+        "B": "measure",
+        "C": "reject",
+        "D": "defeat",
+        "E": "respond"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 4,
+      "source_page": 59,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q005",
+      "type": "single",
+      "question": "The study of the Minoans revealed that their architectural styles closely ---- those of earlier cultures, which indicates a cultural interaction between societies.",
+      "options": {
+        "A": "settle into",
+        "B": "pin down",
+        "C": "look out",
+        "D": "take after",
+        "E": "call off"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 5,
+      "source_page": 59,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q006",
+      "type": "single",
+      "question": "Celtic burials sometimes included personal ---- like weapons, tools, and jewellery since the Celts believed these items would be of use in the afterlife.",
+      "options": {
+        "A": "features",
+        "B": "images",
+        "C": "objectives",
+        "D": "incidents",
+        "E": "belongings"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 6,
+      "source_page": 59,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q007",
+      "type": "single",
+      "question": "When new rules are implemented, changes in teams' strategies are not initially ---- to spectators, but over time, the impact becomes evident in their performance.",
+      "options": {
+        "A": "gradual",
+        "B": "hidden",
+        "C": "visible",
+        "D": "current",
+        "E": "trivial"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 7,
+      "source_page": 59,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q008",
+      "type": "single",
+      "question": "Imposing activities that do not match students' personal interests often makes them participate ----, leading to a lack of enthusiasm in the learning process.",
+      "options": {
+        "A": "socially",
+        "B": "unwillingly",
+        "C": "impolitely",
+        "D": "instantly",
+        "E": "attentively"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 8,
+      "source_page": 59,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q009",
+      "type": "single",
+      "question": "The Renaissance, a movement that began in Italy in the late 14th century, ---- across Europe through a combination of factors such as trade and cultural exchange.",
+      "options": {
+        "A": "spread",
+        "B": "tended",
+        "C": "differed",
+        "D": "overcame",
+        "E": "installed"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 9,
+      "source_page": 60,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q010",
+      "type": "single",
+      "question": "According to researchers, it is impossible to ---- all of Earth's water, but it is probable that the availability of fresh and accessible water will decrease significantly.",
+      "options": {
+        "A": "set on",
+        "B": "run by",
+        "C": "use up",
+        "D": "look for",
+        "E": "stay out"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 10,
+      "source_page": 60,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q011",
+      "type": "single",
+      "question": "Addressing comprehensive and useful ---- is necessary for autonomous vehicles, assuring safety, efficiency, and public trust as they become more common all over the world.",
+      "options": {
+        "A": "invasions",
+        "B": "regulations",
+        "C": "adversities",
+        "D": "distortions",
+        "E": "intervals"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 11,
+      "source_page": 60,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q012",
+      "type": "single",
+      "question": "The introduction of 3D printing has resulted in ---- advancements not only in traditional industries but also in product design and manufacturing in everyday life.",
+      "options": {
+        "A": "dramatic",
+        "B": "redundant",
+        "C": "separate",
+        "D": "suspicious",
+        "E": "clumsy"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 12,
+      "source_page": 60,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q013",
+      "type": "single",
+      "question": "Thanks to regular changes in fashion trends, clothes can be produced ---- fast, but depending on the materials used, it may take around 200 years for them to decompose.",
+      "options": {
+        "A": "critically",
+        "B": "simultaneously",
+        "C": "deliberately",
+        "D": "relatively",
+        "E": "aggressively"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 13,
+      "source_page": 60,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q014",
+      "type": "single",
+      "question": "Consuming beverages high in added sugar is associated with lower calcium intake, particularly in children who ---- milk with unhealthy sugary drinks.",
+      "options": {
+        "A": "convert",
+        "B": "regard",
+        "C": "substitute",
+        "D": "gather",
+        "E": "transform"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 14,
+      "source_page": 60,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q015",
+      "type": "single",
+      "question": "Due to body temperature peaks, for activities that ---- muscle strength and endurance, the majority of world records have been set in the late afternoon or evening.",
+      "options": {
+        "A": "bring up",
+        "B": "make out",
+        "C": "take over",
+        "D": "run into",
+        "E": "rely on"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 15,
+      "source_page": 60,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_25_q016",
+      "type": "single",
+      "question": "In addition to preserving moral values, cultural traditions and rituals play an important role ---- fostering a sense of belonging and continuity ---- generations.",
+      "options": {
+        "A": "at / between",
+        "B": "for / among",
+        "C": "with / through",
+        "D": "on / into",
+        "E": "in / across"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_25",
+      "source_question": 16,
+      "source_page": 60,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

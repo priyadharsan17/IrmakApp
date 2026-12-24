@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_15",
+  "title": "Reading Test 15",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_15_q001",
+      "type": "single",
+      "question": "Which of the following statements about urban gardening is true according to the passage'",
+      "options": {
+        "A": "Urban gardening is suitable only for people with large backyards.",
+        "B": "Urban gardening can be done in various locations and conditions.",
+        "C": "A significant amount of resources and space are needed for urban gardening.",
+        "D": "Only community gardens can be categorised as urban gardens.",
+        "E": "Urban gardening is a practice that is limited to the cultivation of vegetables."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "80 TEST 15 Urban gardening refers to the cultivation of plants in cities, offering dwellers the opportunity to engage with nature despite limited space. Many urban residents live in small apartments without traditional gardens, but they can still do gardening on balconies, rooftops, or in shared community spaces. The activity allows individuals to grow vegetables, herbs, and flowers, which foster a sense of accomplishment and provide a rewarding hobby. This engagement with nature can also have therapeutic effects, reducing stress and promoting mental well-being. Beyond personal satisfaction, urban gardening has broader benefits. It enhances the environment by improving air quality and introducing much-needed greenery to densely populated areas. Additionally, some gardeners adopt sustainable practices, such as using recyclable materials as planters, aligning with eco-friendly principles. Whether the goal is growing fresh vegetables for cooking or simply enjoying the beauty of flowers, anyone can design a garden and get its rewards, even in the heart of a bustling city.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 1,
+      "source_page": 82,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q002",
+      "type": "single",
+      "question": "One can understand from the passage that ----.",
+      "options": {
+        "A": "urban gardening is primarily focused on aesthetic purposes",
+        "B": "individuals in cities cannot benefit from gardening due to space limits",
+        "C": "urban gardening strengthens the connection between people and nature",
+        "D": "growing food in urban settings is an outdated practice",
+        "E": "only specific types of plants can be grown in urban gardens"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "80 TEST 15 Urban gardening refers to the cultivation of plants in cities, offering dwellers the opportunity to engage with nature despite limited space. Many urban residents live in small apartments without traditional gardens, but they can still do gardening on balconies, rooftops, or in shared community spaces. The activity allows individuals to grow vegetables, herbs, and flowers, which foster a sense of accomplishment and provide a rewarding hobby. This engagement with nature can also have therapeutic effects, reducing stress and promoting mental well-being. Beyond personal satisfaction, urban gardening has broader benefits. It enhances the environment by improving air quality and introducing much-needed greenery to densely populated areas. Additionally, some gardeners adopt sustainable practices, such as using recyclable materials as planters, aligning with eco-friendly principles. Whether the goal is growing fresh vegetables for cooking or simply enjoying the beauty of flowers, anyone can design a garden and get its rewards, even in the heart of a bustling city.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 2,
+      "source_page": 82,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q003",
+      "type": "single",
+      "question": "What is the author’s attitude towards urban gardening'",
+      "options": {
+        "A": "Pessimistic",
+        "B": "Neutral",
+        "C": "Sarcastic",
+        "D": "Disapproving",
+        "E": "Encouraging"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "80 TEST 15 Urban gardening refers to the cultivation of plants in cities, offering dwellers the opportunity to engage with nature despite limited space. Many urban residents live in small apartments without traditional gardens, but they can still do gardening on balconies, rooftops, or in shared community spaces. The activity allows individuals to grow vegetables, herbs, and flowers, which foster a sense of accomplishment and provide a rewarding hobby. This engagement with nature can also have therapeutic effects, reducing stress and promoting mental well-being. Beyond personal satisfaction, urban gardening has broader benefits. It enhances the environment by improving air quality and introducing much-needed greenery to densely populated areas. Additionally, some gardeners adopt sustainable practices, such as using recyclable materials as planters, aligning with eco-friendly principles. Whether the goal is growing fresh vegetables for cooking or simply enjoying the beauty of flowers, anyone can design a garden and get its rewards, even in the heart of a bustling city.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 3,
+      "source_page": 82,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q004",
+      "type": "single",
+      "question": "According to the passage, which of the following is true about the Blue Hole'",
+      "options": {
+        "A": "It is a human-made structure with a depth of more than a hundred metres.",
+        "B": "It can make it hard for divers to navigate their surroundings accurately.",
+        "C": "It is a safe location for divers only if they have special equipment.",
+        "D": "Divers are only attracted to the Blue Hole thanks to its bright coral reefs.",
+        "E": "Diving accidents have occurred at the Blue Hole due to the adverse climatic conditions."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "81 TEST 15 The Blue Hole, located on the coast of the Red Sea near Dahab, is one of the most famous dive sites in the world. This natural underwater sinkhole, descending to depths of over 100 metres, is renowned for its extraordinary marine life and striking geological features. Divers are drawn to the Blue Hole not only for its vibrant coral reefs but also for the thrill of exploring the ‘Arch’, a challenging underwater passage. Despite its beauty, the site is notorious for being one of the most dangerous dive locations. Its depth and harsh conditions make it especially challenging for inexperienced divers to determine their depth or direction. Rapidly changing water currents and the lack of adequate surface support in remote areas increase the risks. Tragically, these factors have contributed to numerous diving accidents. As a result, the site has been nicknamed ‘Diver’s Cemetery’. However, divers often describe it as a unique experience as long as safety protocols are followed. By ensuring appropriate depth limits, controlled ascending, and adequate preparation, those who dive there can fully enjoy an unforgettable adventure.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 4,
+      "source_page": 83,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q005",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "Proper knowledge and precautions can lead to a rewarding experience in the Blue Hole.",
+        "B": "Many divers lost their lives in the Blue Hole only because of strong tidal currents.",
+        "C": "The geological features of the Blue Hole make it unsuitable for marine life.",
+        "D": "Professional divers always rely on external assistance to ensure their safety.",
+        "E": "The ‘Arch’ is a widely accessible passageway for casual diving enthusiasts."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "81 TEST 15 The Blue Hole, located on the coast of the Red Sea near Dahab, is one of the most famous dive sites in the world. This natural underwater sinkhole, descending to depths of over 100 metres, is renowned for its extraordinary marine life and striking geological features. Divers are drawn to the Blue Hole not only for its vibrant coral reefs but also for the thrill of exploring the ‘Arch’, a challenging underwater passage. Despite its beauty, the site is notorious for being one of the most dangerous dive locations. Its depth and harsh conditions make it especially challenging for inexperienced divers to determine their depth or direction. Rapidly changing water currents and the lack of adequate surface support in remote areas increase the risks. Tragically, these factors have contributed to numerous diving accidents. As a result, the site has been nicknamed ‘Diver’s Cemetery’. However, divers often describe it as a unique experience as long as safety protocols are followed. By ensuring appropriate depth limits, controlled ascending, and adequate preparation, those who dive there can fully enjoy an unforgettable adventure.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 5,
+      "source_page": 83,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q006",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "Vibrant Coral Reefs in the Blue Hole",
+        "B": "The Fascinating ‘Arch’ in the Blue Hole",
+        "C": "The Blue Hole: A Thrilling Yet Hazardous Dive",
+        "D": "The Red Sea: A Hidden Treasure",
+        "E": "Tips for Underwater Risks in the Blue Hole"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "81 TEST 15 The Blue Hole, located on the coast of the Red Sea near Dahab, is one of the most famous dive sites in the world. This natural underwater sinkhole, descending to depths of over 100 metres, is renowned for its extraordinary marine life and striking geological features. Divers are drawn to the Blue Hole not only for its vibrant coral reefs but also for the thrill of exploring the ‘Arch’, a challenging underwater passage. Despite its beauty, the site is notorious for being one of the most dangerous dive locations. Its depth and harsh conditions make it especially challenging for inexperienced divers to determine their depth or direction. Rapidly changing water currents and the lack of adequate surface support in remote areas increase the risks. Tragically, these factors have contributed to numerous diving accidents. As a result, the site has been nicknamed ‘Diver’s Cemetery’. However, divers often describe it as a unique experience as long as safety protocols are followed. By ensuring appropriate depth limits, controlled ascending, and adequate preparation, those who dive there can fully enjoy an unforgettable adventure.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 6,
+      "source_page": 83,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q007",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "A tiny house is a way of living that promotes prioritising experiences over things.",
+        "B": "Tiny houses have become the most popular housing trend in recent years.",
+        "C": "Living in a tiny house eliminates concerns about zoning laws and land costs.",
+        "D": "Tiny houses are primarily built for extended families who need more living space.",
+        "E": "Traditional housing options have become less appealing owing to the rise of tiny houses."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "82 TEST 15 Tiny houses are compact homes designed to promote simplicity, sustainability, and affordability. They offer a unique way of living that emphasises minimalism and environmental responsibility. These houses are often built using eco-friendly materials and designed to maximise energy efficiency, which makes them appealing to those seeking a greener lifestyle. Additionally, they encourage a focus on meaningful experiences over material possessions. However, tiny houses have seen a decline in popularity in recent years. The drawbacks of living in such small spaces, including limited storage, lack of privacy, and difficulty accommodating families, have led many to reconsider this lifestyle. Furthermore, high land costs, complicated zoning laws—regulations governing land usage—and permitting processes have made it challenging for tiny house owners to find suitable locations. These obstacles have changed the focus of many individuals towards more traditional housing options. While the tiny house movement may no longer dominate housing trends, its emphasis on sustainable living and innovative design continues to inspire changes in the broader field of housing and architecture.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 7,
+      "source_page": 84,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q008",
+      "type": "single",
+      "question": "What can be said about the key philosophy behind tiny houses'",
+      "options": {
+        "A": "Providing vast storage space is a significant focus of their design.",
+        "B": "Emphasis is placed on sustainability and resource conservation.",
+        "C": "Large families are the primary demographic they aim to serve.",
+        "D": "The goal is to completely eliminate financial challenges in housing.",
+        "E": "Luxurious living is prioritised over other lifestyle values."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "82 TEST 15 Tiny houses are compact homes designed to promote simplicity, sustainability, and affordability. They offer a unique way of living that emphasises minimalism and environmental responsibility. These houses are often built using eco-friendly materials and designed to maximise energy efficiency, which makes them appealing to those seeking a greener lifestyle. Additionally, they encourage a focus on meaningful experiences over material possessions. However, tiny houses have seen a decline in popularity in recent years. The drawbacks of living in such small spaces, including limited storage, lack of privacy, and difficulty accommodating families, have led many to reconsider this lifestyle. Furthermore, high land costs, complicated zoning laws—regulations governing land usage—and permitting processes have made it challenging for tiny house owners to find suitable locations. These obstacles have changed the focus of many individuals towards more traditional housing options. While the tiny house movement may no longer dominate housing trends, its emphasis on sustainable living and innovative design continues to inspire changes in the broader field of housing and architecture.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 8,
+      "source_page": 84,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q009",
+      "type": "single",
+      "question": "What is one of the reasons for the decline in the popularity of tiny houses mentioned in the passage'",
+      "options": {
+        "A": "Lack of interest in sustainable living",
+        "B": "Reduced awareness of the tiny house movement",
+        "C": "Difficulty in sourcing eco-friendly materials",
+        "D": "Increase in traditional housing costs",
+        "E": "Difficulties in finding suitable locations due to zoning laws"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "82 TEST 15 Tiny houses are compact homes designed to promote simplicity, sustainability, and affordability. They offer a unique way of living that emphasises minimalism and environmental responsibility. These houses are often built using eco-friendly materials and designed to maximise energy efficiency, which makes them appealing to those seeking a greener lifestyle. Additionally, they encourage a focus on meaningful experiences over material possessions. However, tiny houses have seen a decline in popularity in recent years. The drawbacks of living in such small spaces, including limited storage, lack of privacy, and difficulty accommodating families, have led many to reconsider this lifestyle. Furthermore, high land costs, complicated zoning laws—regulations governing land usage—and permitting processes have made it challenging for tiny house owners to find suitable locations. These obstacles have changed the focus of many individuals towards more traditional housing options. While the tiny house movement may no longer dominate housing trends, its emphasis on sustainable living and innovative design continues to inspire changes in the broader field of housing and architecture.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 9,
+      "source_page": 84,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q010",
+      "type": "single",
+      "question": "Which of the following is not true about VR in theatre according to the passage'",
+      "options": {
+        "A": "With the advent of VR, viewers may enjoy a more customised experience.",
+        "B": "VR technology removes the need for physical sets by providing virtual environments.",
+        "C": "Playwrights and directors can now try out scenarios that would be hard to create.",
+        "D": "During VR-enhanced performances, the audience has to sit back and simply watch.",
+        "E": "The audience can shape the development of the story through the use of VR."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "83 TEST 15 Virtual reality (VR) has recently made its way into the world of theatre, offering a fresh, engaging experience for audiences. Traditionally, theatre relies on stage, live performances, and actors’ skills to captivate the audience. However, with the introduction of VR, theatre has developed the potential to go beyond physical limitations. This innovation allows viewers to not only observe the action but also interact with the setting and characters, which makes them an active part of the performance. By enabling them to choose their perspective or influence the storyline, this interactivity transforms the audience from passive observers into participants. This creates a dynamic and personalised experience. VR also makes it possible to develop fantastical settings that would be impossible to build on stage. It gives playwrights, directors, and designers the opportunity to experiment with new methods. The integration of VR into theatre seems to mark the beginning of a new era and reshape the theatre industry. Therefore, it is expected that more theatre companies will embrace this innovation, making VR an essential part of the future of performances.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 10,
+      "source_page": 85,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q011",
+      "type": "single",
+      "question": "Which could be understood from the passage'",
+      "options": {
+        "A": "In traditional theatre, constructing fantastic environments on stage is not achievable.",
+        "B": "VR technology in theatre has proven to be the most effective method ever used.",
+        "C": "The introduction of VR has caused traditional theatre to become less popular.",
+        "D": "VR in theatre is going to eliminate the need for physical actors in future performances.",
+        "E": "Theatre companies have always been in favour of virtual productions."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "83 TEST 15 Virtual reality (VR) has recently made its way into the world of theatre, offering a fresh, engaging experience for audiences. Traditionally, theatre relies on stage, live performances, and actors’ skills to captivate the audience. However, with the introduction of VR, theatre has developed the potential to go beyond physical limitations. This innovation allows viewers to not only observe the action but also interact with the setting and characters, which makes them an active part of the performance. By enabling them to choose their perspective or influence the storyline, this interactivity transforms the audience from passive observers into participants. This creates a dynamic and personalised experience. VR also makes it possible to develop fantastical settings that would be impossible to build on stage. It gives playwrights, directors, and designers the opportunity to experiment with new methods. The integration of VR into theatre seems to mark the beginning of a new era and reshape the theatre industry. Therefore, it is expected that more theatre companies will embrace this innovation, making VR an essential part of the future of performances.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 11,
+      "source_page": 85,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q012",
+      "type": "single",
+      "question": "Which statement best summarises the impact of VR on theatre as described in the passage'",
+      "options": {
+        "A": "VR aims to preserve traditional theatre practices without significant changes.",
+        "B": "The introduction of VR into theatre has little effect on how performances are delivered.",
+        "C": "Theatre companies are hesitant to incorporate VR due to its limitations.",
+        "D": "VR primarily focuses on enhancing physical sets rather than reimagining theatre.",
+        "E": "The use of VR is estimated to initiate a transformative period for the theatre industry."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "83 TEST 15 Virtual reality (VR) has recently made its way into the world of theatre, offering a fresh, engaging experience for audiences. Traditionally, theatre relies on stage, live performances, and actors’ skills to captivate the audience. However, with the introduction of VR, theatre has developed the potential to go beyond physical limitations. This innovation allows viewers to not only observe the action but also interact with the setting and characters, which makes them an active part of the performance. By enabling them to choose their perspective or influence the storyline, this interactivity transforms the audience from passive observers into participants. This creates a dynamic and personalised experience. VR also makes it possible to develop fantastical settings that would be impossible to build on stage. It gives playwrights, directors, and designers the opportunity to experiment with new methods. The integration of VR into theatre seems to mark the beginning of a new era and reshape the theatre industry. Therefore, it is expected that more theatre companies will embrace this innovation, making VR an essential part of the future of performances.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 12,
+      "source_page": 85,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q013",
+      "type": "single",
+      "question": "What does the underlined phrase ‘keeping them on the back burner’ mean in the context of the passage'",
+      "options": {
+        "A": "entirely forgetting about unfinished tasks",
+        "B": "holding incomplete duties in mind until they are dealt with",
+        "C": "abandoning unresolved tasks unless they become urgent",
+        "D": "actively hindering the completion of uncompleted responsibilities",
+        "E": "pushing completed tasks to the forefront of attention"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "84 TEST 15 The Zeigarnik effect is a psychological concept where people tend to remember unfinished tasks more vividly than completed ones. Named after the Russian psychologist Bluma Zeigarnik, this effect was discovered in the 1920s during her experiments with memory. She noticed that waiters could easily recall unpaid orders but forgot them soon after the payment was made. This finding highlights how the human brain naturally focuses on unresolved tasks, keeping them on the back burner until we get around to completing them. Psychologists believe this tendency may have evolved as a survival mechanism, encouraging individuals to direct their attention towards important goals. While the Zeigarnik effect can motivate people to finish their tasks, it can also cause stress, especially when there are too many unfinished items on their to-do lists. For instance, students might feel anxious about assignments they have not started yet, even when they are trying to relax. Similarly, workers may find it hard to concentrate on new projects while old ones remain incomplete. To reduce the mental burden caused by this behaviour, experts suggest breaking large tasks into smaller, achievable steps or writing them down. These strategies can help organise thoughts, relieve stress, and boost productivity, making it easier to manage daily responsibilities.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 13,
+      "source_page": 86,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q014",
+      "type": "single",
+      "question": "What can be the major driving force behind the Zeigarnik effect in humans, as suggested by psychologists'",
+      "options": {
+        "A": "The motivation to avoid stress caused by unfinished tasks",
+        "B": "The instinct to ignore irrelevant distractions in daily life",
+        "C": "The desire to remain centred around critical goals to stay alive",
+        "D": "The urge to multitask efficiently and reduce mental load",
+        "E": "The need to relax and forget about incomplete tasks"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "84 TEST 15 The Zeigarnik effect is a psychological concept where people tend to remember unfinished tasks more vividly than completed ones. Named after the Russian psychologist Bluma Zeigarnik, this effect was discovered in the 1920s during her experiments with memory. She noticed that waiters could easily recall unpaid orders but forgot them soon after the payment was made. This finding highlights how the human brain naturally focuses on unresolved tasks, keeping them on the back burner until we get around to completing them. Psychologists believe this tendency may have evolved as a survival mechanism, encouraging individuals to direct their attention towards important goals. While the Zeigarnik effect can motivate people to finish their tasks, it can also cause stress, especially when there are too many unfinished items on their to-do lists. For instance, students might feel anxious about assignments they have not started yet, even when they are trying to relax. Similarly, workers may find it hard to concentrate on new projects while old ones remain incomplete. To reduce the mental burden caused by this behaviour, experts suggest breaking large tasks into smaller, achievable steps or writing them down. These strategies can help organise thoughts, relieve stress, and boost productivity, making it easier to manage daily responsibilities.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 14,
+      "source_page": 86,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_15_q015",
+      "type": "single",
+      "question": "The author’s primary purpose is to ----.",
+      "options": {
+        "A": "explain how Bluma Zeigarnik found a crucial psychological concept",
+        "B": "describe the Zeigarnik effect and its impact on everyday tasks",
+        "C": "argue that unfinished tasks are harmful to productivity",
+        "D": "emphasise the importance of completing tasks for mental well-being",
+        "E": "discuss the history of the Zeigarnik effect and its discovery"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "84 TEST 15 The Zeigarnik effect is a psychological concept where people tend to remember unfinished tasks more vividly than completed ones. Named after the Russian psychologist Bluma Zeigarnik, this effect was discovered in the 1920s during her experiments with memory. She noticed that waiters could easily recall unpaid orders but forgot them soon after the payment was made. This finding highlights how the human brain naturally focuses on unresolved tasks, keeping them on the back burner until we get around to completing them. Psychologists believe this tendency may have evolved as a survival mechanism, encouraging individuals to direct their attention towards important goals. While the Zeigarnik effect can motivate people to finish their tasks, it can also cause stress, especially when there are too many unfinished items on their to-do lists. For instance, students might feel anxious about assignments they have not started yet, even when they are trying to relax. Similarly, workers may find it hard to concentrate on new projects while old ones remain incomplete. To reduce the mental burden caused by this behaviour, experts suggest breaking large tasks into smaller, achievable steps or writing them down. These strategies can help organise thoughts, relieve stress, and boost productivity, making it easier to manage daily responsibilities.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_15",
+      "source_question": 15,
+      "source_page": 86,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

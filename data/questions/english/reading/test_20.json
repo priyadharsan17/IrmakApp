@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_20",
+  "title": "Reading Test 20",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_20_q001",
+      "type": "single",
+      "question": "According to the passage, Stonehenge ----.",
+      "options": {
+        "A": "contains no evidence of human activity other than construction",
+        "B": "continues to be a riddle for many despite numerous discoveries",
+        "C": "could have been a burial site for important individuals",
+        "D": "was completed within a relatively short period of time",
+        "E": "seems to have been built earlier than previously thought"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "105 TEST 20 Stonehenge, which is in southern England, is one of the most impressive prehistoric monuments in the world. The unique stone circle is distinguished by the use of huge stones, the largest weighing over 40 tonnes, and the long distance they were transported, up to 240 kilometres. The earliest parts of the structure were built about 5,000 years ago, and it was completed in a series of stages. Some evidence suggests that Neolithic people came from all corners of England during the winter months and put an enormous effort into building this extraordinary structure. Many theories have been proposed regarding the origin and purpose of Stonehenge. The most popular one is that it was used to mark significant astronomical events because the standing stones were carefully aligned to mark the movements of the sun and the moon. Another theory suggests that Stonehenge was primarily a ceremonial site since there are human remains and signs of feasting that hint at its use for religious rituals or gatherings. No matter how many discoveries have been made about Stonehenge, it seems that it will keep its mystery alive.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 1,
+      "source_page": 107,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q002",
+      "type": "single",
+      "question": "It can be understood from the passage that the transportation of some stones to Stonehenge ----.",
+      "options": {
+        "A": "may have been over land and then via sea networks",
+        "B": "caused widespread environmental damage in the region",
+        "C": "proved the technological superiority of ancient civilisations",
+        "D": "must have required significant collaboration and a vast amount of work",
+        "E": "could have led to the abandonment of nearby settlements"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "105 TEST 20 Stonehenge, which is in southern England, is one of the most impressive prehistoric monuments in the world. The unique stone circle is distinguished by the use of huge stones, the largest weighing over 40 tonnes, and the long distance they were transported, up to 240 kilometres. The earliest parts of the structure were built about 5,000 years ago, and it was completed in a series of stages. Some evidence suggests that Neolithic people came from all corners of England during the winter months and put an enormous effort into building this extraordinary structure. Many theories have been proposed regarding the origin and purpose of Stonehenge. The most popular one is that it was used to mark significant astronomical events because the standing stones were carefully aligned to mark the movements of the sun and the moon. Another theory suggests that Stonehenge was primarily a ceremonial site since there are human remains and signs of feasting that hint at its use for religious rituals or gatherings. No matter how many discoveries have been made about Stonehenge, it seems that it will keep its mystery alive.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 2,
+      "source_page": 107,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q003",
+      "type": "single",
+      "question": "What can be inferred about Stonehenge based on the passage'",
+      "options": {
+        "A": "All the stones at Stonehenge were taken from places close to the monument.",
+        "B": "It proves what an advanced civilisation the British were.",
+        "C": "The arrangement of the stones indicates a knowledge of astronomy.",
+        "D": "Its construction methods were simple and unsophisticated.",
+        "E": "The main reason for the construction of Stonehenge was to unify people in ancient Britain."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "105 TEST 20 Stonehenge, which is in southern England, is one of the most impressive prehistoric monuments in the world. The unique stone circle is distinguished by the use of huge stones, the largest weighing over 40 tonnes, and the long distance they were transported, up to 240 kilometres. The earliest parts of the structure were built about 5,000 years ago, and it was completed in a series of stages. Some evidence suggests that Neolithic people came from all corners of England during the winter months and put an enormous effort into building this extraordinary structure. Many theories have been proposed regarding the origin and purpose of Stonehenge. The most popular one is that it was used to mark significant astronomical events because the standing stones were carefully aligned to mark the movements of the sun and the moon. Another theory suggests that Stonehenge was primarily a ceremonial site since there are human remains and signs of feasting that hint at its use for religious rituals or gatherings. No matter how many discoveries have been made about Stonehenge, it seems that it will keep its mystery alive.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 3,
+      "source_page": 107,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q004",
+      "type": "single",
+      "question": "According to the passage, which of the following presents the greatest challenge of renewable energy adoption'",
+      "options": {
+        "A": "Its inability to match the energy output of fossil fuels",
+        "B": "The limited availability of renewable resources in some regions",
+        "C": "Misconceptions about the reliability of clean energy sources",
+        "D": "The high expense of renewable energy installations",
+        "E": "The environmental disruptions caused by green energy technologies"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "106 Despite the infinite energy available from renewable sources, we still heavily rely on fossil fuels. This is because transitioning to green energy requires overcoming numerous challenges. The most obvious barrier to renewable energy is cost, as building infrastructure for renewable sources like solar panels, wind turbines, hydroelectric dams, and tidal barrages is very expensive, and storing energy from these sources can be pricey as well. Another major issue is the unpredictability of weather. For example, wind is inconsistent, or solar energy is only available during clear daytime hours. Furthermore, solar panels or wind turbines require vast areas to generate the same amount of power as non-renewable sources. This can lead to opposition from residents who believe wind farms ruin the landscape and can also harm local ecosystems. Hydroelectric dams alter river flows, disrupting wildlife and communities, and tidal barrages may adversely affect marine life. Location also restricts some sustainable solutions. For example, geothermal power plants need to be near volcanic areas, and tidal energy requires strong tides, typically found in coastal regions with narrow bays or channels. Overall, at least in the short term, fossil fuel consumption is likely to continue unless some major obstacles are eliminated.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 4,
+      "source_page": 108,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q005",
+      "type": "single",
+      "question": "One can understand from the passage that renewable energy ----.",
+      "options": {
+        "A": "may face public resistance due to its impacts on the environment",
+        "B": "contributes to the development of rural areas by creating new jobs",
+        "C": "can be completely adopted in the near future despite some limitations",
+        "D": "is a viable alternative to traditional fuels in all regions of the world",
+        "E": "requires fewer resources and less land than fossil fuel production"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "106 Despite the infinite energy available from renewable sources, we still heavily rely on fossil fuels. This is because transitioning to green energy requires overcoming numerous challenges. The most obvious barrier to renewable energy is cost, as building infrastructure for renewable sources like solar panels, wind turbines, hydroelectric dams, and tidal barrages is very expensive, and storing energy from these sources can be pricey as well. Another major issue is the unpredictability of weather. For example, wind is inconsistent, or solar energy is only available during clear daytime hours. Furthermore, solar panels or wind turbines require vast areas to generate the same amount of power as non-renewable sources. This can lead to opposition from residents who believe wind farms ruin the landscape and can also harm local ecosystems. Hydroelectric dams alter river flows, disrupting wildlife and communities, and tidal barrages may adversely affect marine life. Location also restricts some sustainable solutions. For example, geothermal power plants need to be near volcanic areas, and tidal energy requires strong tides, typically found in coastal regions with narrow bays or channels. Overall, at least in the short term, fossil fuel consumption is likely to continue unless some major obstacles are eliminated.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 5,
+      "source_page": 108,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q006",
+      "type": "single",
+      "question": "One can conclude from the passage that the author is ----.",
+      "options": {
+        "A": "optimistic about the rapid application of renewable energy technologies",
+        "B": "indifferent to the environmental consequences of energy production",
+        "C": "unconcerned about the challenges associated with renewable energy transition",
+        "D": "supportive of using fossil fuels as a long-term solution",
+        "E": "sceptical of the feasibility of renewable energy replacing fossil fuels in the near future"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "106 Despite the infinite energy available from renewable sources, we still heavily rely on fossil fuels. This is because transitioning to green energy requires overcoming numerous challenges. The most obvious barrier to renewable energy is cost, as building infrastructure for renewable sources like solar panels, wind turbines, hydroelectric dams, and tidal barrages is very expensive, and storing energy from these sources can be pricey as well. Another major issue is the unpredictability of weather. For example, wind is inconsistent, or solar energy is only available during clear daytime hours. Furthermore, solar panels or wind turbines require vast areas to generate the same amount of power as non-renewable sources. This can lead to opposition from residents who believe wind farms ruin the landscape and can also harm local ecosystems. Hydroelectric dams alter river flows, disrupting wildlife and communities, and tidal barrages may adversely affect marine life. Location also restricts some sustainable solutions. For example, geothermal power plants need to be near volcanic areas, and tidal energy requires strong tides, typically found in coastal regions with narrow bays or channels. Overall, at least in the short term, fossil fuel consumption is likely to continue unless some major obstacles are eliminated.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 6,
+      "source_page": 108,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q007",
+      "type": "single",
+      "question": "According to the passage, yawning ----.",
+      "options": {
+        "A": "is an instinctive reaction that lacks any functional significance",
+        "B": "ensures sustained cognitive function by regulating brain temperature",
+        "C": "is triggered during high states of active attention in a group",
+        "D": "only serves a respiratory function by increasing breathing",
+        "E": "often occurs in the evening to prompt sleep instead of maintaining focus"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "107 Have you ever wondered why we yawn' Yawning serves various purposes, from physiological functions to social communication, and its triggers and meanings have fascinated researchers for years. Often linked with fatigue, stress, sleepiness, and boredom, this behaviour can also be surprisingly contagious. Seeing others perform it can easily cause the same reflex in people. There are two main types of this phenomenon: spontaneous and contagious yawning. Contrary to popular belief, spontaneous yawns, also known as physiologically driven yawns, do not raise oxygen levels. Instead, they may be triggered in response to an increase in brain temperature as a cooling mechanism. On the other hand, studies link contagious yawning to empathy, indicating that individuals who struggle with empathy are less likely to ‘catch’ the reflex. It may also have evolved to improve group safety. It promotes collective awareness and threat detection. In the modern world, this might seem absurd, but for our cave-dwelling ancestors, who had to stay alert as a group to survive, it might have signalled the need to be more aware of potential threats or dangers. So, the next time you yawn, keep in mind that it could be for a variety of reasons, including empathy, communication, or even survival.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 7,
+      "source_page": 109,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q008",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "Yawning is only a sign of tiredness, boredom, or lack of enough air.",
+        "B": "Yawning behaviour is universal and unaffected by individual differences.",
+        "C": "Contagious yawning could offer insights into emotional connections between individuals.",
+        "D": "Spontaneous yawning is something we do to get in more oxygen.",
+        "E": "Contagious yawning has a similar mechanism to spontaneous one."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "107 Have you ever wondered why we yawn' Yawning serves various purposes, from physiological functions to social communication, and its triggers and meanings have fascinated researchers for years. Often linked with fatigue, stress, sleepiness, and boredom, this behaviour can also be surprisingly contagious. Seeing others perform it can easily cause the same reflex in people. There are two main types of this phenomenon: spontaneous and contagious yawning. Contrary to popular belief, spontaneous yawns, also known as physiologically driven yawns, do not raise oxygen levels. Instead, they may be triggered in response to an increase in brain temperature as a cooling mechanism. On the other hand, studies link contagious yawning to empathy, indicating that individuals who struggle with empathy are less likely to ‘catch’ the reflex. It may also have evolved to improve group safety. It promotes collective awareness and threat detection. In the modern world, this might seem absurd, but for our cave-dwelling ancestors, who had to stay alert as a group to survive, it might have signalled the need to be more aware of potential threats or dangers. So, the next time you yawn, keep in mind that it could be for a variety of reasons, including empathy, communication, or even survival.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 8,
+      "source_page": 109,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q009",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "The Science Behind Yawning",
+        "B": "Yawning: A Social Bonding Tool",
+        "C": "Common Misconceptions About Yawning",
+        "D": "The Surprising Benefits of Yawning",
+        "E": "Why is Yawning Contagious'"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "107 Have you ever wondered why we yawn' Yawning serves various purposes, from physiological functions to social communication, and its triggers and meanings have fascinated researchers for years. Often linked with fatigue, stress, sleepiness, and boredom, this behaviour can also be surprisingly contagious. Seeing others perform it can easily cause the same reflex in people. There are two main types of this phenomenon: spontaneous and contagious yawning. Contrary to popular belief, spontaneous yawns, also known as physiologically driven yawns, do not raise oxygen levels. Instead, they may be triggered in response to an increase in brain temperature as a cooling mechanism. On the other hand, studies link contagious yawning to empathy, indicating that individuals who struggle with empathy are less likely to ‘catch’ the reflex. It may also have evolved to improve group safety. It promotes collective awareness and threat detection. In the modern world, this might seem absurd, but for our cave-dwelling ancestors, who had to stay alert as a group to survive, it might have signalled the need to be more aware of potential threats or dangers. So, the next time you yawn, keep in mind that it could be for a variety of reasons, including empathy, communication, or even survival.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 9,
+      "source_page": 109,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q010",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "The detection of visible fingerprints requires the use of various methods.",
+        "B": "Fingerprints are more easily detected on rough surfaces than on smooth ones.",
+        "C": "The use of fingerprints for identification is a relatively recent innovation.",
+        "D": "The sweat glands in fingertips play a role in leaving fingerprints behind.",
+        "E": "Identical twins are likely to share similar fingerprint patterns."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "108 Fingerprints, the unique skin patterns on our fingertips, have played a crucial role in the fields of identification and forensic science for a long time. Tiny sweat glands under the skin make sure that when we touch a surface like glass, wood, or fabric, our fingerprints leave an impression. These patterns form before birth, and no two individuals share the same fingerprint pattern, not even identical twins. Remarkably, fingerprints remain unchanged throughout our lives. Thus, the uniqueness and permanence of fingerprints make them an invaluable tool in crime solving. At crime scenes, if fingerprints appear, they are photographed, but invisible ones are revealed by dusting them with fine powder and brushing it off. The prints are then lifted using clear tape, placed on glass or a card, and sent for analysis. They can also be detected using ultraviolet light and chemicals. Traditionally, fingerprints were recorded with ink and paper, but modern methods use electronic scanning. Today, computer databases enable police to determine if there is a match between the collected prints and the known ones almost instantly.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 10,
+      "source_page": 110,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q011",
+      "type": "single",
+      "question": "One can understand from the passage that the process of fingerprint analysis ----.",
+      "options": {
+        "A": "has remained largely unchanged since it was first used",
+        "B": "needs faster and more accurate identification methods",
+        "C": "should be used only when the prints are visible to the naked eye",
+        "D": "requires ink and paper in modern criminal investigations",
+        "E": "involves several steps, such as collection, examination, and comparison"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "108 Fingerprints, the unique skin patterns on our fingertips, have played a crucial role in the fields of identification and forensic science for a long time. Tiny sweat glands under the skin make sure that when we touch a surface like glass, wood, or fabric, our fingerprints leave an impression. These patterns form before birth, and no two individuals share the same fingerprint pattern, not even identical twins. Remarkably, fingerprints remain unchanged throughout our lives. Thus, the uniqueness and permanence of fingerprints make them an invaluable tool in crime solving. At crime scenes, if fingerprints appear, they are photographed, but invisible ones are revealed by dusting them with fine powder and brushing it off. The prints are then lifted using clear tape, placed on glass or a card, and sent for analysis. They can also be detected using ultraviolet light and chemicals. Traditionally, fingerprints were recorded with ink and paper, but modern methods use electronic scanning. Today, computer databases enable police to determine if there is a match between the collected prints and the known ones almost instantly.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 11,
+      "source_page": 110,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q012",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The uniqueness and forensic importance of fingerprints and their analysis process",
+        "B": "The special properties of fingerprints and their use in various applications",
+        "C": "How fingerprints are formed and why they are significant",
+        "D": "The comparison between traditional and modern fingerprint analysis techniques",
+        "E": "The role of fingerprinting technology in forensic science"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "108 Fingerprints, the unique skin patterns on our fingertips, have played a crucial role in the fields of identification and forensic science for a long time. Tiny sweat glands under the skin make sure that when we touch a surface like glass, wood, or fabric, our fingerprints leave an impression. These patterns form before birth, and no two individuals share the same fingerprint pattern, not even identical twins. Remarkably, fingerprints remain unchanged throughout our lives. Thus, the uniqueness and permanence of fingerprints make them an invaluable tool in crime solving. At crime scenes, if fingerprints appear, they are photographed, but invisible ones are revealed by dusting them with fine powder and brushing it off. The prints are then lifted using clear tape, placed on glass or a card, and sent for analysis. They can also be detected using ultraviolet light and chemicals. Traditionally, fingerprints were recorded with ink and paper, but modern methods use electronic scanning. Today, computer databases enable police to determine if there is a match between the collected prints and the known ones almost instantly.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 12,
+      "source_page": 110,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q013",
+      "type": "single",
+      "question": "Which of the following statements is true according to the passage'",
+      "options": {
+        "A": "NREM sleep is a stage of lighter sleep where you do much of your dreaming.",
+        "B": "NREM sleep occupies about three-quarters of the total sleep time.",
+        "C": "Insufficient NREM sleep does not cause as much trouble as REM sleep loss.",
+        "D": "Sleep spindles are a physiological feature of REM sleep.",
+        "E": "During REM sleep, most of the body’s restoration and repair occurs."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "109 We spend about a third of our lives sleeping, which is critical to our existence. Sleep is separated into two major stages: non-rapid eye movement (NREM) and rapid eye movement (REM) sleep. The vast majority of our sleep, around 75–80%, is NREM. It is characterised by short bursts of brain activity called ‘sleep spindles’ lasting 0.5 to 3 seconds and high, slow delta waves. This is when we sleep the deepest. Without NREM sleep, we struggle to create declarative memories, information about facts and events that can be consciously brought to mind and recalled, such as people’s birthdays or phone numbers. Deep sleep is required for transferring short-term memories into long-term storage. It is also when the body produces its highest levels of growth hormone, which is essential for cell reproduction and repair. On the other hand, REM sleep is believed to play a crucial role in emotional processing. It is the part of the night when dreams mostly occur, yet people dream during both stages. NREM sleep dreams are more conceptual, whereas REM sleep dreams are more vivid and emotional.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 13,
+      "source_page": 111,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q014",
+      "type": "single",
+      "question": "The word ‘declarative’ in the passage is closest in meaning to ----.",
+      "options": {
+        "A": "vague",
+        "B": "extraordinary",
+        "C": "spontaneous",
+        "D": "temporary",
+        "E": "explicit"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "109 We spend about a third of our lives sleeping, which is critical to our existence. Sleep is separated into two major stages: non-rapid eye movement (NREM) and rapid eye movement (REM) sleep. The vast majority of our sleep, around 75–80%, is NREM. It is characterised by short bursts of brain activity called ‘sleep spindles’ lasting 0.5 to 3 seconds and high, slow delta waves. This is when we sleep the deepest. Without NREM sleep, we struggle to create declarative memories, information about facts and events that can be consciously brought to mind and recalled, such as people’s birthdays or phone numbers. Deep sleep is required for transferring short-term memories into long-term storage. It is also when the body produces its highest levels of growth hormone, which is essential for cell reproduction and repair. On the other hand, REM sleep is believed to play a crucial role in emotional processing. It is the part of the night when dreams mostly occur, yet people dream during both stages. NREM sleep dreams are more conceptual, whereas REM sleep dreams are more vivid and emotional.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 14,
+      "source_page": 111,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_20_q015",
+      "type": "single",
+      "question": "Which of the following conclusions could be drawn from the passage'",
+      "options": {
+        "A": "During REM sleep, delta waves get higher and slower.",
+        "B": "Unlike NREM sleep, there is little or no eye movement during REM.",
+        "C": "REM sleep is not primarily focused on physical restoration like NREM sleep.",
+        "D": "It can be difficult to awaken people during REM sleep.",
+        "E": "Growth hormone production is independent of sleep stages."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "109 We spend about a third of our lives sleeping, which is critical to our existence. Sleep is separated into two major stages: non-rapid eye movement (NREM) and rapid eye movement (REM) sleep. The vast majority of our sleep, around 75–80%, is NREM. It is characterised by short bursts of brain activity called ‘sleep spindles’ lasting 0.5 to 3 seconds and high, slow delta waves. This is when we sleep the deepest. Without NREM sleep, we struggle to create declarative memories, information about facts and events that can be consciously brought to mind and recalled, such as people’s birthdays or phone numbers. Deep sleep is required for transferring short-term memories into long-term storage. It is also when the body produces its highest levels of growth hormone, which is essential for cell reproduction and repair. On the other hand, REM sleep is believed to play a crucial role in emotional processing. It is the part of the night when dreams mostly occur, yet people dream during both stages. NREM sleep dreams are more conceptual, whereas REM sleep dreams are more vivid and emotional.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_20",
+      "source_question": 15,
+      "source_page": 111,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

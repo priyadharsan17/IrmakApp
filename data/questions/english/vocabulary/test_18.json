@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_18",
+  "title": "Vocabulary Test 18",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_18_q001",
+      "type": "single",
+      "question": "Wearable technology in emergency response systems has greatly improved field operations' ---- by offering real-time tracking of location and vital signs.",
+      "options": {
+        "A": "jeopardy",
+        "B": "alleviation",
+        "C": "priority",
+        "D": "efficiency",
+        "E": "distinction"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 1,
+      "source_page": 45,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q002",
+      "type": "single",
+      "question": "Despite their ---- production settings, from rural homes to renowned workshops, Anatolian rugs show consistency in their use of natural dyes and knotting methods.",
+      "options": {
+        "A": "identical",
+        "B": "diverse",
+        "C": "limiting",
+        "D": "accessible",
+        "E": "dependent"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 2,
+      "source_page": 45,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q003",
+      "type": "single",
+      "question": "Surgeons ---- prepare for major operations by reviewing the patient's medical history and conducting detailed imaging studies to achieve optimal results.",
+      "options": {
+        "A": "controversially",
+        "B": "promptly",
+        "C": "casually",
+        "D": "thoroughly",
+        "E": "separately"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 3,
+      "source_page": 45,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q004",
+      "type": "single",
+      "question": "The rising human-caused noise pollution in the oceans ---- the natural acoustic environment and prevents effective communication among marine organisms.",
+      "options": {
+        "A": "identifies",
+        "B": "postpones",
+        "C": "stimulates",
+        "D": "abandons",
+        "E": "disrupts"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 4,
+      "source_page": 45,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q005",
+      "type": "single",
+      "question": "Migratory birds primarily navigate by ---- the Earth's magnetic field and the position of the Sun to guide their long journeys between breeding and wintering grounds.",
+      "options": {
+        "A": "relying on",
+        "B": "getting into",
+        "C": "referring to",
+        "D": "keeping off",
+        "E": "setting out"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 5,
+      "source_page": 45,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q006",
+      "type": "single",
+      "question": "The ---- in the population of monarch butterflies has been linked to habitat loss and climate change, with their numbers dropping by over 80% in North America.",
+      "options": {
+        "A": "pattern",
+        "B": "dimension",
+        "C": "decline",
+        "D": "growth",
+        "E": "distortion"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 6,
+      "source_page": 45,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q007",
+      "type": "single",
+      "question": "Creating engaging content on social media has proven to be a highly ---- strategy for brands aiming to build strong customer relationships and increase sales.",
+      "options": {
+        "A": "ultimate",
+        "B": "profitable",
+        "C": "demanding",
+        "D": "invisible",
+        "E": "precise"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 7,
+      "source_page": 45,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q008",
+      "type": "single",
+      "question": "The impact of snoring on sleep quality can vary ---- across different age groups; the elderly often have more severe problems due to age-related physiological changes.",
+      "options": {
+        "A": "considerably",
+        "B": "equally",
+        "C": "deliberately",
+        "D": "ideally",
+        "E": "slightly"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 8,
+      "source_page": 45,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q009",
+      "type": "single",
+      "question": "Farmers should ---- sustainable agriculture techniques to preserve natural resources, improve soil health, and ensure the long-term productivity of their lands.",
+      "options": {
+        "A": "penetrate",
+        "B": "disapprove",
+        "C": "apply",
+        "D": "entertain",
+        "E": "suspect"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 9,
+      "source_page": 46,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q010",
+      "type": "single",
+      "question": "Authors sometimes ---- literary awards due to disagreements with the award's organisation, even though such honours can significantly boost their careers.",
+      "options": {
+        "A": "heat up",
+        "B": "turn down",
+        "C": "look out",
+        "D": "pull over",
+        "E": "fall behind"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 10,
+      "source_page": 46,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q011",
+      "type": "single",
+      "question": "The rapid ---- of artificial intelligence has led to significant improvements in healthcare, transportation, and communication, changing the way we live and work.",
+      "options": {
+        "A": "advancement",
+        "B": "devastation",
+        "C": "promise",
+        "D": "exception",
+        "E": "familiarity"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 11,
+      "source_page": 46,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q012",
+      "type": "single",
+      "question": "In mediaeval Europe, there were ---- changes in economy and technology that shaped the development of modern European societies.",
+      "options": {
+        "A": "bizarre",
+        "B": "harmful",
+        "C": "substantial",
+        "D": "wealthy",
+        "E": "urgent"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 12,
+      "source_page": 46,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q013",
+      "type": "single",
+      "question": "While some elements of an artwork may be clear, the deeper meaning or intent can make it challenging to describe ---- what an artist intends to convey.",
+      "options": {
+        "A": "instinctively",
+        "B": "generally",
+        "C": "dramatically",
+        "D": "hesitantly",
+        "E": "accurately"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 13,
+      "source_page": 46,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q014",
+      "type": "single",
+      "question": "With the introduction of newspapers, the spread of information ---- a transformation, and societies witnessed great changes across various domains.",
+      "options": {
+        "A": "underwent",
+        "B": "received",
+        "C": "overtook",
+        "D": "altered",
+        "E": "enabled"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 14,
+      "source_page": 46,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q015",
+      "type": "single",
+      "question": "Marie Curie, a leading physicist and chemist, was able to ---- revolutionary ways for isolating radioactive isotopes, which earned her two Nobel Prizes.",
+      "options": {
+        "A": "give up on",
+        "B": "look around for",
+        "C": "come up with",
+        "D": "stay away from",
+        "E": "stand up to"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 15,
+      "source_page": 46,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_18_q016",
+      "type": "single",
+      "question": "The Austrian Empire, known ---- its wide range of ethnic composition, was a dominant force in Central Europe ---- the early 19th century until 1918.",
+      "options": {
+        "A": "with / between",
+        "B": "as / by",
+        "C": "among / to",
+        "D": "for / from",
+        "E": "through / in"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_18",
+      "source_question": 16,
+      "source_page": 46,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

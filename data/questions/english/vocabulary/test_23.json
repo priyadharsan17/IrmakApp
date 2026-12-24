@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_23",
+  "title": "Vocabulary Test 23",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_23_q001",
+      "type": "single",
+      "question": "According to the Personal Data Protection Law, companies must receive direct ---- from clients before collecting or processing their personal information.",
+      "options": {
+        "A": "guidance",
+        "B": "approval",
+        "C": "objection",
+        "D": "proposal",
+        "E": "evidence"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 1,
+      "source_page": 55,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q002",
+      "type": "single",
+      "question": "While certain bacteria in the gut microbiota can be ----, such as those linked to inflammation, most others, like probiotics, support digestive health and the immune system.",
+      "options": {
+        "A": "rare",
+        "B": "precious",
+        "C": "harmful",
+        "D": "ultimate",
+        "E": "giant"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 2,
+      "source_page": 55,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q003",
+      "type": "single",
+      "question": "During the mediaeval period, knights were expected to behave ---- during ceremonial events to reflect their noble status, or they would risk losing respect.",
+      "options": {
+        "A": "miserably",
+        "B": "impatiently",
+        "C": "appropriately",
+        "D": "incautiously",
+        "E": "suspiciously"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 3,
+      "source_page": 55,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q004",
+      "type": "single",
+      "question": "Providing public buildings and transportation with ramps, lifts, and adapted restrooms is a key step in ---- accessibility issues for people with disabilities.",
+      "options": {
+        "A": "tackling",
+        "B": "extending",
+        "C": "maintaining",
+        "D": "implementing",
+        "E": "arguing"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 4,
+      "source_page": 55,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q005",
+      "type": "single",
+      "question": "If you want to ---- your products online and attract more customers, consider various advertising methods, such as identifying your target audience and creating engaging content marketing.",
+      "options": {
+        "A": "turn down",
+        "B": "show off",
+        "C": "get into",
+        "D": "throw up",
+        "E": "fill out"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 5,
+      "source_page": 55,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q006",
+      "type": "single",
+      "question": "Gregor Mendel, who made the most important ---- to modern science in biology by performing research on peas, is known as the father of genetics.",
+      "options": {
+        "A": "interruption",
+        "B": "coincidence",
+        "C": "contribution",
+        "D": "separation",
+        "E": "circumstance"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 6,
+      "source_page": 55,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q007",
+      "type": "single",
+      "question": "Despite the ---- advancements in aircraft batteries today, they have a lower energy density compared to the conventional hydrocarbon fuels currently used in aviation.",
+      "options": {
+        "A": "significant",
+        "B": "acceptable",
+        "C": "relevant",
+        "D": "domestic",
+        "E": "independent"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 7,
+      "source_page": 55,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q008",
+      "type": "single",
+      "question": "When threatened by predators, many small mammals react ---- by hiding or freezing in place to stay out of sight and enhance their chances of escaping harm.",
+      "options": {
+        "A": "defensively",
+        "B": "deliberately",
+        "C": "fortunately",
+        "D": "sensitively",
+        "E": "enormously"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 8,
+      "source_page": 55,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q009",
+      "type": "single",
+      "question": "In recent years, solar, wind, hydropower, and other forms of renewable energy have grown rapidly and, in many countries, now ---- more electricity than nuclear power.",
+      "options": {
+        "A": "reduce",
+        "B": "conduct",
+        "C": "expand",
+        "D": "supply",
+        "E": "occupy"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 9,
+      "source_page": 56,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q010",
+      "type": "single",
+      "question": "Parents can help teens balance their screen time by encouraging them to ---- new and fun hobbies that are suitable for their personalities and passions.",
+      "options": {
+        "A": "put off",
+        "B": "turn down",
+        "C": "pull through",
+        "D": "take up",
+        "E": "look out"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 10,
+      "source_page": 56,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q011",
+      "type": "single",
+      "question": "Social media, e-mails, news alerts, and the ---- of digital content may contribute to lower focus, increased stress levels, and a general feeling of being overwhelmed.",
+      "options": {
+        "A": "facility",
+        "B": "availability",
+        "C": "reduction",
+        "D": "recession",
+        "E": "inquiry"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 11,
+      "source_page": 56,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q012",
+      "type": "single",
+      "question": "Forests have a ---- role in capturing and storing carbon dioxide emitted by human actions, which makes them essential in the global battle against climate change.",
+      "options": {
+        "A": "demanding",
+        "B": "reasonable",
+        "C": "crucial",
+        "D": "controversial",
+        "E": "sophisticated"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 12,
+      "source_page": 56,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q013",
+      "type": "single",
+      "question": "---- populated places can be active and economically developed, but they also have a lot of disadvantages, including higher housing costs, health risks, and heavy traffic.",
+      "options": {
+        "A": "Densely",
+        "B": "Usefully",
+        "C": "Flexibly",
+        "D": "Decently",
+        "E": "Strictly"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 13,
+      "source_page": 56,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q014",
+      "type": "single",
+      "question": "In order to ---- information overload, readers primarily benefit from scanning, which is rapidly looking over words, phrases, headings, or sections of pages.",
+      "options": {
+        "A": "identify",
+        "B": "obtain",
+        "C": "avoid",
+        "D": "employ",
+        "E": "remove"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 14,
+      "source_page": 56,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q015",
+      "type": "single",
+      "question": "Children can ---- new languages far more quickly than adults because their brains have greater neural plasticity during the early developmental stages.",
+      "options": {
+        "A": "break in",
+        "B": "call for",
+        "C": "set out",
+        "D": "refer to",
+        "E": "pick up"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 15,
+      "source_page": 56,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_23_q016",
+      "type": "single",
+      "question": "Winter tourism is all ---- enjoying activities like skiing and snowboarding in regions where temperatures often drop ---- freezing degrees, offering a unique experience for visitors.",
+      "options": {
+        "A": "after / on",
+        "B": "about / below",
+        "C": "in / about",
+        "D": "with / near",
+        "E": "by / under"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_23",
+      "source_question": 16,
+      "source_page": 56,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

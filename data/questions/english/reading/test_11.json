@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_11",
+  "title": "Reading Test 11",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_11_q001",
+      "type": "single",
+      "question": "Which of the following is true about jazz music'",
+      "options": {
+        "A": "It has its roots in New Orleans, like plenty of other music genres.",
+        "B": "It is special and inspirational because of being flexible and surprising.",
+        "C": "It is expected to be preferred by a small number of people in the future.",
+        "D": "It shares no specific characteristics with other music styles in terms of rhythm.",
+        "E": "It frequently places a greater emphasis on appealing tunes."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "60 TEST 11 Jazz music, which originated in the early 20th century in the United States, is a genre deeply connected to African-American culture. Emerging from the streets of New Orleans, it combines elements of blues, ragtime, and gospel music. Unlike many other genres, jazz focuses on making music spontaneously, allowing musicians to express themselves freely within the structure of a song. This freedom is what makes it unique and inspiring. While jazz shares some characteristics with classical and pop music, such as melody and rhythm, it is distinguished by its unexpected musical patterns and varying tempos. For example, pop music often prioritises catchy tunes and popularity, whereas jazz values creativity and technical skill. Despite these differences, jazz has influenced genres like rock and hip-hop, which have incorporated its rhythms and styles. Although some argue that jazz is losing popularity today, it still remains a vital genre. Jazz music also continues to bridge cultural gaps and inspires countless musicians around the world. Its adaptability ensures it will remain popular for future generations.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 1,
+      "source_page": 62,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q002",
+      "type": "single",
+      "question": "Which of the following can be concluded from the passage'",
+      "options": {
+        "A": "There are not as many musicians in America as in Africa.",
+        "B": "The global impact of jazz music goes beyond entertainment.",
+        "C": "One could easily find a place to listen to jazz in all parts of America in the 1900s.",
+        "D": "The primary purpose of pop music artists is to be more popular than others.",
+        "E": "Jazz is the only genre that allows musicians to express themselves creatively."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "60 TEST 11 Jazz music, which originated in the early 20th century in the United States, is a genre deeply connected to African-American culture. Emerging from the streets of New Orleans, it combines elements of blues, ragtime, and gospel music. Unlike many other genres, jazz focuses on making music spontaneously, allowing musicians to express themselves freely within the structure of a song. This freedom is what makes it unique and inspiring. While jazz shares some characteristics with classical and pop music, such as melody and rhythm, it is distinguished by its unexpected musical patterns and varying tempos. For example, pop music often prioritises catchy tunes and popularity, whereas jazz values creativity and technical skill. Despite these differences, jazz has influenced genres like rock and hip-hop, which have incorporated its rhythms and styles. Although some argue that jazz is losing popularity today, it still remains a vital genre. Jazz music also continues to bridge cultural gaps and inspires countless musicians around the world. Its adaptability ensures it will remain popular for future generations.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 2,
+      "source_page": 62,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q003",
+      "type": "single",
+      "question": "What is the main purpose of the author in the passage'",
+      "options": {
+        "A": "To discuss jazz music’s influence on different types of music",
+        "B": "To describe how jazz musicians use varying tempos in their performances",
+        "C": "To explain the origins and cultural significance of jazz music",
+        "D": "To compare jazz music with other genres in terms of rhythm",
+        "E": "To argue that jazz remains popular despite its decline in popularity"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "60 TEST 11 Jazz music, which originated in the early 20th century in the United States, is a genre deeply connected to African-American culture. Emerging from the streets of New Orleans, it combines elements of blues, ragtime, and gospel music. Unlike many other genres, jazz focuses on making music spontaneously, allowing musicians to express themselves freely within the structure of a song. This freedom is what makes it unique and inspiring. While jazz shares some characteristics with classical and pop music, such as melody and rhythm, it is distinguished by its unexpected musical patterns and varying tempos. For example, pop music often prioritises catchy tunes and popularity, whereas jazz values creativity and technical skill. Despite these differences, jazz has influenced genres like rock and hip-hop, which have incorporated its rhythms and styles. Although some argue that jazz is losing popularity today, it still remains a vital genre. Jazz music also continues to bridge cultural gaps and inspires countless musicians around the world. Its adaptability ensures it will remain popular for future generations.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 3,
+      "source_page": 62,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q004",
+      "type": "single",
+      "question": "According to the passage, as a result of scientific and technological advances, ----.",
+      "options": {
+        "A": "removing teeth to ease the pain has become the standard way for tooth problems",
+        "B": "dentistry’s history is now being studied more closely by scientists",
+        "C": "only a minority of people are able to get good oral health care globally",
+        "D": "dentists hesitate to use many of the modern dental procedures available",
+        "E": "dentistry has evolved to address both treating and preventing dental problems"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "61 TEST 11 Dentistry has a long history that dates back thousands of years. It began with simple methods used to treat dental problems. Early treatments, which often involved pulling teeth to relieve pain, were both basic and painful. However, as knowledge and tools improved, dentistry developed into a field focused not only on fixing problems but also on preventing them. Modern dentistry now offers a wide range of treatments, including fillings, braces, and surgeries for the mouth and jaw. It also collaborates with other branches of medicine, such as general health care, to ensure overall well-being. In short, doctors from all branches advise patients to avoid sugary foods, brush their teeth properly, and get regular check-ups to maintain oral health. Today, dentists use advanced tools and techniques that make procedures faster and more comfortable, and this shows the significant progress the field has made so far. These advancements in dentistry reflect its growing ability to meet the needs of people worldwide with greater efficiency and availability.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 4,
+      "source_page": 63,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q005",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "People will no longer need to visit dentists for regular checkups in the future.",
+        "B": "Dental improvements have not made a major difference to public health.",
+        "C": "Early dental treatments were uncomfortable and often complicated.",
+        "D": "In dentistry, treatments have become more effective and easier for people to access over time.",
+        "E": "Modern dentists often choose surgery to treat mouth and jaw problems."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "61 TEST 11 Dentistry has a long history that dates back thousands of years. It began with simple methods used to treat dental problems. Early treatments, which often involved pulling teeth to relieve pain, were both basic and painful. However, as knowledge and tools improved, dentistry developed into a field focused not only on fixing problems but also on preventing them. Modern dentistry now offers a wide range of treatments, including fillings, braces, and surgeries for the mouth and jaw. It also collaborates with other branches of medicine, such as general health care, to ensure overall well-being. In short, doctors from all branches advise patients to avoid sugary foods, brush their teeth properly, and get regular check-ups to maintain oral health. Today, dentists use advanced tools and techniques that make procedures faster and more comfortable, and this shows the significant progress the field has made so far. These advancements in dentistry reflect its growing ability to meet the needs of people worldwide with greater efficiency and availability.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 5,
+      "source_page": 63,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q006",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "The Decline of Dental Practices in Modern Times",
+        "B": "Historical Remedies for Tooth Problems and Pain",
+        "C": "The Evolution and Importance of Modern Dentistry",
+        "D": "The Role of Dentistry in Modern Health Care",
+        "E": "Barriers to Accessing Dental Care Worldwide Today"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "61 TEST 11 Dentistry has a long history that dates back thousands of years. It began with simple methods used to treat dental problems. Early treatments, which often involved pulling teeth to relieve pain, were both basic and painful. However, as knowledge and tools improved, dentistry developed into a field focused not only on fixing problems but also on preventing them. Modern dentistry now offers a wide range of treatments, including fillings, braces, and surgeries for the mouth and jaw. It also collaborates with other branches of medicine, such as general health care, to ensure overall well-being. In short, doctors from all branches advise patients to avoid sugary foods, brush their teeth properly, and get regular check-ups to maintain oral health. Today, dentists use advanced tools and techniques that make procedures faster and more comfortable, and this shows the significant progress the field has made so far. These advancements in dentistry reflect its growing ability to meet the needs of people worldwide with greater efficiency and availability.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 6,
+      "source_page": 63,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q007",
+      "type": "single",
+      "question": "According to the passage, ----.",
+      "options": {
+        "A": "Roman contact with migrating tribes resulted in the development of a common language",
+        "B": "the Western Roman Empire was more populated before the Migration Period",
+        "C": "local inhabitants suffered due to tribal conflicts and power struggles",
+        "D": "the Goths, Vandals, and Huns were at peace with other tribes",
+        "E": "the Migration Period lasted for more than three centuries"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "62 TEST 11 The Migration Period, lasting roughly from 300 to 600 AD, was a time of great movement across Europe that reshaped the continent’s history. During this era, various tribes such as the Goths, Vandals, and Huns entered Roman territories as a result of climate changes, overpopulation, and pressure from other groups. These migrations contributed to the decline of the Western Roman Empire, which had previously been a dominant force in the region. Because political disputes and regional fights forced local populations to leave their lands, this period was marked by violence and instability. However, it also brought cultural and societal changes that shaped Europe’s future. The blending of Roman traditions with those of migrating tribes gave rise to new languages, customs, and political systems. All in all, the Migration Period emphasises how movement and interaction between different societies can lead to both obstacles and opportunities, influencing history significantly.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 7,
+      "source_page": 64,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q008",
+      "type": "single",
+      "question": "Which of the following conclusions could be drawn from the passage'",
+      "options": {
+        "A": "The Migration Period caused the immediate fall of the Western Roman Empire.",
+        "B": "Tribal conflicts were the primary reason for the movement of tribes.",
+        "C": "Environmental factors influenced the migration patterns of many tribes.",
+        "D": "The Migration Period helped all European tribes to unite under one authority.",
+        "E": "The drawbacks of the Migration Period were greater than the advantages."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "62 TEST 11 The Migration Period, lasting roughly from 300 to 600 AD, was a time of great movement across Europe that reshaped the continent’s history. During this era, various tribes such as the Goths, Vandals, and Huns entered Roman territories as a result of climate changes, overpopulation, and pressure from other groups. These migrations contributed to the decline of the Western Roman Empire, which had previously been a dominant force in the region. Because political disputes and regional fights forced local populations to leave their lands, this period was marked by violence and instability. However, it also brought cultural and societal changes that shaped Europe’s future. The blending of Roman traditions with those of migrating tribes gave rise to new languages, customs, and political systems. All in all, the Migration Period emphasises how movement and interaction between different societies can lead to both obstacles and opportunities, influencing history significantly.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 8,
+      "source_page": 64,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q009",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The decline of the Western Roman Empire and its causes",
+        "B": "The political structure of the Western Roman Empire during the migrations",
+        "C": "The various factors contributing to the migrations in Europe",
+        "D": "The reasons for cultural conflicts during the Migration Period",
+        "E": "The causes of the Migration Period and its impact on Europe"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "62 TEST 11 The Migration Period, lasting roughly from 300 to 600 AD, was a time of great movement across Europe that reshaped the continent’s history. During this era, various tribes such as the Goths, Vandals, and Huns entered Roman territories as a result of climate changes, overpopulation, and pressure from other groups. These migrations contributed to the decline of the Western Roman Empire, which had previously been a dominant force in the region. Because political disputes and regional fights forced local populations to leave their lands, this period was marked by violence and instability. However, it also brought cultural and societal changes that shaped Europe’s future. The blending of Roman traditions with those of migrating tribes gave rise to new languages, customs, and political systems. All in all, the Migration Period emphasises how movement and interaction between different societies can lead to both obstacles and opportunities, influencing history significantly.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 9,
+      "source_page": 64,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q010",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "The impact of the discovery of bronze on the Stone Age was not noteworthy.",
+        "B": "Early humans used to polish their tools to hunt animals more efficiently and quickly.",
+        "C": "A significant number of people still make use of stone tools in the present day.",
+        "D": "Humans living during the Palaeolithic period had several options to feed themselves.",
+        "E": "European archaeologists studied the Stone Age, mainly in New Guinea."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "63 TEST 11 The Stone Age refers to a period when humans relied on stone tools before the widespread use of metalworking. It began about 2.5 million years ago and ended in the Near East around 3000 BCE with the introduction of bronze. Archaeologists divide this era into three phases: the Palaeolithic, Mesolithic, and Neolithic, with the Palaeolithic representing the longest and foundational phase of early human history. During this period, humans survived by gathering wild plants, fishing, and hunting. Around 8000 BCE, collecting food became more specialised, with some groups focusing on farming by using tools like polished stone axes and knives. Remarkably, some societies continued using Stone Age technology well into modern history. For example, European explorers in the 1400s encountered groups in the Americas, Africa, and the Pacific who were still utilising stone tools. Even today, a few isolated communities, such as those in New Guinea, practise these ancient customs, which spotlights the adaptability of early technologies and the varied pace of human cultural development.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 10,
+      "source_page": 65,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q011",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "Metal tools were used by a minority of people during the Stone Age.",
+        "B": "Not all societies experienced cultural advancement at the same speed.",
+        "C": "The Mesolithic and Neolithic phases witnessed more developments than the Palaeolithic one.",
+        "D": "It took approximately 5,000 years for people to invent farming tools.",
+        "E": "European explorers introduced stone tools to the American, African, and Pacific people."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "63 TEST 11 The Stone Age refers to a period when humans relied on stone tools before the widespread use of metalworking. It began about 2.5 million years ago and ended in the Near East around 3000 BCE with the introduction of bronze. Archaeologists divide this era into three phases: the Palaeolithic, Mesolithic, and Neolithic, with the Palaeolithic representing the longest and foundational phase of early human history. During this period, humans survived by gathering wild plants, fishing, and hunting. Around 8000 BCE, collecting food became more specialised, with some groups focusing on farming by using tools like polished stone axes and knives. Remarkably, some societies continued using Stone Age technology well into modern history. For example, European explorers in the 1400s encountered groups in the Americas, Africa, and the Pacific who were still utilising stone tools. Even today, a few isolated communities, such as those in New Guinea, practise these ancient customs, which spotlights the adaptability of early technologies and the varied pace of human cultural development.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 11,
+      "source_page": 65,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q012",
+      "type": "single",
+      "question": "The underlined word ‘spotlights’ is closest in meaning to ----.",
+      "options": {
+        "A": "assembles",
+        "B": "features",
+        "C": "promotes",
+        "D": "surrenders",
+        "E": "cultivates"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "63 TEST 11 The Stone Age refers to a period when humans relied on stone tools before the widespread use of metalworking. It began about 2.5 million years ago and ended in the Near East around 3000 BCE with the introduction of bronze. Archaeologists divide this era into three phases: the Palaeolithic, Mesolithic, and Neolithic, with the Palaeolithic representing the longest and foundational phase of early human history. During this period, humans survived by gathering wild plants, fishing, and hunting. Around 8000 BCE, collecting food became more specialised, with some groups focusing on farming by using tools like polished stone axes and knives. Remarkably, some societies continued using Stone Age technology well into modern history. For example, European explorers in the 1400s encountered groups in the Americas, Africa, and the Pacific who were still utilising stone tools. Even today, a few isolated communities, such as those in New Guinea, practise these ancient customs, which spotlights the adaptability of early technologies and the varied pace of human cultural development.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 12,
+      "source_page": 65,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q013",
+      "type": "single",
+      "question": "It is pointed out in the passage that ----.",
+      "options": {
+        "A": "silk managed to have an impact on people’s lives for a short time",
+        "B": "China was the leading silk provider of ancient times",
+        "C": "the elite did not allow ordinary people to produce silk at first",
+        "D": "the appeal of silk was credited to more than one quality",
+        "E": "the Silk Road was used mostly by Chinese traders"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "64 TEST 11 Silk has played a transformative role in history, influencing trade, culture, and daily life for thousands of years. According to legend, its invention dates back to ancient China around 2700 BCE, when Empress Leizu discovered the process of extracting silk threads from silkworm cocoons. This luxurious fabric, prized for its softness, strength, and appearance, quickly became a symbol of wealth and status. While silk was initially reserved for royalty, its use eventually spread to broader populations. In fact, the Silk Road, which connected Asia to Europe, was named after this invaluable material, which shows its importance in trade and cultural exchange. However, some critics argue that silk production, involving the harming of silkworms, raises ethical concerns. Supporters, on the other hand, stress its environmental advantages over synthetic materials, as it is biodegradable and renewable. The ongoing demand for silk can lead to a greater focus on ethical farming practices, allowing the industry to grow responsibly. Silk’s journey from a royal luxury to a globally significant material demonstrates its long-lasting value.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 13,
+      "source_page": 66,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q014",
+      "type": "single",
+      "question": "Which could be inferred from the passage about ethical farming practices'",
+      "options": {
+        "A": "They are the only solution to increase the number of organic materials.",
+        "B": "Their critical role was underestimated by the industry at the beginning.",
+        "C": "Their primary focus is to lessen the global demand for silk.",
+        "D": "They were inspired mainly by ancient Chinese production methods.",
+        "E": "They may balance environmental benefits and diminish concerns related to silk production."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "64 TEST 11 Silk has played a transformative role in history, influencing trade, culture, and daily life for thousands of years. According to legend, its invention dates back to ancient China around 2700 BCE, when Empress Leizu discovered the process of extracting silk threads from silkworm cocoons. This luxurious fabric, prized for its softness, strength, and appearance, quickly became a symbol of wealth and status. While silk was initially reserved for royalty, its use eventually spread to broader populations. In fact, the Silk Road, which connected Asia to Europe, was named after this invaluable material, which shows its importance in trade and cultural exchange. However, some critics argue that silk production, involving the harming of silkworms, raises ethical concerns. Supporters, on the other hand, stress its environmental advantages over synthetic materials, as it is biodegradable and renewable. The ongoing demand for silk can lead to a greater focus on ethical farming practices, allowing the industry to grow responsibly. Silk’s journey from a royal luxury to a globally significant material demonstrates its long-lasting value.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 14,
+      "source_page": 66,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_11_q015",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The comparison of silk with modern synthetic materials",
+        "B": "The development of ethical practices in silk farming",
+        "C": "The economic benefits of the Silk Road on ancient trade",
+        "D": "The historical importance and changing role of silk in societies",
+        "E": "The luxurious qualities of silk that made it a symbol of status"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "64 TEST 11 Silk has played a transformative role in history, influencing trade, culture, and daily life for thousands of years. According to legend, its invention dates back to ancient China around 2700 BCE, when Empress Leizu discovered the process of extracting silk threads from silkworm cocoons. This luxurious fabric, prized for its softness, strength, and appearance, quickly became a symbol of wealth and status. While silk was initially reserved for royalty, its use eventually spread to broader populations. In fact, the Silk Road, which connected Asia to Europe, was named after this invaluable material, which shows its importance in trade and cultural exchange. However, some critics argue that silk production, involving the harming of silkworms, raises ethical concerns. Supporters, on the other hand, stress its environmental advantages over synthetic materials, as it is biodegradable and renewable. The ongoing demand for silk can lead to a greater focus on ethical farming practices, allowing the industry to grow responsibly. Silk’s journey from a royal luxury to a globally significant material demonstrates its long-lasting value.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_11",
+      "source_question": 15,
+      "source_page": 66,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

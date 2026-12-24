@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_12",
+  "title": "Vocabulary Test 12",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_12_q001",
+      "type": "single",
+      "question": "Scientists must take precise ----, quantities, and records of every chemical they use because even a tiny mistake can change the outcomes and analyses.",
+      "options": {
+        "A": "adjustments",
+        "B": "features",
+        "C": "measurements",
+        "D": "reactions",
+        "E": "substances"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 1,
+      "source_page": 33,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q002",
+      "type": "single",
+      "question": "Since fast, short-term weight reduction may result in the loss of muscle mass and nutrient deficiencies, it is healthier to lose weight at a ---- pace rather than rapidly.",
+      "options": {
+        "A": "massive",
+        "B": "gradual",
+        "C": "critical",
+        "D": "desirable",
+        "E": "fortunate"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 2,
+      "source_page": 33,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q003",
+      "type": "single",
+      "question": "Climate change is making wildfires ---- common in the suburbs, so local governments are strengthening safety regulations and reevaluating their development plans.",
+      "options": {
+        "A": "increasingly",
+        "B": "evenly",
+        "C": "decently",
+        "D": "tightly",
+        "E": "coincidentally"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 3,
+      "source_page": 33,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q004",
+      "type": "single",
+      "question": "A study analysed the various methods ---- by educators and found that active learning techniques improve student engagement and academic performance.",
+      "options": {
+        "A": "sentenced",
+        "B": "informed",
+        "C": "accompanied",
+        "D": "collected",
+        "E": "employed"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 4,
+      "source_page": 33,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q005",
+      "type": "single",
+      "question": "When engaging in aromatherapy, it is crucial to ---- a routine to ensure that the healing effects are maintained and more benefits are gained with each session.",
+      "options": {
+        "A": "leave behind",
+        "B": "stick with",
+        "C": "give off",
+        "D": "stand out",
+        "E": "take after"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 5,
+      "source_page": 33,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q006",
+      "type": "single",
+      "question": "An ---- in mental wellness, such as regular therapy and self-care practices, can improve one's emotional health and lead to a less stressful and more fulfilling life.",
+      "options": {
+        "A": "objection",
+        "B": "investment",
+        "C": "adversity",
+        "D": "addiction",
+        "E": "evidence"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 6,
+      "source_page": 33,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q007",
+      "type": "single",
+      "question": "A society's sense of justice can be assessed by examining how it protects the rights of its most ---- members, such as children, individuals with disabilities, and animals.",
+      "options": {
+        "A": "unstable",
+        "B": "accessible",
+        "C": "disadvantaged",
+        "D": "inconvenient",
+        "E": "relevant"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 7,
+      "source_page": 33,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q008",
+      "type": "single",
+      "question": "Sharing parental duties ---- between both parents is necessary; this balanced approach creates a supportive environment that fosters the development of children.",
+      "options": {
+        "A": "roughly",
+        "B": "slightly",
+        "C": "flexibly",
+        "D": "primarily",
+        "E": "equally"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 8,
+      "source_page": 33,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q009",
+      "type": "single",
+      "question": "In the 19th century, many Europeans ---- to the Americas for better prospects, but most of them faced harsh living conditions that did not meet their expectations.",
+      "options": {
+        "A": "emigrated",
+        "B": "contributed",
+        "C": "pretended",
+        "D": "rejected",
+        "E": "addressed"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 9,
+      "source_page": 34,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q010",
+      "type": "single",
+      "question": "According to a recent survey, many young professionals in the technology industry ---- successful and experienced mentors for guidance and inspiration.",
+      "options": {
+        "A": "make up for",
+        "B": "look up to",
+        "C": "get away with",
+        "D": "come out of",
+        "E": "stand out against"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 10,
+      "source_page": 34,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q011",
+      "type": "single",
+      "question": "The ---- for cost-effective and eco-friendly materials is increasing quickly thanks to the raising awareness of waste management and pollution issues.",
+      "options": {
+        "A": "property",
+        "B": "barrier",
+        "C": "ability",
+        "D": "demand",
+        "E": "victory"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 11,
+      "source_page": 34,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q012",
+      "type": "single",
+      "question": "The generation gap has become more ---- with technological progress; younger generations easily adopt innovations, while older people struggle to adapt.",
+      "options": {
+        "A": "invisible",
+        "B": "avoidable",
+        "C": "evident",
+        "D": "essential",
+        "E": "impartial"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 12,
+      "source_page": 34,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q013",
+      "type": "single",
+      "question": "Women's rights have improved ---- over the years globally, but there is still much work to be done to achieve true fairness in all aspects of life.",
+      "options": {
+        "A": "considerably",
+        "B": "attentively",
+        "C": "desperately",
+        "D": "vaguely",
+        "E": "temporarily"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 13,
+      "source_page": 34,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q014",
+      "type": "single",
+      "question": "In cybersecurity, it is important to ---- between real users and fake ones to keep sensitive information safe and protect online systems.",
+      "options": {
+        "A": "promise",
+        "B": "conduct",
+        "C": "express",
+        "D": "overcome",
+        "E": "distinguish"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 14,
+      "source_page": 34,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q015",
+      "type": "single",
+      "question": "Organisers sometimes ---- hiking trips due to bad weather and reschedule them for a safer time to guarantee the security of all participants.",
+      "options": {
+        "A": "grow apart",
+        "B": "heat up",
+        "C": "break into",
+        "D": "call off",
+        "E": "try on"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 15,
+      "source_page": 34,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_12_q016",
+      "type": "single",
+      "question": "Historians often compare different eras ---- each other to show how societies have changed ---- time by highlighting significant events that shaped history.",
+      "options": {
+        "A": "for / in",
+        "B": "with / over",
+        "C": "off / behind",
+        "D": "to / of",
+        "E": "across / about"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_12",
+      "source_question": 16,
+      "source_page": 34,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_45",
+  "title": "Vocabulary Test 45",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_45_q001",
+      "type": "single",
+      "question": "Despite its ---- to China and South Korea, Japan has managed to maintain its own distinct cultural identity, characterised by a mix of ancient traditions and modern technological advancements.",
+      "options": {
+        "A": "scarcity",
+        "B": "limitation",
+        "C": "ambiguity",
+        "D": "proximity",
+        "E": "abstention"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 1,
+      "source_page": 99,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q002",
+      "type": "single",
+      "question": "A ---- diet is essential for health, and overall well-being, which highlights a balanced approach to consuming a variety of foods rather than simply eating less or choosing solely organic options.",
+      "options": {
+        "A": "nutritious",
+        "B": "reluctant",
+        "C": "notorious",
+        "D": "vulnerable",
+        "E": "susceptible"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 2,
+      "source_page": 99,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q003",
+      "type": "single",
+      "question": "Green cities are urban areas designed with a focus on sustainability; in other words, they are ---- committed to creating harmony between urban development and environmental preservation for their residents.",
+      "options": {
+        "A": "fatally",
+        "B": "utterly",
+        "C": "harshly",
+        "D": "ironically",
+        "E": "obscurely"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 3,
+      "source_page": 99,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q004",
+      "type": "single",
+      "question": "Open-air cinemas have been ---- in recent years, offering a nostalgic way to enjoy films under the stars while bringing communities together and enhancing the joy of cinema with a touch of nature.",
+      "options": {
+        "A": "restrained",
+        "B": "allotted",
+        "C": "revived",
+        "D": "consented",
+        "E": "designated"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 4,
+      "source_page": 99,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q005",
+      "type": "single",
+      "question": "In history, many notable discoveries and innovations were made, though they often ---- various challenges; for example, engineers of early mechanical clocks faced technical difficulties and material shortages.",
+      "options": {
+        "A": "held out on",
+        "B": "looked out for",
+        "C": "did away with",
+        "D": "came down to",
+        "E": "ran up against"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 5,
+      "source_page": 99,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q006",
+      "type": "single",
+      "question": "Volleyball is a team sport where two teams of six players compete to score points by sending the ball over a net while trying to stop the ---- from returning the ball through strategic attacks and strong defence.",
+      "options": {
+        "A": "opposition",
+        "B": "alteration",
+        "C": "persistence",
+        "D": "inclination",
+        "E": "resemblance"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 6,
+      "source_page": 99,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q007",
+      "type": "single",
+      "question": "Individuals can reduce the risk of infection and protect their systems from ---- software by following several steps, such as installing antivirus programmes, using firewalls, and performing regular backups.",
+      "options": {
+        "A": "rigorous",
+        "B": "indicative",
+        "C": "malicious",
+        "D": "privileged",
+        "E": "confidential"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 7,
+      "source_page": 99,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q008",
+      "type": "single",
+      "question": "Every year, the Harbin Ice Festival in China, ---- the largest ice and snow festival in the world, captivates millions from all corners of the globe with its snow sculptures, exhibitions, and winter swimming.",
+      "options": {
+        "A": "arguably",
+        "B": "intricately",
+        "C": "drastically",
+        "D": "devastatingly",
+        "E": "consecutively"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 8,
+      "source_page": 99,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q009",
+      "type": "single",
+      "question": "Many athletes ---- their success in the Olympics to a combination of intense training, mental resilience, and solid dedication, all of which are vital factors in achieving peak performance on the world stage.",
+      "options": {
+        "A": "subscribe",
+        "B": "refer",
+        "C": "conform",
+        "D": "adhere",
+        "E": "attribute"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 9,
+      "source_page": 100,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q010",
+      "type": "single",
+      "question": "The fusion of traditional and modern techniques in contemporary art can ---- innovative expressions which question accepted norms and reshape the boundaries of creativity in visual arts.",
+      "options": {
+        "A": "come into",
+        "B": "set back",
+        "C": "take in",
+        "D": "bring about",
+        "E": "cut out"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 10,
+      "source_page": 100,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q011",
+      "type": "single",
+      "question": "The ---- of resources and goods in the context of global supply chains is a complex network of logistics that involves the coordination of transportation, warehousing, and stock management.",
+      "options": {
+        "A": "establishment",
+        "B": "extinction",
+        "C": "distribution",
+        "D": "implication",
+        "E": "diversity"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 11,
+      "source_page": 100,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q012",
+      "type": "single",
+      "question": "Governments around the world have implemented a range of ---- measures, such as mandatory vaccinations and public health campaigns, designed to mitigate the spread of infectious diseases.",
+      "options": {
+        "A": "negligible",
+        "B": "preventive",
+        "C": "obsolete",
+        "D": "restrictive",
+        "E": "deniable"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 12,
+      "source_page": 100,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q013",
+      "type": "single",
+      "question": "There is a consensus that classical music can positively affect cognitive function; that's why ‘the Mozart effect', though not ---- proven, has sparked interest in using music to enhance memory, focus, and problem-solving abilities.",
+      "options": {
+        "A": "forcefully",
+        "B": "abundantly",
+        "C": "superficially",
+        "D": "divisively",
+        "E": "conclusively"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 13,
+      "source_page": 100,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q014",
+      "type": "single",
+      "question": "Poor customer service experiences can significantly ---- consumers' confidence in a brand, resulting in decreased customer loyalty and, ultimately, a decline in sales and market reputation.",
+      "options": {
+        "A": "flourish",
+        "B": "accelerate",
+        "C": "undermine",
+        "D": "dispel",
+        "E": "differentiate"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 14,
+      "source_page": 100,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q015",
+      "type": "single",
+      "question": "In 2023, archaeologists unearthed impressive settlements and also artefacts pertaining to metalworking in Kazakhstan, which ---- the Turkic people's superior metallurgical skills.",
+      "options": {
+        "A": "looked over",
+        "B": "testified to",
+        "C": "drew up",
+        "D": "got into",
+        "E": "searched out"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 15,
+      "source_page": 100,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_45_q016",
+      "type": "single",
+      "question": "Powerful telescopes allow astronomers to study galaxy structures ---- great cosmic distances and understand the dynamics of celestial bodies, as well as the potential for life ---- our solar system.",
+      "options": {
+        "A": "at / beyond",
+        "B": "in / behind",
+        "C": "on / under",
+        "D": "from / through",
+        "E": "of / across"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_45",
+      "source_question": 16,
+      "source_page": 100,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

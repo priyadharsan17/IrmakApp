@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_40",
+  "title": "Vocabulary Test 40",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_40_q001",
+      "type": "single",
+      "question": "Simultaneous interpreters must have high levels of language ---- and subject matter expertise to effectively translate spoken content in real time without losing context or meaning.",
+      "options": {
+        "A": "interference",
+        "B": "distraction",
+        "C": "competence",
+        "D": "susceptibility",
+        "E": "prevalence"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 1,
+      "source_page": 89,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q002",
+      "type": "single",
+      "question": "Collecting wild mushrooms requires complete knowledge because some of them are not ----; therefore, experts recommend consulting reliable guides to avoid consuming dangerous types.",
+      "options": {
+        "A": "subtle",
+        "B": "intact",
+        "C": "inferior",
+        "D": "fragile",
+        "E": "edible"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 2,
+      "source_page": 89,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q003",
+      "type": "single",
+      "question": "Enhancing the conservation of pollinators is of utmost importance, considering that bee populations' health ---- affects the productivity of various crops and the stability of natural habitats.",
+      "options": {
+        "A": "scarcely",
+        "B": "disputably",
+        "C": "substantially",
+        "D": "promisingly",
+        "E": "respectively"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 3,
+      "source_page": 89,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q004",
+      "type": "single",
+      "question": "Tardigrades, also known as water bears, are microscopic animals that can survive even in space due to their ability to ---- extreme temperatures, high radiation levels, and the vacuum of space.",
+      "options": {
+        "A": "determine",
+        "B": "accomplish",
+        "C": "withstand",
+        "D": "jeopardise",
+        "E": "mandate"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 4,
+      "source_page": 89,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q005",
+      "type": "single",
+      "question": "Healthcare organisations ---- numerous cases that require specialised attention, which prompts them to adapt their strategies continuously and improve their services to meet the needs of patients.",
+      "options": {
+        "A": "close off",
+        "B": "look for",
+        "C": "draw on",
+        "D": "come across",
+        "E": "cut up"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 5,
+      "source_page": 89,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q006",
+      "type": "single",
+      "question": "In social relations, misunderstandings can act as a ---- to building strong connections and hinder the development of meaningful and positive interactions over time.",
+      "options": {
+        "A": "barrier",
+        "B": "classification",
+        "C": "component",
+        "D": "resemblance",
+        "E": "perception"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 6,
+      "source_page": 89,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q007",
+      "type": "single",
+      "question": "Environmental education presents ---- grounds for promoting awareness and encouraging individuals to adopt sustainable practices that contribute to the preservation of natural resources.",
+      "options": {
+        "A": "fertile",
+        "B": "swift",
+        "C": "reversible",
+        "D": "vigorous",
+        "E": "frustrating"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 7,
+      "source_page": 89,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q008",
+      "type": "single",
+      "question": "Transport solutions need to be ---- planned and implemented to address the diverse needs of urban populations while reducing congestion and environmental impact across cities and regions.",
+      "options": {
+        "A": "extravagantly",
+        "B": "comprehensively",
+        "C": "divisively",
+        "D": "eccentrically",
+        "E": "confidentially"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 8,
+      "source_page": 89,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q009",
+      "type": "single",
+      "question": "Recent studies have ---- some fresh evidence about the effectiveness of a new drug, and researchers are optimistic that it could become a pivotal treatment option for managing difficult-to-treat conditions.",
+      "options": {
+        "A": "revolutionised",
+        "B": "revealed",
+        "C": "articulated",
+        "D": "comprised",
+        "E": "revived"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 9,
+      "source_page": 90,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q010",
+      "type": "single",
+      "question": "Thanks to a newly developed sonar technology that can ---- sound waves with unparalleled precision, researchers can now map underwater terrains with remarkable clarity and detail.",
+      "options": {
+        "A": "run over",
+        "B": "keep up",
+        "C": "step down",
+        "D": "pass into",
+        "E": "send out"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 10,
+      "source_page": 90,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q011",
+      "type": "single",
+      "question": "Mustafa Kemal Atatürk's vision for modernisation, a rare ---- among leaders of his time, transformed Türkiye into an industrialised nation and laid the foundation for its current political and social structures.",
+      "options": {
+        "A": "attribute",
+        "B": "proximity",
+        "C": "outcome",
+        "D": "triumph",
+        "E": "equation"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 11,
+      "source_page": 90,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q012",
+      "type": "single",
+      "question": "While many find the constant noise and fast-moving crowds energising, the ---- pace of city life can still be overwhelming and leave some longing for the tranquillity that rural environments provide.",
+      "options": {
+        "A": "stable",
+        "B": "intentional",
+        "C": "endurable",
+        "D": "vague",
+        "E": "hectic"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 12,
+      "source_page": 90,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q013",
+      "type": "single",
+      "question": "Developed over the past decade, theoretical models have ---- altered our knowledge of quantum mechanics, as they provide unprecedented perspectives on the behaviour of subatomic particles.",
+      "options": {
+        "A": "conventionally",
+        "B": "deficiently",
+        "C": "arbitrarily",
+        "D": "fundamentally",
+        "E": "intuitively"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 13,
+      "source_page": 90,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q014",
+      "type": "single",
+      "question": "By ---- vertical gardens into cityscapes, city planners can achieve great environmental benefits, given that these installations reduce buildings' energy usage and create green spaces.",
+      "options": {
+        "A": "eradicating",
+        "B": "incorporating",
+        "C": "curtailing",
+        "D": "detecting",
+        "E": "triggering"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 14,
+      "source_page": 90,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q015",
+      "type": "single",
+      "question": "The advent of advanced streaming technologies, which has ---- a transformation in audience engagement, has considerably increased the visibility and reach of e-sports.",
+      "options": {
+        "A": "brought about",
+        "B": "derived from",
+        "C": "drawn up",
+        "D": "passed for",
+        "E": "set back"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 15,
+      "source_page": 90,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_40_q016",
+      "type": "single",
+      "question": "Discovering numerous ancient viruses ---- melting Himalayan ice offers valuable insights into microbial history, but these viruses also raise concerns ---- whether they could endanger modern ecosystems.",
+      "options": {
+        "A": "below / off",
+        "B": "around / from",
+        "C": "beneath / over",
+        "D": "across / by",
+        "E": "above / via"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_40",
+      "source_question": 16,
+      "source_page": 90,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

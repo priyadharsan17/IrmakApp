@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_01",
+  "title": "Reading Test 1",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_01_q001",
+      "type": "single",
+      "question": "Which of the following is true about paper'",
+      "options": {
+        "A": "It needs some minerals to form naturally in the environment.",
+        "B": "It does not harm the environment as much as plastics and metals do.",
+        "C": "It is mainly preferred for industrial reasons compared to other resources.",
+        "D": "Its usage will decrease in Australia in the near future.",
+        "E": "The global demand for it has been increasing for a few years."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "10 TEST 1 Paper is different from other waste because trees are renewable. Unlike metals and plastics, which require minerals and oil to form, trees can be replanted. Also, when thrown away, paper is less harmful to the environment because it decomposes naturally. Thanks to these environmental benefits, Australia has made significant advances in recycling paper. At present, 45% of the wood fibre used to make paper in Australia comes from recycled paper, which is higher than the global average of 33%. This is a positive result for the country. With support from the government, the paper industry has developed new recycling methods, making it easier to use more recycled materials. In the next few years, the industry plans to use recycled fibre at twice the rate of new fibre, which will likely reduce the amount of waste going to landfills and help save natural resources.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 1,
+      "source_page": 12,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q002",
+      "type": "single",
+      "question": "Which of the following can be concluded from the passage'",
+      "options": {
+        "A": "Recycling provides one-third of wood fibre around the world.",
+        "B": "Governments will not focus on supporting recycling in the coming years.",
+        "C": "The only country working to preserve its natural resources is Australia.",
+        "D": "The paper industry will increase the rate of new fibre in paper production.",
+        "E": "Australia provides half of the paper used globally."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "10 TEST 1 Paper is different from other waste because trees are renewable. Unlike metals and plastics, which require minerals and oil to form, trees can be replanted. Also, when thrown away, paper is less harmful to the environment because it decomposes naturally. Thanks to these environmental benefits, Australia has made significant advances in recycling paper. At present, 45% of the wood fibre used to make paper in Australia comes from recycled paper, which is higher than the global average of 33%. This is a positive result for the country. With support from the government, the paper industry has developed new recycling methods, making it easier to use more recycled materials. In the next few years, the industry plans to use recycled fibre at twice the rate of new fibre, which will likely reduce the amount of waste going to landfills and help save natural resources.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 2,
+      "source_page": 12,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q003",
+      "type": "single",
+      "question": "The underlined word ‘decomposes’ in the passage is closest in meaning to ----.",
+      "options": {
+        "A": "needs",
+        "B": "collects",
+        "C": "establishes",
+        "D": "defends",
+        "E": "decays"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "10 TEST 1 Paper is different from other waste because trees are renewable. Unlike metals and plastics, which require minerals and oil to form, trees can be replanted. Also, when thrown away, paper is less harmful to the environment because it decomposes naturally. Thanks to these environmental benefits, Australia has made significant advances in recycling paper. At present, 45% of the wood fibre used to make paper in Australia comes from recycled paper, which is higher than the global average of 33%. This is a positive result for the country. With support from the government, the paper industry has developed new recycling methods, making it easier to use more recycled materials. In the next few years, the industry plans to use recycled fibre at twice the rate of new fibre, which will likely reduce the amount of waste going to landfills and help save natural resources.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 3,
+      "source_page": 12,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q004",
+      "type": "single",
+      "question": "It is pointed out in the passage that birds ----.",
+      "options": {
+        "A": "are able to navigate without the assistance of natural signs",
+        "B": "fly mostly over land instead of sea in summer",
+        "C": "can finish their journey even after the season changes",
+        "D": "struggle with many problems during migration",
+        "E": "are fascinating creatures that deserve further study"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "11 TEST 1 Bird migration is fantastic because of the long distances many birds travel, often thousands of kilometres over land and sea. During these journeys, birds find their ways by using natural signs like the sun, stars, and Earth’s magnetic pull—all without needing tools. However, migration takes a lot of energy and strength since birds face bad weather, dangers from wild animals, and sometimes a lack of food. Some birds, like the Arctic Tern, travel all the way from the Arctic to the Antarctic, making it one of the longest bird migration routes in the world. These animals also have to be very fast because some species need to complete their journey before the seasons change. Despite all these challenges, many birds can return to the same places each year. This incredible journey shows how strong and intelligent birds are, and it reminds us of nature’s amazing wonders.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 4,
+      "source_page": 13,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q005",
+      "type": "single",
+      "question": "One can conclude from the passage that the Arctic Tern ----.",
+      "options": {
+        "A": "avoids flying long distances in winter",
+        "B": "is one of the strongest bird species on Earth",
+        "C": "uses only stars to find its way",
+        "D": "is smarter than other migratory birds",
+        "E": "prefers to stay in the Arctic region all year"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "11 TEST 1 Bird migration is fantastic because of the long distances many birds travel, often thousands of kilometres over land and sea. During these journeys, birds find their ways by using natural signs like the sun, stars, and Earth’s magnetic pull—all without needing tools. However, migration takes a lot of energy and strength since birds face bad weather, dangers from wild animals, and sometimes a lack of food. Some birds, like the Arctic Tern, travel all the way from the Arctic to the Antarctic, making it one of the longest bird migration routes in the world. These animals also have to be very fast because some species need to complete their journey before the seasons change. Despite all these challenges, many birds can return to the same places each year. This incredible journey shows how strong and intelligent birds are, and it reminds us of nature’s amazing wonders.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 5,
+      "source_page": 13,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q006",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "How the weather influences the migration of birds",
+        "B": "The migration of birds and the amazing distances they cover",
+        "C": "The kinds of birds that live in the Antarctic and Arctic regions",
+        "D": "How birds build shelters in various environments",
+        "E": "The diets of various migratory bird species"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "11 TEST 1 Bird migration is fantastic because of the long distances many birds travel, often thousands of kilometres over land and sea. During these journeys, birds find their ways by using natural signs like the sun, stars, and Earth’s magnetic pull—all without needing tools. However, migration takes a lot of energy and strength since birds face bad weather, dangers from wild animals, and sometimes a lack of food. Some birds, like the Arctic Tern, travel all the way from the Arctic to the Antarctic, making it one of the longest bird migration routes in the world. These animals also have to be very fast because some species need to complete their journey before the seasons change. Despite all these challenges, many birds can return to the same places each year. This incredible journey shows how strong and intelligent birds are, and it reminds us of nature’s amazing wonders.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 6,
+      "source_page": 13,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q007",
+      "type": "single",
+      "question": "It is stated in the passage that the challenges of the trade in early societies ----.",
+      "options": {
+        "A": "affected the production of basic foods",
+        "B": "were mainly due to deficient facilities",
+        "C": "influenced fishers more than other professions",
+        "D": "could not limit the development of ancient communities",
+        "E": "enabled countries to adapt themselves to new trade practices"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "12 TEST 1 Trade in early societies was essential for survival and development. People traded items like food, tools, and clothing, often exchanging extra goods for things they needed. For instance, a group of skilled fishers could trade fish with another group that grew grains and vegetables. Trade was not only about goods; it also helped build relationships and trust between different communities, encouraging cooperation and cultural exchange. However, it was not always easy. Early societies lacked modern roads and transportation, so travel was slow, challenging, and sometimes dangerous. Differences in language and customs also caused misunderstandings and even conflicts. Despite these difficulties, trade allowed early cultures to grow, learn, and share knowledge. This exchange of goods and ideas helped many societies grow faster as they learned from each other in ways that continue to influence trade today.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 7,
+      "source_page": 14,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q008",
+      "type": "single",
+      "question": "One can conclude from the passage that trade ----.",
+      "options": {
+        "A": "is still complex to conduct in many parts of the world today",
+        "B": "has never been limited to the exchange of products",
+        "C": "will not be as crucial as it is today in the future",
+        "D": "required ancient societies to build better roads",
+        "E": "has lost its impact on people in recent years"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "12 TEST 1 Trade in early societies was essential for survival and development. People traded items like food, tools, and clothing, often exchanging extra goods for things they needed. For instance, a group of skilled fishers could trade fish with another group that grew grains and vegetables. Trade was not only about goods; it also helped build relationships and trust between different communities, encouraging cooperation and cultural exchange. However, it was not always easy. Early societies lacked modern roads and transportation, so travel was slow, challenging, and sometimes dangerous. Differences in language and customs also caused misunderstandings and even conflicts. Despite these difficulties, trade allowed early cultures to grow, learn, and share knowledge. This exchange of goods and ideas helped many societies grow faster as they learned from each other in ways that continue to influence trade today.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 8,
+      "source_page": 14,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q009",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "The Decline of Trade in Ancient Civilisations",
+        "B": "Modern Trade Routes and Transportation",
+        "C": "The Role of Trade in Early Societies",
+        "D": "Cultural Exchange Throughout History",
+        "E": "The Importance of Cooperation in Communities"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "12 TEST 1 Trade in early societies was essential for survival and development. People traded items like food, tools, and clothing, often exchanging extra goods for things they needed. For instance, a group of skilled fishers could trade fish with another group that grew grains and vegetables. Trade was not only about goods; it also helped build relationships and trust between different communities, encouraging cooperation and cultural exchange. However, it was not always easy. Early societies lacked modern roads and transportation, so travel was slow, challenging, and sometimes dangerous. Differences in language and customs also caused misunderstandings and even conflicts. Despite these difficulties, trade allowed early cultures to grow, learn, and share knowledge. This exchange of goods and ideas helped many societies grow faster as they learned from each other in ways that continue to influence trade today.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 9,
+      "source_page": 14,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q010",
+      "type": "single",
+      "question": "According to the passage, deflation ----.",
+      "options": {
+        "A": "occurs more frequently than inflation in developing countries",
+        "B": "has always been necessary for every stable and healthy economy",
+        "C": "can only be prevented by lowering demand for goods and services",
+        "D": "is the result of the wrong economic politics throughout the world",
+        "E": "may impact the economy more negatively than inflation does"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "13 TEST 1 Understanding deflation is important because it can disrupt economic balance and affect people’s livelihoods. Deflation occurs when prices in an economy drop over time. It is the opposite of inflation, where prices rise. Although inflation happens often, deflation is rare but often more harmful due to its extended negative effects on economic growth. Each year, around 5% of countries face deflation, usually for a short period, mostly in less developed nations. However, even strong economies like those of the US, UK, Japan, and Canada experienced deflation in the past. The main cause of deflation is weak demand for goods and services. For example, during the Great Depression in the US, many people had little money to spend, and banks had limited funds to lend. The government and central bank were not able to increase spending or add more money to the economy, which further reduced demand. As a result, prices fell, leading to deflation.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 10,
+      "source_page": 15,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q011",
+      "type": "single",
+      "question": "Which could be inferred from the passage about the Great Depression in the US'",
+      "options": {
+        "A": "The central bank did not show enough effort to stabilise the economy.",
+        "B": "People changed their spending habits and bought more goods than ever.",
+        "C": "It was mainly due to disagreements between the government and the central bank.",
+        "D": "Its effects lasted for decades and can be seen even today in some parts of the US.",
+        "E": "Both the majority of the people and the government were financially struggling."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "13 TEST 1 Understanding deflation is important because it can disrupt economic balance and affect people’s livelihoods. Deflation occurs when prices in an economy drop over time. It is the opposite of inflation, where prices rise. Although inflation happens often, deflation is rare but often more harmful due to its extended negative effects on economic growth. Each year, around 5% of countries face deflation, usually for a short period, mostly in less developed nations. However, even strong economies like those of the US, UK, Japan, and Canada experienced deflation in the past. The main cause of deflation is weak demand for goods and services. For example, during the Great Depression in the US, many people had little money to spend, and banks had limited funds to lend. The government and central bank were not able to increase spending or add more money to the economy, which further reduced demand. As a result, prices fell, leading to deflation.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 11,
+      "source_page": 15,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q012",
+      "type": "single",
+      "question": "What is the main purpose of the author'",
+      "options": {
+        "A": "To compare deflation and inflation in various countries",
+        "B": "To explain the causes and effects of deflation in the economy",
+        "C": "To discuss how banks and governments manage inflation",
+        "D": "To emphasise the advantages of deflation in industrialised nations",
+        "E": "To explain how the Great Depression affected international trade"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "13 TEST 1 Understanding deflation is important because it can disrupt economic balance and affect people’s livelihoods. Deflation occurs when prices in an economy drop over time. It is the opposite of inflation, where prices rise. Although inflation happens often, deflation is rare but often more harmful due to its extended negative effects on economic growth. Each year, around 5% of countries face deflation, usually for a short period, mostly in less developed nations. However, even strong economies like those of the US, UK, Japan, and Canada experienced deflation in the past. The main cause of deflation is weak demand for goods and services. For example, during the Great Depression in the US, many people had little money to spend, and banks had limited funds to lend. The government and central bank were not able to increase spending or add more money to the economy, which further reduced demand. As a result, prices fell, leading to deflation.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 12,
+      "source_page": 15,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q013",
+      "type": "single",
+      "question": "One can infer from the passage that because of computers, ----.",
+      "options": {
+        "A": "people no longer communicate in person throughout the world",
+        "B": "online shopping enables people to spend more time buying new goods",
+        "C": "the efficiency of teamwork in the workplace has increased",
+        "D": "people prefer handwritten documents over digital ones to read",
+        "E": "individuals are not worried about their children’s screen time any more"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "14 TEST 1 Computers have transformed our daily lives in countless ways. They make it easier for us to complete tasks like creating documents, organising schedules, and finding information quickly. Many individuals believe that computers greatly make our lives easier and save us time. For instance, online shopping allows us to purchase items with just a few clicks, and video calls help us stay connected with loved ones across the globe. Students can access a wealth of knowledge and learn new skills thanks to educational software and online resources. Even in the workplace, computers have made collaboration more efficient and opened up opportunities for remote work. While there are some concerns about screen time and its effects, the advantages that computers have brought to our everyday lives are undeniable. With responsible use, computers have the potential to make our lives richer and more connected.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 13,
+      "source_page": 16,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q014",
+      "type": "single",
+      "question": "What is the author’s attitude towards computers'",
+      "options": {
+        "A": "Unrealistic",
+        "B": "Tolerant",
+        "C": "Criticising",
+        "D": "Appreciating",
+        "E": "Dissatisfied"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "14 TEST 1 Computers have transformed our daily lives in countless ways. They make it easier for us to complete tasks like creating documents, organising schedules, and finding information quickly. Many individuals believe that computers greatly make our lives easier and save us time. For instance, online shopping allows us to purchase items with just a few clicks, and video calls help us stay connected with loved ones across the globe. Students can access a wealth of knowledge and learn new skills thanks to educational software and online resources. Even in the workplace, computers have made collaboration more efficient and opened up opportunities for remote work. While there are some concerns about screen time and its effects, the advantages that computers have brought to our everyday lives are undeniable. With responsible use, computers have the potential to make our lives richer and more connected.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 14,
+      "source_page": 16,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_01_q015",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The positive impact of computers on various aspects of our daily lives",
+        "B": "How computers affect the shopping behaviours of people",
+        "C": "The importance of using computers properly in education",
+        "D": "Why people should prefer the newest software at workplaces",
+        "E": "The possible results of spending too much time with computers"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "14 TEST 1 Computers have transformed our daily lives in countless ways. They make it easier for us to complete tasks like creating documents, organising schedules, and finding information quickly. Many individuals believe that computers greatly make our lives easier and save us time. For instance, online shopping allows us to purchase items with just a few clicks, and video calls help us stay connected with loved ones across the globe. Students can access a wealth of knowledge and learn new skills thanks to educational software and online resources. Even in the workplace, computers have made collaboration more efficient and opened up opportunities for remote work. While there are some concerns about screen time and its effects, the advantages that computers have brought to our everyday lives are undeniable. With responsible use, computers have the potential to make our lives richer and more connected.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_01",
+      "source_question": 15,
+      "source_page": 16,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

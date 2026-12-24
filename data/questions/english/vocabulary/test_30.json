@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_30",
+  "title": "Vocabulary Test 30",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_30_q001",
+      "type": "single",
+      "question": "Regular dental check-ups are important because an early ---- of issues like cavities or gum disease allows for prompt treatment, which helps maintain good oral health.",
+      "options": {
+        "A": "defect",
+        "B": "diagnosis",
+        "C": "elimination",
+        "D": "proximity",
+        "E": "resignation"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 1,
+      "source_page": 69,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q002",
+      "type": "single",
+      "question": "Culinary tourism offers travellers the chance to explore a region's ---- flavours and experience local dishes that reflect the unique culture and traditions of the area they visit.",
+      "options": {
+        "A": "distinctive",
+        "B": "erroneous",
+        "C": "durable",
+        "D": "negligible",
+        "E": "fierce"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 2,
+      "source_page": 69,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q003",
+      "type": "single",
+      "question": "Aphasia is a neurological condition ---- marked by difficulties in language functions, including speaking or comprehending speech, even though other cognitive abilities may remain unaffected.",
+      "options": {
+        "A": "peculiarly",
+        "B": "compulsorily",
+        "C": "feasibly",
+        "D": "similarly",
+        "E": "sufficiently"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 3,
+      "source_page": 69,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q004",
+      "type": "single",
+      "question": "Supplements can help ---- the body by providing essential vitamins and minerals, especially when a balanced diet alone may not meet all of the nutritional needs for optimal health.",
+      "options": {
+        "A": "unify",
+        "B": "suppress",
+        "C": "nourish",
+        "D": "detect",
+        "E": "outweigh"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 4,
+      "source_page": 69,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q005",
+      "type": "single",
+      "question": "The eruption of Mount Vesuvius that ---- the entire town of Pompeii, Italy, is believed to have been far more powerful than the nuclear bomb that exploded in Hiroshima in 1945.",
+      "options": {
+        "A": "passed into",
+        "B": "wiped out",
+        "C": "grew apart",
+        "D": "lied in",
+        "E": "pinned down"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 5,
+      "source_page": 69,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q006",
+      "type": "single",
+      "question": "Although modern igloo builders need less physical ---- to create block shapes thanks to the development of new technologies, the core design of the igloo remains basically the same.",
+      "options": {
+        "A": "proficiency",
+        "B": "drawback",
+        "C": "intervention",
+        "D": "exertion",
+        "E": "deficit"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 6,
+      "source_page": 69,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q007",
+      "type": "single",
+      "question": "Divan literature, a highly structured form of Turkish poetry with ---- rules and little flexibility, originated from Eastern poetry and was gradually replaced by a new style after the 1908 Constitution was declared.",
+      "options": {
+        "A": "rigid",
+        "B": "vague",
+        "C": "swift",
+        "D": "intact",
+        "E": "hectic"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 7,
+      "source_page": 69,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q008",
+      "type": "single",
+      "question": "Rather than migrating ----, some species of butterflies follow specific routes based on factors that are both instinctual and external, and this significantly increases their collective survival.",
+      "options": {
+        "A": "jointly",
+        "B": "dominantly",
+        "C": "broadly",
+        "D": "tediously",
+        "E": "randomly"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 8,
+      "source_page": 69,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q009",
+      "type": "single",
+      "question": "It is necessary to engage in regular exercise, eat a healthy diet, and get enough rest to ---- physical well-being, as these habits contribute to overall wellness and vitality.",
+      "options": {
+        "A": "hinder",
+        "B": "attain",
+        "C": "circulate",
+        "D": "convey",
+        "E": "precede"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 9,
+      "source_page": 70,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q010",
+      "type": "single",
+      "question": "Despite facing severe problems such as resource shortages, harsh weather, and strong resistance, the Allies ---- and achieved a victory in Europe after a long and demanding campaign.",
+      "options": {
+        "A": "went off",
+        "B": "broke down",
+        "C": "held out",
+        "D": "gave in",
+        "E": "pulled up"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 10,
+      "source_page": 70,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q011",
+      "type": "single",
+      "question": "Emergency management organisations promote disaster ---- measures, which prioritise public safety via preparations and prevention, in an effort to diminish the impact of future natural hazard events.",
+      "options": {
+        "A": "nomination",
+        "B": "acceptance",
+        "C": "capability",
+        "D": "mitigation",
+        "E": "deficiency"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 11,
+      "source_page": 70,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q012",
+      "type": "single",
+      "question": "Many students find nothing ---- about downloading text directly from the internet and presenting it as their own work in school, yet copying information is cheating, and it cannot be tolerable.",
+      "options": {
+        "A": "mandatory",
+        "B": "unethical",
+        "C": "confidential",
+        "D": "invaluable",
+        "E": "ambiguous"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 12,
+      "source_page": 70,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q013",
+      "type": "single",
+      "question": "Ecotourism enables travellers to connect with nature ---- by offering experiences that promote environmental awareness and respect the delicate balance of the ecosystems they explore.",
+      "options": {
+        "A": "deniably",
+        "B": "abusively",
+        "C": "ironically",
+        "D": "superficially",
+        "E": "intensely"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 13,
+      "source_page": 70,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q014",
+      "type": "single",
+      "question": "The Ottoman Empire had to ---- a series of regional rebellions driven by local leaders who sought greater autonomy and were determined to challenge the empire's centralised authority.",
+      "options": {
+        "A": "provoke",
+        "B": "inherit",
+        "C": "trigger",
+        "D": "confront",
+        "E": "magnify"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 14,
+      "source_page": 70,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q015",
+      "type": "single",
+      "question": "During annual meetings of UNICEF, member states often ---- proposals for new initiatives to address child welfare issues and enhance global efforts to support vulnerable children and families.",
+      "options": {
+        "A": "account for",
+        "B": "step down",
+        "C": "tear apart",
+        "D": "draw on",
+        "E": "put forward"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 15,
+      "source_page": 70,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_30_q016",
+      "type": "single",
+      "question": "---- almost every ground breaking scientific discovery are dedicated researchers who push the boundaries of what is possible and work tirelessly ---- advancing existing knowledge.",
+      "options": {
+        "A": "Beside / without",
+        "B": "Among / over",
+        "C": "Behind / towards",
+        "D": "Under / for",
+        "E": "Following / into"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_30",
+      "source_question": 16,
+      "source_page": 70,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

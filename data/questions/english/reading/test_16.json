@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_16",
+  "title": "Reading Test 16",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_16_q001",
+      "type": "single",
+      "question": "What can be said about the rug weavers in Anatolia'",
+      "options": {
+        "A": "They often prefer using synthetic dyes on rugs to create vivid colours.",
+        "B": "They acquire the materials needed to make rugs from regional suppliers.",
+        "C": "They make rugs with geometric designs in only Central Anatolia.",
+        "D": "They apply the same weaving techniques in different geographical areas.",
+        "E": "They heavily rely on advanced machinery in the production of rugs."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "85 TEST 16 The first known rugs were woven by Turkish people in Central Asia, and this weaving tradition was brought to Anatolia during their migration. For centuries, handwoven rugs called ‘Turkish carpets’ or ‘Anatolian rugs’ have been produced in the Aegean, Marmara, as well as Central and Eastern Anatolia regions. Each region has its own distinctive weaving techniques and designs. In terms of design, the rugs are grouped based on geometric and floral patterns. The former category, prevalent in Central and Eastern Anatolia, symbolises protection or fertility, while the latter, common in the Aegean and Marmara regions, reflects the bond between nature and spiritual things. The materials that are used to make rugs—wool, cotton, and silk—are mostly natural and locally sourced. Wool from Anatolian sheep is valuable for its durability and softness. The dyes for the Turkish carpets are derived from plants, roots, insects, and minerals. Unlike synthetic alternatives, which fade more rapidly, these natural materials give the rugs vibrant colours that stay bright longer. Unfortunately, the production of Anatolian rugs faces challenges today. The rise of machine-made rugs and a declining number of young weavers have reduced the availability of handwoven ones.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 1,
+      "source_page": 87,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q002",
+      "type": "single",
+      "question": "What can be inferred from the passage about the Anatolian rugs'",
+      "options": {
+        "A": "Wool is the most favoured material for the rugs thanks to its long-lasting quality.",
+        "B": "Modern improvements have had no impact on the rug production process.",
+        "C": "Patterns like tulips and roses can often be featured in Western Anatolian rugs.",
+        "D": "The rugs are coloured with natural dyes obtained only from plants.",
+        "E": "Some rugs have designs that reflect the personal tastes of the weavers."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "85 TEST 16 The first known rugs were woven by Turkish people in Central Asia, and this weaving tradition was brought to Anatolia during their migration. For centuries, handwoven rugs called ‘Turkish carpets’ or ‘Anatolian rugs’ have been produced in the Aegean, Marmara, as well as Central and Eastern Anatolia regions. Each region has its own distinctive weaving techniques and designs. In terms of design, the rugs are grouped based on geometric and floral patterns. The former category, prevalent in Central and Eastern Anatolia, symbolises protection or fertility, while the latter, common in the Aegean and Marmara regions, reflects the bond between nature and spiritual things. The materials that are used to make rugs—wool, cotton, and silk—are mostly natural and locally sourced. Wool from Anatolian sheep is valuable for its durability and softness. The dyes for the Turkish carpets are derived from plants, roots, insects, and minerals. Unlike synthetic alternatives, which fade more rapidly, these natural materials give the rugs vibrant colours that stay bright longer. Unfortunately, the production of Anatolian rugs faces challenges today. The rise of machine-made rugs and a declining number of young weavers have reduced the availability of handwoven ones.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 2,
+      "source_page": 87,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q003",
+      "type": "single",
+      "question": "Which of the following could occur if the art of rug weaving continues to decline in Anatolia'",
+      "options": {
+        "A": "Machine-made rugs may replace handwoven ones over time.",
+        "B": "The manufacturing of cotton and silk for the rugs might increase.",
+        "C": "New regional motifs and weaving techniques could emerge.",
+        "D": "The quality of handwoven rugs may get significantly better.",
+        "E": "Mineral-based dyes can become more popular in rug-making."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "85 TEST 16 The first known rugs were woven by Turkish people in Central Asia, and this weaving tradition was brought to Anatolia during their migration. For centuries, handwoven rugs called ‘Turkish carpets’ or ‘Anatolian rugs’ have been produced in the Aegean, Marmara, as well as Central and Eastern Anatolia regions. Each region has its own distinctive weaving techniques and designs. In terms of design, the rugs are grouped based on geometric and floral patterns. The former category, prevalent in Central and Eastern Anatolia, symbolises protection or fertility, while the latter, common in the Aegean and Marmara regions, reflects the bond between nature and spiritual things. The materials that are used to make rugs—wool, cotton, and silk—are mostly natural and locally sourced. Wool from Anatolian sheep is valuable for its durability and softness. The dyes for the Turkish carpets are derived from plants, roots, insects, and minerals. Unlike synthetic alternatives, which fade more rapidly, these natural materials give the rugs vibrant colours that stay bright longer. Unfortunately, the production of Anatolian rugs faces challenges today. The rise of machine-made rugs and a declining number of young weavers have reduced the availability of handwoven ones.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 3,
+      "source_page": 87,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q004",
+      "type": "single",
+      "question": "Which of the following advertisement elements affecting people’s choices is not mentioned in the passage'",
+      "options": {
+        "A": "Certain colours",
+        "B": "Symbols",
+        "C": "Verbal expressions",
+        "D": "Brands’ logos",
+        "E": "Music"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "86 Today, advertisements are everywhere, appearing on television, social media, billboards, and even in other public spaces. They influence consumers’ emotions, thoughts, and behaviours to shape purchasing decisions. By evoking strong emotional responses, such as joy, sadness, or fear, adverts make people connect with the brands. This encourages individuals to repeat their purchases from the same companies. In addition, every detail in adverts has strong psychological effects on consumers. For instance, red tones can inspire a sense of urgency, while a calm melody may create a feeling of relaxation. Words like ‘exclusive’ can make people feel special, and shapes, such as a heart, often represent love or care. Advertisers develop strategies that take all these visual and auditory elements into account. Moreover, adverts not only impact individual choices but also play a role in establishing cultural standards. When advertising companies portray certain lifestyles as desirable, they can indirectly affect what society perceives as ‘ideal’ or ‘successful’. In conclusion, adverts have power over both individual behaviour and public attitudes while driving people to buy more.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 4,
+      "source_page": 88,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q005",
+      "type": "single",
+      "question": "What is the main goal of adverts designed to create intense emotions in people'",
+      "options": {
+        "A": "To influence consumers’ opinions about the popular products",
+        "B": "To make individuals question their previous buying habits",
+        "C": "To create a sense of urgency that drives immediate purchases",
+        "D": "To establish a fear of missing out on a limited-time offer",
+        "E": "To motivate people to shop frequently from the same brands"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "86 Today, advertisements are everywhere, appearing on television, social media, billboards, and even in other public spaces. They influence consumers’ emotions, thoughts, and behaviours to shape purchasing decisions. By evoking strong emotional responses, such as joy, sadness, or fear, adverts make people connect with the brands. This encourages individuals to repeat their purchases from the same companies. In addition, every detail in adverts has strong psychological effects on consumers. For instance, red tones can inspire a sense of urgency, while a calm melody may create a feeling of relaxation. Words like ‘exclusive’ can make people feel special, and shapes, such as a heart, often represent love or care. Advertisers develop strategies that take all these visual and auditory elements into account. Moreover, adverts not only impact individual choices but also play a role in establishing cultural standards. When advertising companies portray certain lifestyles as desirable, they can indirectly affect what society perceives as ‘ideal’ or ‘successful’. In conclusion, adverts have power over both individual behaviour and public attitudes while driving people to buy more.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 5,
+      "source_page": 88,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q006",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The cultural standards of the society established by advertisements",
+        "B": "The influence of adverts on consumer behaviour and public perception",
+        "C": "The emotions that advertisements frequently try to evoke in consumers",
+        "D": "The meanings of the visual and auditory elements in advertisements",
+        "E": "The strategies used in adverts that appear on social media platforms"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "86 Today, advertisements are everywhere, appearing on television, social media, billboards, and even in other public spaces. They influence consumers’ emotions, thoughts, and behaviours to shape purchasing decisions. By evoking strong emotional responses, such as joy, sadness, or fear, adverts make people connect with the brands. This encourages individuals to repeat their purchases from the same companies. In addition, every detail in adverts has strong psychological effects on consumers. For instance, red tones can inspire a sense of urgency, while a calm melody may create a feeling of relaxation. Words like ‘exclusive’ can make people feel special, and shapes, such as a heart, often represent love or care. Advertisers develop strategies that take all these visual and auditory elements into account. Moreover, adverts not only impact individual choices but also play a role in establishing cultural standards. When advertising companies portray certain lifestyles as desirable, they can indirectly affect what society perceives as ‘ideal’ or ‘successful’. In conclusion, adverts have power over both individual behaviour and public attitudes while driving people to buy more.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 6,
+      "source_page": 88,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q007",
+      "type": "single",
+      "question": "According to the passage, the behavioural pattern that results in brain rot ----.",
+      "options": {
+        "A": "occurs when prolonged periods of time are spent on offline activities",
+        "B": "may be specific to younger generations who are affected by digital trends",
+        "C": "is a newly emerged condition caused by technological advances",
+        "D": "involves engaging with insignificant online content excessively",
+        "E": "can be observed in a limited population of individuals globally"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "87 Every year, distinguished language organisations choose different words as the ‘word of the year’. Some base their choice on popular search data. Others focus on words that reflect significant global events, the general mood of the year, or new linguistic trends. One notable example of such an organisation is Oxford Languages, which is a research institution that studies the development of languages worldwide. It selects the word of the year by assessing how well it captures the year’s social, cultural, political, or linguistic changes. Out of six potential words decided by its experts, Oxford Languages chose ‘brain rot’ as the word of the year 2024 via a public poll, worldwide debates, and data analysis. The concept does not indicate actual brain damage. It refers to cognitive deterioration, such as mental fog and reduced attention span, caused by the consumption of trivial online material to an extreme degree. The expression has recently gained prominence on social media, but the behaviour pattern it represents has been familiar to many for a longer time. If your daily routine involves endless scrolling on social media with no focus, leaving you unaware of the hours lost, you might also be experiencing brain rot.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 7,
+      "source_page": 89,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q008",
+      "type": "single",
+      "question": "The underlined word ‘prominence’ is closest in meaning to ----.",
+      "options": {
+        "A": "achievement",
+        "B": "popularity",
+        "C": "authority",
+        "D": "confidence",
+        "E": "access"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "87 Every year, distinguished language organisations choose different words as the ‘word of the year’. Some base their choice on popular search data. Others focus on words that reflect significant global events, the general mood of the year, or new linguistic trends. One notable example of such an organisation is Oxford Languages, which is a research institution that studies the development of languages worldwide. It selects the word of the year by assessing how well it captures the year’s social, cultural, political, or linguistic changes. Out of six potential words decided by its experts, Oxford Languages chose ‘brain rot’ as the word of the year 2024 via a public poll, worldwide debates, and data analysis. The concept does not indicate actual brain damage. It refers to cognitive deterioration, such as mental fog and reduced attention span, caused by the consumption of trivial online material to an extreme degree. The expression has recently gained prominence on social media, but the behaviour pattern it represents has been familiar to many for a longer time. If your daily routine involves endless scrolling on social media with no focus, leaving you unaware of the hours lost, you might also be experiencing brain rot.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 8,
+      "source_page": 89,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q009",
+      "type": "single",
+      "question": "It is understood from the passage that the word of the year 2024, brain rot ----.",
+      "options": {
+        "A": "draws attention to an online practice that adversely impacts cognitive health",
+        "B": "was determined by the collaborative work of different language organisations",
+        "C": "reflects only the most frequently searched expression on social media platforms",
+        "D": "came from a list of six candidates which was prepared by general public",
+        "E": "emphasises the physical harm that too much screen time does to the brain"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "87 Every year, distinguished language organisations choose different words as the ‘word of the year’. Some base their choice on popular search data. Others focus on words that reflect significant global events, the general mood of the year, or new linguistic trends. One notable example of such an organisation is Oxford Languages, which is a research institution that studies the development of languages worldwide. It selects the word of the year by assessing how well it captures the year’s social, cultural, political, or linguistic changes. Out of six potential words decided by its experts, Oxford Languages chose ‘brain rot’ as the word of the year 2024 via a public poll, worldwide debates, and data analysis. The concept does not indicate actual brain damage. It refers to cognitive deterioration, such as mental fog and reduced attention span, caused by the consumption of trivial online material to an extreme degree. The expression has recently gained prominence on social media, but the behaviour pattern it represents has been familiar to many for a longer time. If your daily routine involves endless scrolling on social media with no focus, leaving you unaware of the hours lost, you might also be experiencing brain rot.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 9,
+      "source_page": 89,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q010",
+      "type": "single",
+      "question": "One can understand from the passage that reading time estimates ----.",
+      "options": {
+        "A": "only show how much academic text a reader can finish in a given time",
+        "B": "are useful for planning when to start reading, as they are always accurate",
+        "C": "consider the type of the content while focusing on the total number of words",
+        "D": "are often based on the idea that all adults have the same reading speed",
+        "E": "may be much more misleading for those reading in their native language"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "88 The addition of reading time estimates in digital articles, e-books, and academic materials has become a common feature. These estimates help readers better manage their time by giving them an idea of how long it will take to finish a piece of content. The length of the reading time can encourage people to engage with it immediately or save it for later. So, how are these times calculated' Most platforms estimate reading speeds based on an average of 200 to 250 words per minute, which is the typical reading speed of an adult. While these estimates work for most individuals, they may not suit all readers. For instance, someone who is reading in a foreign language or focusing on technical or academic material may read more slowly. Additionally, the estimates can be less accurate for some people, as reading habits and comprehension vary by individual. Despite all these inaccuracies, adding estimated reading times has the advantage of making content more accessible or helping readers decide when to interact. Ultimately, reading time estimates are not perfectly correct, but they remain a valuable tool for modern readers. They reflect the increasing importance of time management in our fast-paced world.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 10,
+      "source_page": 90,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q011",
+      "type": "single",
+      "question": "It could be inferred from the passage that reading time estimates can be more precise when ----.",
+      "options": {
+        "A": "technical or academic materials are excluded from the calculations altogether",
+        "B": "distractions are minimised and people are in a controlled environment",
+        "C": "they are adjusted for individual variations in reading habits and comprehension",
+        "D": "a person is able to read at a rate that is more than 250 words per minute",
+        "E": "the reader has prior knowledge of the average reading speed for the articles"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "88 The addition of reading time estimates in digital articles, e-books, and academic materials has become a common feature. These estimates help readers better manage their time by giving them an idea of how long it will take to finish a piece of content. The length of the reading time can encourage people to engage with it immediately or save it for later. So, how are these times calculated' Most platforms estimate reading speeds based on an average of 200 to 250 words per minute, which is the typical reading speed of an adult. While these estimates work for most individuals, they may not suit all readers. For instance, someone who is reading in a foreign language or focusing on technical or academic material may read more slowly. Additionally, the estimates can be less accurate for some people, as reading habits and comprehension vary by individual. Despite all these inaccuracies, adding estimated reading times has the advantage of making content more accessible or helping readers decide when to interact. Ultimately, reading time estimates are not perfectly correct, but they remain a valuable tool for modern readers. They reflect the increasing importance of time management in our fast-paced world.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 11,
+      "source_page": 90,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q012",
+      "type": "single",
+      "question": "The author’s primary purpose is to ----.",
+      "options": {
+        "A": "inform the reader about the benefits and limitations of reading time estimates",
+        "B": "discuss how different types of content can affect reading speeds of people",
+        "C": "explain why reading time estimates are unreliable for most individuals",
+        "D": "highlight the importance of time management in contemporary reading habits",
+        "E": "provide information on how reading time estimates are typically calculated"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "88 The addition of reading time estimates in digital articles, e-books, and academic materials has become a common feature. These estimates help readers better manage their time by giving them an idea of how long it will take to finish a piece of content. The length of the reading time can encourage people to engage with it immediately or save it for later. So, how are these times calculated' Most platforms estimate reading speeds based on an average of 200 to 250 words per minute, which is the typical reading speed of an adult. While these estimates work for most individuals, they may not suit all readers. For instance, someone who is reading in a foreign language or focusing on technical or academic material may read more slowly. Additionally, the estimates can be less accurate for some people, as reading habits and comprehension vary by individual. Despite all these inaccuracies, adding estimated reading times has the advantage of making content more accessible or helping readers decide when to interact. Ultimately, reading time estimates are not perfectly correct, but they remain a valuable tool for modern readers. They reflect the increasing importance of time management in our fast-paced world.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 12,
+      "source_page": 90,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q013",
+      "type": "single",
+      "question": "Which of the following is not true according to the passage'",
+      "options": {
+        "A": "Cinema was used as a tool to achieve political goals in times of global conflict.",
+        "B": "The earliest films had the technical ability to convey long and complex narratives.",
+        "C": "Cinema’s influence extended beyond entertainment as time progressed.",
+        "D": "In the two decades after the mid-20th century, social issues dominated cinema.",
+        "E": "The black-and-white films of the late 1800s were without synchronised speech."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "89 The history of cinema had a turning point with the Lumière brothers’ invention of the cinematograph in the late 19th century. The Lumières improved the kinetoscope, the first device to show moving pictures only for individual viewing. They skillfully projected black-and-white moving images onto a larger screen, which made the films accessible to wider audiences. At first, films were very short, only a few minutes or less, and lacked synchronised dialogue. Later, cinema evolved both technically and narratively. Since the 1900s, it has grown not only as a tool of entertainment but also as a power, reflecting societal problems and achieving social change. For example, during World War II, some films were used by governments to influence public opinion. Similarly, in the 1960s and 1970s, many films addressed themes like civil rights, gender equality, and anti-war movements. Cinema has also fostered international recognition and adoption of cultures. For instance, the Hollywood film industry has popularised American values worldwide and affected everything from fashion to language. The art form, especially via documentaries, offers educational content and raises awareness about global issues as well. Overall, cinema continues to be a mirror of society and to shape it in many ways.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 13,
+      "source_page": 91,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q014",
+      "type": "single",
+      "question": "According to the passage, what does it mean for cinema to be a mirror of society'",
+      "options": {
+        "A": "Cinema’s focusing on how communities develop throughout time",
+        "B": "Cinema’s inspiring societal change by highlighting major problems",
+        "C": "Cinema’s serving as a platform to inform people about social issues",
+        "D": "Cinema’s spreading the cultural values of societies around the world",
+        "E": "Cinema’s being a tool that reflects the realities and problems of society"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "89 The history of cinema had a turning point with the Lumière brothers’ invention of the cinematograph in the late 19th century. The Lumières improved the kinetoscope, the first device to show moving pictures only for individual viewing. They skillfully projected black-and-white moving images onto a larger screen, which made the films accessible to wider audiences. At first, films were very short, only a few minutes or less, and lacked synchronised dialogue. Later, cinema evolved both technically and narratively. Since the 1900s, it has grown not only as a tool of entertainment but also as a power, reflecting societal problems and achieving social change. For example, during World War II, some films were used by governments to influence public opinion. Similarly, in the 1960s and 1970s, many films addressed themes like civil rights, gender equality, and anti-war movements. Cinema has also fostered international recognition and adoption of cultures. For instance, the Hollywood film industry has popularised American values worldwide and affected everything from fashion to language. The art form, especially via documentaries, offers educational content and raises awareness about global issues as well. Overall, cinema continues to be a mirror of society and to shape it in many ways.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 14,
+      "source_page": 91,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_16_q015",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "The Contribution of Cinema to Raising Awareness of Social Problems",
+        "B": "Cinema, From a Local Activity to an International Entertainment Resource",
+        "C": "The History and Evolution of Cinema: A Portrait and Shaper of Society",
+        "D": "Lights, Camera, Change: The Technical Journey of Cinema Globally",
+        "E": "Beyond the Screen: Cinema’s Power to Educate Populations Worldwide"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "89 The history of cinema had a turning point with the Lumière brothers’ invention of the cinematograph in the late 19th century. The Lumières improved the kinetoscope, the first device to show moving pictures only for individual viewing. They skillfully projected black-and-white moving images onto a larger screen, which made the films accessible to wider audiences. At first, films were very short, only a few minutes or less, and lacked synchronised dialogue. Later, cinema evolved both technically and narratively. Since the 1900s, it has grown not only as a tool of entertainment but also as a power, reflecting societal problems and achieving social change. For example, during World War II, some films were used by governments to influence public opinion. Similarly, in the 1960s and 1970s, many films addressed themes like civil rights, gender equality, and anti-war movements. Cinema has also fostered international recognition and adoption of cultures. For instance, the Hollywood film industry has popularised American values worldwide and affected everything from fashion to language. The art form, especially via documentaries, offers educational content and raises awareness about global issues as well. Overall, cinema continues to be a mirror of society and to shape it in many ways.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_16",
+      "source_question": 15,
+      "source_page": 91,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

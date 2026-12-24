@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_37",
+  "title": "Vocabulary Test 37",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_37_q001",
+      "type": "single",
+      "question": "In many ancient civilisations, chess was not only a pastime but also a symbol of intellectual ----; it was involved in literary and philosophical discussions and became an integral part of educational practices.",
+      "options": {
+        "A": "justification",
+        "B": "refinement",
+        "C": "constraint",
+        "D": "endurance",
+        "E": "inhibition"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 1,
+      "source_page": 83,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q002",
+      "type": "single",
+      "question": "Sleepwalking is typically caused by a combination of genetic, developmental, and environmental factors, with poor quality or ---- rest contributing to disruptions in the regular sleep cycle.",
+      "options": {
+        "A": "irreversible",
+        "B": "negligible",
+        "C": "inexplicable",
+        "D": "superfluous",
+        "E": "insufficient"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 2,
+      "source_page": 83,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q003",
+      "type": "single",
+      "question": "Since the seventh century, traditional Japanese architecture has ---- relied on intricate joinery techniques to connect wooden parts without nails, which reflects a sophisticated understanding of engineering.",
+      "options": {
+        "A": "notoriously",
+        "B": "offensively",
+        "C": "ambiguously",
+        "D": "fundamentally",
+        "E": "spontaneously"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 3,
+      "source_page": 83,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q004",
+      "type": "single",
+      "question": "We can address the growing problem of electronic waste by pursuing a set of goals, such as promoting repair and reuse, reducing consumption, and ---- these efforts into public education.",
+      "options": {
+        "A": "dissolving",
+        "B": "suppressing",
+        "C": "incorporating",
+        "D": "discriminating",
+        "E": "undermining"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 4,
+      "source_page": 83,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q005",
+      "type": "single",
+      "question": "Meteor showers generally happen when Earth ---- debris left behind by comets or asteroids as they pass close to the Sun, producing brilliant streaks of light that can be seen in the sky.",
+      "options": {
+        "A": "hands over",
+        "B": "turns down",
+        "C": "pulls through",
+        "D": "keeps away",
+        "E": "runs into"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 5,
+      "source_page": 83,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q006",
+      "type": "single",
+      "question": "Rapid population rise and, as a result, growing demand for food have increased the use of fertilisers and pesticides, which has led to ---- of water sources with harmful substances.",
+      "options": {
+        "A": "expenditure",
+        "B": "reinforcement",
+        "C": "contamination",
+        "D": "acceptance",
+        "E": "susceptibility"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 6,
+      "source_page": 83,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q007",
+      "type": "single",
+      "question": "Security cameras, originally developed for their ---- effect on crime in public areas, are now applicable in a variety of domains, such as home security, traffic management, and business protection.",
+      "options": {
+        "A": "deterrent",
+        "B": "mediocre",
+        "C": "hectic",
+        "D": "intact",
+        "E": "fragile"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 7,
+      "source_page": 83,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q008",
+      "type": "single",
+      "question": "In spite of the fact that we have the option to save our libraries on digital devices thanks to e-books, many of us still prefer the tactile pleasure of ---- turning the pages of a physical book.",
+      "options": {
+        "A": "consequently",
+        "B": "literally",
+        "C": "adversely",
+        "D": "mutually",
+        "E": "externally"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 8,
+      "source_page": 83,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q009",
+      "type": "single",
+      "question": "During periods of imperial transition, new rulers often ---- not only the wealth and territories of their predecessors but also the challenges and unresolved conflicts that can impact their empire's stability.",
+      "options": {
+        "A": "confront",
+        "B": "nourish",
+        "C": "sustain",
+        "D": "inherit",
+        "E": "compile"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 9,
+      "source_page": 84,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q010",
+      "type": "single",
+      "question": "Organisers often ---- certain areas to public access, restricting entry to only authorised personnel to ensure the safety and smooth operation of large-scale events and minimise potential risks.",
+      "options": {
+        "A": "hand down",
+        "B": "draw on",
+        "C": "close off",
+        "D": "come over",
+        "E": "rule out"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 10,
+      "source_page": 84,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q011",
+      "type": "single",
+      "question": "Effective resource management for a charity requires meticulous financial ----, which confirms that every initiative and project has the support necessary to accomplish its objectives successfully.",
+      "options": {
+        "A": "allocation",
+        "B": "conversion",
+        "C": "deception",
+        "D": "imitation",
+        "E": "aspiration"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 11,
+      "source_page": 84,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q012",
+      "type": "single",
+      "question": "The excessive use of social media platforms has become so ---- that it now has the ability to change public opinion, shape trends, and have influences on personal relationships worldwide.",
+      "options": {
+        "A": "deniable",
+        "B": "pervasive",
+        "C": "compelling",
+        "D": "intuitive",
+        "E": "confidential"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 12,
+      "source_page": 84,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q013",
+      "type": "single",
+      "question": "Romeyka, a Greek dialect that is spoken by a small population in remote mountain villages of northern Türkiye, is on the brink of extinction, ---- because of the fact that it has no written forms.",
+      "options": {
+        "A": "amusingly",
+        "B": "questionably",
+        "C": "decisively",
+        "D": "predominantly",
+        "E": "compulsorily"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 13,
+      "source_page": 84,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q014",
+      "type": "single",
+      "question": "Atatürk's reforms aimed to ---- the cultural, social, and administrative structures of the country by introducing extensive changes that were inclusive for all the nation.",
+      "options": {
+        "A": "revolutionise",
+        "B": "validate",
+        "C": "transmit",
+        "D": "differentiate",
+        "E": "accumulate"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 14,
+      "source_page": 84,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q015",
+      "type": "single",
+      "question": "Some critics are eager to ---- a film upon its release, highlighting deficiencies in the plot and poor character development, which decreases its overall appeal and potential influence on the audience.",
+      "options": {
+        "A": "tear apart",
+        "B": "back down",
+        "C": "deal with",
+        "D": "put forward",
+        "E": "come across"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 15,
+      "source_page": 84,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_37_q016",
+      "type": "single",
+      "question": "Successful leadership demands open and concise communication ---- all levels of an organisation to be sure that goals are clearly conveyed ---- senior managers and early-career employees.",
+      "options": {
+        "A": "across / among",
+        "B": "throughout / between",
+        "C": "along / beside",
+        "D": "around / behind",
+        "E": "through / within"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_37",
+      "source_question": 16,
+      "source_page": 84,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

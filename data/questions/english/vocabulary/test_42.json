@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_42",
+  "title": "Vocabulary Test 42",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_42_q001",
+      "type": "single",
+      "question": "Preserving archival materials under controlled conditions is vital to maintaining the integrity of historical records, as improper handling can cause irreversible ---- and loss of valuable information.",
+      "options": {
+        "A": "justification",
+        "B": "mitigation",
+        "C": "assurance",
+        "D": "controversy",
+        "E": "degradation"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 1,
+      "source_page": 93,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q002",
+      "type": "single",
+      "question": "For news sources to ensure credibility, ---- fact-checking must be conducted, given that the spread of unchecked content can compromise the reliability of media reports and erode public trust.",
+      "options": {
+        "A": "rigorous",
+        "B": "attainable",
+        "C": "mediocre",
+        "D": "durable",
+        "E": "subtle"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 2,
+      "source_page": 93,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q003",
+      "type": "single",
+      "question": "Serving as a role model by demonstrating appropriate behaviour is more impactful than ---- instructing children on what is right and wrong because it fosters a deeper internalisation of values.",
+      "options": {
+        "A": "allegedly",
+        "B": "recklessly",
+        "C": "feasibly",
+        "D": "explicitly",
+        "E": "inevitably"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 3,
+      "source_page": 93,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q004",
+      "type": "single",
+      "question": "As opposed to those who stick to rigid genre divisions, some modern directors ---- fictional and documentary narratives to offer a richer perspective, thus expanding the boundaries of genre classification.",
+      "options": {
+        "A": "blend",
+        "B": "confront",
+        "C": "diminish",
+        "D": "revive",
+        "E": "dispel"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 4,
+      "source_page": 93,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q005",
+      "type": "single",
+      "question": "---- your notes when you come home after school is a beneficial habit that can help reinforce your understanding of the material so you are better prepared for class discussions and exams.",
+      "options": {
+        "A": "Settling up",
+        "B": "Looking over",
+        "C": "Throwing off",
+        "D": "Holding on",
+        "E": "Going against"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 5,
+      "source_page": 93,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q006",
+      "type": "single",
+      "question": "The Sagrada Família, a renowned basilica in Barcelona, has remained unfinished for 142 years primarily due to financial ---- since its construction relies heavily on donations and ticket sales.",
+      "options": {
+        "A": "outcomes",
+        "B": "incentives",
+        "C": "deceptions",
+        "D": "constraints",
+        "E": "illustrations"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 6,
+      "source_page": 93,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q007",
+      "type": "single",
+      "question": "Scientists are researching novel ways to cultivate crops in the ---- environment of space, where factors like microgravity pose enormous difficulties for growing food for long-term missions.",
+      "options": {
+        "A": "wilful",
+        "B": "selective",
+        "C": "vague",
+        "D": "obsolete",
+        "E": "hostile"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 7,
+      "source_page": 93,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q008",
+      "type": "single",
+      "question": "Countries should not act ---- in the face of a global crisis because such behaviour can worsen existing conflicts and obstruct efforts to address pressing challenges and achieve lasting solutions.",
+      "options": {
+        "A": "broadly",
+        "B": "decisively",
+        "C": "formally",
+        "D": "divisively",
+        "E": "consistently"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 8,
+      "source_page": 93,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q009",
+      "type": "single",
+      "question": "Ancient China is ---- for its significant contributions to science, technology, and philosophy, which have influenced the development of human civilisation and continue to impact modern society.",
+      "options": {
+        "A": "acknowledged",
+        "B": "eradicated",
+        "C": "surrendered",
+        "D": "jeopardised",
+        "E": "undermined"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 9,
+      "source_page": 94,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q010",
+      "type": "single",
+      "question": "Moving to cities may ---- greater access to education and job opportunities, but it could also lead to higher costs of housing and overcrowded living conditions, affecting overall quality of life.",
+      "options": {
+        "A": "tear apart",
+        "B": "result in",
+        "C": "set back",
+        "D": "cut up",
+        "E": "back down"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 10,
+      "source_page": 94,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q011",
+      "type": "single",
+      "question": "The Ottoman Empire strategically formed ---- with various European powers and used these relationships to maintain control over its vast territories during different periods of its long history.",
+      "options": {
+        "A": "alliances",
+        "B": "accusations",
+        "C": "components",
+        "D": "perceptions",
+        "E": "imitations"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 11,
+      "source_page": 94,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q012",
+      "type": "single",
+      "question": "Surgeons are expected to be ---- in their operations and pay close attention to every detail during surgeries to prevent any complications and promote the patient's swift and safe recovery.",
+      "options": {
+        "A": "erroneous",
+        "B": "abrupt",
+        "C": "chronic",
+        "D": "hesitant",
+        "E": "diligent"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 12,
+      "source_page": 94,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q013",
+      "type": "single",
+      "question": "Natural resources are ---- distributed around the globe, with some regions possessing vast oil reserves, while others, such as sub-Saharan and Central Africa, lack critical resources for development.",
+      "options": {
+        "A": "fruitfully",
+        "B": "evenly",
+        "C": "inequitably",
+        "D": "partially",
+        "E": "unbearably"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 13,
+      "source_page": 94,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q014",
+      "type": "single",
+      "question": "Since unaddressed feelings can accumulate and contribute to mental and emotional health challenges, individuals who ---- their emotions may experience increased stress and anxiety over time.",
+      "options": {
+        "A": "relieve",
+        "B": "administer",
+        "C": "launch",
+        "D": "suppress",
+        "E": "pinpoint"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 14,
+      "source_page": 94,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q015",
+      "type": "single",
+      "question": "When Einstein ---- the intricacies of quantum mechanics in his later years, he challenged the prevailing interpretations and developed theories that sparked extensive debate among physicists.",
+      "options": {
+        "A": "delved into",
+        "B": "phased out",
+        "C": "came over",
+        "D": "held back",
+        "E": "brought in"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 15,
+      "source_page": 94,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_42_q016",
+      "type": "single",
+      "question": "Technological innovations have boosted global communication ---- high-speed connectivity and enhanced cooperation ---- different time zones, thereby allowing real-time interactions and collaborations.",
+      "options": {
+        "A": "with / by",
+        "B": "through / across",
+        "C": "between / from",
+        "D": "to / within",
+        "E": "for / of"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_42",
+      "source_question": 16,
+      "source_page": 94,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

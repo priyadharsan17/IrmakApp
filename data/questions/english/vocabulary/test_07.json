@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_07",
+  "title": "Vocabulary Test 7",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_07_q001",
+      "type": "single",
+      "question": "The ---- to adapt to different sporting conditions is crucial in becoming a successful athlete, which requires both physical strength and mental skills.",
+      "options": {
+        "A": "equipment",
+        "B": "election",
+        "C": "quantity",
+        "D": "suggestion",
+        "E": "ability"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 1,
+      "source_page": 23,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q002",
+      "type": "single",
+      "question": "Volunteer organisations benefit greatly from the consistent support of those who are ---- to dedicate their time and effort to help others in need.",
+      "options": {
+        "A": "missing",
+        "B": "temporary",
+        "C": "willing",
+        "D": "anxious",
+        "E": "urgent"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 2,
+      "source_page": 23,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q003",
+      "type": "single",
+      "question": "Judging people based on their look may be misleading because it is ---- their actions and words that reveal their true personalities.",
+      "options": {
+        "A": "slowly",
+        "B": "actually",
+        "C": "rarely",
+        "D": "suddenly",
+        "E": "badly"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 3,
+      "source_page": 23,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q004",
+      "type": "single",
+      "question": "If coffee spills on clothing, it should be soaked with cold water, sprayed with a mixture of white vinegar and dish soap, and rinsed to make the stain ----.",
+      "options": {
+        "A": "disappear",
+        "B": "happen",
+        "C": "delay",
+        "D": "deliver",
+        "E": "suffer"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 4,
+      "source_page": 23,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q005",
+      "type": "single",
+      "question": "When applying for a permit, you often need to ---- various forms, including identification documents, to ensure your application is complete and accurate.",
+      "options": {
+        "A": "check in",
+        "B": "get back",
+        "C": "fill out",
+        "D": "turn into",
+        "E": "give away"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 5,
+      "source_page": 23,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q006",
+      "type": "single",
+      "question": "Flexible work hours are a major ---- for job seekers, and it often plays a key role in their decision-making processes when evaluating potential job offers.",
+      "options": {
+        "A": "improvement",
+        "B": "examination",
+        "C": "appearance",
+        "D": "occupation",
+        "E": "attraction"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 6,
+      "source_page": 23,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q007",
+      "type": "single",
+      "question": "In hot regions, the landscape is ---- to change more quickly because the constant, extreme heat causes rocks and soil to break apart faster.",
+      "options": {
+        "A": "excited",
+        "B": "lucky",
+        "C": "average",
+        "D": "likely",
+        "E": "relative"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 7,
+      "source_page": 23,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q008",
+      "type": "single",
+      "question": "Experiencing technical issues with a computer necessitates addressing them ---- to avoid further complications and potential data loss.",
+      "options": {
+        "A": "lately",
+        "B": "approximately",
+        "C": "previously",
+        "D": "immediately",
+        "E": "honestly"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 8,
+      "source_page": 23,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q009",
+      "type": "single",
+      "question": "Shifting to renewable energy sources, such as wind, solar, and geothermal energy, is one of the methods to ---- the goal of carbon neutrality.",
+      "options": {
+        "A": "ignore",
+        "B": "achieve",
+        "C": "confirm",
+        "D": "fail",
+        "E": "control"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 9,
+      "source_page": 24,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q010",
+      "type": "single",
+      "question": "Thousands of aircraft ---- and land under different weather conditions without incident every day; therefore, flying is safer than driving or taking a train.",
+      "options": {
+        "A": "fill in",
+        "B": "lie down",
+        "C": "take off",
+        "D": "pick up",
+        "E": "work out"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 10,
+      "source_page": 24,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q011",
+      "type": "single",
+      "question": "Since eating only one food group means missing out on key ---- that the body needs for optimal health, it is important to choose a variety of foods.",
+      "options": {
+        "A": "nutrients",
+        "B": "adverts",
+        "C": "patterns",
+        "D": "weights",
+        "E": "lectures"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 11,
+      "source_page": 24,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q012",
+      "type": "single",
+      "question": "Collagen, the main protein in the human cornea, aids in wound healing; however, it is too soft and ---- to be used in contact lenses.",
+      "options": {
+        "A": "quiet",
+        "B": "smart",
+        "C": "weak",
+        "D": "safe",
+        "E": "slow"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 12,
+      "source_page": 24,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q013",
+      "type": "single",
+      "question": "The personal data of users might be ---- revealed unless companies regularly update their security policies to safeguard users against potential cyberthreats.",
+      "options": {
+        "A": "conveniently",
+        "B": "hardly",
+        "C": "cautiously",
+        "D": "ideally",
+        "E": "dangerously"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 13,
+      "source_page": 24,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q014",
+      "type": "single",
+      "question": "Although it may seem difficult, it is highly essential to ---- when a mistake is made in order to facilitate learning and encourage continuous improvement.",
+      "options": {
+        "A": "perform",
+        "B": "admit",
+        "C": "receive",
+        "D": "recycle",
+        "E": "refuse"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 14,
+      "source_page": 24,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q015",
+      "type": "single",
+      "question": "After receiving a response from a job application, candidates should ---- promptly, showing the employer their interest and professionalism.",
+      "options": {
+        "A": "follow up",
+        "B": "leave behind",
+        "C": "put on",
+        "D": "turn off",
+        "E": "bring back"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 15,
+      "source_page": 24,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_07_q016",
+      "type": "single",
+      "question": "To evaluate the effectiveness ---- different study methods, compare the outcomes of traditional styles ---- innovative, research-backed ones.",
+      "options": {
+        "A": "by / beneath",
+        "B": "as / across",
+        "C": "of / with",
+        "D": "to / over",
+        "E": "at / along"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_07",
+      "source_question": 16,
+      "source_page": 24,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

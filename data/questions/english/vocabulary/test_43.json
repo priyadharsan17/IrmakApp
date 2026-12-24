@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_43",
+  "title": "Vocabulary Test 43",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_43_q001",
+      "type": "single",
+      "question": "In project management, ---- of potential risks and challenges supports teams in preparing more effectively, resulting in more efficient workflows and better adaptation to unexpected problems.",
+      "options": {
+        "A": "nomination",
+        "B": "anticipation",
+        "C": "contradiction",
+        "D": "deprivation",
+        "E": "transmission"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 1,
+      "source_page": 95,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q002",
+      "type": "single",
+      "question": "In the realm of biotechnology, ---- data is critical for validating new treatments since theoretical advancements need to be supported by accurate, measurable results before they can be widely implemented.",
+      "options": {
+        "A": "empirical",
+        "B": "immense",
+        "C": "obligatory",
+        "D": "repetitive",
+        "E": "negligible"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 2,
+      "source_page": 95,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q003",
+      "type": "single",
+      "question": "In order to obtain financing for innovative research, scientists must ---- present their hypotheses to the committee, explaining how their efforts could make revolutionary progress in their specific research fields.",
+      "options": {
+        "A": "unconsciously",
+        "B": "exaggeratedly",
+        "C": "convincingly",
+        "D": "inadequately",
+        "E": "questionably"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 3,
+      "source_page": 95,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q004",
+      "type": "single",
+      "question": "When a company encounters significant economic losses, it may choose to ---- from specific markets, restructure its operations to focus on more profitable ventures and mitigate other possible problems.",
+      "options": {
+        "A": "sustain",
+        "B": "digress",
+        "C": "abstain",
+        "D": "derive",
+        "E": "withdraw"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 4,
+      "source_page": 95,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q005",
+      "type": "single",
+      "question": "Despite receiving a lot of criticism for his revolutionary artistic style, Pablo Picasso refused to ----; he continued to push the boundaries of modern art, solidifying his place as one of the most influential artists.",
+      "options": {
+        "A": "come across",
+        "B": "adhere to",
+        "C": "blow over",
+        "D": "back down",
+        "E": "act up"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 5,
+      "source_page": 95,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q006",
+      "type": "single",
+      "question": "When developing wellness programmes, the ---- for including regular physical activity and dietary guidance is their positive impacts on both mental health and overall quality of life.",
+      "options": {
+        "A": "accusation",
+        "B": "justification",
+        "C": "compliment",
+        "D": "disturbance",
+        "E": "limitation"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 6,
+      "source_page": 95,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q007",
+      "type": "single",
+      "question": "Too much screen time has been shown to have ---- effects on psychological health, as it causes increased levels of anxiety, sleep problems and reduced attention spans, especially among young people.",
+      "options": {
+        "A": "detrimental",
+        "B": "equivalent",
+        "C": "hospitable",
+        "D": "legitimate",
+        "E": "indifferent"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 7,
+      "source_page": 95,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q008",
+      "type": "single",
+      "question": "In most countries, wearing a seatbelt is not only advised but also enforced ----, as it is universally accepted as a necessary precaution to protect passengers from serious harm or fatalities in the case of an accident.",
+      "options": {
+        "A": "devastatingly",
+        "B": "compulsorily",
+        "C": "ambiguously",
+        "D": "extravagantly",
+        "E": "confidentially"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 8,
+      "source_page": 95,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q009",
+      "type": "single",
+      "question": "Since the Greek island of Kos is the birthplace of Hippocrates, the ‘Father of Medicine', the island ---- him with significant sites, including the ancient Asklepieion, where he is believed to have taught students.",
+      "options": {
+        "A": "consults",
+        "B": "dismisses",
+        "C": "nourishes",
+        "D": "honours",
+        "E": "dedicates"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 9,
+      "source_page": 96,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q010",
+      "type": "single",
+      "question": "As technological innovation accelerates, industries across various sectors are expected to gradually ---- older machinery, like manual assembly lines and traditional production tools.",
+      "options": {
+        "A": "put forward",
+        "B": "come through",
+        "C": "close off",
+        "D": "phase out",
+        "E": "urge on"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 10,
+      "source_page": 96,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q011",
+      "type": "single",
+      "question": "When there is a sudden and unexpected ---- of seismic activity in previously stable regions, geologists take action to identify the underlying causes, such as tectonic shifts or underground volcanic activity.",
+      "options": {
+        "A": "utilisation",
+        "B": "occurrence",
+        "C": "shortcoming",
+        "D": "restriction",
+        "E": "proficiency"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 11,
+      "source_page": 96,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q012",
+      "type": "single",
+      "question": "Young people have been drawn to anime over the past decades because the vibrant and detailed animation styles are ---- to younger generations because of their desire for visually stimulating content.",
+      "options": {
+        "A": "intriguing",
+        "B": "comparable",
+        "C": "complicating",
+        "D": "mandatory",
+        "E": "excessive"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 12,
+      "source_page": 96,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q013",
+      "type": "single",
+      "question": "Nature photographers capture the beauty of the natural world with their skills and deep understanding of the environment, yet they ---- face challenges like unpredictable weather and difficult terrain.",
+      "options": {
+        "A": "feasibly",
+        "B": "uniquely",
+        "C": "inevitably",
+        "D": "sparingly",
+        "E": "presently"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 13,
+      "source_page": 96,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q014",
+      "type": "single",
+      "question": "Seeing that it can preserve details for years or even a lifetime, long-term memory stores information over extended periods, enabling us to ---- past events and knowledge, unlike short-term memory.",
+      "options": {
+        "A": "violate",
+        "B": "inhabit",
+        "C": "exceed",
+        "D": "restrain",
+        "E": "recollect"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 14,
+      "source_page": 96,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q015",
+      "type": "single",
+      "question": "With advancements in technology and decreasing costs, space tourism allows people to ---- an extraordinary experience, making it more appealing to enthusiasts eager to observe the Earth from orbit.",
+      "options": {
+        "A": "take in",
+        "B": "rule out",
+        "C": "dive into",
+        "D": "pertain to",
+        "E": "account for"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 15,
+      "source_page": 96,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_43_q016",
+      "type": "single",
+      "question": "Charles Dickens' novels addressed social issues and injustices ---- Victorian England, particularly highlighting poverty and the difficult conditions endured ---- the poor and working class.",
+      "options": {
+        "A": "to / up",
+        "B": "in / by",
+        "C": "for / upon",
+        "D": "with / against",
+        "E": "of / between"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_43",
+      "source_question": 16,
+      "source_page": 96,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

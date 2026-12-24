@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_19",
+  "title": "Reading Test 19",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_19_q001",
+      "type": "single",
+      "question": "It is pointed out in the passage that ----.",
+      "options": {
+        "A": "the first fossil research enabled palaeontologists to prove dinosaurs had feathers",
+        "B": "the word ‘dinosaur’ has changed many times with the advancements in technology",
+        "C": "although all dinosaurs were thought to be cold-blooded, they were not",
+        "D": "the future can bring further changes to our understanding and picturing of dinosaurs",
+        "E": "the initial description of dinosaurs depended only on the portrayal of the people at the time"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "100 TEST 19 Since the term ‘dinosaur’ first appeared in 1842, our understanding and portrayal of these creatures have undergone many changes. Initially, dinosaurs were viewed as slow-moving reptiles, mainly based on incomplete fossil evidence and visual depictions of the time. However, as palaeontologists made discoveries, these ideas began to shift. By the late 20th century, scientists started to consider dinosaurs as more active animals that could move quickly, with some species thought to be warm-blooded. Evidence suggesting that certain dinosaurs had feathers further challenged the old notion of them as reptilian giants. These changes in perception are mainly due to breakthroughs in fossil research, as well as advancements in imaging technologies that allow scientists to study bones and fossils in greater detail. As a result, our understanding of dinosaurs is likely to continue evolving, and future discoveries may bring even more surprising revelations about these fascinating creatures. Who knows how dinosaurs will be depicted in the future'",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 1,
+      "source_page": 102,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q002",
+      "type": "single",
+      "question": "What can be inferred from the passage about dinosaurs'",
+      "options": {
+        "A": "Their bones and feathers have provided crucial insights into their true nature.",
+        "B": "They may have possessed qualities that are yet to be identified.",
+        "C": "Fossil research is the only tool that has transformed our understanding of them.",
+        "D": "Over the past century, more research has been conducted on these creatures.",
+        "E": "The new findings have not changed long-held beliefs about these giants."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "100 TEST 19 Since the term ‘dinosaur’ first appeared in 1842, our understanding and portrayal of these creatures have undergone many changes. Initially, dinosaurs were viewed as slow-moving reptiles, mainly based on incomplete fossil evidence and visual depictions of the time. However, as palaeontologists made discoveries, these ideas began to shift. By the late 20th century, scientists started to consider dinosaurs as more active animals that could move quickly, with some species thought to be warm-blooded. Evidence suggesting that certain dinosaurs had feathers further challenged the old notion of them as reptilian giants. These changes in perception are mainly due to breakthroughs in fossil research, as well as advancements in imaging technologies that allow scientists to study bones and fossils in greater detail. As a result, our understanding of dinosaurs is likely to continue evolving, and future discoveries may bring even more surprising revelations about these fascinating creatures. Who knows how dinosaurs will be depicted in the future'",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 2,
+      "source_page": 102,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q003",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "How Science Has Transformed Dinosaurs’ Image and Revealed New Insights",
+        "B": "The Myth of Featherless, Dynamic Giants: Dinosaurs",
+        "C": "The Effects of Imaging Technologies on Our Perspective",
+        "D": "The Discovery of New Types of Dinosaurs That Challenge Our Understanding",
+        "E": "Evolving Views on Animals: From Reptilian to Dynamic Creatures"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "100 TEST 19 Since the term ‘dinosaur’ first appeared in 1842, our understanding and portrayal of these creatures have undergone many changes. Initially, dinosaurs were viewed as slow-moving reptiles, mainly based on incomplete fossil evidence and visual depictions of the time. However, as palaeontologists made discoveries, these ideas began to shift. By the late 20th century, scientists started to consider dinosaurs as more active animals that could move quickly, with some species thought to be warm-blooded. Evidence suggesting that certain dinosaurs had feathers further challenged the old notion of them as reptilian giants. These changes in perception are mainly due to breakthroughs in fossil research, as well as advancements in imaging technologies that allow scientists to study bones and fossils in greater detail. As a result, our understanding of dinosaurs is likely to continue evolving, and future discoveries may bring even more surprising revelations about these fascinating creatures. Who knows how dinosaurs will be depicted in the future'",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 3,
+      "source_page": 102,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q004",
+      "type": "single",
+      "question": "Which of the following conclusions could be drawn from the passage'",
+      "options": {
+        "A": "Each religion should have its own calendar to easily mark important days.",
+        "B": "Celestial bodies can be used to create calendars based on natural cycles.",
+        "C": "The Islamic and Gregorian calendars are identical in structure and usage.",
+        "D": "The majority of people prefer the Islamic calendar around the world.",
+        "E": "Some societies are better than others in terms of adjusting calendars to their needs."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "101 TEST 19 Calendars have long been important tools for organising time and planning activities in different societies. They not only show the passage of time but also reflect the priorities and traditions of their users. For example, the Gregorian calendar, now widely used, is based on the solar year and marks significant global events such as New Year’s Day, while the Islamic calendar, based on a lunar system, serves the specific needs of Muslim communities. These differences show how societies have adapted their calendars to their environments and beliefs. Calendars also mark religious and cultural events, such as Ramadan in the Islamic calendar or Easter in the Gregorian one. Despite their distinctions, all calendars show the shared human need to bring structure and meaning to the passing of time. On the other hand, as technology advances, the use of traditional paper calendars is decreasing because of digital tools that offer instant schedules and reminders. They cease to be just practical tools and become symbols of shared heritage, values, and history, remaining meaningful even in the digital age.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 4,
+      "source_page": 103,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q005",
+      "type": "single",
+      "question": "One can understand from the passage that ----.",
+      "options": {
+        "A": "digital solutions have not reduced the symbolic value of calendars for humanity",
+        "B": "calendars are primarily used to plan cultural and religious activities",
+        "C": "a society’s way of life rarely influences the design of a calendar",
+        "D": "a new type of calendar will definitely be invented and used by future generations",
+        "E": "the concept of time and how it is structured has always been universal"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "101 TEST 19 Calendars have long been important tools for organising time and planning activities in different societies. They not only show the passage of time but also reflect the priorities and traditions of their users. For example, the Gregorian calendar, now widely used, is based on the solar year and marks significant global events such as New Year’s Day, while the Islamic calendar, based on a lunar system, serves the specific needs of Muslim communities. These differences show how societies have adapted their calendars to their environments and beliefs. Calendars also mark religious and cultural events, such as Ramadan in the Islamic calendar or Easter in the Gregorian one. Despite their distinctions, all calendars show the shared human need to bring structure and meaning to the passing of time. On the other hand, as technology advances, the use of traditional paper calendars is decreasing because of digital tools that offer instant schedules and reminders. They cease to be just practical tools and become symbols of shared heritage, values, and history, remaining meaningful even in the digital age.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 5,
+      "source_page": 103,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q006",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The technological advancements replacing traditional calendars in modern societies",
+        "B": "A technical comparison between the Gregorian and Islamic calendars",
+        "C": "How different societies have adapted their calendars to fit their specific needs",
+        "D": "The role of calendars in measuring time and reflecting cultural and religious values",
+        "E": "The impact of religious events on the structure of calendars throughout history"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "101 TEST 19 Calendars have long been important tools for organising time and planning activities in different societies. They not only show the passage of time but also reflect the priorities and traditions of their users. For example, the Gregorian calendar, now widely used, is based on the solar year and marks significant global events such as New Year’s Day, while the Islamic calendar, based on a lunar system, serves the specific needs of Muslim communities. These differences show how societies have adapted their calendars to their environments and beliefs. Calendars also mark religious and cultural events, such as Ramadan in the Islamic calendar or Easter in the Gregorian one. Despite their distinctions, all calendars show the shared human need to bring structure and meaning to the passing of time. On the other hand, as technology advances, the use of traditional paper calendars is decreasing because of digital tools that offer instant schedules and reminders. They cease to be just practical tools and become symbols of shared heritage, values, and history, remaining meaningful even in the digital age.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 6,
+      "source_page": 103,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q007",
+      "type": "single",
+      "question": "The underlined phrasal verb ‘stand out’ in the passage is closest in meaning to ----.",
+      "options": {
+        "A": "interact",
+        "B": "emerge",
+        "C": "launch",
+        "D": "declare",
+        "E": "maintain"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "102 TEST 19 In today’s fast-paced and ever-changing world, mastering 21st-century skills is crucial for personal and professional success, especially for young people. Among these skills, critical thinking, creativity, collaboration, and communication (the 4Cs) stand out as particularly essential for thriving in any environment. Critical thinking allows individuals to analyse problems, evaluate solutions, and make informed decisions in complex situations. Industries like technology and design highly value creativity because it fosters innovation and encourages fresh perspectives. Collaboration is equally important, as it promotes teamwork and helps achieve common goals in diverse work or learning environments. Effective communication, whether through speaking or writing, enables people to express ideas clearly and build strong relationships. In education, students applying the 4Cs can efficiently tackle group projects or solve real-world problems. In business, teams that embrace these skills often develop innovative products or improve customer satisfaction. In the long term, these abilities enhance employability, drive innovation, and support lifelong learning and personal growth. By cultivating the 4Cs, young people can navigate challenges, adapt to change, work effectively with others, and succeed in the modern and dynamic global society.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 7,
+      "source_page": 104,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q008",
+      "type": "single",
+      "question": "Which of the following is not true about the 4Cs according to the passage'",
+      "options": {
+        "A": "They enable individuals to adjust to changes and thrive in the dynamic world.",
+        "B": "They are critical for achieving shared objectives in varied work or educational settings.",
+        "C": "They specifically prepare the young to work independently without the need for other skills.",
+        "D": "They are useful for communicating effectively and developing meaningful connections.",
+        "E": "They contribute to the development of solutions and making wise choices."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "102 TEST 19 In today’s fast-paced and ever-changing world, mastering 21st-century skills is crucial for personal and professional success, especially for young people. Among these skills, critical thinking, creativity, collaboration, and communication (the 4Cs) stand out as particularly essential for thriving in any environment. Critical thinking allows individuals to analyse problems, evaluate solutions, and make informed decisions in complex situations. Industries like technology and design highly value creativity because it fosters innovation and encourages fresh perspectives. Collaboration is equally important, as it promotes teamwork and helps achieve common goals in diverse work or learning environments. Effective communication, whether through speaking or writing, enables people to express ideas clearly and build strong relationships. In education, students applying the 4Cs can efficiently tackle group projects or solve real-world problems. In business, teams that embrace these skills often develop innovative products or improve customer satisfaction. In the long term, these abilities enhance employability, drive innovation, and support lifelong learning and personal growth. By cultivating the 4Cs, young people can navigate challenges, adapt to change, work effectively with others, and succeed in the modern and dynamic global society.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 8,
+      "source_page": 104,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q009",
+      "type": "single",
+      "question": "What is the author’s attitude towards the 4Cs'",
+      "options": {
+        "A": "Suspicious",
+        "B": "Envious",
+        "C": "Indifferent",
+        "D": "Unrealistic",
+        "E": "Favouring"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "102 TEST 19 In today’s fast-paced and ever-changing world, mastering 21st-century skills is crucial for personal and professional success, especially for young people. Among these skills, critical thinking, creativity, collaboration, and communication (the 4Cs) stand out as particularly essential for thriving in any environment. Critical thinking allows individuals to analyse problems, evaluate solutions, and make informed decisions in complex situations. Industries like technology and design highly value creativity because it fosters innovation and encourages fresh perspectives. Collaboration is equally important, as it promotes teamwork and helps achieve common goals in diverse work or learning environments. Effective communication, whether through speaking or writing, enables people to express ideas clearly and build strong relationships. In education, students applying the 4Cs can efficiently tackle group projects or solve real-world problems. In business, teams that embrace these skills often develop innovative products or improve customer satisfaction. In the long term, these abilities enhance employability, drive innovation, and support lifelong learning and personal growth. By cultivating the 4Cs, young people can navigate challenges, adapt to change, work effectively with others, and succeed in the modern and dynamic global society.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 9,
+      "source_page": 104,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q010",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "It is unlikely that bacteria will transfer to food picked up from the floor within five seconds.",
+        "B": "The transmission of bacteria, which is invisible to the naked eye, occurs slower on dirty floors.",
+        "C": "The rate at which bacteria interact with food might vary based on a number of circumstances.",
+        "D": "Due to fewer germs on clean floors, it can take even minutes for bacteria to contact the food.",
+        "E": "Food in places with regular human movement is exposed to bacteria in less than a second."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "103 TEST 19 The ‘5-second rule’ is a popular belief that claims food dropped on the floor is still safe to eat if it is picked up within five seconds. Although many people use this rule as a reason to avoid wasting food, scientific studies have revealed that bacteria can transfer to food even in less than a second. The time of contact can change depending on several factors, such as the type of food, the surface it lands on, and the cleanliness of the environment. For instance, foods with higher moisture levels, such as watermelon or pasta, get bacteria much faster than dry items like toast or chips. Similarly, carpeted floors tend to transfer fewer bacteria compared to tile surfaces, which allow germs to move more freely. Also, dirty floors cause food to be exposed to bacteria much more quickly. However, even seemingly clean surfaces can contain harmful microorganisms that are invisible to the naked eye and can transfer to food within seconds. According to research, the kitchen is often the germiest place in a house due to the high foot traffic and food crumbs that fall on the floor frequently, providing the perfect habitat for bacteria. All in all, it might be tempting to rely on the 5-second rule, but experts advise avoiding the consumption of dropped food to minimise the risk of food-related illnesses.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 10,
+      "source_page": 105,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q011",
+      "type": "single",
+      "question": "It can be understood from the passage that ----.",
+      "options": {
+        "A": "moist foods are not affected by the surface in terms of bacterial transfer",
+        "B": "many people follow the 5-second rule even if they know bacteria spread quickly",
+        "C": "bacteria cannot survive on dry surfaces for more than a few seconds",
+        "D": "food on a tile surface picks up more bacteria than it does on a carpeted floor",
+        "E": "the cleanliness of a floor eliminates the risk of the growth of bacteria entirely"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "103 TEST 19 The ‘5-second rule’ is a popular belief that claims food dropped on the floor is still safe to eat if it is picked up within five seconds. Although many people use this rule as a reason to avoid wasting food, scientific studies have revealed that bacteria can transfer to food even in less than a second. The time of contact can change depending on several factors, such as the type of food, the surface it lands on, and the cleanliness of the environment. For instance, foods with higher moisture levels, such as watermelon or pasta, get bacteria much faster than dry items like toast or chips. Similarly, carpeted floors tend to transfer fewer bacteria compared to tile surfaces, which allow germs to move more freely. Also, dirty floors cause food to be exposed to bacteria much more quickly. However, even seemingly clean surfaces can contain harmful microorganisms that are invisible to the naked eye and can transfer to food within seconds. According to research, the kitchen is often the germiest place in a house due to the high foot traffic and food crumbs that fall on the floor frequently, providing the perfect habitat for bacteria. All in all, it might be tempting to rely on the 5-second rule, but experts advise avoiding the consumption of dropped food to minimise the risk of food-related illnesses.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 11,
+      "source_page": 105,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q012",
+      "type": "single",
+      "question": "What is the main purpose of the passage'",
+      "options": {
+        "A": "To explain how different surfaces affect the speed of bacterial transfer",
+        "B": "To warn against the 5-second rule and the consumption of dropped food",
+        "C": "To emphasise that bacteria can only transfer to food after several seconds",
+        "D": "To show that food waste is not an issue when following the 5-second rule",
+        "E": "To inform about the types of bacteria that lead to food-related diseases"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "103 TEST 19 The ‘5-second rule’ is a popular belief that claims food dropped on the floor is still safe to eat if it is picked up within five seconds. Although many people use this rule as a reason to avoid wasting food, scientific studies have revealed that bacteria can transfer to food even in less than a second. The time of contact can change depending on several factors, such as the type of food, the surface it lands on, and the cleanliness of the environment. For instance, foods with higher moisture levels, such as watermelon or pasta, get bacteria much faster than dry items like toast or chips. Similarly, carpeted floors tend to transfer fewer bacteria compared to tile surfaces, which allow germs to move more freely. Also, dirty floors cause food to be exposed to bacteria much more quickly. However, even seemingly clean surfaces can contain harmful microorganisms that are invisible to the naked eye and can transfer to food within seconds. According to research, the kitchen is often the germiest place in a house due to the high foot traffic and food crumbs that fall on the floor frequently, providing the perfect habitat for bacteria. All in all, it might be tempting to rely on the 5-second rule, but experts advise avoiding the consumption of dropped food to minimise the risk of food-related illnesses.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 12,
+      "source_page": 105,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q013",
+      "type": "single",
+      "question": "Which could be understood from the passage'",
+      "options": {
+        "A": "Snow houses are intended to be permanent structures that last throughout the year.",
+        "B": "The entrance to the igloo is built to be spacious and open to allow airflow.",
+        "C": "Igloos are constructed to withstand both heat and cold, ensuring comfort in all seasons.",
+        "D": "The curved design is specially engineered to make igloos strong in harsh conditions.",
+        "E": "The use of snow in construction is a recent innovation introduced by modern builders."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "104 TEST 19 Igloos, or snow houses, are ingenious shelters built by the local people of the Arctic, the Inuit. They showcase the brilliance of adapting to challenging conditions. These dome-shaped structures, traditionally made from blocks of compacted snow, are both practical and efficient. Despite its cold nature, snow acts as an excellent thermal barrier, preserving body heat and maintaining a surprisingly warm interior temperature of around 16–17°C. These remarkable buildings were primarily used as temporary shelters for hunters and travellers during extreme weather. When summer arrived, they would melt naturally, indicating the end of their seasonal use. Although modern housing has largely replaced them, Inuit communities still construct igloos today for cultural preservation, survival training, and tourism. Building igloos is a process that requires both skill and precision. They first locate a thick layer of hardened snow to ensure strength and durability and then draw a circle on the ground to mark the foundation. Afterwards, they cut blocks using a special snow saw and carefully arrange them in a spiral pattern to create a tough, self-supporting dome. To block icy winds and reduce heat loss, they often add a small entrance tunnel and drill air holes in the walls for airflow. Beyond their functional value, igloos are both fascinating and enduring, remaining an iconic part of Arctic heritage.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 13,
+      "source_page": 106,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q014",
+      "type": "single",
+      "question": "It is clear from the passage that modern igloos ----.",
+      "options": {
+        "A": "are primarily built for educational purposes and to attract visitors",
+        "B": "continue to be an essential part of daily life in the Inuit culture",
+        "C": "are constructed only for hunting purposes during the winter months",
+        "D": "have been replaced by more advanced forms of housing in the Arctic",
+        "E": "are mainly used as a practical shelter in the absence of current technology"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "104 TEST 19 Igloos, or snow houses, are ingenious shelters built by the local people of the Arctic, the Inuit. They showcase the brilliance of adapting to challenging conditions. These dome-shaped structures, traditionally made from blocks of compacted snow, are both practical and efficient. Despite its cold nature, snow acts as an excellent thermal barrier, preserving body heat and maintaining a surprisingly warm interior temperature of around 16–17°C. These remarkable buildings were primarily used as temporary shelters for hunters and travellers during extreme weather. When summer arrived, they would melt naturally, indicating the end of their seasonal use. Although modern housing has largely replaced them, Inuit communities still construct igloos today for cultural preservation, survival training, and tourism. Building igloos is a process that requires both skill and precision. They first locate a thick layer of hardened snow to ensure strength and durability and then draw a circle on the ground to mark the foundation. Afterwards, they cut blocks using a special snow saw and carefully arrange them in a spiral pattern to create a tough, self-supporting dome. To block icy winds and reduce heat loss, they often add a small entrance tunnel and drill air holes in the walls for airflow. Beyond their functional value, igloos are both fascinating and enduring, remaining an iconic part of Arctic heritage.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 14,
+      "source_page": 106,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_19_q015",
+      "type": "single",
+      "question": "What is the author’s primary purpose in the passage'",
+      "options": {
+        "A": "To argue for the preservation of igloos as permanent houses in modern times",
+        "B": "To emphasise the role of igloos in tourism for Inuit communities today",
+        "C": "To explain the Inuit’s traditional methods of constructing snow houses and their uses",
+        "D": "To highlight the history of igloos and their cultural importance to the Inuit",
+        "E": "To present the impact of igloos on modern Arctic housing designs"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "104 TEST 19 Igloos, or snow houses, are ingenious shelters built by the local people of the Arctic, the Inuit. They showcase the brilliance of adapting to challenging conditions. These dome-shaped structures, traditionally made from blocks of compacted snow, are both practical and efficient. Despite its cold nature, snow acts as an excellent thermal barrier, preserving body heat and maintaining a surprisingly warm interior temperature of around 16–17°C. These remarkable buildings were primarily used as temporary shelters for hunters and travellers during extreme weather. When summer arrived, they would melt naturally, indicating the end of their seasonal use. Although modern housing has largely replaced them, Inuit communities still construct igloos today for cultural preservation, survival training, and tourism. Building igloos is a process that requires both skill and precision. They first locate a thick layer of hardened snow to ensure strength and durability and then draw a circle on the ground to mark the foundation. Afterwards, they cut blocks using a special snow saw and carefully arrange them in a spiral pattern to create a tough, self-supporting dome. To block icy winds and reduce heat loss, they often add a small entrance tunnel and drill air holes in the walls for airflow. Beyond their functional value, igloos are both fascinating and enduring, remaining an iconic part of Arctic heritage.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_19",
+      "source_question": 15,
+      "source_page": 106,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

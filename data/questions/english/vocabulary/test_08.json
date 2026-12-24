@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_08",
+  "title": "Vocabulary Test 8",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_08_q001",
+      "type": "single",
+      "question": "To succeed in any competitive field, individuals must have a strong sense of ----, which motivates them to set high goals and work hard.",
+      "options": {
+        "A": "avoidance",
+        "B": "challenge",
+        "C": "ambition",
+        "D": "comment",
+        "E": "invitation"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 1,
+      "source_page": 25,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q002",
+      "type": "single",
+      "question": "Thanks to ---- virtual reality technology, people can now have a realistic tourism experience of distant places from the comfort of their own homes.",
+      "options": {
+        "A": "threatening",
+        "B": "advanced",
+        "C": "willing",
+        "D": "delicate",
+        "E": "regular"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 2,
+      "source_page": 25,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q003",
+      "type": "single",
+      "question": "According to research, people generally respond more positively when addressed ----, as it creates a respectful and cooperative environment.",
+      "options": {
+        "A": "easily",
+        "B": "recently",
+        "C": "exactly",
+        "D": "politely",
+        "E": "fortunately"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 3,
+      "source_page": 25,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q004",
+      "type": "single",
+      "question": "Many scientists ---- that human activities which release carbon dioxide and other greenhouse gases into the atmosphere have caused most of the warming.",
+      "options": {
+        "A": "fetch",
+        "B": "accept",
+        "C": "owe",
+        "D": "regret",
+        "E": "mend"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 4,
+      "source_page": 25,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q005",
+      "type": "single",
+      "question": "As fossil fuels ----, renewable energy sources like wind and solar power are becoming more important for our planet's future.",
+      "options": {
+        "A": "run out",
+        "B": "break down",
+        "C": "grow up",
+        "D": "fall apart",
+        "E": "pass away"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 5,
+      "source_page": 25,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q006",
+      "type": "single",
+      "question": "An economic ---- suggests a big rise in tourism this year, which is good news for the cultural festivals that will take place soon.",
+      "options": {
+        "A": "anniversary",
+        "B": "mistake",
+        "C": "complaint",
+        "D": "difficulty",
+        "E": "forecast"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 6,
+      "source_page": 25,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q007",
+      "type": "single",
+      "question": "In some parts of the world, there are ---- traditions that everyone must follow, such as wearing specific clothing during important ceremonies and family gatherings.",
+      "options": {
+        "A": "smart",
+        "B": "successful",
+        "C": "gentle",
+        "D": "strict",
+        "E": "calm"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 7,
+      "source_page": 25,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q008",
+      "type": "single",
+      "question": "Even though a disaster ---- affects an area, a community's strong spirit and teamwork can help everyone recover and rebuild quickly.",
+      "options": {
+        "A": "heavily",
+        "B": "urgently",
+        "C": "kindly",
+        "D": "curiously",
+        "E": "suitably"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 8,
+      "source_page": 25,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q009",
+      "type": "single",
+      "question": "Both national and international advocacy organisations stress that efforts to ---- economic inequalities may lead to a society that is fairer and more peaceful.",
+      "options": {
+        "A": "perform",
+        "B": "insist",
+        "C": "defend",
+        "D": "reduce",
+        "E": "offer"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 9,
+      "source_page": 26,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q010",
+      "type": "single",
+      "question": "In 1918, after years of fighting during World War I, Germany finally ---- its arms, and then peace talks with the Allied powers began in Paris to reach an agreement.",
+      "options": {
+        "A": "took off",
+        "B": "laid down",
+        "C": "ran up",
+        "D": "carried out",
+        "E": "put back"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 10,
+      "source_page": 26,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q011",
+      "type": "single",
+      "question": "Communities with a positive ---- encourage their members to work together for common goals, support each other, and create a friendly atmosphere.",
+      "options": {
+        "A": "conclusion",
+        "B": "improvement",
+        "C": "quality",
+        "D": "attitude",
+        "E": "occupation"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 11,
+      "source_page": 26,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q012",
+      "type": "single",
+      "question": "Quite a few experts believe that eating meat, especially poultry and fish, is ---- for human health, so they think vegetarianism might not be the best choice for everyone.",
+      "options": {
+        "A": "casual",
+        "B": "eager",
+        "C": "neat",
+        "D": "various",
+        "E": "important"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 12,
+      "source_page": 26,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q013",
+      "type": "single",
+      "question": "If you want to make a good cake, it is critical to measure the ingredients ---- so that the mixture combines properly and the cake bakes well.",
+      "options": {
+        "A": "briefly",
+        "B": "loudly",
+        "C": "frequently",
+        "D": "correctly",
+        "E": "permanently"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 13,
+      "source_page": 26,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q014",
+      "type": "single",
+      "question": "It is the basic right of people with disabilities to ---- more accessible public areas and services from the authorities so that they can fully participate in society.",
+      "options": {
+        "A": "install",
+        "B": "manage",
+        "C": "demand",
+        "D": "reveal",
+        "E": "inform"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 14,
+      "source_page": 26,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q015",
+      "type": "single",
+      "question": "Authors of graphic novels ---- a lot of effort to create detailed plots and character development in their works, which is necessary to support the visual narrative.",
+      "options": {
+        "A": "put in",
+        "B": "bring out",
+        "C": "keep on",
+        "D": "hand over",
+        "E": "take up"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 15,
+      "source_page": 26,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_08_q016",
+      "type": "single",
+      "question": "---- creative storytelling, children explore worlds ---- their own, which helps them understand different perspectives and develop higher levels of empathy.",
+      "options": {
+        "A": "Via / along",
+        "B": "Through / beyond",
+        "C": "From / opposite",
+        "D": "By / below",
+        "E": "Over / up"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_08",
+      "source_question": 16,
+      "source_page": 26,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

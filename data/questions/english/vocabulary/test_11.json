@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_11",
+  "title": "Vocabulary Test 11",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_11_q001",
+      "type": "single",
+      "question": "People who struggle with shopping ---- spend more money on purchases than they can afford, and many get into financial trouble as a result of their excessive spending.",
+      "options": {
+        "A": "mass",
+        "B": "proposal",
+        "C": "addiction",
+        "D": "judgement",
+        "E": "venue"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 1,
+      "source_page": 31,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q002",
+      "type": "single",
+      "question": "Whether you are training your dog to wait for food or to stop on specific occasions, ---- efforts foster positive responses and reduce their stress levels.",
+      "options": {
+        "A": "innocent",
+        "B": "virtual",
+        "C": "separate",
+        "D": "enormous",
+        "E": "consistent"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 2,
+      "source_page": 31,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q003",
+      "type": "single",
+      "question": "Climbing is a ---- new Olympic sport that has only recently gained popularity, thanks to a combination of indoor gyms, climbers' social media accounts, and TV shows.",
+      "options": {
+        "A": "relatively",
+        "B": "steadily",
+        "C": "deliberately",
+        "D": "firmly",
+        "E": "constantly"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 3,
+      "source_page": 31,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q004",
+      "type": "single",
+      "question": "Being aware of the energy we ---- in our daily lives and using resources more effectively can help us reduce our carbon footprint and prevent climate change.",
+      "options": {
+        "A": "release",
+        "B": "ignore",
+        "C": "offend",
+        "D": "expand",
+        "E": "consume"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 4,
+      "source_page": 31,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q005",
+      "type": "single",
+      "question": "After completing a leisure activity, ---- your workspace entirely by organising items and removing any trash in order to create a neat and clean environment.",
+      "options": {
+        "A": "try on",
+        "B": "tidy up",
+        "C": "cut off",
+        "D": "bring out",
+        "E": "fall into"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 5,
+      "source_page": 31,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q006",
+      "type": "single",
+      "question": "The military ---- of France in 1940 by Germany was a turning point in World War II, resulting in the formation of the Vichy regime.",
+      "options": {
+        "A": "approval",
+        "B": "command",
+        "C": "contribution",
+        "D": "invasion",
+        "E": "division"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 6,
+      "source_page": 31,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q007",
+      "type": "single",
+      "question": "When analysing trade agreements, we need to consider not only global markets but also the ---- sector, which includes businesses and services within the country.",
+      "options": {
+        "A": "domestic",
+        "B": "limiting",
+        "C": "exclusive",
+        "D": "spiritual",
+        "E": "artificial"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 7,
+      "source_page": 31,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q008",
+      "type": "single",
+      "question": "Employees who support their company's values and goals ---- create a positive work environment, showing commitment and devotion through their actions and attitudes.",
+      "options": {
+        "A": "adversely",
+        "B": "strictly",
+        "C": "loyally",
+        "D": "coincidentally",
+        "E": "urgently"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 8,
+      "source_page": 31,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q009",
+      "type": "single",
+      "question": "To improve effectiveness, educators should ---- innovative teaching methods that incorporate digital tools and data-driven approaches into classroom practices.",
+      "options": {
+        "A": "adopt",
+        "B": "confuse",
+        "C": "divide",
+        "D": "alter",
+        "E": "occupy"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 9,
+      "source_page": 32,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q010",
+      "type": "single",
+      "question": "Research has demonstrated that while some individuals are able to gradually ---- significant obstacles in their lives, others can handle them in shorter periods of time.",
+      "options": {
+        "A": "build on",
+        "B": "fall behind",
+        "C": "lay out",
+        "D": "take down",
+        "E": "get over"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 10,
+      "source_page": 32,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q011",
+      "type": "single",
+      "question": "The delicate balance of the ecosystem is in great ---- due to the increasing rate of deforestation, which threatens biodiversity and the sustainability of natural resources.",
+      "options": {
+        "A": "insurance",
+        "B": "conflict",
+        "C": "reputation",
+        "D": "jeopardy",
+        "E": "frustration"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 11,
+      "source_page": 32,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q012",
+      "type": "single",
+      "question": "Johann Sebastian Bach, who is renowned for his ---- skills in composition, had a profound impact on the development of Western classical music.",
+      "options": {
+        "A": "artificial",
+        "B": "exceptional",
+        "C": "impatient",
+        "D": "predictable",
+        "E": "invisible"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 12,
+      "source_page": 32,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q013",
+      "type": "single",
+      "question": "The north and south poles of a magnet function ---- in attracting iron objects because they both produce the same strength of magnetic force, despite having different polarities.",
+      "options": {
+        "A": "promptly",
+        "B": "casually",
+        "C": "identically",
+        "D": "accidentally",
+        "E": "narrowly"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 13,
+      "source_page": 32,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q014",
+      "type": "single",
+      "question": "Psychological studies suggest that ---- love and affection through words and actions in relationships promotes emotional well-being and personal fulfilment.",
+      "options": {
+        "A": "resisting",
+        "B": "defeating",
+        "C": "suspending",
+        "D": "expressing",
+        "E": "hiding"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 14,
+      "source_page": 32,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q015",
+      "type": "single",
+      "question": "In the digestive system, enzymes are essential because they ---- complex foods into simpler molecules that the body can quickly absorb and use.",
+      "options": {
+        "A": "depend on",
+        "B": "carry out",
+        "C": "give off",
+        "D": "set up",
+        "E": "break down"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 15,
+      "source_page": 32,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_11_q016",
+      "type": "single",
+      "question": "Some classic novels, celebrated ---- examples of simple yet deep storytelling, explore themes about human nature ---- relying on complicated language.",
+      "options": {
+        "A": "for / by",
+        "B": "as / without",
+        "C": "at / beside",
+        "D": "among / with",
+        "E": "upon / before"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_11",
+      "source_question": 16,
+      "source_page": 32,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

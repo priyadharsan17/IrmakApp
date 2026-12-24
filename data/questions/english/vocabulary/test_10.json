@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_10",
+  "title": "Vocabulary Test 10",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_10_q001",
+      "type": "single",
+      "question": "Studies on the ---- of the human brain have shown that it can store and process vast amounts of information over a lifetime, highlighting its efficiency in learning.",
+      "options": {
+        "A": "durability",
+        "B": "determination",
+        "C": "expansion",
+        "D": "capacity",
+        "E": "deformity"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 1,
+      "source_page": 29,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q002",
+      "type": "single",
+      "question": "Throughout history, people have frequently migrated to diverse places in response to ---- conditions, such as wars, economic shifts, and environmental crises.",
+      "options": {
+        "A": "suspicious",
+        "B": "redundant",
+        "C": "severe",
+        "D": "avoidable",
+        "E": "trivial"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 2,
+      "source_page": 29,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q003",
+      "type": "single",
+      "question": "Lucid dreaming, in which individuals are aware of their dreaming state, has been ---- studied to understand its potential benefits for mental health and cognition.",
+      "options": {
+        "A": "desperately",
+        "B": "casually",
+        "C": "instantly",
+        "D": "extensively",
+        "E": "narrowly"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 3,
+      "source_page": 29,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q004",
+      "type": "single",
+      "question": "Although many people thought space exploration was too risky, scientists did not ---- their dreams and believed astronomy would help humanity in the long run.",
+      "options": {
+        "A": "abandon",
+        "B": "purchase",
+        "C": "disrupt",
+        "D": "achieve",
+        "E": "quarrel"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 4,
+      "source_page": 29,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q005",
+      "type": "single",
+      "question": "Employees with poor working conditions cannot ---- stress over time and experience decreased job satisfaction, adversely affecting their performance.",
+      "options": {
+        "A": "pass down",
+        "B": "deal with",
+        "C": "count on",
+        "D": "stand out",
+        "E": "take after"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 5,
+      "source_page": 29,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q006",
+      "type": "single",
+      "question": "An innovative database system that permits transparent information exchange has generated interest due to its potential ---- in a variety of sectors.",
+      "options": {
+        "A": "habits",
+        "B": "applications",
+        "C": "images",
+        "D": "objectives",
+        "E": "estimates"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 6,
+      "source_page": 29,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q007",
+      "type": "single",
+      "question": "The use of technology has made accessing any kind of service and product more ----, as well as providing better learning and personal development opportunities.",
+      "options": {
+        "A": "convenient",
+        "B": "independent",
+        "C": "embarrassing",
+        "D": "predictable",
+        "E": "demanding"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 7,
+      "source_page": 29,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q008",
+      "type": "single",
+      "question": "In a collaborative research project, participants must benefit ---- from the findings so that the contributions of the members involved can be equally valued.",
+      "options": {
+        "A": "privately",
+        "B": "mutually",
+        "C": "roughly",
+        "D": "impatiently",
+        "E": "hopefully"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 8,
+      "source_page": 29,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q009",
+      "type": "single",
+      "question": "Unlike right-handed people, left-handed individuals are thought to ---- more creative problem-solving abilities thanks to their unique cognitive processing.",
+      "options": {
+        "A": "assess",
+        "B": "defend",
+        "C": "require",
+        "D": "suspend",
+        "E": "possess"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 9,
+      "source_page": 30,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q010",
+      "type": "single",
+      "question": "Because renewable energy sources become more affordable, many companies have started adopting green technologies to ---- their operational costs.",
+      "options": {
+        "A": "put out",
+        "B": "keep on",
+        "C": "consist of",
+        "D": "check in",
+        "E": "cut back"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 10,
+      "source_page": 30,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q011",
+      "type": "single",
+      "question": "With the ---- of staying connected, families can organise monthly social events, such as film nights or dining out, to enjoy each other's company and relax.",
+      "options": {
+        "A": "prescription",
+        "B": "enrichment",
+        "C": "failure",
+        "D": "maintenance",
+        "E": "intention"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 11,
+      "source_page": 30,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q012",
+      "type": "single",
+      "question": "Many individuals are ---- to take part in rock climbing, as it offers a unique opportunity to improve both physical and mental strength.",
+      "options": {
+        "A": "sensitive",
+        "B": "abundant",
+        "C": "eager",
+        "D": "doubtful",
+        "E": "suitable"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 12,
+      "source_page": 30,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q013",
+      "type": "single",
+      "question": "Experts ---- argue that the use of fossil fuels is necessary for economic growth despite the environmental risks and long-term sustainability concerns.",
+      "options": {
+        "A": "formerly",
+        "B": "precisely",
+        "C": "controversially",
+        "D": "alternatively",
+        "E": "externally"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 13,
+      "source_page": 30,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q014",
+      "type": "single",
+      "question": "Several studies suggest that taking selenium supplements could potentially help prevent obesity, a growing health issue, as well as ---- one's lifespan.",
+      "options": {
+        "A": "causing",
+        "B": "interrupting",
+        "C": "progressing",
+        "D": "arranging",
+        "E": "extending"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 14,
+      "source_page": 30,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q015",
+      "type": "single",
+      "question": "When the British ---- the control of Hong Kong to China, it marked not only the end of over 150 years of colonial rule but also significant political and social changes.",
+      "options": {
+        "A": "handed over",
+        "B": "passed away",
+        "C": "looked for",
+        "D": "brought out",
+        "E": "gave off"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 15,
+      "source_page": 30,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_10_q016",
+      "type": "single",
+      "question": "It has been found that purifying aluminium ---- soda cans and mixing it ---- saltwater produce hydrogen, which can efficiently power engines or fuel cells.",
+      "options": {
+        "A": "from / for",
+        "B": "of / by",
+        "C": "as / into",
+        "D": "in / with",
+        "E": "within / below"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_10",
+      "source_question": 16,
+      "source_page": 30,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_14",
+  "title": "Reading Test 14",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_14_q001",
+      "type": "single",
+      "question": "Which statement is true about Rachel Carson according to the passage'",
+      "options": {
+        "A": "She was employed as the first official head of the Environmental Protection Agency.",
+        "B": "She became recognised mainly for her work on synthetic chemical pesticides.",
+        "C": "She faced strong opposition from the chemical industry because of her criticism of pesticide use.",
+        "D": "She withdrew her claims after testifying before government officials in Congress.",
+        "E": "Her primary intention in writing Silent Spring was to have all types of chemical manufacturing banned."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "75 TEST 14 Rachel Carson played a key role in the rise of the modern environmental movement in the mid-twentieth century. Having initially worked as a marine biologist, she later became involved in environmental advocacy. She gained recognition for books that explained ocean ecology to the public. In 1962, she published Silent Spring, a groundbreaking work that warned against the extensive use of synthetic chemical pesticides. Her book highlighted how these chemicals could accumulate in food chains, seriously threatening wildlife—particularly predatory birds— and posing potential risks to human health. Carson’s work provoked strong opposition from the chemical industry, which attempted to discredit her findings. Despite this resistance, her testimony before Congress strengthened calls for stricter controls on DDT, a widely used pesticide, which was eventually banned for most uses in the United States in 1972. Furthermore, her work helped build public support for stronger environmental regulation, contributing to the movement that led to the establishment of the US Environmental Protection Agency.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 1,
+      "source_page": 77,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q002",
+      "type": "single",
+      "question": "What can be inferred from the passage about synthetic chemical pesticides'",
+      "options": {
+        "A": "They posed a much greater threat to human health than they did to wildlife populations.",
+        "B": "Their harmful effects on ecosystems were not widely recognised by the public at the time.",
+        "C": "They were strictly regulated by government agencies before Carson published Silent Spring.",
+        "D": "Chemical manufacturers had already decided to cease their production voluntarily.",
+        "E": "Their dangerous side effects were believed to affect predatory bird species exclusively."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "75 TEST 14 Rachel Carson played a key role in the rise of the modern environmental movement in the mid-twentieth century. Having initially worked as a marine biologist, she later became involved in environmental advocacy. She gained recognition for books that explained ocean ecology to the public. In 1962, she published Silent Spring, a groundbreaking work that warned against the extensive use of synthetic chemical pesticides. Her book highlighted how these chemicals could accumulate in food chains, seriously threatening wildlife—particularly predatory birds— and posing potential risks to human health. Carson’s work provoked strong opposition from the chemical industry, which attempted to discredit her findings. Despite this resistance, her testimony before Congress strengthened calls for stricter controls on DDT, a widely used pesticide, which was eventually banned for most uses in the United States in 1972. Furthermore, her work helped build public support for stronger environmental regulation, contributing to the movement that led to the establishment of the US Environmental Protection Agency.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 2,
+      "source_page": 77,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q003",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The environmental concerns that influenced Rachel Carson’s research",
+        "B": "Rachel Carson’s opposition to the chemical manufacturing industry",
+        "C": "The early career of Rachel Carson as a marine biologist",
+        "D": "Rachel Carson’s contribution to pesticide regulation and the environmental movement",
+        "E": "The books through which Rachel Carson explained ocean ecology to the public"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "75 TEST 14 Rachel Carson played a key role in the rise of the modern environmental movement in the mid-twentieth century. Having initially worked as a marine biologist, she later became involved in environmental advocacy. She gained recognition for books that explained ocean ecology to the public. In 1962, she published Silent Spring, a groundbreaking work that warned against the extensive use of synthetic chemical pesticides. Her book highlighted how these chemicals could accumulate in food chains, seriously threatening wildlife—particularly predatory birds— and posing potential risks to human health. Carson’s work provoked strong opposition from the chemical industry, which attempted to discredit her findings. Despite this resistance, her testimony before Congress strengthened calls for stricter controls on DDT, a widely used pesticide, which was eventually banned for most uses in the United States in 1972. Furthermore, her work helped build public support for stronger environmental regulation, contributing to the movement that led to the establishment of the US Environmental Protection Agency.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 3,
+      "source_page": 77,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q004",
+      "type": "single",
+      "question": "According to the passage, ----.",
+      "options": {
+        "A": "the Nisenan were descendants of a larger group known as the Maidu",
+        "B": "all Native American groups in California were displaced in the late 1800s",
+        "C": "people in California have had a strong connection to their traditions and culture",
+        "D": "Baja California has been a part of Mexico for nearly two thousand years",
+        "E": "the first inhabitants to arrive in Coloma divided it into hundreds of reservations"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "76 People have lived in what is now California and Baja California—a part of Mexico—for almost 20,000 years. Because the landscape includes many different habitats, the ancient people who settled here split into hundreds of smaller groups. Each developed their own culture and lifestyle. For example, the area around Coloma was inhabited by the Nisenan, who were part of the larger Maidu group. The Nisenan had a strong connection to the land, and depended on activities such as hunting, fishing, gathering, and plant cultivation. They lived in small, family-orientated villages and had a rich cultural life, including ceremonies, storytelling, and elaborate rituals. However, following the discovery of gold in Coloma, California, hundreds of settlers from around the world moved to this tribal territory, displacing the Nisenan. In the late 1800s, they were forced to live on small parcels of land called ‘reserves’. Today, a large number of Native Americans continue residing on reservations, where they lead modern lives. Despite the obstacles they faced, Native Americans honour and pass down their histories by preserving their customs and rituals.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 4,
+      "source_page": 78,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q005",
+      "type": "single",
+      "question": "It can be understood from the passage that ----.",
+      "options": {
+        "A": "Native Americans in California have lost most of their traditional customs and rituals",
+        "B": "the discovery of gold resulted in the migration of the Nisenan people to California",
+        "C": "the landscape of California has always been the same for thousands of years",
+        "D": "California might have been a more peaceful place for Natives before other settlers arrived",
+        "E": "the Nisenan were superior to the Maidus in terms of their advanced farming techniques"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "76 People have lived in what is now California and Baja California—a part of Mexico—for almost 20,000 years. Because the landscape includes many different habitats, the ancient people who settled here split into hundreds of smaller groups. Each developed their own culture and lifestyle. For example, the area around Coloma was inhabited by the Nisenan, who were part of the larger Maidu group. The Nisenan had a strong connection to the land, and depended on activities such as hunting, fishing, gathering, and plant cultivation. They lived in small, family-orientated villages and had a rich cultural life, including ceremonies, storytelling, and elaborate rituals. However, following the discovery of gold in Coloma, California, hundreds of settlers from around the world moved to this tribal territory, displacing the Nisenan. In the late 1800s, they were forced to live on small parcels of land called ‘reserves’. Today, a large number of Native Americans continue residing on reservations, where they lead modern lives. Despite the obstacles they faced, Native Americans honour and pass down their histories by preserving their customs and rituals.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 5,
+      "source_page": 78,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q006",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The territory expansion in California due to the arrival of numerous distinct tribes",
+        "B": "The history and cultural development of the native tribes, particularly the Nisenan people",
+        "C": "The linguistic diversity that has been handed down through generations",
+        "D": "The economic and cultural challenges faced by Native Americans in the 1800s",
+        "E": "The rituals and ceremonies practised by the Nisenan as a way of protecting their cultures"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "76 People have lived in what is now California and Baja California—a part of Mexico—for almost 20,000 years. Because the landscape includes many different habitats, the ancient people who settled here split into hundreds of smaller groups. Each developed their own culture and lifestyle. For example, the area around Coloma was inhabited by the Nisenan, who were part of the larger Maidu group. The Nisenan had a strong connection to the land, and depended on activities such as hunting, fishing, gathering, and plant cultivation. They lived in small, family-orientated villages and had a rich cultural life, including ceremonies, storytelling, and elaborate rituals. However, following the discovery of gold in Coloma, California, hundreds of settlers from around the world moved to this tribal territory, displacing the Nisenan. In the late 1800s, they were forced to live on small parcels of land called ‘reserves’. Today, a large number of Native Americans continue residing on reservations, where they lead modern lives. Despite the obstacles they faced, Native Americans honour and pass down their histories by preserving their customs and rituals.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 6,
+      "source_page": 78,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q007",
+      "type": "single",
+      "question": "It is clear from the passage that bacteria residing on our skin ----.",
+      "options": {
+        "A": "cause many skin diseases such as irritation when they multiply excessively",
+        "B": "can lead to variations in the smell due to their reactions with different ingredients",
+        "C": "have the ability to decompose sweat, resulting in the production of unpleasant smells",
+        "D": "contribute significantly to the number of infectious microbes that neutralise each other",
+        "E": "might naturally prevent body odour unless they are located in eccrine and apocrine glands"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "77 Body odour results from microorganisms that inhabit our skin, which break down sweat and are responsible for the production of strong smells. Both deodorants and antiperspirants are designed to tackle this issue, but they work differently. Antiperspirants significantly reduce sweating, whereas deodorants mainly focus on neutralising scents, absorbing sweat, or killing bacteria. Antiperspirants commonly contain aluminium compounds, which obstruct the sweat glands, especially the eccrine and apocrine ones. On the other hand, deodorants do not stop sweating; they mask odours and can include antimicrobial ingredients, like baking soda, which may be useful for some individuals. However, bear in mind that while most experts consider deodorants and antiperspirants safe, not all of them agree. Some natural deodorant alternatives avoid synthetic chemicals and use plant-based ingredients. Yet, they may also have potential drawbacks, such as causing skin irritation or being less successful at controlling unpleasant smells. Therefore, consulting with a healthcare professional for personalised advice is always the best approach before using such products.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 7,
+      "source_page": 79,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q008",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "There are two kinds of sweat glands within our body, both of which produce odours.",
+        "B": "Natural antiperspirants are better at absorbing sweat and killing bacteria.",
+        "C": "Dermatologists recommend opting for other products rather than natural ones.",
+        "D": "Not many experts agree on the safety of deodorants with plant-based compounds.",
+        "E": "The effectiveness of fragrance-based products can vary depending on the individual."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "77 Body odour results from microorganisms that inhabit our skin, which break down sweat and are responsible for the production of strong smells. Both deodorants and antiperspirants are designed to tackle this issue, but they work differently. Antiperspirants significantly reduce sweating, whereas deodorants mainly focus on neutralising scents, absorbing sweat, or killing bacteria. Antiperspirants commonly contain aluminium compounds, which obstruct the sweat glands, especially the eccrine and apocrine ones. On the other hand, deodorants do not stop sweating; they mask odours and can include antimicrobial ingredients, like baking soda, which may be useful for some individuals. However, bear in mind that while most experts consider deodorants and antiperspirants safe, not all of them agree. Some natural deodorant alternatives avoid synthetic chemicals and use plant-based ingredients. Yet, they may also have potential drawbacks, such as causing skin irritation or being less successful at controlling unpleasant smells. Therefore, consulting with a healthcare professional for personalised advice is always the best approach before using such products.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 8,
+      "source_page": 79,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q009",
+      "type": "single",
+      "question": "What is the primary purpose of the author'",
+      "options": {
+        "A": "To illustrate the differences between deodorants and antiperspirants",
+        "B": "To encourage people to use fragrance-free products instead of natural fragrances",
+        "C": "To explain the causes of body odour and solutions applied to control it",
+        "D": "To warn about the potential drawbacks of natural deodorant alternatives",
+        "E": "To compare the functions, ingredients, and efficacy of synthetic products"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "77 Body odour results from microorganisms that inhabit our skin, which break down sweat and are responsible for the production of strong smells. Both deodorants and antiperspirants are designed to tackle this issue, but they work differently. Antiperspirants significantly reduce sweating, whereas deodorants mainly focus on neutralising scents, absorbing sweat, or killing bacteria. Antiperspirants commonly contain aluminium compounds, which obstruct the sweat glands, especially the eccrine and apocrine ones. On the other hand, deodorants do not stop sweating; they mask odours and can include antimicrobial ingredients, like baking soda, which may be useful for some individuals. However, bear in mind that while most experts consider deodorants and antiperspirants safe, not all of them agree. Some natural deodorant alternatives avoid synthetic chemicals and use plant-based ingredients. Yet, they may also have potential drawbacks, such as causing skin irritation or being less successful at controlling unpleasant smells. Therefore, consulting with a healthcare professional for personalised advice is always the best approach before using such products.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 9,
+      "source_page": 79,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q010",
+      "type": "single",
+      "question": "According to the passage, Aristotle’s ideas ----.",
+      "options": {
+        "A": "must have resulted from his sufferings in an unfair system",
+        "B": "have undergone changes throughout history, but his foundational impact is still recognised",
+        "C": "were mainly related to the relationship between morality and happiness",
+        "D": "have also been valid for the animal world for more than two thousand years",
+        "E": "could draw the attention of Western philosophers with his views on politics"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "78 One of the most influential philosophers in history is Aristotle, a Greek thinker living over 2,300 years ago. He was a student of Plato, another important philosopher of ancient Greece who greatly influenced Aristotle’s thinking. Today, philosophers continue to study Aristotle’s works, which have shaped much of Western thought. He wrote about a wide range of subjects, including ethics, politics, biology, and logic. In his book Nicomachean Ethics, Aristotle explored the idea of happiness and how people can live a good life. He believed that living morally and finding a balance between extremes leads to true happiness. In his political writings, Aristotle discussed different forms of government and aspects of an equitable society. He also made significant contributions to science by classifying animals and studying the natural world. His approach to learning was based on observation and reason, laying the foundation for modern scientific methods. Even though some of his ideas have been revised over time, Aristotle’s influence on philosophy and science is undeniable.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 10,
+      "source_page": 80,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q011",
+      "type": "single",
+      "question": "What can be said about Aristotle'",
+      "options": {
+        "A": "He focused on moral philosophy and equality in his book Nicomachean Ethics.",
+        "B": "He was instructed by Plato in the fields of philosophy and politics.",
+        "C": "His thoughts went beyond philosophy and impacted many other fields as well.",
+        "D": "He established the basis for various forms of government after examining politics in the West.",
+        "E": "The discussions that he made in his writings made him gain a degree in political science."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "78 One of the most influential philosophers in history is Aristotle, a Greek thinker living over 2,300 years ago. He was a student of Plato, another important philosopher of ancient Greece who greatly influenced Aristotle’s thinking. Today, philosophers continue to study Aristotle’s works, which have shaped much of Western thought. He wrote about a wide range of subjects, including ethics, politics, biology, and logic. In his book Nicomachean Ethics, Aristotle explored the idea of happiness and how people can live a good life. He believed that living morally and finding a balance between extremes leads to true happiness. In his political writings, Aristotle discussed different forms of government and aspects of an equitable society. He also made significant contributions to science by classifying animals and studying the natural world. His approach to learning was based on observation and reason, laying the foundation for modern scientific methods. Even though some of his ideas have been revised over time, Aristotle’s influence on philosophy and science is undeniable.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 11,
+      "source_page": 80,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q012",
+      "type": "single",
+      "question": "What is the author’s attitude towards Aristotle’s works'",
+      "options": {
+        "A": "Tolerant",
+        "B": "Suspicious",
+        "C": "Hopeful",
+        "D": "Objective",
+        "E": "Decisive"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "78 One of the most influential philosophers in history is Aristotle, a Greek thinker living over 2,300 years ago. He was a student of Plato, another important philosopher of ancient Greece who greatly influenced Aristotle’s thinking. Today, philosophers continue to study Aristotle’s works, which have shaped much of Western thought. He wrote about a wide range of subjects, including ethics, politics, biology, and logic. In his book Nicomachean Ethics, Aristotle explored the idea of happiness and how people can live a good life. He believed that living morally and finding a balance between extremes leads to true happiness. In his political writings, Aristotle discussed different forms of government and aspects of an equitable society. He also made significant contributions to science by classifying animals and studying the natural world. His approach to learning was based on observation and reason, laying the foundation for modern scientific methods. Even though some of his ideas have been revised over time, Aristotle’s influence on philosophy and science is undeniable.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 12,
+      "source_page": 80,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q013",
+      "type": "single",
+      "question": "Which of the following is not true about the Hubble telescope'",
+      "options": {
+        "A": "It has observed both planets within and beyond our solar system.",
+        "B": "Astronomers have been gathering data from the moons of Jupiter and Pluto with its help.",
+        "C": "Its observations and discoveries may have led some scientific documents to be rewritten.",
+        "D": "Hubble’s voyage through space has produced worthless findings.",
+        "E": "Our understanding of the universe’s history has changed significantly thanks to it."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "79 Throughout the history of science, many innovative instruments have enhanced or altered our comprehension of the world and beyond. The Hubble Space Telescope, for example, is a testament to that concept. Named after the astronomer Edwin Hubble, this telescope has been providing incredible photos and valuable data about the universe for over three decades. Imagine studying the depths of space and uncovering the mysteries of distant planets—Hubble has done just that! It has helped us learn about the atmospheres of planets orbiting other stars and contributed to our comprehension of dark energy. With more than 1.6 million observations, the telescope has also been the source of over 21,000 scientific papers. Its discoveries have a permanent place in almost every astronomy textbook today. Hubble’s journey has not just been about distant galaxies. It has also tracked interstellar objects in our solar system, witnessed a comet’s collision with Jupiter, and even discovered moons around Pluto. Thanks to this telescope, we have seen galaxies collide, dive into the mysteries of supermassive black holes, and capture insights into the history of our ever-expanding universe. And the best part' Hubble will continue to amaze and inspire us for many years to come.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 13,
+      "source_page": 81,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q014",
+      "type": "single",
+      "question": "The underlined word ‘testament’ in the passage is closest in meaning to ----.",
+      "options": {
+        "A": "miracle",
+        "B": "flaw",
+        "C": "block",
+        "D": "legacy",
+        "E": "proof"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "79 Throughout the history of science, many innovative instruments have enhanced or altered our comprehension of the world and beyond. The Hubble Space Telescope, for example, is a testament to that concept. Named after the astronomer Edwin Hubble, this telescope has been providing incredible photos and valuable data about the universe for over three decades. Imagine studying the depths of space and uncovering the mysteries of distant planets—Hubble has done just that! It has helped us learn about the atmospheres of planets orbiting other stars and contributed to our comprehension of dark energy. With more than 1.6 million observations, the telescope has also been the source of over 21,000 scientific papers. Its discoveries have a permanent place in almost every astronomy textbook today. Hubble’s journey has not just been about distant galaxies. It has also tracked interstellar objects in our solar system, witnessed a comet’s collision with Jupiter, and even discovered moons around Pluto. Thanks to this telescope, we have seen galaxies collide, dive into the mysteries of supermassive black holes, and capture insights into the history of our ever-expanding universe. And the best part' Hubble will continue to amaze and inspire us for many years to come.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 14,
+      "source_page": 81,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_14_q015",
+      "type": "single",
+      "question": "It can be inferred from the passage that ----.",
+      "options": {
+        "A": "Hubble has observed millions of mysterious objects that were previously unknown",
+        "B": "the Hubble telescope may stop functioning soon, although it has not completed its mission",
+        "C": "the universe has been expanding for a long time, indicating that it is not inactive",
+        "D": "Edwin Hubble was the inventor and designer of the enormous telescope, Hubble",
+        "E": "earlier inventions played a less crucial role in the development of space exploration"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "79 Throughout the history of science, many innovative instruments have enhanced or altered our comprehension of the world and beyond. The Hubble Space Telescope, for example, is a testament to that concept. Named after the astronomer Edwin Hubble, this telescope has been providing incredible photos and valuable data about the universe for over three decades. Imagine studying the depths of space and uncovering the mysteries of distant planets—Hubble has done just that! It has helped us learn about the atmospheres of planets orbiting other stars and contributed to our comprehension of dark energy. With more than 1.6 million observations, the telescope has also been the source of over 21,000 scientific papers. Its discoveries have a permanent place in almost every astronomy textbook today. Hubble’s journey has not just been about distant galaxies. It has also tracked interstellar objects in our solar system, witnessed a comet’s collision with Jupiter, and even discovered moons around Pluto. Thanks to this telescope, we have seen galaxies collide, dive into the mysteries of supermassive black holes, and capture insights into the history of our ever-expanding universe. And the best part' Hubble will continue to amaze and inspire us for many years to come.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_14",
+      "source_question": 15,
+      "source_page": 81,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

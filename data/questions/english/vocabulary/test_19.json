@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_19",
+  "title": "Vocabulary Test 19",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_19_q001",
+      "type": "single",
+      "question": "For the purpose of fresh water ---- to the cities, the Ancient Romans built extensive and complex networks made of pipes, tunnels, canals, and bridges.",
+      "options": {
+        "A": "incidence",
+        "B": "supply",
+        "C": "image",
+        "D": "growth",
+        "E": "concern"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 1,
+      "source_page": 47,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q002",
+      "type": "single",
+      "question": "Deforestation, which contributes to climate change by producing about 15% of global carbon dioxide emissions, continues at an alarming rate because it is financially ----.",
+      "options": {
+        "A": "profitable",
+        "B": "competitive",
+        "C": "risky",
+        "D": "familiar",
+        "E": "enormous"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 2,
+      "source_page": 47,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q003",
+      "type": "single",
+      "question": "Despite the widespread misconception that cartoons are intended ---- for children, there have been many cartoons that have proven that animated content can be for adults.",
+      "options": {
+        "A": "tightly",
+        "B": "vividly",
+        "C": "primarily",
+        "D": "readily",
+        "E": "eventually"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 3,
+      "source_page": 47,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q004",
+      "type": "single",
+      "question": "Napoleon Bonaparte enlarged the Louvre Museum in Paris with the goal of ---- artworks, artefacts, and historical treasures seized during his European conquests.",
+      "options": {
+        "A": "purchasing",
+        "B": "specifying",
+        "C": "capturing",
+        "D": "replacing",
+        "E": "displaying"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 4,
+      "source_page": 47,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q005",
+      "type": "single",
+      "question": "More people are choosing fibre-optic internet, as it provides a more stable connection, thus reducing the likelihood of being ---- during video calls or streaming.",
+      "options": {
+        "A": "worked out",
+        "B": "led to",
+        "C": "stood for",
+        "D": "cut off",
+        "E": "taken on"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 5,
+      "source_page": 47,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q006",
+      "type": "single",
+      "question": "A positive ---- to understanding human psychology and behaviours can help us better manage emotions and improve relationships with others in our daily lives.",
+      "options": {
+        "A": "celebration",
+        "B": "breakdown",
+        "C": "cure",
+        "D": "conflict",
+        "E": "approach"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 6,
+      "source_page": 47,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q007",
+      "type": "single",
+      "question": "In order to preserve folklore and oral traditions, it is vital to be ---- when sharing stories to ensure that the original culture is respected and represented accurately.",
+      "options": {
+        "A": "irregular",
+        "B": "unreliable",
+        "C": "impartial",
+        "D": "disapproving",
+        "E": "innocent"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 7,
+      "source_page": 47,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q008",
+      "type": "single",
+      "question": "When renovating a historical building, restorers must ---- handle the original structure so that its architectural style and cultural value can be maintained.",
+      "options": {
+        "A": "equally",
+        "B": "delicately",
+        "C": "particularly",
+        "D": "favourably",
+        "E": "adversely"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 8,
+      "source_page": 47,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q009",
+      "type": "single",
+      "question": "Diagrams and charts are frequently used in academic journals to ---- complex concepts in order to help readers understand and analyse them better.",
+      "options": {
+        "A": "occupy",
+        "B": "overlook",
+        "C": "convince",
+        "D": "pause",
+        "E": "illustrate"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 9,
+      "source_page": 48,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q010",
+      "type": "single",
+      "question": "Danish philologist Vilhelm Thomsen is ---- the successful decipherment of the Göktürk scripts, which was important in understanding the Old Turkic languages.",
+      "options": {
+        "A": "built on",
+        "B": "credited with",
+        "C": "counted against",
+        "D": "fallen into",
+        "E": "referred to"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 10,
+      "source_page": 48,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q011",
+      "type": "single",
+      "question": "That two inventions are developed at the same time in distant locations can be explained by ---- rather than direct communication between the inventors.",
+      "options": {
+        "A": "conservation",
+        "B": "determination",
+        "C": "interruption",
+        "D": "coincidence",
+        "E": "durability"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 11,
+      "source_page": 48,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q012",
+      "type": "single",
+      "question": "The ancient Babylon is noted for its ---- irrigation systems, through which the city efficiently managed water resources and supported extensive farming.",
+      "options": {
+        "A": "sophisticated",
+        "B": "exhausting",
+        "C": "controversial",
+        "D": "unrespectable",
+        "E": "misleading"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 12,
+      "source_page": 48,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q013",
+      "type": "single",
+      "question": "The technology industry is indeed one of the most changing and developing sectors, so businesses must be ready to adapt ---- to new technologies.",
+      "options": {
+        "A": "vaguely",
+        "B": "evenly",
+        "C": "merely",
+        "D": "rapidly",
+        "E": "fluently"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 13,
+      "source_page": 48,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q014",
+      "type": "single",
+      "question": "Communication styles may ---- in various cultures; for instance, some countries value direct communication, while others may prefer a more indirect method.",
+      "options": {
+        "A": "differ",
+        "B": "fetch",
+        "C": "adjust",
+        "D": "obtain",
+        "E": "cause"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 14,
+      "source_page": 48,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q015",
+      "type": "single",
+      "question": "Vitamin D is so essential for the development of our skeletal system and bone health that its deficiency can ---- serious health problems.",
+      "options": {
+        "A": "throw up",
+        "B": "bring about",
+        "C": "take down",
+        "D": "keep away",
+        "E": "get through"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 15,
+      "source_page": 48,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_19_q016",
+      "type": "single",
+      "question": "Women's social rights ---- areas such as education, health care, and business have significantly advanced in many parts of the world, though progress varies ---- different regions.",
+      "options": {
+        "A": "onto / around",
+        "B": "between / within",
+        "C": "in / across",
+        "D": "without / over",
+        "E": "from / throughout"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_19",
+      "source_question": 16,
+      "source_page": 48,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

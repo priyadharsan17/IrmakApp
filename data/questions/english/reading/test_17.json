@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_17",
+  "title": "Reading Test 17",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_17_q001",
+      "type": "single",
+      "question": "How does bibliotherapy help individuals experiencing psychological challenges'",
+      "options": {
+        "A": "It allows them to escape their emotions and focus on fictional stories instead.",
+        "B": "It provides direct guidance on how to overcome their challenges.",
+        "C": "It enables them to reflect their feelings through the characters in books.",
+        "D": "It makes them think about their problems in an entertaining way.",
+        "E": "It helps them understand other people with the help of psychology books."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "90 TEST 17 Bibliotherapy—the use of reading materials to support mental well-being—is becoming a more recognised form of psychological therapy. It frequently serves as a complementary approach to regular mental health treatments without replacing them. The idea behind it is that reading certain texts can encourage self-reflection and foster personal growth. It is being widely used in clinical settings to support individuals facing a range of issues, from everyday challenges to more severe conditions like anxiety and depression. Studies suggest that reading, especially fiction, allows individuals to identify with characters and scenarios, which can promote empathy and reduce feelings of isolation. For instance, a person struggling with grief might find comfort in a novel where a character experiences a similar feeling. This connection can help them process their own emotions. However, its effectiveness largely depends on the characteristics of the individuals in need of help. The therapy may be more beneficial for people who regularly read and have average or higher reading skills. For those with very low reading levels, focusing on reading skills can take priority. As a result, it becomes harder for them to concentrate on themselves and their problems.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 1,
+      "source_page": 92,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q002",
+      "type": "single",
+      "question": "It is pointed out in the passage that ----.",
+      "options": {
+        "A": "all therapies are equally effective for every individual, regardless of their personalities",
+        "B": "bibliotherapy often acts as an additional method besides traditional mental therapies",
+        "C": "fiction is the only genre used in bibliotherapy to support one’s mental health",
+        "D": "the therapy works best in those who have serious issues like depression and anxiety",
+        "E": "there are specific books on treatment selected by psychological authorities"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "90 TEST 17 Bibliotherapy—the use of reading materials to support mental well-being—is becoming a more recognised form of psychological therapy. It frequently serves as a complementary approach to regular mental health treatments without replacing them. The idea behind it is that reading certain texts can encourage self-reflection and foster personal growth. It is being widely used in clinical settings to support individuals facing a range of issues, from everyday challenges to more severe conditions like anxiety and depression. Studies suggest that reading, especially fiction, allows individuals to identify with characters and scenarios, which can promote empathy and reduce feelings of isolation. For instance, a person struggling with grief might find comfort in a novel where a character experiences a similar feeling. This connection can help them process their own emotions. However, its effectiveness largely depends on the characteristics of the individuals in need of help. The therapy may be more beneficial for people who regularly read and have average or higher reading skills. For those with very low reading levels, focusing on reading skills can take priority. As a result, it becomes harder for them to concentrate on themselves and their problems.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 2,
+      "source_page": 92,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q003",
+      "type": "single",
+      "question": "It can be understood from the passage that the reading capabilities of individuals ----.",
+      "options": {
+        "A": "should be considered when determining the suitability of bibliotherapy",
+        "B": "are irrelevant as long as the person shows interest in the reading materials",
+        "C": "have little to no influence on the success of bibliotherapy",
+        "D": "must be carefully assessed by an expert throughout the therapy",
+        "E": "are only important when the therapy involves highly complex texts"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "90 TEST 17 Bibliotherapy—the use of reading materials to support mental well-being—is becoming a more recognised form of psychological therapy. It frequently serves as a complementary approach to regular mental health treatments without replacing them. The idea behind it is that reading certain texts can encourage self-reflection and foster personal growth. It is being widely used in clinical settings to support individuals facing a range of issues, from everyday challenges to more severe conditions like anxiety and depression. Studies suggest that reading, especially fiction, allows individuals to identify with characters and scenarios, which can promote empathy and reduce feelings of isolation. For instance, a person struggling with grief might find comfort in a novel where a character experiences a similar feeling. This connection can help them process their own emotions. However, its effectiveness largely depends on the characteristics of the individuals in need of help. The therapy may be more beneficial for people who regularly read and have average or higher reading skills. For those with very low reading levels, focusing on reading skills can take priority. As a result, it becomes harder for them to concentrate on themselves and their problems.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 3,
+      "source_page": 92,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q004",
+      "type": "single",
+      "question": "The underlined word ‘grip’ is closest in meaning to ----.",
+      "options": {
+        "A": "clap",
+        "B": "treat",
+        "C": "fasten",
+        "D": "hold",
+        "E": "lose"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "91 TEST 17 Living on the International Space Station (ISS) offers a unique and challenging experience for astronauts. In zero gravity, simple everyday tasks become adventures. For example, water does not pour—it floats in small spheres, and even moving around requires the crew to grip handles on the walls to prevent them from drifting aimlessly. Mealtimes also differ; food arrives in sealed packages, and each bite must be controlled carefully to avoid floating away. There are other challenges too. Astronauts on the ISS must adapt to restricted spaces and work extended hours for their scientific research. Moreover, they follow a strict workout routine. Their mornings start with exercise since the lack of gravitational force weakens their muscles and bones. They use special machines to run and lift weights without needing gravity to stay in place. On the other hand, being on this spacecraft gives the chance to witness countless miracles. Astronauts often capture stunning images of lightning storms, oceans, and cities at night. Orbiting the Earth every 90 minutes, the station provides them with the extraordinary opportunity to view 16 sunrises and sunsets within a 24-hour day. In short, although life on the ISS involves various hardships, the experience is incredibly rewarding.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 4,
+      "source_page": 93,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q005",
+      "type": "single",
+      "question": "Astronauts on the ISS work out regularly because ----.",
+      "options": {
+        "A": "the absence of gravity requires them to protect their body’s strength",
+        "B": "it is an obligation to use the specialised equipment aboard the ISS",
+        "C": "they must maintain their energy levels for long work hours",
+        "D": "they need to lose weight in order to fit within the station’s limited space",
+        "E": "the experiments they carry out demand physical fitness"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "91 TEST 17 Living on the International Space Station (ISS) offers a unique and challenging experience for astronauts. In zero gravity, simple everyday tasks become adventures. For example, water does not pour—it floats in small spheres, and even moving around requires the crew to grip handles on the walls to prevent them from drifting aimlessly. Mealtimes also differ; food arrives in sealed packages, and each bite must be controlled carefully to avoid floating away. There are other challenges too. Astronauts on the ISS must adapt to restricted spaces and work extended hours for their scientific research. Moreover, they follow a strict workout routine. Their mornings start with exercise since the lack of gravitational force weakens their muscles and bones. They use special machines to run and lift weights without needing gravity to stay in place. On the other hand, being on this spacecraft gives the chance to witness countless miracles. Astronauts often capture stunning images of lightning storms, oceans, and cities at night. Orbiting the Earth every 90 minutes, the station provides them with the extraordinary opportunity to view 16 sunrises and sunsets within a 24-hour day. In short, although life on the ISS involves various hardships, the experience is incredibly rewarding.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 5,
+      "source_page": 93,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q006",
+      "type": "single",
+      "question": "Which of the following is true about the ISS'",
+      "options": {
+        "A": "Astronauts rarely encounter physical difficulties while living on the ISS.",
+        "B": "It completes an orbit around the Earth every hour and a half.",
+        "C": "Only 16 sunsets and sunrises can be seen during the entire mission.",
+        "D": "There is no clear distinction between day and night on the ISS.",
+        "E": "The crew on the ISS is also trained to analyse weather conditions on Earth."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "91 TEST 17 Living on the International Space Station (ISS) offers a unique and challenging experience for astronauts. In zero gravity, simple everyday tasks become adventures. For example, water does not pour—it floats in small spheres, and even moving around requires the crew to grip handles on the walls to prevent them from drifting aimlessly. Mealtimes also differ; food arrives in sealed packages, and each bite must be controlled carefully to avoid floating away. There are other challenges too. Astronauts on the ISS must adapt to restricted spaces and work extended hours for their scientific research. Moreover, they follow a strict workout routine. Their mornings start with exercise since the lack of gravitational force weakens their muscles and bones. They use special machines to run and lift weights without needing gravity to stay in place. On the other hand, being on this spacecraft gives the chance to witness countless miracles. Astronauts often capture stunning images of lightning storms, oceans, and cities at night. Orbiting the Earth every 90 minutes, the station provides them with the extraordinary opportunity to view 16 sunrises and sunsets within a 24-hour day. In short, although life on the ISS involves various hardships, the experience is incredibly rewarding.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 6,
+      "source_page": 93,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q007",
+      "type": "single",
+      "question": "It is clear from the passage that parental resources ----.",
+      "options": {
+        "A": "might primarily benefit younger siblings in their early stages of life",
+        "B": "can be used more effectively through entertaining activities",
+        "C": "are less important than sibling interaction in determining IQ",
+        "D": "have little impact on the mental growth of later-born children",
+        "E": "are unevenly distributed among siblings, favouring the first child"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "92 TEST 17 The relationship between birth order and intelligence has fascinated scientists for a long time. Many theories have tried to explain how one’s position in the family affects personality and cognitive development. A study published in a prestigious journal takes a closer look at this correlation, focusing specifically on intelligence quotient (IQ). The research has analysed data from 20,000 people in multiple countries and found that birth order does affect IQ. First-born children generally have a slightly higher IQ than their younger siblings. However, the difference is small—about 1.5 IQ points on average. To explain this advantage, several hypotheses have been suggested. According to the most widely accepted theory, first-born children benefit more from parental resources, receiving greater mental stimulation during their early years. They spend more time with their parents reading together, playing educational games, and having conversations that encourage creative thinking, all of which contribute to their cognitive growth. Furthermore, older siblings often gain intellectual profit by acting as ‘teachers’ to their younger ones, which improves their own learning abilities. To conclude, the link between birth order and IQ could stem from sibling relationships and changes in parenting, particularly in supporting early cognitive development.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 7,
+      "source_page": 94,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q008",
+      "type": "single",
+      "question": "Which of the following can be said according to the passage'",
+      "options": {
+        "A": "Mental capability heavily depends on personal characteristics.",
+        "B": "Children can think creatively only if they participate in family discussions.",
+        "C": "Teaching helps the firstborns to strengthen their intellectual skills.",
+        "D": "Firstborns tend to have a considerably higher IQ than second-borns.",
+        "E": "Family dynamics are considered insignificant in influencing IQ scores."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "92 TEST 17 The relationship between birth order and intelligence has fascinated scientists for a long time. Many theories have tried to explain how one’s position in the family affects personality and cognitive development. A study published in a prestigious journal takes a closer look at this correlation, focusing specifically on intelligence quotient (IQ). The research has analysed data from 20,000 people in multiple countries and found that birth order does affect IQ. First-born children generally have a slightly higher IQ than their younger siblings. However, the difference is small—about 1.5 IQ points on average. To explain this advantage, several hypotheses have been suggested. According to the most widely accepted theory, first-born children benefit more from parental resources, receiving greater mental stimulation during their early years. They spend more time with their parents reading together, playing educational games, and having conversations that encourage creative thinking, all of which contribute to their cognitive growth. Furthermore, older siblings often gain intellectual profit by acting as ‘teachers’ to their younger ones, which improves their own learning abilities. To conclude, the link between birth order and IQ could stem from sibling relationships and changes in parenting, particularly in supporting early cognitive development.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 8,
+      "source_page": 94,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q009",
+      "type": "single",
+      "question": "The author’s primary purpose is to ----.",
+      "options": {
+        "A": "criticise the earlier studies on intelligence in terms of one’s position in the family",
+        "B": "persuade the reader that IQ can be assessed much more accurately in early childhood",
+        "C": "inform parents about the influence of external factors on brain development",
+        "D": "present findings from a study showing how IQ is connected to the order of birth",
+        "E": "prove that IQ scores can be misleading about one’s overall cognitive abilities"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "92 TEST 17 The relationship between birth order and intelligence has fascinated scientists for a long time. Many theories have tried to explain how one’s position in the family affects personality and cognitive development. A study published in a prestigious journal takes a closer look at this correlation, focusing specifically on intelligence quotient (IQ). The research has analysed data from 20,000 people in multiple countries and found that birth order does affect IQ. First-born children generally have a slightly higher IQ than their younger siblings. However, the difference is small—about 1.5 IQ points on average. To explain this advantage, several hypotheses have been suggested. According to the most widely accepted theory, first-born children benefit more from parental resources, receiving greater mental stimulation during their early years. They spend more time with their parents reading together, playing educational games, and having conversations that encourage creative thinking, all of which contribute to their cognitive growth. Furthermore, older siblings often gain intellectual profit by acting as ‘teachers’ to their younger ones, which improves their own learning abilities. To conclude, the link between birth order and IQ could stem from sibling relationships and changes in parenting, particularly in supporting early cognitive development.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 9,
+      "source_page": 94,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q010",
+      "type": "single",
+      "question": "Which of the following is the common characteristic of bacteria and viruses'",
+      "options": {
+        "A": "Both have the potential to cause illnesses in certain living beings.",
+        "B": "Both multiply uncontrollably if they are not blocked by medications.",
+        "C": "Both serve an essential function in the human digestive system.",
+        "D": "Both are complex organisms that require specific conditions to live.",
+        "E": "Both possess the same number of cells in their composition."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "93 TEST 17 Bacteria and viruses are microscopic organisms that can lead to various diseases in humans, animals, and plants. Although they have some similar properties, they differ significantly in structure, behaviour, and how they interact with the body. Bacteria are single-celled organisms that can live in diverse environments, from extreme heat to the human body. Not all bacteria are harmful; some are beneficial, such as those that aid digestion in the gut, yet the harmful ones can cause conditions like pneumonia or strep throat. Bacterial infections are typically treated with antibiotics. However, misuse or overuse of antibiotics can reduce their effectiveness, making some infections even harder to treat. Viruses, on the other hand, are much smaller and simpler than bacteria. They are not considered living organisms because they cannot reproduce on their own. Instead, they invade host cells and use the cells’ mechanisms to make more copies of themselves. Unlike bacteria, viruses do not respond to antibiotics. Therefore, antiviral medications are prescribed to fight against viral infections. In conclusion, bacteria and viruses are different in several aspects, so understanding their unique characteristics is key to developing a proper treatment approach.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 10,
+      "source_page": 95,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q011",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "It is impossible to fully understand the structures of viruses and bacteria.",
+        "B": "Some infections are incurable, whether they are viral or bacterial.",
+        "C": "The human body recovers faster when it is supported by antiviral medications.",
+        "D": "Pneumonia is an illness that can be healed with the help of antibiotics.",
+        "E": "Guts are the only place where friendly bacteria can survive."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "93 TEST 17 Bacteria and viruses are microscopic organisms that can lead to various diseases in humans, animals, and plants. Although they have some similar properties, they differ significantly in structure, behaviour, and how they interact with the body. Bacteria are single-celled organisms that can live in diverse environments, from extreme heat to the human body. Not all bacteria are harmful; some are beneficial, such as those that aid digestion in the gut, yet the harmful ones can cause conditions like pneumonia or strep throat. Bacterial infections are typically treated with antibiotics. However, misuse or overuse of antibiotics can reduce their effectiveness, making some infections even harder to treat. Viruses, on the other hand, are much smaller and simpler than bacteria. They are not considered living organisms because they cannot reproduce on their own. Instead, they invade host cells and use the cells’ mechanisms to make more copies of themselves. Unlike bacteria, viruses do not respond to antibiotics. Therefore, antiviral medications are prescribed to fight against viral infections. In conclusion, bacteria and viruses are different in several aspects, so understanding their unique characteristics is key to developing a proper treatment approach.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 11,
+      "source_page": 95,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q012",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "Why bacteria are more life-threatening and widespread than most viruses",
+        "B": "The complicated process of using antibiotics and antiviral medication for some infections",
+        "C": "How bacteria and viruses contribute to the spread of various infectious diseases",
+        "D": "The similarity of bacteria to viruses and the way each affects the overall health",
+        "E": "The distinctions between bacteria and viruses and how to treat infections caused by them"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "93 TEST 17 Bacteria and viruses are microscopic organisms that can lead to various diseases in humans, animals, and plants. Although they have some similar properties, they differ significantly in structure, behaviour, and how they interact with the body. Bacteria are single-celled organisms that can live in diverse environments, from extreme heat to the human body. Not all bacteria are harmful; some are beneficial, such as those that aid digestion in the gut, yet the harmful ones can cause conditions like pneumonia or strep throat. Bacterial infections are typically treated with antibiotics. However, misuse or overuse of antibiotics can reduce their effectiveness, making some infections even harder to treat. Viruses, on the other hand, are much smaller and simpler than bacteria. They are not considered living organisms because they cannot reproduce on their own. Instead, they invade host cells and use the cells’ mechanisms to make more copies of themselves. Unlike bacteria, viruses do not respond to antibiotics. Therefore, antiviral medications are prescribed to fight against viral infections. In conclusion, bacteria and viruses are different in several aspects, so understanding their unique characteristics is key to developing a proper treatment approach.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 12,
+      "source_page": 95,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q013",
+      "type": "single",
+      "question": "According to the passage, which of the following statements is not true about ringwoodite'",
+      "options": {
+        "A": "It can hold water in an unusual state that differs from the familiar ones.",
+        "B": "It may contain much more water than the total of all the Earth’s oceans.",
+        "C": "It was discovered through the analysis of seismic activities.",
+        "D": "It has an exceptional formation that can absorb vast amounts of water.",
+        "E": "It is mostly found in shallow soil layers close to the Earth’s surface."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "94 TEST 17 In 2014, scientists discovered a vast underground water reservoir located about 700 kilometres beneath the Earth’s surface. This huge water source is trapped in a layer made of a special mineral called ‘ringwoodite’. This mineral acts like a sponge, holding water in a way that is different from liquid, solid, or gas—it is in a fourth state. The geophysicist leading the research explained that ringwoodite can store large amounts of water under the Earth’s deep conditions thanks to its unique crystal structure. To make this discovery, researchers used seismic data from more than 2,000 seismometers across the United States. They detected unusual movements deep in the Earth, which showed that water was stored in ringwoodite. If the mineral has just 1% water, it could mean there is three times more water underground than in all the surface oceans combined. This exploration has led scientists to rethink the source of Earth’s water. The water may not have come from comets as previously thought. Instead, it could have reached the surface through geological activities.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 13,
+      "source_page": 96,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q014",
+      "type": "single",
+      "question": "It can be inferred from the passage that until 2014, ----.",
+      "options": {
+        "A": "geophysicists assumed that water on Earth was only present near the surface",
+        "B": "it was believed that the Earth’s water had originated from outer space",
+        "C": "geological processes beneath the Earth’s crust were not studied much",
+        "D": "there was too little understanding of the Earth’s deep, intense conditions",
+        "E": "scientists thought that minerals underground could not store any water"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "94 TEST 17 In 2014, scientists discovered a vast underground water reservoir located about 700 kilometres beneath the Earth’s surface. This huge water source is trapped in a layer made of a special mineral called ‘ringwoodite’. This mineral acts like a sponge, holding water in a way that is different from liquid, solid, or gas—it is in a fourth state. The geophysicist leading the research explained that ringwoodite can store large amounts of water under the Earth’s deep conditions thanks to its unique crystal structure. To make this discovery, researchers used seismic data from more than 2,000 seismometers across the United States. They detected unusual movements deep in the Earth, which showed that water was stored in ringwoodite. If the mineral has just 1% water, it could mean there is three times more water underground than in all the surface oceans combined. This exploration has led scientists to rethink the source of Earth’s water. The water may not have come from comets as previously thought. Instead, it could have reached the surface through geological activities.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 14,
+      "source_page": 96,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_17_q015",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "An In-Depth Analysis of Earth’s Oceanic Surface Waters",
+        "B": "How Ringwoodite Creates New Forms of Water",
+        "C": "The Seismic Impact of Earth’s Deep-Water Supply",
+        "D": "Discovering Earth’s Hidden Underground Water Reservoir",
+        "E": "The Comprehensive Examination of Earth’s Water Systems"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "94 TEST 17 In 2014, scientists discovered a vast underground water reservoir located about 700 kilometres beneath the Earth’s surface. This huge water source is trapped in a layer made of a special mineral called ‘ringwoodite’. This mineral acts like a sponge, holding water in a way that is different from liquid, solid, or gas—it is in a fourth state. The geophysicist leading the research explained that ringwoodite can store large amounts of water under the Earth’s deep conditions thanks to its unique crystal structure. To make this discovery, researchers used seismic data from more than 2,000 seismometers across the United States. They detected unusual movements deep in the Earth, which showed that water was stored in ringwoodite. If the mineral has just 1% water, it could mean there is three times more water underground than in all the surface oceans combined. This exploration has led scientists to rethink the source of Earth’s water. The water may not have come from comets as previously thought. Instead, it could have reached the surface through geological activities.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_17",
+      "source_question": 15,
+      "source_page": 96,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

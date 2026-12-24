@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_03",
+  "title": "Reading Test 3",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_03_q001",
+      "type": "single",
+      "question": "Which of the following can be said about the Bermuda Triangle'",
+      "options": {
+        "A": "It is avoided by ships and planes because of frequent disappearances.",
+        "B": "Some theories suggest trenches under the sea could cause unexplained events.",
+        "C": "Scientists have confirmed that unusual weather patterns caused all incidents.",
+        "D": "Travellers are warned to stay away due to confirmed dangers in the area.",
+        "E": "The only reason for strange events is caused by magnetic energy."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "20 TEST 3 A mystery region in the Atlantic Ocean is known as the Bermuda Triangle. It is located close to Miami, Puerto Rico, and Bermuda. There have been numerous unexplained disappearances of ships and planes in this area. Some people believe that unusual forces, like magnetic fields or strange weather, could cause these events. Others think they could be the result of human error or natural causes, such as strong currents or deep ocean trenches. Despite all these theories, scientists still do not have a precise explanation for the disappearances, yet the Bermuda Triangle never fails to attract people’s curiosity and imagination. Regardless of its mysteries, the Bermuda Triangle remains a heavily travelled part of the ocean, with many ships and planes safely passing through each year. Some researchers argue that media attention has made the Triangle’s dangers seem greater, adding to its reputation as a mysterious zone. However, true or not, this area continues to be a fascinating subject for scientific study and popular culture alike.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 1,
+      "source_page": 22,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q002",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "Because of strong currents, the Bermuda Triangle affects only ships in the area.",
+        "B": "Many people have stopped travelling through the Bermuda Triangle.",
+        "C": "The Bermuda Triangle fascinates people because of the lack of a proven explanation.",
+        "D": "The press contributes to the ignoring of stories concerning the Bermuda Triangle.",
+        "E": "Scientists are not interested in studying the Bermuda Triangle any more."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "20 TEST 3 A mystery region in the Atlantic Ocean is known as the Bermuda Triangle. It is located close to Miami, Puerto Rico, and Bermuda. There have been numerous unexplained disappearances of ships and planes in this area. Some people believe that unusual forces, like magnetic fields or strange weather, could cause these events. Others think they could be the result of human error or natural causes, such as strong currents or deep ocean trenches. Despite all these theories, scientists still do not have a precise explanation for the disappearances, yet the Bermuda Triangle never fails to attract people’s curiosity and imagination. Regardless of its mysteries, the Bermuda Triangle remains a heavily travelled part of the ocean, with many ships and planes safely passing through each year. Some researchers argue that media attention has made the Triangle’s dangers seem greater, adding to its reputation as a mysterious zone. However, true or not, this area continues to be a fascinating subject for scientific study and popular culture alike.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 2,
+      "source_page": 22,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q003",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "How scientists proved the dangers of the Bermuda Triangle",
+        "B": "The effects of natural events on travel in the Atlantic Ocean",
+        "C": "The recent discovery of the reason for the disappearances in the Bermuda Triangle",
+        "D": "The beliefs and interests surrounding the Bermuda Triangle’s mysteries",
+        "E": "Why planes and ships have stopped travelling near Bermuda"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "20 TEST 3 A mystery region in the Atlantic Ocean is known as the Bermuda Triangle. It is located close to Miami, Puerto Rico, and Bermuda. There have been numerous unexplained disappearances of ships and planes in this area. Some people believe that unusual forces, like magnetic fields or strange weather, could cause these events. Others think they could be the result of human error or natural causes, such as strong currents or deep ocean trenches. Despite all these theories, scientists still do not have a precise explanation for the disappearances, yet the Bermuda Triangle never fails to attract people’s curiosity and imagination. Regardless of its mysteries, the Bermuda Triangle remains a heavily travelled part of the ocean, with many ships and planes safely passing through each year. Some researchers argue that media attention has made the Triangle’s dangers seem greater, adding to its reputation as a mysterious zone. However, true or not, this area continues to be a fascinating subject for scientific study and popular culture alike.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 3,
+      "source_page": 22,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q004",
+      "type": "single",
+      "question": "It can be understood from the passage that space travel ----.",
+      "options": {
+        "A": "has become completely safe due to modern technology",
+        "B": "only focuses on space tourism as a result of its popularity",
+        "C": "is organised for only wealthy people and big companies",
+        "D": "presents opportunities for discovering different lives and settling on other planets",
+        "E": "no longer offers a challenge for astronauts to journey long distances"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "21 TEST 3 Exploring space allows us to expand our understanding, search for life on other planets, and even consider the possibility of living on Mars. Technological advancements, such as reusable rockets, have made space travel more affordable and efficient. These developments could lead to more frequent missions and open the door for space tourism. On the other hand, space travel can be extremely dangerous. For instance, astronauts face health risks from radiation and the lack of gravity—the force that causes things to drop to the ground, which weakens bones and muscles. The vast distances between planets also pose a challenge, making it difficult to send people on long-term missions. Furthermore, there are environmental concerns, such as the growing problem of space junk, which could damage spacecraft. Despite these difficulties, space travel keeps inspiring innovations and holds the potential for discoveries in science, technology, and human exploration.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 4,
+      "source_page": 23,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q005",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "Environmental issues such as space junk do not cause a problem during space travel.",
+        "B": "Reusable rockets have increased the cost of space travel.",
+        "C": "Astronauts are unaffected by radiation and the absence of gravity in space.",
+        "D": "Space travel has the possibility for new scientific breakthroughs.",
+        "E": "With the current technology, living on Mars seems like a dream."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "21 TEST 3 Exploring space allows us to expand our understanding, search for life on other planets, and even consider the possibility of living on Mars. Technological advancements, such as reusable rockets, have made space travel more affordable and efficient. These developments could lead to more frequent missions and open the door for space tourism. On the other hand, space travel can be extremely dangerous. For instance, astronauts face health risks from radiation and the lack of gravity—the force that causes things to drop to the ground, which weakens bones and muscles. The vast distances between planets also pose a challenge, making it difficult to send people on long-term missions. Furthermore, there are environmental concerns, such as the growing problem of space junk, which could damage spacecraft. Despite these difficulties, space travel keeps inspiring innovations and holds the potential for discoveries in science, technology, and human exploration.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 5,
+      "source_page": 23,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q006",
+      "type": "single",
+      "question": "What is the primary purpose of the author'",
+      "options": {
+        "A": "To argue that space travel is too dangerous to continue",
+        "B": "To emphasise the enormous expenses that space tourism places on governments",
+        "C": "To highlight both the benefits and difficulties associated with space exploration",
+        "D": "To suggest that astronauts should take measures for the lack of gravity",
+        "E": "To explain why space missions have become less frequent over time"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "21 TEST 3 Exploring space allows us to expand our understanding, search for life on other planets, and even consider the possibility of living on Mars. Technological advancements, such as reusable rockets, have made space travel more affordable and efficient. These developments could lead to more frequent missions and open the door for space tourism. On the other hand, space travel can be extremely dangerous. For instance, astronauts face health risks from radiation and the lack of gravity—the force that causes things to drop to the ground, which weakens bones and muscles. The vast distances between planets also pose a challenge, making it difficult to send people on long-term missions. Furthermore, there are environmental concerns, such as the growing problem of space junk, which could damage spacecraft. Despite these difficulties, space travel keeps inspiring innovations and holds the potential for discoveries in science, technology, and human exploration.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 6,
+      "source_page": 23,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q007",
+      "type": "single",
+      "question": "It is clearly pointed out in the passage that vertical farming ----.",
+      "options": {
+        "A": "makes it possible to grow any sort of plants without the need for sunshine or water",
+        "B": "requires no special building materials or technology",
+        "C": "is practicable mostly on vast agricultural lands near cities and metropolitan areas",
+        "D": "helps produce food close to urban areas, reducing transportation needs",
+        "E": "works well only in countries with warm climates"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "22 TEST 3 Vertical farming is a new way of growing food in cities. Instead of using large fields, farmers produce crops in tall buildings or towers. More food can be grown in less space thanks to this method. Vertical farms are often found inside buildings where light, temperature, and water can be controlled. In this way, it is possible to grow food all year round, even in bad weather. Moreover, it helps produce fresh food close to where people live. This reduces the need for long-distance transport, which cuts down pollution from lorries and aeroplanes. Vertical farms use less water than traditional farming, as water can be recycled. They also do not need pesticides, making the food healthier and better for the environment. Vertical farming can be expensive to start because of the cost of technology, lights, and building space. Yet, as more farmers become interested in this method, experts believe the costs will fall. As a conclusion, many cities around the world are trying vertical farming to help provide food for their growing populations.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 7,
+      "source_page": 24,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q008",
+      "type": "single",
+      "question": "The underlined phrasal verb ‘cuts down’ is closest in meaning to ----.",
+      "options": {
+        "A": "rises",
+        "B": "focuses",
+        "C": "reduces",
+        "D": "improves",
+        "E": "ignores"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "22 TEST 3 Vertical farming is a new way of growing food in cities. Instead of using large fields, farmers produce crops in tall buildings or towers. More food can be grown in less space thanks to this method. Vertical farms are often found inside buildings where light, temperature, and water can be controlled. In this way, it is possible to grow food all year round, even in bad weather. Moreover, it helps produce fresh food close to where people live. This reduces the need for long-distance transport, which cuts down pollution from lorries and aeroplanes. Vertical farms use less water than traditional farming, as water can be recycled. They also do not need pesticides, making the food healthier and better for the environment. Vertical farming can be expensive to start because of the cost of technology, lights, and building space. Yet, as more farmers become interested in this method, experts believe the costs will fall. As a conclusion, many cities around the world are trying vertical farming to help provide food for their growing populations.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 8,
+      "source_page": 24,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q009",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "Vertical farms rely on pesticides to grow healthy food.",
+        "B": "More water is used in vertical farming than in traditional agriculture.",
+        "C": "Vertical farming is not yet being used in any cities.",
+        "D": "Vertical farms are an economical way of growing food in large areas.",
+        "E": "Fresh food can be provided throughout the year in vertical farming."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "22 TEST 3 Vertical farming is a new way of growing food in cities. Instead of using large fields, farmers produce crops in tall buildings or towers. More food can be grown in less space thanks to this method. Vertical farms are often found inside buildings where light, temperature, and water can be controlled. In this way, it is possible to grow food all year round, even in bad weather. Moreover, it helps produce fresh food close to where people live. This reduces the need for long-distance transport, which cuts down pollution from lorries and aeroplanes. Vertical farms use less water than traditional farming, as water can be recycled. They also do not need pesticides, making the food healthier and better for the environment. Vertical farming can be expensive to start because of the cost of technology, lights, and building space. Yet, as more farmers become interested in this method, experts believe the costs will fall. As a conclusion, many cities around the world are trying vertical farming to help provide food for their growing populations.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 9,
+      "source_page": 24,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q010",
+      "type": "single",
+      "question": "According to the passage, The Harbin International Ice and Snow Sculpture Festival ----.",
+      "options": {
+        "A": "features sculptures made of artificial materials that are similar to ice",
+        "B": "attracts visitors from all over the world to see ice and snow sculptures",
+        "C": "includes only traditional sculptures of ancient Chinese art",
+        "D": "takes place in an area with a climate where visitors do not need to wear thick clothes",
+        "E": "consists of sculptures representing classic Chinese architecture and patterns"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "23 TEST 3 The Harbin International Ice and Snow Sculpture Festival is one of the largest winter festivals in the world. Every year, people from all around the world travel to Harbin, a city in northern China, to see the incredible ice and snow sculptures. Artists create huge sculptures out of ice blocks taken from the nearby Songhua River. These include famous buildings, animals, and even popular cartoon characters. Many of them are lit with colourful lights, making them look magical at night. Some of the ice structures are large enough for visitors to walk inside, and others have slides made of ice for people to enjoy. The festival also includes activities such as ice swimming, skating, and sledging. Visitors can try traditional Chinese food and enjoy local music and dance performances as well. With temperatures dropping as low as -30°C, visitors need to dress warmly to enjoy the attractions. Overall, the Harbin Ice and Snow Sculpture Festival brings people together to celebrate winter and showcases the amazing art that can be created from ice and snow.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 10,
+      "source_page": 25,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q011",
+      "type": "single",
+      "question": "Which of the following is true about the festival'",
+      "options": {
+        "A": "The sculptures are made of lightweight materials that can easily be moved.",
+        "B": "The sculptures are difficult to see at night because of poor lighting.",
+        "C": "Local people participate in the festival, as it is not well-known internationally.",
+        "D": "The visitors are not allowed to touch ice structures or walk inside.",
+        "E": "The festival offers visitors a chance to experience local food and music."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "23 TEST 3 The Harbin International Ice and Snow Sculpture Festival is one of the largest winter festivals in the world. Every year, people from all around the world travel to Harbin, a city in northern China, to see the incredible ice and snow sculptures. Artists create huge sculptures out of ice blocks taken from the nearby Songhua River. These include famous buildings, animals, and even popular cartoon characters. Many of them are lit with colourful lights, making them look magical at night. Some of the ice structures are large enough for visitors to walk inside, and others have slides made of ice for people to enjoy. The festival also includes activities such as ice swimming, skating, and sledging. Visitors can try traditional Chinese food and enjoy local music and dance performances as well. With temperatures dropping as low as -30°C, visitors need to dress warmly to enjoy the attractions. Overall, the Harbin Ice and Snow Sculpture Festival brings people together to celebrate winter and showcases the amazing art that can be created from ice and snow.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 11,
+      "source_page": 25,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q012",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The history of traditional ice sculpture art in China",
+        "B": "Famous winter festivals around the world",
+        "C": "How to slide and make ice sculptures in winter",
+        "D": "The features and attractions of the Harbin Festival",
+        "E": "The best foods to try in Harbin, China"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "23 TEST 3 The Harbin International Ice and Snow Sculpture Festival is one of the largest winter festivals in the world. Every year, people from all around the world travel to Harbin, a city in northern China, to see the incredible ice and snow sculptures. Artists create huge sculptures out of ice blocks taken from the nearby Songhua River. These include famous buildings, animals, and even popular cartoon characters. Many of them are lit with colourful lights, making them look magical at night. Some of the ice structures are large enough for visitors to walk inside, and others have slides made of ice for people to enjoy. The festival also includes activities such as ice swimming, skating, and sledging. Visitors can try traditional Chinese food and enjoy local music and dance performances as well. With temperatures dropping as low as -30°C, visitors need to dress warmly to enjoy the attractions. Overall, the Harbin Ice and Snow Sculpture Festival brings people together to celebrate winter and showcases the amazing art that can be created from ice and snow.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 12,
+      "source_page": 25,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q013",
+      "type": "single",
+      "question": "Which could be understood from the passage'",
+      "options": {
+        "A": "Natural fabrics consume more resources, such as water and electricity.",
+        "B": "The fashion industry is doubtful about using organic cotton.",
+        "C": "Biodegradable fabrics can pollute the environment just like synthetic fabrics.",
+        "D": "Polyester and nylon take a few months to decompose.",
+        "E": "The use of biodegradable fabrics can help reduce waste."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "24 TEST 3 The fashion industry produces a lot of waste each year, often from clothing that ends up in landfills—places where waste is buried. To help reduce this waste, some designers are now using biodegradable fabrics. These materials, such as organic cotton, hemp, and bamboo, can biodegrade under suitable conditions and may help reduce textile waste. Biodegradable fabrics can take just a few months or years to return to the earth. However, synthetic fabrics, such as polyester or nylon, can take hundreds of years to decompose. This process is important because many clothes release harmful chemicals as they break down. Moreover, these biodegradable fabrics often require less energy and water to produce, which makes them a more sustainable choice. By using these natural materials, the fashion industry can lower its negative impact on the planet. While biodegradable fabrics can be more expensive, more companies are investing in them as people become aware of the need for eco-friendly fashion options. In this way, the use of biodegradable fabrics can make a big difference in reducing waste and protecting the environment.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 13,
+      "source_page": 26,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q014",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "The fashion industry has completely stopped using synthetic materials.",
+        "B": "Synthetic materials decompose at the same rate as biodegradable fabrics.",
+        "C": "Some companies have already started to use natural materials due to rising awareness.",
+        "D": "Organic cotton and hemp are not suitable for making fashionable clothing.",
+        "E": "The only reason for choosing biodegradable textiles is their lower production costs."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "24 TEST 3 The fashion industry produces a lot of waste each year, often from clothing that ends up in landfills—places where waste is buried. To help reduce this waste, some designers are now using biodegradable fabrics. These materials, such as organic cotton, hemp, and bamboo, can biodegrade under suitable conditions and may help reduce textile waste. Biodegradable fabrics can take just a few months or years to return to the earth. However, synthetic fabrics, such as polyester or nylon, can take hundreds of years to decompose. This process is important because many clothes release harmful chemicals as they break down. Moreover, these biodegradable fabrics often require less energy and water to produce, which makes them a more sustainable choice. By using these natural materials, the fashion industry can lower its negative impact on the planet. While biodegradable fabrics can be more expensive, more companies are investing in them as people become aware of the need for eco-friendly fashion options. In this way, the use of biodegradable fabrics can make a big difference in reducing waste and protecting the environment.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 14,
+      "source_page": 26,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_03_q015",
+      "type": "single",
+      "question": "What is the author’s attitude towards biodegradable fabrics'",
+      "options": {
+        "A": "Cautious",
+        "B": "Uninterested",
+        "C": "Positive",
+        "D": "Critical",
+        "E": "Neutral"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "24 TEST 3 The fashion industry produces a lot of waste each year, often from clothing that ends up in landfills—places where waste is buried. To help reduce this waste, some designers are now using biodegradable fabrics. These materials, such as organic cotton, hemp, and bamboo, can biodegrade under suitable conditions and may help reduce textile waste. Biodegradable fabrics can take just a few months or years to return to the earth. However, synthetic fabrics, such as polyester or nylon, can take hundreds of years to decompose. This process is important because many clothes release harmful chemicals as they break down. Moreover, these biodegradable fabrics often require less energy and water to produce, which makes them a more sustainable choice. By using these natural materials, the fashion industry can lower its negative impact on the planet. While biodegradable fabrics can be more expensive, more companies are investing in them as people become aware of the need for eco-friendly fashion options. In this way, the use of biodegradable fabrics can make a big difference in reducing waste and protecting the environment.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_03",
+      "source_question": 15,
+      "source_page": 26,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

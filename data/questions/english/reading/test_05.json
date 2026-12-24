@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_05",
+  "title": "Reading Test 5",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_05_q001",
+      "type": "single",
+      "question": "It can be understood from the passage that technology ----.",
+      "options": {
+        "A": "has only changed written communication",
+        "B": "rarely makes people connect with others",
+        "C": "has decreased the use of all language skills",
+        "D": "has led to quicker and simpler communication",
+        "E": "helps traditional language learning methods to develop"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "30 Technology has an important effect on how we use and learn languages today. With the rise of the Internet and social media, communication has become faster and easier. Additionally, technology has completely changed language learning methods. Many apps have made it possible for anyone with a smartphone to start learning a new language, regardless of their location or background. These apps offer flexible schedules—which allow users to study and learn at their own pace—in addition to interactive lessons and instant feedback. Some online platforms also connect people from different countries, enabling them to practise languages with native speakers. However, technology has raised concerns about the potential decline in traditional language learning approaches. Instead of focusing on improving skills, many rely on technology to correct their mistakes, which could weaken their overall language abilities. To sum up, technology brings new ways to learn languages, but it is still important to use traditional methods to build strong language skills.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 1,
+      "source_page": 32,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q002",
+      "type": "single",
+      "question": "One benefit of language learning apps mentioned in the paragraph is that they ----.",
+      "options": {
+        "A": "do not require people to have a smartphone to use them",
+        "B": "make it easier to speak the language in a traditional way",
+        "C": "enable people to study languages independently everywhere",
+        "D": "teach students how to compare traditional and modern languages",
+        "E": "offer the opportunity to speak like a native in a short time"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "30 Technology has an important effect on how we use and learn languages today. With the rise of the Internet and social media, communication has become faster and easier. Additionally, technology has completely changed language learning methods. Many apps have made it possible for anyone with a smartphone to start learning a new language, regardless of their location or background. These apps offer flexible schedules—which allow users to study and learn at their own pace—in addition to interactive lessons and instant feedback. Some online platforms also connect people from different countries, enabling them to practise languages with native speakers. However, technology has raised concerns about the potential decline in traditional language learning approaches. Instead of focusing on improving skills, many rely on technology to correct their mistakes, which could weaken their overall language abilities. To sum up, technology brings new ways to learn languages, but it is still important to use traditional methods to build strong language skills.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 2,
+      "source_page": 32,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q003",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The influence of technology on language learning",
+        "B": "The advantages and disadvantages of using language learning apps",
+        "C": "The development of digital language tools",
+        "D": "The comparison between traditional learning methods and modern ones",
+        "E": "The importance of learning a new language"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "30 Technology has an important effect on how we use and learn languages today. With the rise of the Internet and social media, communication has become faster and easier. Additionally, technology has completely changed language learning methods. Many apps have made it possible for anyone with a smartphone to start learning a new language, regardless of their location or background. These apps offer flexible schedules—which allow users to study and learn at their own pace—in addition to interactive lessons and instant feedback. Some online platforms also connect people from different countries, enabling them to practise languages with native speakers. However, technology has raised concerns about the potential decline in traditional language learning approaches. Instead of focusing on improving skills, many rely on technology to correct their mistakes, which could weaken their overall language abilities. To sum up, technology brings new ways to learn languages, but it is still important to use traditional methods to build strong language skills.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 3,
+      "source_page": 32,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q004",
+      "type": "single",
+      "question": "What is the reason for the unpopularity of hydrogen cars according to the passage'",
+      "options": {
+        "A": "A lack of interest from governments and companies",
+        "B": "High energy consumption of hydrogen fuel cells",
+        "C": "High cost of building hydrogen refuelling stations",
+        "D": "The difficulty in manufacturing hydrogen fuel cell vehicles",
+        "E": "The limited availability of hydrogen as a natural resource"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "31 TEST 5 Hydrogen cars are a cleaner and more sustainable option than regular cars, with benefits for both the environment and travel. These cars produce electricity by combining hydrogen and oxygen. Unlike petrol-powered cars, they only give off water vapour, which is less harmful for the environment. Hydrogen cars also refuel faster than electric cars, which makes them a good choice for long trips. Another benefit is that hydrogen is a common fuel that can be made from renewable sources, helping reduce the use of fossil fuels. Governments and companies are working together to build hydrogen stations along major roads so that people can travel long distances without using regular fuels. However, building these stations is expensive, and there are not many yet. This makes it hard for hydrogen cars to become more popular. Even so, investment in hydrogen technology is increasing because it helps fight climate change and pollution. Experts think that as the technology gets cheaper and more stations are built, hydrogen highways could reduce greenhouse gases and make energy use more sustainable.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 4,
+      "source_page": 33,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q005",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "Hydrogen highways have been used for many years.",
+        "B": "Vehicles that run on petrol send pollutants into the air.",
+        "C": "Climate change can be stopped by only building hydrogen highways.",
+        "D": "Hydrogen cars are faster than petrol-powered cars.",
+        "E": "The use of fossil fuels is the most important environmental problem."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "31 TEST 5 Hydrogen cars are a cleaner and more sustainable option than regular cars, with benefits for both the environment and travel. These cars produce electricity by combining hydrogen and oxygen. Unlike petrol-powered cars, they only give off water vapour, which is less harmful for the environment. Hydrogen cars also refuel faster than electric cars, which makes them a good choice for long trips. Another benefit is that hydrogen is a common fuel that can be made from renewable sources, helping reduce the use of fossil fuels. Governments and companies are working together to build hydrogen stations along major roads so that people can travel long distances without using regular fuels. However, building these stations is expensive, and there are not many yet. This makes it hard for hydrogen cars to become more popular. Even so, investment in hydrogen technology is increasing because it helps fight climate change and pollution. Experts think that as the technology gets cheaper and more stations are built, hydrogen highways could reduce greenhouse gases and make energy use more sustainable.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 5,
+      "source_page": 33,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q006",
+      "type": "single",
+      "question": "The underlined phrasal verb ‘give off’ is closest in meaning to ----.",
+      "options": {
+        "A": "decrease",
+        "B": "store",
+        "C": "contain",
+        "D": "absorb",
+        "E": "release"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "31 TEST 5 Hydrogen cars are a cleaner and more sustainable option than regular cars, with benefits for both the environment and travel. These cars produce electricity by combining hydrogen and oxygen. Unlike petrol-powered cars, they only give off water vapour, which is less harmful for the environment. Hydrogen cars also refuel faster than electric cars, which makes them a good choice for long trips. Another benefit is that hydrogen is a common fuel that can be made from renewable sources, helping reduce the use of fossil fuels. Governments and companies are working together to build hydrogen stations along major roads so that people can travel long distances without using regular fuels. However, building these stations is expensive, and there are not many yet. This makes it hard for hydrogen cars to become more popular. Even so, investment in hydrogen technology is increasing because it helps fight climate change and pollution. Experts think that as the technology gets cheaper and more stations are built, hydrogen highways could reduce greenhouse gases and make energy use more sustainable.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 6,
+      "source_page": 33,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q007",
+      "type": "single",
+      "question": "It is pointed out in the passage that Senet ----.",
+      "options": {
+        "A": "has been modernised by Egyptians recently",
+        "B": "has exactly the same rules as modern board games",
+        "C": "can be seen in all the tombs of ancient Egyptians",
+        "D": "is a board game played only in old times",
+        "E": "is known to have been played over five thousand years ago"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "32 TEST 5 Senet is one of the oldest board games in history, going back to ancient Egypt around 3100 BCE. It was played on a board with thirty squares in three rows of ten. Players used small wooden pieces and threw sticks or bones, like dice, to decide how many spaces to move. Although the exact rules have been lost, the game likely involved strategic elements, such as blocking the opponent’s pieces, similar to modern board games. Senet boards and pieces have been found in the tombs of wealthy Egyptians, showing the game’s importance. Some of them were made with precious materials like ivory or gold, so it can be understood that only the rich and powerful could afford them. Today, archaeologists have rebuilt the boards based on what they found in the ancient tombs. All these findings give us a better understanding of Egyptian life and a connection with ancient history; thus, we feel closer to a civilisation from the 31st century BCE.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 7,
+      "source_page": 34,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q008",
+      "type": "single",
+      "question": "One can conclude from the passage that ----.",
+      "options": {
+        "A": "information about modern Egypt can be obtained via Senet",
+        "B": "not all people in Egypt could play Senet",
+        "C": "Senet was played by using a dice",
+        "D": "Senet improved players’ physical strength",
+        "E": "archaeologists changed the rules of the original game"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "32 TEST 5 Senet is one of the oldest board games in history, going back to ancient Egypt around 3100 BCE. It was played on a board with thirty squares in three rows of ten. Players used small wooden pieces and threw sticks or bones, like dice, to decide how many spaces to move. Although the exact rules have been lost, the game likely involved strategic elements, such as blocking the opponent’s pieces, similar to modern board games. Senet boards and pieces have been found in the tombs of wealthy Egyptians, showing the game’s importance. Some of them were made with precious materials like ivory or gold, so it can be understood that only the rich and powerful could afford them. Today, archaeologists have rebuilt the boards based on what they found in the ancient tombs. All these findings give us a better understanding of Egyptian life and a connection with ancient history; thus, we feel closer to a civilisation from the 31st century BCE.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 8,
+      "source_page": 34,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q009",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "The Influence of Senet on Modern Games",
+        "B": "A Board Game of Ancient Civilisations",
+        "C": "The Development of Board Games",
+        "D": "Senet: A Connection to Ancient Egypt",
+        "E": "The Rise of Senet in Egypt"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "32 TEST 5 Senet is one of the oldest board games in history, going back to ancient Egypt around 3100 BCE. It was played on a board with thirty squares in three rows of ten. Players used small wooden pieces and threw sticks or bones, like dice, to decide how many spaces to move. Although the exact rules have been lost, the game likely involved strategic elements, such as blocking the opponent’s pieces, similar to modern board games. Senet boards and pieces have been found in the tombs of wealthy Egyptians, showing the game’s importance. Some of them were made with precious materials like ivory or gold, so it can be understood that only the rich and powerful could afford them. Today, archaeologists have rebuilt the boards based on what they found in the ancient tombs. All these findings give us a better understanding of Egyptian life and a connection with ancient history; thus, we feel closer to a civilisation from the 31st century BCE.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 9,
+      "source_page": 34,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q010",
+      "type": "single",
+      "question": "What can be said about the significance of the opening line, “It was the best of times, it was the worst of times.”'",
+      "options": {
+        "A": "It suggests a focus on romantic relationships.",
+        "B": "It highlights the division between personal happiness and public suffering.",
+        "C": "It introduces the theme of conflicting conditions in the story.",
+        "D": "It indicates a pessimistic outlook on the French Revolution.",
+        "E": "It reflects Charles Dickens’s personal experiences."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "33 TEST 5 A Tale of Two Cities, written by Charles Dickens in 1859, is set in the years before and during the French Revolution. The story takes place in two cities, London and Paris, which represent two very different worlds. In the novel, we meet Charles Darnay, a French aristocrat who leaves his wealth and title behind to start a new life in England. He wants to escape the unfair treatment of the poor by the rich in France. Another main character is Sydney Carton, a British lawyer who feels disappointed with his life. Although Carton and Darnay seem very different, their lives become connected in surprising ways. The novel opens with the famous line, “It was the best of times, it was the worst of times.” This line reflects the contrasts in the story, such as wealth and poverty, love and hate, as well as peace and conflict. Dickens shows how these opposites shape the lives of people in both cities. With exciting scenes, emotional moments, and vivid descriptions, A Tale of Two Cities captures readers’ attention while showing the effects of a revolution on the two communities. It is one of Dickens’s most popular novels and continues to be widely read today.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 10,
+      "source_page": 35,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q011",
+      "type": "single",
+      "question": "What can be inferred from the passage about Charles Darnay’s character'",
+      "options": {
+        "A": "He is primarily motivated by a hope for wealth and status.",
+        "B": "He cares deeply about social justice and fairness.",
+        "C": "He is not interested in the struggles of others.",
+        "D": "He seeks power through his legal connections in England.",
+        "E": "He is not satisfied with his life and job in France."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "33 TEST 5 A Tale of Two Cities, written by Charles Dickens in 1859, is set in the years before and during the French Revolution. The story takes place in two cities, London and Paris, which represent two very different worlds. In the novel, we meet Charles Darnay, a French aristocrat who leaves his wealth and title behind to start a new life in England. He wants to escape the unfair treatment of the poor by the rich in France. Another main character is Sydney Carton, a British lawyer who feels disappointed with his life. Although Carton and Darnay seem very different, their lives become connected in surprising ways. The novel opens with the famous line, “It was the best of times, it was the worst of times.” This line reflects the contrasts in the story, such as wealth and poverty, love and hate, as well as peace and conflict. Dickens shows how these opposites shape the lives of people in both cities. With exciting scenes, emotional moments, and vivid descriptions, A Tale of Two Cities captures readers’ attention while showing the effects of a revolution on the two communities. It is one of Dickens’s most popular novels and continues to be widely read today.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 11,
+      "source_page": 35,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q012",
+      "type": "single",
+      "question": "What is the main purpose of the author in this passage'",
+      "options": {
+        "A": "To explain why A Tale of Two Cities has become so popular",
+        "B": "To describe the French Revolution in detail",
+        "C": "To introduce the key themes and characters of A Tale of Two Cities",
+        "D": "To discuss the differences between the cities of London and Paris",
+        "E": "To compare Charles Dickens’s novels"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "33 TEST 5 A Tale of Two Cities, written by Charles Dickens in 1859, is set in the years before and during the French Revolution. The story takes place in two cities, London and Paris, which represent two very different worlds. In the novel, we meet Charles Darnay, a French aristocrat who leaves his wealth and title behind to start a new life in England. He wants to escape the unfair treatment of the poor by the rich in France. Another main character is Sydney Carton, a British lawyer who feels disappointed with his life. Although Carton and Darnay seem very different, their lives become connected in surprising ways. The novel opens with the famous line, “It was the best of times, it was the worst of times.” This line reflects the contrasts in the story, such as wealth and poverty, love and hate, as well as peace and conflict. Dickens shows how these opposites shape the lives of people in both cities. With exciting scenes, emotional moments, and vivid descriptions, A Tale of Two Cities captures readers’ attention while showing the effects of a revolution on the two communities. It is one of Dickens’s most popular novels and continues to be widely read today.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 12,
+      "source_page": 35,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q013",
+      "type": "single",
+      "question": "According to the passage, which of the following is true about capoeira'",
+      "options": {
+        "A": "It was first used as a form of self-defence, which seemed like a dance.",
+        "B": "It was created to entertain Brazilian people at festivals.",
+        "C": "It focuses mainly on physical strength rather than flexibility.",
+        "D": "It is silently performed by dancers in a big circle called roda.",
+        "E": "It is a traditional martial art that developed in Africa in the 1600s."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "34 TEST 5 Capoeira is a unique martial art that comes from Brazil. It combines elements of dance, acrobatics, and music, which makes it different from many other fighting styles. It was created by enslaved Africans in Brazil during the 16th century. They developed this art form as a way to practise self-defence. They were pretending to dance so they could avoid getting in trouble. In capoeira, movements are smooth and rhythmic. Performers form a circle called a roda, where they take turns showing their skills. The kicks and flips in this practice are impressive, and they require a lot of strength and flexibility. It is not just about fighting; it is also about creativity and self-expression. Another important part of this performance is the music that goes along with it. Traditional instruments like the berimbau, a single-stringed instrument, and drums are played during practice and performances. This music brings everyone together and adds to the excitement. This helps build a strong sense of community and maintain cultural traditions. People who practise capoeira enjoy both the physical activity and the chance to connect with others.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 13,
+      "source_page": 36,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q014",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "Capoeira can help people show their own style and personality.",
+        "B": "Traditional instruments helped Brazilians to develop their dance skills.",
+        "C": "The berimbau is the instrument that made capoeira popular.",
+        "D": "Capoeira is a fighting style that has lost its popularity recently.",
+        "E": "Africans in Brazil were not strong and flexible enough to fight."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "34 TEST 5 Capoeira is a unique martial art that comes from Brazil. It combines elements of dance, acrobatics, and music, which makes it different from many other fighting styles. It was created by enslaved Africans in Brazil during the 16th century. They developed this art form as a way to practise self-defence. They were pretending to dance so they could avoid getting in trouble. In capoeira, movements are smooth and rhythmic. Performers form a circle called a roda, where they take turns showing their skills. The kicks and flips in this practice are impressive, and they require a lot of strength and flexibility. It is not just about fighting; it is also about creativity and self-expression. Another important part of this performance is the music that goes along with it. Traditional instruments like the berimbau, a single-stringed instrument, and drums are played during practice and performances. This music brings everyone together and adds to the excitement. This helps build a strong sense of community and maintain cultural traditions. People who practise capoeira enjoy both the physical activity and the chance to connect with others.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 14,
+      "source_page": 36,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_05_q015",
+      "type": "single",
+      "question": "What is the author’s attitude towards capoeira'",
+      "options": {
+        "A": "Pessimistic",
+        "B": "Admiring",
+        "C": "Critical",
+        "D": "Disapproving",
+        "E": "Neutral"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "34 TEST 5 Capoeira is a unique martial art that comes from Brazil. It combines elements of dance, acrobatics, and music, which makes it different from many other fighting styles. It was created by enslaved Africans in Brazil during the 16th century. They developed this art form as a way to practise self-defence. They were pretending to dance so they could avoid getting in trouble. In capoeira, movements are smooth and rhythmic. Performers form a circle called a roda, where they take turns showing their skills. The kicks and flips in this practice are impressive, and they require a lot of strength and flexibility. It is not just about fighting; it is also about creativity and self-expression. Another important part of this performance is the music that goes along with it. Traditional instruments like the berimbau, a single-stringed instrument, and drums are played during practice and performances. This music brings everyone together and adds to the excitement. This helps build a strong sense of community and maintain cultural traditions. People who practise capoeira enjoy both the physical activity and the chance to connect with others.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_05",
+      "source_question": 15,
+      "source_page": 36,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

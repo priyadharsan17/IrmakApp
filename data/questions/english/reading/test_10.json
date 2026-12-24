@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_10",
+  "title": "Reading Test 10",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_10_q001",
+      "type": "single",
+      "question": "One can understand from the passage that ----.",
+      "options": {
+        "A": "televisions and their purposes have remained mostly unchanged",
+        "B": "Philo Farnsworth’s invention had immediate and global success in the entertainment market",
+        "C": "colour televisions were available but not well known until the 1960s",
+        "D": "televisions were initially designed for household use in America",
+        "E": "the focus of television technology has always been on its size and quality"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "55 TEST 10 Television is an essential part of entertainment in many homes around the world. An American inventor, Philo Farnsworth, invented the first fully electronic television system in 1927. Farnsworth was just 21 years old when he successfully transmitted the first electronic television image. His invention scanned images and projected them onto a screen using an electric light. At the time, televisions were large and difficult to move, and the picture quality was quite poor. In the 1950s, television became more common in homes as companies began to make smaller, more affordable sets. Over the years, technology improved, and colour televisions became popular in the 1960s. Today’s televisions, or rather smart TVs, are slim and have advanced screens. They can connect to the Internet, stream films, and even support video games. With the rise of these devices, televisions have become much more than just a way to watch programmes; they serve as a centre for information, communication, and entertainment.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 1,
+      "source_page": 57,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q002",
+      "type": "single",
+      "question": "According to the passage, Philo Farnsworth ----.",
+      "options": {
+        "A": "created the first device that could project images onto a screen through scanning",
+        "B": "gained unique status as the first person to design an app for television",
+        "C": "invented the first colour television, which changed how people watched TV",
+        "D": "transmitted the first television image accidentally by using an electric light",
+        "E": "was too young to gain a global fame for his great invention"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "55 TEST 10 Television is an essential part of entertainment in many homes around the world. An American inventor, Philo Farnsworth, invented the first fully electronic television system in 1927. Farnsworth was just 21 years old when he successfully transmitted the first electronic television image. His invention scanned images and projected them onto a screen using an electric light. At the time, televisions were large and difficult to move, and the picture quality was quite poor. In the 1950s, television became more common in homes as companies began to make smaller, more affordable sets. Over the years, technology improved, and colour televisions became popular in the 1960s. Today’s televisions, or rather smart TVs, are slim and have advanced screens. They can connect to the Internet, stream films, and even support video games. With the rise of these devices, televisions have become much more than just a way to watch programmes; they serve as a centre for information, communication, and entertainment.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 2,
+      "source_page": 57,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q003",
+      "type": "single",
+      "question": "According to the passage, which of the following is true about smart TVs'",
+      "options": {
+        "A": "Numerous companies have mass-produced them since the 1960s.",
+        "B": "The popularity of these products at home depends on their availability and affordability.",
+        "C": "Their picture quality is so great that they offer a fantastic experience.",
+        "D": "Without Farnsworth’s generous financial support, they would not be on the market.",
+        "E": "They have changed not only our viewing habits but also engagement with technology."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "55 TEST 10 Television is an essential part of entertainment in many homes around the world. An American inventor, Philo Farnsworth, invented the first fully electronic television system in 1927. Farnsworth was just 21 years old when he successfully transmitted the first electronic television image. His invention scanned images and projected them onto a screen using an electric light. At the time, televisions were large and difficult to move, and the picture quality was quite poor. In the 1950s, television became more common in homes as companies began to make smaller, more affordable sets. Over the years, technology improved, and colour televisions became popular in the 1960s. Today’s televisions, or rather smart TVs, are slim and have advanced screens. They can connect to the Internet, stream films, and even support video games. With the rise of these devices, televisions have become much more than just a way to watch programmes; they serve as a centre for information, communication, and entertainment.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 3,
+      "source_page": 57,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q004",
+      "type": "single",
+      "question": "Which of the following can be concluded from the passage'",
+      "options": {
+        "A": "It may be good to avoid any modern conveniences to have a better lifestyle.",
+        "B": "More budget-friendly transportation policies should be adopted.",
+        "C": "Only large-scale changes in transportation can help the environment.",
+        "D": "Some small decisions could make a big difference for next generations.",
+        "E": "The world will not witness any changes in the way people travel."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "56 TEST 10 Many people today use their private cars even for short trips. Although they are quick and easy, they can harm the environment and lead to less physical activity. Moreover, using private transportation too much causes more traffic, air pollution, and damage to the planet. To fix this, we should think about walking, cycling, or using public transport for short distances instead. These options are better for the environment, and some of them help us stay fit. They not only help the planet but also may let us enjoy the fresh air, do some exercise, and feel less stressed. If more people make small changes, cities could become cleaner, quieter, and more pleasant to live in. For example, adopting the use of public transportation or other forms of eco-friendly transport might have a big impact. In the long run, these simple choices could improve our quality of life and create a healthier and brighter future for everyone. Choosing alternative transportation methods can contribute to both environmental protection and personal well-being.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 4,
+      "source_page": 58,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q005",
+      "type": "single",
+      "question": "It is clearly pointed out in the passage that ----.",
+      "options": {
+        "A": "some prefer public transport because it is quicker and easier than private one",
+        "B": "simple changes will definitely make cities cleaner and quieter",
+        "C": "people are likely to use their own vehicles for longer distances",
+        "D": "exercise in fresh air will definitely prevent us from feeling unhappy and stressed",
+        "E": "the more people use their cars, the more harm they will do to the environment"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "56 TEST 10 Many people today use their private cars even for short trips. Although they are quick and easy, they can harm the environment and lead to less physical activity. Moreover, using private transportation too much causes more traffic, air pollution, and damage to the planet. To fix this, we should think about walking, cycling, or using public transport for short distances instead. These options are better for the environment, and some of them help us stay fit. They not only help the planet but also may let us enjoy the fresh air, do some exercise, and feel less stressed. If more people make small changes, cities could become cleaner, quieter, and more pleasant to live in. For example, adopting the use of public transportation or other forms of eco-friendly transport might have a big impact. In the long run, these simple choices could improve our quality of life and create a healthier and brighter future for everyone. Choosing alternative transportation methods can contribute to both environmental protection and personal well-being.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 5,
+      "source_page": 58,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q006",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The reasons why people should walk or cycle for short trips",
+        "B": "The use of environmentally friendly transportation options over private cars",
+        "C": "How to make our unique planet a cleaner, healthier place",
+        "D": "The advantages of having an active life to stay fit and healthy",
+        "E": "Ways to reduce traffic problems and pollution thanks to public transportation"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "56 TEST 10 Many people today use their private cars even for short trips. Although they are quick and easy, they can harm the environment and lead to less physical activity. Moreover, using private transportation too much causes more traffic, air pollution, and damage to the planet. To fix this, we should think about walking, cycling, or using public transport for short distances instead. These options are better for the environment, and some of them help us stay fit. They not only help the planet but also may let us enjoy the fresh air, do some exercise, and feel less stressed. If more people make small changes, cities could become cleaner, quieter, and more pleasant to live in. For example, adopting the use of public transportation or other forms of eco-friendly transport might have a big impact. In the long run, these simple choices could improve our quality of life and create a healthier and brighter future for everyone. Choosing alternative transportation methods can contribute to both environmental protection and personal well-being.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 6,
+      "source_page": 58,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q007",
+      "type": "single",
+      "question": "It is clearly pointed out in the passage that cooking ----.",
+      "options": {
+        "A": "was originally developed to enhance flavour and make food enjoyable",
+        "B": "has allowed humans to eat certain foods that would otherwise be harmful",
+        "C": "helped early people by reducing the need for gathering food regularly",
+        "D": "has always been a way to bond and celebrate with others",
+        "E": "made early humans less likely to fall ill from diseases caused by hunger"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "57 TEST 10 The exact origins of cooking are unknown, but learning to combine food and fire changed human history. Cooking does many important things: it makes food easier to eat, and it kills microbes, helping to prevent illness. It also allows us to enjoy a greater variety of flavours. For early humans, cooking created new food options to include tough and even poisonous plants, such as potatoes and cassava if consumed raw, and it helped them preserve food for the future. Cooking not only helped their bodies grow, but also gave them extra free time to devote themselves to more productive activities like exploring and inventing. Over time, our relationship with food has changed, and now, food is so much more than just about eating. It turned into a source of joy and pleasure, a way to share, bond, and celebrate. In this way, cooking has become a big part of human culture, bringing people together and making life richer.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 7,
+      "source_page": 59,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q008",
+      "type": "single",
+      "question": "The word ‘tough’ in the passage is closest in meaning to ----.",
+      "options": {
+        "A": "hard",
+        "B": "sweet",
+        "C": "ripe",
+        "D": "smooth",
+        "E": "mild"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "57 TEST 10 The exact origins of cooking are unknown, but learning to combine food and fire changed human history. Cooking does many important things: it makes food easier to eat, and it kills microbes, helping to prevent illness. It also allows us to enjoy a greater variety of flavours. For early humans, cooking created new food options to include tough and even poisonous plants, such as potatoes and cassava if consumed raw, and it helped them preserve food for the future. Cooking not only helped their bodies grow, but also gave them extra free time to devote themselves to more productive activities like exploring and inventing. Over time, our relationship with food has changed, and now, food is so much more than just about eating. It turned into a source of joy and pleasure, a way to share, bond, and celebrate. In this way, cooking has become a big part of human culture, bringing people together and making life richer.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 8,
+      "source_page": 59,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q009",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "Cooking: The Most Important Invention in History",
+        "B": "The Cultural and Practical Origins of Early Fire Use",
+        "C": "From Survival to Social Bond: The Role of Cooking in Human History",
+        "D": "How Fire Shaped Early Food and Hunting Practices",
+        "E": "The Development of Food Choices in Early Human Societies"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "57 TEST 10 The exact origins of cooking are unknown, but learning to combine food and fire changed human history. Cooking does many important things: it makes food easier to eat, and it kills microbes, helping to prevent illness. It also allows us to enjoy a greater variety of flavours. For early humans, cooking created new food options to include tough and even poisonous plants, such as potatoes and cassava if consumed raw, and it helped them preserve food for the future. Cooking not only helped their bodies grow, but also gave them extra free time to devote themselves to more productive activities like exploring and inventing. Over time, our relationship with food has changed, and now, food is so much more than just about eating. It turned into a source of joy and pleasure, a way to share, bond, and celebrate. In this way, cooking has become a big part of human culture, bringing people together and making life richer.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 9,
+      "source_page": 59,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q010",
+      "type": "single",
+      "question": "It can be understood from the passage, focusing on more than one task at a time ----.",
+      "options": {
+        "A": "results in better performance compared to handling a single activity",
+        "B": "reduces the quality of work only when the activities are very complex",
+        "C": "prevents wasting your time, as it keeps you much more productive",
+        "D": "makes it harder to concentrate on each one fully and causes errors",
+        "E": "allows the brain to manage things effectively by boosting attention"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "58 TEST 10 Multitasking—managing multiple tasks simultaneously— might seem ideal for being more productive and saving time. However, research has proven the opposite. The brain struggles to focus on more than one thing at a time. Therefore, trying to handle several tasks at the same time reduces attention and increases mistakes as well as stress. Multitasking can also lead to mental exhaustion over time, making it harder to engage with even basic tasks. It is unlikely to have negative effects only when the activities are simple, such as cooking while listening to music. On the other hand, monotasking—completing one task before starting another—provides deeper concentration and helps you finish things with better results. It not only improves quality but also lowers stress since the brain processes fewer things at once. People who monotask feel more satisfied at the end of the day, as they fully complete their responsibilities. All in all, while multitasking may seem like a time-saving strategy, focusing on one task at a time is better for getting things done.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 10,
+      "source_page": 60,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q011",
+      "type": "single",
+      "question": "According to the passage, multitasking ----.",
+      "options": {
+        "A": "helps you to concentrate deeply on one activity and improves quality",
+        "B": "may not be harmful as long as the tasks are not demanding",
+        "C": "contributes to a decrease in the frequency of mistakes",
+        "D": "can be much more effective for things that require longer attention",
+        "E": "has no impact on the level of stress or mental well-being"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "58 TEST 10 Multitasking—managing multiple tasks simultaneously— might seem ideal for being more productive and saving time. However, research has proven the opposite. The brain struggles to focus on more than one thing at a time. Therefore, trying to handle several tasks at the same time reduces attention and increases mistakes as well as stress. Multitasking can also lead to mental exhaustion over time, making it harder to engage with even basic tasks. It is unlikely to have negative effects only when the activities are simple, such as cooking while listening to music. On the other hand, monotasking—completing one task before starting another—provides deeper concentration and helps you finish things with better results. It not only improves quality but also lowers stress since the brain processes fewer things at once. People who monotask feel more satisfied at the end of the day, as they fully complete their responsibilities. All in all, while multitasking may seem like a time-saving strategy, focusing on one task at a time is better for getting things done.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 11,
+      "source_page": 60,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q012",
+      "type": "single",
+      "question": "What is the author’s attitude towards monotasking'",
+      "options": {
+        "A": "Suspicious",
+        "B": "Admiring",
+        "C": "Tolerant",
+        "D": "Critical",
+        "E": "Favourable"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "58 TEST 10 Multitasking—managing multiple tasks simultaneously— might seem ideal for being more productive and saving time. However, research has proven the opposite. The brain struggles to focus on more than one thing at a time. Therefore, trying to handle several tasks at the same time reduces attention and increases mistakes as well as stress. Multitasking can also lead to mental exhaustion over time, making it harder to engage with even basic tasks. It is unlikely to have negative effects only when the activities are simple, such as cooking while listening to music. On the other hand, monotasking—completing one task before starting another—provides deeper concentration and helps you finish things with better results. It not only improves quality but also lowers stress since the brain processes fewer things at once. People who monotask feel more satisfied at the end of the day, as they fully complete their responsibilities. All in all, while multitasking may seem like a time-saving strategy, focusing on one task at a time is better for getting things done.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 12,
+      "source_page": 60,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q013",
+      "type": "single",
+      "question": "Rattles, soft toys, or colourful objects are examples of ----.",
+      "options": {
+        "A": "complex toys that increase the problem-solving skills of kids",
+        "B": "products designed for babies to develop social skills through taking turns",
+        "C": "items that can enhance sensory development in very young children",
+        "D": "materials aiming to boost mainly the visual intelligence of babies",
+        "E": "tools that may also improve muscle coordination in older children"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "59 TEST 10 Toys have always caught children’s attention, offering more than just entertainment. From simple stuffed animals to complex building sets, they are important materials for growth and learning. Therefore, choosing the right toys is about more than fun—it involves providing opportunities for acquiring various skills. The child’s age, interests, and developmental stage should be considered during the selection process. For example, babies benefit most from toys that stimulate their senses, such as rattles, soft toys, or colourful objects. As children grow, they need more complicated ones, like building blocks, puzzles, and art materials. They help develop hand-eye coordination, creativity, and problem-solving abilities. Moreover, certain toys encourage social development. Board games, for instance, teach children about turn-taking, teamwork, and communication. In short, each type of toy serves a unique purpose in a child’s development, so it is crucial to choose them carefully to promote growth in essential areas.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 13,
+      "source_page": 61,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q014",
+      "type": "single",
+      "question": "It can be inferred from the passage that parents ----.",
+      "options": {
+        "A": "should avoid toys that limit creativity",
+        "B": "can ignore the learning benefits of toys",
+        "C": "must always let their kids choose toys",
+        "D": "would prefer to buy only entertaining toys",
+        "E": "need to pick toys that offer a challenge"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "59 TEST 10 Toys have always caught children’s attention, offering more than just entertainment. From simple stuffed animals to complex building sets, they are important materials for growth and learning. Therefore, choosing the right toys is about more than fun—it involves providing opportunities for acquiring various skills. The child’s age, interests, and developmental stage should be considered during the selection process. For example, babies benefit most from toys that stimulate their senses, such as rattles, soft toys, or colourful objects. As children grow, they need more complicated ones, like building blocks, puzzles, and art materials. They help develop hand-eye coordination, creativity, and problem-solving abilities. Moreover, certain toys encourage social development. Board games, for instance, teach children about turn-taking, teamwork, and communication. In short, each type of toy serves a unique purpose in a child’s development, so it is crucial to choose them carefully to promote growth in essential areas.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 14,
+      "source_page": 61,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_10_q015",
+      "type": "single",
+      "question": "What is the main purpose of the passage'",
+      "options": {
+        "A": "To list different types of toys and their psychological benefits",
+        "B": "To persuade us that children should only play with educational toys",
+        "C": "To describe how toys can influence a child’s learning potential",
+        "D": "To explain the importance of selecting toys based on children’s needs",
+        "E": "To discuss the role of toys in establishing strong social connections"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "59 TEST 10 Toys have always caught children’s attention, offering more than just entertainment. From simple stuffed animals to complex building sets, they are important materials for growth and learning. Therefore, choosing the right toys is about more than fun—it involves providing opportunities for acquiring various skills. The child’s age, interests, and developmental stage should be considered during the selection process. For example, babies benefit most from toys that stimulate their senses, such as rattles, soft toys, or colourful objects. As children grow, they need more complicated ones, like building blocks, puzzles, and art materials. They help develop hand-eye coordination, creativity, and problem-solving abilities. Moreover, certain toys encourage social development. Board games, for instance, teach children about turn-taking, teamwork, and communication. In short, each type of toy serves a unique purpose in a child’s development, so it is crucial to choose them carefully to promote growth in essential areas.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_10",
+      "source_question": 15,
+      "source_page": 61,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

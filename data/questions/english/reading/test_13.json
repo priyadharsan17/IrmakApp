@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_13",
+  "title": "Reading Test 13",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_13_q001",
+      "type": "single",
+      "question": "According to the passage, digital nomads ----.",
+      "options": {
+        "A": "may take extended holidays only if they visit host countries",
+        "B": "have the chance to settle in a foreign country permanently",
+        "C": "save much more money and earn higher salaries than traditional jobs",
+        "D": "are supposed to work only with clients from other countries",
+        "E": "can experience different places while pursuing their careers"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "70 TEST 13 In today’s ever-connected world, the rise of digital nomads has revolutionised the way people work and live. These people are remote workers who use technology to earn a living while travelling the globe. They are often freelancers, entrepreneurs, or employees in fields such as marketing, software development, writing, and design. This lifestyle offers the freedom to plan their schedules, balance work and leisure, and operate from inspiring locations like a beach in Phuket or a café in Paris. It also allows them to explore new destinations as they are maintaining their careers and potentially saving money in countries with a lower cost of living. Because this trend continues to grow, many governments are beginning to recognise the value of inviting digital nomads to their countries through innovative visa programmes. These initiatives not only benefit the nomads but also boost local economies by attracting skilled professionals, fostering cross-cultural connections, and generating international income. In conclusion, the digital nomad lifestyle combines freedom, adventure, and professional growth, which makes it an appealing choice for those seeking a modern and rewarding way of working.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 1,
+      "source_page": 72,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q002",
+      "type": "single",
+      "question": "One can understand from the passage that ----.",
+      "options": {
+        "A": "while travelling abroad, digital nomads are restricted to working part-time",
+        "B": "digital nomads must minimise their expenses because of high taxes",
+        "C": "only freelancers and entrepreneurs can be considered digital nomads",
+        "D": "digital nomads enjoy the benefits of flexibility and autonomy while working",
+        "E": "rural or underdeveloped areas are the most popular destinations for all remote workers"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "70 TEST 13 In today’s ever-connected world, the rise of digital nomads has revolutionised the way people work and live. These people are remote workers who use technology to earn a living while travelling the globe. They are often freelancers, entrepreneurs, or employees in fields such as marketing, software development, writing, and design. This lifestyle offers the freedom to plan their schedules, balance work and leisure, and operate from inspiring locations like a beach in Phuket or a café in Paris. It also allows them to explore new destinations as they are maintaining their careers and potentially saving money in countries with a lower cost of living. Because this trend continues to grow, many governments are beginning to recognise the value of inviting digital nomads to their countries through innovative visa programmes. These initiatives not only benefit the nomads but also boost local economies by attracting skilled professionals, fostering cross-cultural connections, and generating international income. In conclusion, the digital nomad lifestyle combines freedom, adventure, and professional growth, which makes it an appealing choice for those seeking a modern and rewarding way of working.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 2,
+      "source_page": 72,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q003",
+      "type": "single",
+      "question": "Which of the following is true about host countries that offer digital nomad visa programmes'",
+      "options": {
+        "A": "They appeal to qualified employees who contribute to local economies.",
+        "B": "They decrease the diversity of their workforce in regional industries.",
+        "C": "They reduce their unemployment rates by supporting international workers.",
+        "D": "They restrict applicants to working for local businesses within their borders.",
+        "E": "They enhance international tourism while reducing reliance on domestic travellers."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "70 TEST 13 In today’s ever-connected world, the rise of digital nomads has revolutionised the way people work and live. These people are remote workers who use technology to earn a living while travelling the globe. They are often freelancers, entrepreneurs, or employees in fields such as marketing, software development, writing, and design. This lifestyle offers the freedom to plan their schedules, balance work and leisure, and operate from inspiring locations like a beach in Phuket or a café in Paris. It also allows them to explore new destinations as they are maintaining their careers and potentially saving money in countries with a lower cost of living. Because this trend continues to grow, many governments are beginning to recognise the value of inviting digital nomads to their countries through innovative visa programmes. These initiatives not only benefit the nomads but also boost local economies by attracting skilled professionals, fostering cross-cultural connections, and generating international income. In conclusion, the digital nomad lifestyle combines freedom, adventure, and professional growth, which makes it an appealing choice for those seeking a modern and rewarding way of working.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 3,
+      "source_page": 72,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q004",
+      "type": "single",
+      "question": "According to the passage, footwear was ----.",
+      "options": {
+        "A": "first made from leather by the Greeks and Romans",
+        "B": "shaped by both trends and functionality in the Renaissance",
+        "C": "used only for fashion reasons in the 17th century",
+        "D": "exclusively designed for protection in the 20th century",
+        "E": "mass-produced for the first time in the 21st century"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "71 TEST 13 Early humans likely started wearing shoes around 10,000 years ago to protect their feet from harsh environmental conditions. Natural substances, such as animal skins, plant fibres, and wood, formed primitive footwear. By 3000 BCE, artisans began using more sophisticated materials, particularly leather. The Egyptians relied on papyrus and leather, and the Greeks and Romans preferred open-toed sandals. In the Middle Ages, shoes became a symbol of social status as Europeans wore fancy and decorative footwear to display wealth and rank. During the Renaissance, fashion and practicality influenced shoes, with a notable focus on fit, comfort, and aesthetics. In the 17th century, high heels emerged as a significant fashion trend, especially in France. The Industrial Revolution marked a major transformation in the shoe industry by introducing mass production methods that made footwear more accessible to the middle class. The 20th century saw the rise of specialised shoes for purposes such as sports and performance. In the 21st century, designers of those shoes have achieved incredible variety and expertise by blending advanced technology, sustainability, and fashion. Today, footwear continues to evolve as the shoe market combines style, comfort, and innovation like never before.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 4,
+      "source_page": 73,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q005",
+      "type": "single",
+      "question": "Which of the following conclusions could be drawn from the passage'",
+      "options": {
+        "A": "Footwear has served various purposes throughout history.",
+        "B": "For thousands of years, footwear design was unchanged.",
+        "C": "Footwear in ancient times was identical across different civilisations.",
+        "D": "The materials used in footwear have remained largely the same over time.",
+        "E": "Footwear was always affordable and accessible to the general population."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "71 TEST 13 Early humans likely started wearing shoes around 10,000 years ago to protect their feet from harsh environmental conditions. Natural substances, such as animal skins, plant fibres, and wood, formed primitive footwear. By 3000 BCE, artisans began using more sophisticated materials, particularly leather. The Egyptians relied on papyrus and leather, and the Greeks and Romans preferred open-toed sandals. In the Middle Ages, shoes became a symbol of social status as Europeans wore fancy and decorative footwear to display wealth and rank. During the Renaissance, fashion and practicality influenced shoes, with a notable focus on fit, comfort, and aesthetics. In the 17th century, high heels emerged as a significant fashion trend, especially in France. The Industrial Revolution marked a major transformation in the shoe industry by introducing mass production methods that made footwear more accessible to the middle class. The 20th century saw the rise of specialised shoes for purposes such as sports and performance. In the 21st century, designers of those shoes have achieved incredible variety and expertise by blending advanced technology, sustainability, and fashion. Today, footwear continues to evolve as the shoe market combines style, comfort, and innovation like never before.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 5,
+      "source_page": 73,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q006",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The invention and spread of footwear styles across the globe",
+        "B": "The role of shoes in defining cultural and social status",
+        "C": "The importance of traditional materials used in shoemaking",
+        "D": "The transformation of footwear from simplicity to ingenuity",
+        "E": "The impact of modern technology on footwear design and fashion"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "71 TEST 13 Early humans likely started wearing shoes around 10,000 years ago to protect their feet from harsh environmental conditions. Natural substances, such as animal skins, plant fibres, and wood, formed primitive footwear. By 3000 BCE, artisans began using more sophisticated materials, particularly leather. The Egyptians relied on papyrus and leather, and the Greeks and Romans preferred open-toed sandals. In the Middle Ages, shoes became a symbol of social status as Europeans wore fancy and decorative footwear to display wealth and rank. During the Renaissance, fashion and practicality influenced shoes, with a notable focus on fit, comfort, and aesthetics. In the 17th century, high heels emerged as a significant fashion trend, especially in France. The Industrial Revolution marked a major transformation in the shoe industry by introducing mass production methods that made footwear more accessible to the middle class. The 20th century saw the rise of specialised shoes for purposes such as sports and performance. In the 21st century, designers of those shoes have achieved incredible variety and expertise by blending advanced technology, sustainability, and fashion. Today, footwear continues to evolve as the shoe market combines style, comfort, and innovation like never before.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 6,
+      "source_page": 73,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q007",
+      "type": "single",
+      "question": "The underlined word ‘catastrophic’ in the passage is closest in meaning to ----.",
+      "options": {
+        "A": "vigorous",
+        "B": "mandatory",
+        "C": "disastrous",
+        "D": "hospitable",
+        "E": "intentional"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "72 TEST 13 Bees are among the most vital creatures for maintaining the health of our ecosystems because they play a crucial role in pollination. Without them, food production would face catastrophic consequences, leading to severe shortages of many crops. Apart from their ecological significance, bees are fascinating animals with extraordinary capabilities that often go unnoticed. Despite having brains the size of sesame seeds, bees can recognise human faces and process spatial patterns much like humans do. Through the famous ‘waggle dance’, they share precise directions to food sources, including distance and location. They can use their antennae and sense vibrations in total darkness. Bees can also perform challenging tasks, such as identifying shapes, counting up to four, and even understanding the concept of zero—a rare skill in the animal kingdom. Furthermore, they communicate and determine whether they have already collected nectar by using the electric fields from flowers. Beyond that, perhaps the most amazing is their honey, which never spoils due to its low moisture content and antimicrobial properties. Scientists have even discovered 3,000-year-old edible honey in Egyptian tombs. In short, bees are far more than tiny insects, as they are critical to our ecosystems and demonstrate incredible features.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 7,
+      "source_page": 74,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q008",
+      "type": "single",
+      "question": "According to the passage, bees ----.",
+      "options": {
+        "A": "can survive in environments different from their natural habitat",
+        "B": "show some cognitive skills which are uncommon in animals",
+        "C": "are capable of using their antennae to detect flowers for pollination",
+        "D": "can identify geometric figures in a way that is distinct from humans",
+        "E": "convey a message about whether their honey is edible or not"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "72 TEST 13 Bees are among the most vital creatures for maintaining the health of our ecosystems because they play a crucial role in pollination. Without them, food production would face catastrophic consequences, leading to severe shortages of many crops. Apart from their ecological significance, bees are fascinating animals with extraordinary capabilities that often go unnoticed. Despite having brains the size of sesame seeds, bees can recognise human faces and process spatial patterns much like humans do. Through the famous ‘waggle dance’, they share precise directions to food sources, including distance and location. They can use their antennae and sense vibrations in total darkness. Bees can also perform challenging tasks, such as identifying shapes, counting up to four, and even understanding the concept of zero—a rare skill in the animal kingdom. Furthermore, they communicate and determine whether they have already collected nectar by using the electric fields from flowers. Beyond that, perhaps the most amazing is their honey, which never spoils due to its low moisture content and antimicrobial properties. Scientists have even discovered 3,000-year-old edible honey in Egyptian tombs. In short, bees are far more than tiny insects, as they are critical to our ecosystems and demonstrate incredible features.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 8,
+      "source_page": 74,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q009",
+      "type": "single",
+      "question": "The author’s primary purpose is to ----.",
+      "options": {
+        "A": "explain the ways bees navigate and locate food sources for sustainability",
+        "B": "draw attention to the advanced communication methods of bees while dancing",
+        "C": "illustrate the connection between bees and crop production for ecosystems",
+        "D": "present the essential contribution bees make to nature and their impressive traits",
+        "E": "emphasise the sensory adaptations that help bees function in darkness effectively"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "72 TEST 13 Bees are among the most vital creatures for maintaining the health of our ecosystems because they play a crucial role in pollination. Without them, food production would face catastrophic consequences, leading to severe shortages of many crops. Apart from their ecological significance, bees are fascinating animals with extraordinary capabilities that often go unnoticed. Despite having brains the size of sesame seeds, bees can recognise human faces and process spatial patterns much like humans do. Through the famous ‘waggle dance’, they share precise directions to food sources, including distance and location. They can use their antennae and sense vibrations in total darkness. Bees can also perform challenging tasks, such as identifying shapes, counting up to four, and even understanding the concept of zero—a rare skill in the animal kingdom. Furthermore, they communicate and determine whether they have already collected nectar by using the electric fields from flowers. Beyond that, perhaps the most amazing is their honey, which never spoils due to its low moisture content and antimicrobial properties. Scientists have even discovered 3,000-year-old edible honey in Egyptian tombs. In short, bees are far more than tiny insects, as they are critical to our ecosystems and demonstrate incredible features.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 9,
+      "source_page": 74,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q010",
+      "type": "single",
+      "question": "It is clear from the passage that the Panama Canal ----.",
+      "options": {
+        "A": "facilitates faster maritime transportation between the two major oceans",
+        "B": "serves as the main centre for distributing goods across Central America",
+        "C": "improves access to freshwater resources for ships passing through the region",
+        "D": "enables small ships to compete with larger vessels by providing a different passage",
+        "E": "creates an alternative route for avoiding harsh weather conditions near the equator"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "73 TEST 13 The Panama Canal is an essential artificial waterway in Central America that connects the Atlantic and Pacific Oceans. The United States constructed the canal after a failed French attempt, opened it in 1914, and handed it over to Panama in 1999. The canal, which spans approximately 82 kilometres, is not completely at sea level. A fascinating engineering achievement, the lock system raises and lowers ships by transferring water between chambers to adjust their height. Each passage requires about 52 million gallons of water to fill the lock chambers and move vessels between different heights. Panama’s abundant rainfall feeds Gatun Lake, an artificial reservoir that supplies this water. Interestingly, the system operates entirely through gravity, with no pumps needed, as the water naturally lifts and lowers ships. This clever mechanism makes the canal both functional and dependent on the region’s unique tropical climate. Additionally, the canal enables massive vessels to cross from the Atlantic to the Pacific in about 8 to 10 hours. This saves weeks of travel compared to navigating around South America’s southern tip. With thousands of vessels transiting annually, the role of the Panama Canal in global trade is undeniable.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 10,
+      "source_page": 75,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q011",
+      "type": "single",
+      "question": "Which could be inferred from the passage about the engineering behind the Panama Canal'",
+      "options": {
+        "A": "It takes advantage of ocean tides to regulate the flow of water.",
+        "B": "It uses tunnels to allow ships to pass through the oceans.",
+        "C": "It requires pistons to generate power to move the ships.",
+        "D": "It needs irrigation systems redirecting water from the Pacific Ocean.",
+        "E": "It relies on the surrounding area’s natural geography and climate."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "73 TEST 13 The Panama Canal is an essential artificial waterway in Central America that connects the Atlantic and Pacific Oceans. The United States constructed the canal after a failed French attempt, opened it in 1914, and handed it over to Panama in 1999. The canal, which spans approximately 82 kilometres, is not completely at sea level. A fascinating engineering achievement, the lock system raises and lowers ships by transferring water between chambers to adjust their height. Each passage requires about 52 million gallons of water to fill the lock chambers and move vessels between different heights. Panama’s abundant rainfall feeds Gatun Lake, an artificial reservoir that supplies this water. Interestingly, the system operates entirely through gravity, with no pumps needed, as the water naturally lifts and lowers ships. This clever mechanism makes the canal both functional and dependent on the region’s unique tropical climate. Additionally, the canal enables massive vessels to cross from the Atlantic to the Pacific in about 8 to 10 hours. This saves weeks of travel compared to navigating around South America’s southern tip. With thousands of vessels transiting annually, the role of the Panama Canal in global trade is undeniable.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 11,
+      "source_page": 75,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q012",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "Challenges of Maritime Travel Around South America",
+        "B": "A Revolutionary Waterway Linking Oceans",
+        "C": "Tropical Climates and Global Trade Routes",
+        "D": "How Rainwater Moves Giants Across a Waterway",
+        "E": "Where Rain Moves Hills for Large Vessels"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "73 TEST 13 The Panama Canal is an essential artificial waterway in Central America that connects the Atlantic and Pacific Oceans. The United States constructed the canal after a failed French attempt, opened it in 1914, and handed it over to Panama in 1999. The canal, which spans approximately 82 kilometres, is not completely at sea level. A fascinating engineering achievement, the lock system raises and lowers ships by transferring water between chambers to adjust their height. Each passage requires about 52 million gallons of water to fill the lock chambers and move vessels between different heights. Panama’s abundant rainfall feeds Gatun Lake, an artificial reservoir that supplies this water. Interestingly, the system operates entirely through gravity, with no pumps needed, as the water naturally lifts and lowers ships. This clever mechanism makes the canal both functional and dependent on the region’s unique tropical climate. Additionally, the canal enables massive vessels to cross from the Atlantic to the Pacific in about 8 to 10 hours. This saves weeks of travel compared to navigating around South America’s southern tip. With thousands of vessels transiting annually, the role of the Panama Canal in global trade is undeniable.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 12,
+      "source_page": 75,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q013",
+      "type": "single",
+      "question": "Which of the following is not true about the conclusions of the study'",
+      "options": {
+        "A": "A physically inactive lifestyle has a harmful influence on cognitive function.",
+        "B": "Sports expertise boosts working memory across different sports and levels of skill.",
+        "C": "An active lifestyle can help improve cognitive performance and well-being.",
+        "D": "Exercise develops brain health only if individuals participate in multiple sports.",
+        "E": "Athletes have significantly better working memory compared to non-athletes."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "74 TEST 13 A recently published study has demonstrated that athletes have notably better working memory than individuals who engage in little or no exercise. It primarily focused on the relationship between sports expertise and working memory, so researchers compared the cognitive performance of athletes and non-athletes. They also looked into the type of sport and the level of performance. They conducted the research with 1,455 participants in Finland. The findings showed that athletes have superior sports-related information processing abilities to non-athletes. Additionally, the results highlighted the negative impact of a physically inactive lifestyle on cognition. They supported the idea that exercise enhances brain health. Researchers noted an active lifestyle can reduce the effects of ageing on brain function and promote cognitive well-being. Crucially, they observed benefits in mental performance across various sports and skill levels. All in all, the study confirms that regular physical activity can increase working memory, support brain health, and help protect against the cognitive decline associated with inactivity and ageing.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 13,
+      "source_page": 76,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q014",
+      "type": "single",
+      "question": "According to the passage, an active lifestyle affects the ageing process because it ----.",
+      "options": {
+        "A": "stimulates specific age-related functions in non-athletes",
+        "B": "remarkably strengthens cognition as athletes grow older",
+        "C": "lessens the impacts of ageing on cognitive performance",
+        "D": "has no measurable effect on mental performance",
+        "E": "promotes physical health much more than brain development"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "74 TEST 13 A recently published study has demonstrated that athletes have notably better working memory than individuals who engage in little or no exercise. It primarily focused on the relationship between sports expertise and working memory, so researchers compared the cognitive performance of athletes and non-athletes. They also looked into the type of sport and the level of performance. They conducted the research with 1,455 participants in Finland. The findings showed that athletes have superior sports-related information processing abilities to non-athletes. Additionally, the results highlighted the negative impact of a physically inactive lifestyle on cognition. They supported the idea that exercise enhances brain health. Researchers noted an active lifestyle can reduce the effects of ageing on brain function and promote cognitive well-being. Crucially, they observed benefits in mental performance across various sports and skill levels. All in all, the study confirms that regular physical activity can increase working memory, support brain health, and help protect against the cognitive decline associated with inactivity and ageing.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 14,
+      "source_page": 76,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_13_q015",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The role of different types of sports in physical fitness",
+        "B": "The consequences of ageing on the brain and working memory",
+        "C": "The benefits of an active lifestyle for athletes across various sports",
+        "D": "The physical health outcomes of little or no exercise on cognitive development",
+        "E": "The association between physical activity and cognitive performance"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "74 TEST 13 A recently published study has demonstrated that athletes have notably better working memory than individuals who engage in little or no exercise. It primarily focused on the relationship between sports expertise and working memory, so researchers compared the cognitive performance of athletes and non-athletes. They also looked into the type of sport and the level of performance. They conducted the research with 1,455 participants in Finland. The findings showed that athletes have superior sports-related information processing abilities to non-athletes. Additionally, the results highlighted the negative impact of a physically inactive lifestyle on cognition. They supported the idea that exercise enhances brain health. Researchers noted an active lifestyle can reduce the effects of ageing on brain function and promote cognitive well-being. Crucially, they observed benefits in mental performance across various sports and skill levels. All in all, the study confirms that regular physical activity can increase working memory, support brain health, and help protect against the cognitive decline associated with inactivity and ageing.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_13",
+      "source_question": 15,
+      "source_page": 76,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

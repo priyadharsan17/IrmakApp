@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_04",
+  "title": "Reading Test 4",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_04_q001",
+      "type": "single",
+      "question": "It can be understood from the passage that great apes ----.",
+      "options": {
+        "A": "only live in the national parks in Indonesia",
+        "B": "often fight with other male orangutans",
+        "C": "seldom eat Akar Kuning, an antibacterial plant",
+        "D": "generally need additional rest to recover",
+        "E": "always have a positive relationship with researchers"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "25 TEST 4 Scientists were already aware that great apes used medicine to treat themselves, but they had never witnessed a wild animal putting a plant to a wound. In a study conducted in a national park in Indonesia, researchers reported the first case of a wild animal, a male Sumatran orangutan named Rakus, using a plant for wound treatment. They observed Rakus with a pink wound beneath his eye and another in his mouth, likely resulting from a fight with other males. Over the following days, he chewed on the leaves and stems of Akar Kuning, a plant known locally for its antibacterial properties and rarely eaten by orangutans. He then carefully applied the chewed plant material to his wound. Researchers also noted that Rakus covered his wound with leaves and rested more, probably to help his recovery. The wound closed within five days, but it took several more weeks to heal completely. This remarkable process set a significant example of self-treatment and recovery among wild animals.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 1,
+      "source_page": 27,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q002",
+      "type": "single",
+      "question": "It is pointed out in the passage that ----.",
+      "options": {
+        "A": "scientists did not know great apes used medicine for treatment before",
+        "B": "researchers had seen a wild animal use a plant to treat its wound before observing Rakus",
+        "C": "Akar Kuning was grown in the park only for local people and researchers",
+        "D": "Rakus used different methods for treatment, like covering his wound and resting",
+        "E": "after a five-day treatment, Rakus completely recovered from the injury"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "25 TEST 4 Scientists were already aware that great apes used medicine to treat themselves, but they had never witnessed a wild animal putting a plant to a wound. In a study conducted in a national park in Indonesia, researchers reported the first case of a wild animal, a male Sumatran orangutan named Rakus, using a plant for wound treatment. They observed Rakus with a pink wound beneath his eye and another in his mouth, likely resulting from a fight with other males. Over the following days, he chewed on the leaves and stems of Akar Kuning, a plant known locally for its antibacterial properties and rarely eaten by orangutans. He then carefully applied the chewed plant material to his wound. Researchers also noted that Rakus covered his wound with leaves and rested more, probably to help his recovery. The wound closed within five days, but it took several more weeks to heal completely. This remarkable process set a significant example of self-treatment and recovery among wild animals.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 2,
+      "source_page": 27,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q003",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The research that shows a typical example among orangutans",
+        "B": "The first reported study on wound treatment in a wild animal",
+        "C": "Common traditional treatments for wounds of wild animals",
+        "D": "The importance of scientific reports in national parks",
+        "E": "The advantages of conducting research studies in Indonesia"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "25 TEST 4 Scientists were already aware that great apes used medicine to treat themselves, but they had never witnessed a wild animal putting a plant to a wound. In a study conducted in a national park in Indonesia, researchers reported the first case of a wild animal, a male Sumatran orangutan named Rakus, using a plant for wound treatment. They observed Rakus with a pink wound beneath his eye and another in his mouth, likely resulting from a fight with other males. Over the following days, he chewed on the leaves and stems of Akar Kuning, a plant known locally for its antibacterial properties and rarely eaten by orangutans. He then carefully applied the chewed plant material to his wound. Researchers also noted that Rakus covered his wound with leaves and rested more, probably to help his recovery. The wound closed within five days, but it took several more weeks to heal completely. This remarkable process set a significant example of self-treatment and recovery among wild animals.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 3,
+      "source_page": 27,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q004",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "It is now known exactly who the Mona Lisa was in real life.",
+        "B": "Francis I, King of France, did not show interest in the Mona Lisa.",
+        "C": "The theft of the Mona Lisa drew attention only from France.",
+        "D": "When Leonardo completed the Mona Lisa, it was already popular.",
+        "E": "The Mona Lisa also captures viewers in the online world."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "26 TEST 4 Leonardo da Vinci painted the Mona Lisa between 1503 and 1506, possibly continuing to work on it until around 1517. He used a technique that involved gently mixing colours to create a lifelike appearance, which made the painting seem almost alive. It features a woman believed to be Lisa Gherardini, the wife of a wealthy Italian man. The woman’s direct stare and mysterious smile capture viewers and add to the painting’s charm. At first, the Mona Lisa did not get much attention, but its fame grew after Francis I, King of France, bought it in 1519 and displayed it in his palace. The Louvre Museum then acquired it in 1797. An Italian thief stole the painting in 1911, catching worldwide media attention before its return in 1914. Over the years, it has not only become a symbol of art but has also inspired numerous references in popular culture and the digital environment. Today, as one of the most famous artworks in the world, the Mona Lisa attracts millions of visitors to the Louvre Museum.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 4,
+      "source_page": 28,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q005",
+      "type": "single",
+      "question": "The underlined word ‘lifelike’ in the passage is closest in meaning to ----.",
+      "options": {
+        "A": "popular",
+        "B": "liveable",
+        "C": "realistic",
+        "D": "peculiar",
+        "E": "similar"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "26 TEST 4 Leonardo da Vinci painted the Mona Lisa between 1503 and 1506, possibly continuing to work on it until around 1517. He used a technique that involved gently mixing colours to create a lifelike appearance, which made the painting seem almost alive. It features a woman believed to be Lisa Gherardini, the wife of a wealthy Italian man. The woman’s direct stare and mysterious smile capture viewers and add to the painting’s charm. At first, the Mona Lisa did not get much attention, but its fame grew after Francis I, King of France, bought it in 1519 and displayed it in his palace. The Louvre Museum then acquired it in 1797. An Italian thief stole the painting in 1911, catching worldwide media attention before its return in 1914. Over the years, it has not only become a symbol of art but has also inspired numerous references in popular culture and the digital environment. Today, as one of the most famous artworks in the world, the Mona Lisa attracts millions of visitors to the Louvre Museum.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 5,
+      "source_page": 28,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q006",
+      "type": "single",
+      "question": "What is the author’s primary purpose in this passage'",
+      "options": {
+        "A": "To inform readers about the historical importance and cultural effect of the Mona Lisa",
+        "B": "To finish the discussions about the identity of the woman in the Mona Lisa painting",
+        "C": "To provide a detailed analysis of the art techniques of Leonardo da Vinci",
+        "D": "To demonstrate the relationship between the King of France and Leonardo da Vinci",
+        "E": "To explain the reason why the Mona Lisa is displayed in the Louvre today"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "26 TEST 4 Leonardo da Vinci painted the Mona Lisa between 1503 and 1506, possibly continuing to work on it until around 1517. He used a technique that involved gently mixing colours to create a lifelike appearance, which made the painting seem almost alive. It features a woman believed to be Lisa Gherardini, the wife of a wealthy Italian man. The woman’s direct stare and mysterious smile capture viewers and add to the painting’s charm. At first, the Mona Lisa did not get much attention, but its fame grew after Francis I, King of France, bought it in 1519 and displayed it in his palace. The Louvre Museum then acquired it in 1797. An Italian thief stole the painting in 1911, catching worldwide media attention before its return in 1914. Over the years, it has not only become a symbol of art but has also inspired numerous references in popular culture and the digital environment. Today, as one of the most famous artworks in the world, the Mona Lisa attracts millions of visitors to the Louvre Museum.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 6,
+      "source_page": 28,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q007",
+      "type": "single",
+      "question": "Which of the following is not true about ancient civilisations'",
+      "options": {
+        "A": "Athens implemented regulations to protect their water sources.",
+        "B": "Ancient Egyptian authorities developed innovative ways for a healthier life.",
+        "C": "Considering their conditions, the Indians did not waste their forests.",
+        "D": "The Incas used inefficient agricultural methods to manage their farms.",
+        "E": "The Maasai were cautious about feeding their animals to save their land."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "27 TEST 4 Many people think environmental issues are a modern problem; however, ancient civilisations also faced them and looked for ways to reduce their impact. In the first century, an author talked about pollution in rivers and nature, and another noted how soldiers often polluted the water and air around their camps. To tackle these issues, ancient communities found innovative solutions to the problem, many of which still serve as effective models for us today. For instance, in 420 BCE, Athens passed a law to protect the Ilissus River, banning people from washing animal skins and laundry in its waters. Some ancient Egyptian rulers built sewers and canals to improve public health. In ancient India, people protected their forests by only cutting down what they needed. The Incas built terraces to prevent soil erosion, and the Maasai people followed grazing schedules to feed their animals and preserve their land. All in all, we can learn a lot from their wisdom by reducing waste, saving water, and respecting nature to promote better environmental practices.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 7,
+      "source_page": 29,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q008",
+      "type": "single",
+      "question": "Which of the following can be inferred from the passage about ancient civilisations'",
+      "options": {
+        "A": "They expanded urban areas into the forest for new residential areas.",
+        "B": "They tried to conserve natural resources and ecosystems.",
+        "C": "They focused only on modern solutions for pollution.",
+        "D": "They set strict rules for citizens to improve public health.",
+        "E": "They were unaware of environmental issues and their harmful effects."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "27 TEST 4 Many people think environmental issues are a modern problem; however, ancient civilisations also faced them and looked for ways to reduce their impact. In the first century, an author talked about pollution in rivers and nature, and another noted how soldiers often polluted the water and air around their camps. To tackle these issues, ancient communities found innovative solutions to the problem, many of which still serve as effective models for us today. For instance, in 420 BCE, Athens passed a law to protect the Ilissus River, banning people from washing animal skins and laundry in its waters. Some ancient Egyptian rulers built sewers and canals to improve public health. In ancient India, people protected their forests by only cutting down what they needed. The Incas built terraces to prevent soil erosion, and the Maasai people followed grazing schedules to feed their animals and preserve their land. All in all, we can learn a lot from their wisdom by reducing waste, saving water, and respecting nature to promote better environmental practices.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 8,
+      "source_page": 29,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q009",
+      "type": "single",
+      "question": "What is the author’s attitude towards ancient civilisations’ solutions to pollution'",
+      "options": {
+        "A": "Patient",
+        "B": "Tolerant",
+        "C": "Aggressive",
+        "D": "Suspicious",
+        "E": "Approving"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "27 TEST 4 Many people think environmental issues are a modern problem; however, ancient civilisations also faced them and looked for ways to reduce their impact. In the first century, an author talked about pollution in rivers and nature, and another noted how soldiers often polluted the water and air around their camps. To tackle these issues, ancient communities found innovative solutions to the problem, many of which still serve as effective models for us today. For instance, in 420 BCE, Athens passed a law to protect the Ilissus River, banning people from washing animal skins and laundry in its waters. Some ancient Egyptian rulers built sewers and canals to improve public health. In ancient India, people protected their forests by only cutting down what they needed. The Incas built terraces to prevent soil erosion, and the Maasai people followed grazing schedules to feed their animals and preserve their land. All in all, we can learn a lot from their wisdom by reducing waste, saving water, and respecting nature to promote better environmental practices.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 9,
+      "source_page": 29,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q010",
+      "type": "single",
+      "question": "According to the passage, the primary reason for developing the AI tool is to ----.",
+      "options": {
+        "A": "help users connect more with their future and make better choices",
+        "B": "improve the social lives of people by connecting them with others",
+        "C": "make a correct prediction of users’ future goals and decisions",
+        "D": "eliminate users’ anxiety about education and saving money",
+        "E": "encourage young people to adopt a specific career path"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "28 TEST 4 Have you ever imagined your future—where you will be and what you will be doing' Researchers from the Massachusetts Institute of Technology and other institutions have developed an artificial intelligence (AI) system that allows users to interact with a modelled version of themselves in the future. The main goal is to help individuals, especially young people, feel more connected to their future. Asking questions of their future selves can help users reflect on their goals and choices. This may encourage better long-term decisions, such as saving money, focusing on education, or career choice. In studies, users reported feeling less anxious and more engaged in their future after using the system. The AI generates possible future actions or events based on the user’s responses to make the experience seem more realistic. The researchers continue to improve the model and explore how it could help people make better decisions regarding their careers or everyday choices.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 10,
+      "source_page": 30,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q011",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "The tool was initially designed for financial planning purposes.",
+        "B": "Researchers intend to predict users’ futures with high accuracy.",
+        "C": "Users are expected to have a conversation with others through the tool.",
+        "D": "The tool was developed especially for students and job seekers.",
+        "E": "Users of the tool mentioned being less concerned about their future."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "28 TEST 4 Have you ever imagined your future—where you will be and what you will be doing' Researchers from the Massachusetts Institute of Technology and other institutions have developed an artificial intelligence (AI) system that allows users to interact with a modelled version of themselves in the future. The main goal is to help individuals, especially young people, feel more connected to their future. Asking questions of their future selves can help users reflect on their goals and choices. This may encourage better long-term decisions, such as saving money, focusing on education, or career choice. In studies, users reported feeling less anxious and more engaged in their future after using the system. The AI generates possible future actions or events based on the user’s responses to make the experience seem more realistic. The researchers continue to improve the model and explore how it could help people make better decisions regarding their careers or everyday choices.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 11,
+      "source_page": 30,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q012",
+      "type": "single",
+      "question": "It is clear from the passage that the researchers are ----.",
+      "options": {
+        "A": "offering users advice, particularly young ones",
+        "B": "trying to guide professionals to change their careers",
+        "C": "still looking into how the system might help people more effectively",
+        "D": "developing a new model only for retired individuals",
+        "E": "searching how the AI tool could change a person’s future completely"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "28 TEST 4 Have you ever imagined your future—where you will be and what you will be doing' Researchers from the Massachusetts Institute of Technology and other institutions have developed an artificial intelligence (AI) system that allows users to interact with a modelled version of themselves in the future. The main goal is to help individuals, especially young people, feel more connected to their future. Asking questions of their future selves can help users reflect on their goals and choices. This may encourage better long-term decisions, such as saving money, focusing on education, or career choice. In studies, users reported feeling less anxious and more engaged in their future after using the system. The AI generates possible future actions or events based on the user’s responses to make the experience seem more realistic. The researchers continue to improve the model and explore how it could help people make better decisions regarding their careers or everyday choices.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 12,
+      "source_page": 30,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q013",
+      "type": "single",
+      "question": "What does the author mean by the concept of ‘Fear of Missing Out’'",
+      "options": {
+        "A": "People buy only products that have been recommended by influencers.",
+        "B": "People avoid purchasing items seen on social media to refuse trends.",
+        "C": "People want to enjoy items they personally need, ignoring social influence.",
+        "D": "People may feel anxious when they are not part of the experience.",
+        "E": "People are more likely to buy products because they want to stand out from others."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "29 TEST 4 Do you know why so many people are eager to purchase popular items they see on social media' Experts say that psychological and social factors influence our tendency to buy popular products. For example, when we see many people using or recommending a product, it leads us to think, “If others like it, it must be good.” Influencers strengthen this effect, as their recommendations feel genuine, encouraging us to follow their lead. The concept of ‘Fear of Missing Out’ also motivates us to make purchases because observing others’ enjoyment can create a sense of being left out. Social media platforms boost popular posts and make these products seem essential. Additionally, buying popular items allows us to express ourselves and shape our identities since these products often represent qualities we want to show. Overall, these key factors could force us to buy for identity, connection, and a sense of belonging.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 13,
+      "source_page": 31,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q014",
+      "type": "single",
+      "question": "Which could be understood from the passage'",
+      "options": {
+        "A": "Social media platforms are designed to make us aware of all the available products.",
+        "B": "People buy popular items on social media mainly to fit in and show their identity.",
+        "C": "People often tend to discourage others when they shop online.",
+        "D": "Influencers have no significant effect on consumers’ purchasing decisions.",
+        "E": "When people see a product suggested online, they often feel doubtful about buying it."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "29 TEST 4 Do you know why so many people are eager to purchase popular items they see on social media' Experts say that psychological and social factors influence our tendency to buy popular products. For example, when we see many people using or recommending a product, it leads us to think, “If others like it, it must be good.” Influencers strengthen this effect, as their recommendations feel genuine, encouraging us to follow their lead. The concept of ‘Fear of Missing Out’ also motivates us to make purchases because observing others’ enjoyment can create a sense of being left out. Social media platforms boost popular posts and make these products seem essential. Additionally, buying popular items allows us to express ourselves and shape our identities since these products often represent qualities we want to show. Overall, these key factors could force us to buy for identity, connection, and a sense of belonging.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 14,
+      "source_page": 31,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_04_q015",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "What Drives People to Buy Popular Items",
+        "B": "The Secret to Falling for Popular Trends",
+        "C": "Easy Ways to Sell Your Product Online",
+        "D": "How to Waste Money on Online Shopping",
+        "E": "Shopping Online Without Thinking Twice"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "29 TEST 4 Do you know why so many people are eager to purchase popular items they see on social media' Experts say that psychological and social factors influence our tendency to buy popular products. For example, when we see many people using or recommending a product, it leads us to think, “If others like it, it must be good.” Influencers strengthen this effect, as their recommendations feel genuine, encouraging us to follow their lead. The concept of ‘Fear of Missing Out’ also motivates us to make purchases because observing others’ enjoyment can create a sense of being left out. Social media platforms boost popular posts and make these products seem essential. Additionally, buying popular items allows us to express ourselves and shape our identities since these products often represent qualities we want to show. Overall, these key factors could force us to buy for identity, connection, and a sense of belonging.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_04",
+      "source_question": 15,
+      "source_page": 31,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

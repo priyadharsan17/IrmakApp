@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_48",
+  "title": "Vocabulary Test 48",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_48_q001",
+      "type": "single",
+      "question": "The ---- of energy into new forms of matter during collisions at CERN's Large Hadron Collider has helped researchers better understand particle interactions and the forces shaping the universe.",
+      "options": {
+        "A": "allocation",
+        "B": "displacement",
+        "C": "termination",
+        "D": "conversion",
+        "E": "insight"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 1,
+      "source_page": 105,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q002",
+      "type": "single",
+      "question": "Along with regular medication for diabetes, ---- practices, including dietary adjustments and exercise programmes, can support overall management and improve patient outcomes.",
+      "options": {
+        "A": "complementary",
+        "B": "equivalent",
+        "C": "irreversible",
+        "D": "instantaneous",
+        "E": "meticulous"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 2,
+      "source_page": 105,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q003",
+      "type": "single",
+      "question": "Terms like ‘flexible hours' are described ---- in many employment contracts, and this frequently results in misunderstandings between employers and employees about acceptable work schedules.",
+      "options": {
+        "A": "explicitly",
+        "B": "ambiguously",
+        "C": "elaborately",
+        "D": "formally",
+        "E": "confidentially"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 3,
+      "source_page": 105,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q004",
+      "type": "single",
+      "question": "Yuka, a woolly mammoth estimated to have died around 39,000 years ago, is a notable find since it is one of the most complete specimens ever ----, with well-preserved skin and fur.",
+      "options": {
+        "A": "eradicated",
+        "B": "diminished",
+        "C": "unearthed",
+        "D": "surrendered",
+        "E": "circulated"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 4,
+      "source_page": 105,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q005",
+      "type": "single",
+      "question": "Medical tourism allows individuals to ---- healthcare options abroad by exploring treatments that may not be available in their home countries while also considering the cost of care provided.",
+      "options": {
+        "A": "tear apart",
+        "B": "delve into",
+        "C": "cut up",
+        "D": "throw off",
+        "E": "run over"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 5,
+      "source_page": 105,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q006",
+      "type": "single",
+      "question": "Clean air initiatives are important in urban areas to lower the ---- of harmful pollutants in the atmosphere, which can pose serious health risks and contribute to long-term environmental damage.",
+      "options": {
+        "A": "clarity",
+        "B": "accumulation",
+        "C": "alliance",
+        "D": "competence",
+        "E": "nomination"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 6,
+      "source_page": 105,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q007",
+      "type": "single",
+      "question": "Folklore and oral traditions, while sometimes considered ---- by modern standards, have been crucial in shaping the overall identity of communities for ages throughout the world.",
+      "options": {
+        "A": "impenetrable",
+        "B": "invaluable",
+        "C": "insignificant",
+        "D": "uninhabited",
+        "E": "inaccessible"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 7,
+      "source_page": 105,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q008",
+      "type": "single",
+      "question": "To maintain overall well-being, individuals should ---- adopt healthy eating habits to make sure that their diet includes a balance of nutrients, vitamins, and minerals.",
+      "options": {
+        "A": "consistently",
+        "B": "ironically",
+        "C": "eccentrically",
+        "D": "recklessly",
+        "E": "intricately"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 8,
+      "source_page": 105,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q009",
+      "type": "single",
+      "question": "‘Misophonia', a condition in which specific sounds like chewing or tapping ---- intense emotional responses, can severely affect an individual's quality of life by causing significant distress and social isolation.",
+      "options": {
+        "A": "facilitate",
+        "B": "trigger",
+        "C": "surpass",
+        "D": "relieve",
+        "E": "imply"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 9,
+      "source_page": 106,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q010",
+      "type": "single",
+      "question": "If customers ---- all their loans in advance, some banks offer them reduced interest rates or more favourable loan terms to reward their prompt repayment and encourage continued business.",
+      "options": {
+        "A": "settle up",
+        "B": "bring in",
+        "C": "hand down",
+        "D": "set back",
+        "E": "come into"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 10,
+      "source_page": 106,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q011",
+      "type": "single",
+      "question": "Granite is highly durable and demonstrates remarkable ---- in harsh environmental conditions; that's why it is often chosen for building monuments and structures intended to last for centuries.",
+      "options": {
+        "A": "integration",
+        "B": "endurance",
+        "C": "alteration",
+        "D": "component",
+        "E": "inferiority"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 11,
+      "source_page": 106,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q012",
+      "type": "single",
+      "question": "In scientific research, an ---- approach to problems can lead to groundbreaking discoveries, as new perspectives often reveal insights that traditional methods might overlook.",
+      "options": {
+        "A": "irresistible",
+        "B": "unconventional",
+        "C": "immeasurable",
+        "D": "indispensable",
+        "E": "unresolved"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 12,
+      "source_page": 106,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q013",
+      "type": "single",
+      "question": "Contrary to early beliefs that language acquisition is ---- innate, modern theories stress the strong impact of environmental influences like language exposure and social interactions on linguistic skills.",
+      "options": {
+        "A": "coherently",
+        "B": "divisively",
+        "C": "scarcely",
+        "D": "solely",
+        "E": "jointly"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 13,
+      "source_page": 106,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q014",
+      "type": "single",
+      "question": "Educational systems that prioritise inquiry-based learning help students ---- critical thinking skills, which are vital for challenging prevailing perspectives and developing analytical strategies.",
+      "options": {
+        "A": "cultivate",
+        "B": "resolve",
+        "C": "curtail",
+        "D": "allocate",
+        "E": "neglect"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 14,
+      "source_page": 106,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q015",
+      "type": "single",
+      "question": "Almost all of the calcium, which ---- 1 to 2 per cent of adult human body weight, is stored in bones and teeth, where it is essential for major physiological functions, including nerve transmission.",
+      "options": {
+        "A": "adheres to",
+        "B": "brings about",
+        "C": "backs down",
+        "D": "rushes into",
+        "E": "accounts for"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 15,
+      "source_page": 106,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_48_q016",
+      "type": "single",
+      "question": "Atatürk's Address to the Youth highlights the need for the younger generation to defend their nation's sovereignty ---- any possible threats, ---- a commitment to preserve their country's core values.",
+      "options": {
+        "A": "about / beyond",
+        "B": "against / with",
+        "C": "from / beneath",
+        "D": "through / off",
+        "E": "into / along"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_48",
+      "source_question": 16,
+      "source_page": 106,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+    "category_id": "grammar",
+    "category_name": "Grammar",
+    "description": "English grammar practice",
+    "questions": [
+        {
+            "id": "grammar_001",
+            "type": "mcq",
+            "question": "Choose the correct sentence.",
+            "options": [
+                "She go to school.",
+                "She goes to school.",
+                "She going to school.",
+                "She gone to school."
+            ],
+            "answer": 1,
+            "explanation": "With 'she', use 'goes' in the simple present tense."
+        },
+        {
+            "id": "grammar_002",
+            "type": "mcq",
+            "question": "Select the correct past tense of 'write'.",
+            "options": [
+                "Writed",
+                "Writing",
+                "Wrote",
+                "Written"
+            ],
+            "answer": 2,
+            "explanation": "'Wrote' is the simple past form of 'write'."
+        }
+    ]
+}

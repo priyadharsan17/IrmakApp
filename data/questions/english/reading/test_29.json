@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_29",
+  "title": "Reading Test 29",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_29_q001",
+      "type": "single",
+      "question": "It can be understood from the passage that realist painters ----.",
+      "options": {
+        "A": "relied on absolute reality over personal interpretations of truth",
+        "B": "depicted characters in dim settings and focused on constant motion",
+        "C": "were criticised for their lack of technical precision and moral values",
+        "D": "inspired impressionists the most to question conventional societal norms",
+        "E": "preferred a shadowy palette and ignored previous art techniques"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "150 TEST 29 Impressionism, which emerged in France in the late 19th century, revolutionised the art world by rejecting traditional techniques and embracing novel approaches. It was characterised by loose brushwork, vivid colours, and an emphasis on light and movement. Unlike realism, impressionism emphasised that the perception of reality could vary from one individual to another, suggesting that there was no single truth. The name ‘impressionism’ itself originated from Claude Monet’s painting Impression, Sunrise, which critics initially made fun of but later recognised as the movement’s defining work. Impressionists celebrated the beauty of everyday life, but male and female artists explored different themes due to societal expectations and gender norms. Male painters like Claude Monet and Edgar Degas frequently depicted bustling urban scenes, natural landscapes, and social life, reflecting their broader access to public spaces. In contrast, female artists such as Berthe Morisot and Mary Cassatt turned their focus to intimate subjects like motherhood, family life, and domestic interiors because societal norms often restricted their mobility. All in all, impressionism not only challenged established artistic customs but also mirrored the societal structures and gender dynamics of its era, offering a unique lens into 19th-century culture.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 1,
+      "source_page": 152,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q002",
+      "type": "single",
+      "question": "Which of the following scenes might have been portrayed by Mary Cassatt'",
+      "options": {
+        "A": "A group of ballerinas practising on stage during a ballet rehearsal",
+        "B": "Elegant women enjoying lively conversations at a café",
+        "C": "A woman standing on a busy Parisian street, gazing at shop windows",
+        "D": "Two ladies sitting in a cosy living room, sharing tea and having a chat",
+        "E": "Women walking along a crowded city park with trees and sunlight all around"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "150 TEST 29 Impressionism, which emerged in France in the late 19th century, revolutionised the art world by rejecting traditional techniques and embracing novel approaches. It was characterised by loose brushwork, vivid colours, and an emphasis on light and movement. Unlike realism, impressionism emphasised that the perception of reality could vary from one individual to another, suggesting that there was no single truth. The name ‘impressionism’ itself originated from Claude Monet’s painting Impression, Sunrise, which critics initially made fun of but later recognised as the movement’s defining work. Impressionists celebrated the beauty of everyday life, but male and female artists explored different themes due to societal expectations and gender norms. Male painters like Claude Monet and Edgar Degas frequently depicted bustling urban scenes, natural landscapes, and social life, reflecting their broader access to public spaces. In contrast, female artists such as Berthe Morisot and Mary Cassatt turned their focus to intimate subjects like motherhood, family life, and domestic interiors because societal norms often restricted their mobility. All in all, impressionism not only challenged established artistic customs but also mirrored the societal structures and gender dynamics of its era, offering a unique lens into 19th-century culture.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 2,
+      "source_page": 152,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q003",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "Impressionist movement and the theme of gender equality in European art",
+        "B": "How male and female artists in the impressionist movement were treated differently",
+        "C": "The origin of impressionism and its transformation of traditional painting styles",
+        "D": "Themes and techniques used by impressionist artists in 19th-century France",
+        "E": "Impressionism and thematic distinctions between male and female painters"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "150 TEST 29 Impressionism, which emerged in France in the late 19th century, revolutionised the art world by rejecting traditional techniques and embracing novel approaches. It was characterised by loose brushwork, vivid colours, and an emphasis on light and movement. Unlike realism, impressionism emphasised that the perception of reality could vary from one individual to another, suggesting that there was no single truth. The name ‘impressionism’ itself originated from Claude Monet’s painting Impression, Sunrise, which critics initially made fun of but later recognised as the movement’s defining work. Impressionists celebrated the beauty of everyday life, but male and female artists explored different themes due to societal expectations and gender norms. Male painters like Claude Monet and Edgar Degas frequently depicted bustling urban scenes, natural landscapes, and social life, reflecting their broader access to public spaces. In contrast, female artists such as Berthe Morisot and Mary Cassatt turned their focus to intimate subjects like motherhood, family life, and domestic interiors because societal norms often restricted their mobility. All in all, impressionism not only challenged established artistic customs but also mirrored the societal structures and gender dynamics of its era, offering a unique lens into 19th-century culture.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 3,
+      "source_page": 152,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q004",
+      "type": "single",
+      "question": "The phrase ‘devoid of’ in the passage is closest in meaning to ----.",
+      "options": {
+        "A": "capable of",
+        "B": "dependent on",
+        "C": "lacking in",
+        "D": "content with",
+        "E": "eligible for"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "151 TEST 29 The Arctic and Antarctic are both characterised by extreme cold and ice but differ markedly in geography, ecosystems, and human impact. The Arctic is a region bordered by landmasses and countries like Canada, Russia, and Greenland, making it geopolitically and ecologically unique. In contrast, the Antarctic includes an isolated, icy continent enclosed by the Southern Ocean, with an even more inhospitable climate due to its elevation and extensive ice sheet. The Arctic experiences relatively milder conditions influenced by the surrounding oceanic currents and hosts diverse species such as polar bears, Arctic foxes, and tundra plants. Conversely, the Antarctic is almost entirely devoid of terrestrial life, with only resilient microorganisms and a few species of moss enduring its harsh land conditions. However, its surrounding waters support marine species like krill, seals, and emperor penguins. Notwithstanding these contrasts, both regions face the same threat: global warming. Melting sea ice in the Arctic threatens wildlife and indigenous communities and may accelerate environmental degradation. In the Antarctic, rising temperatures and collapsing ice shelves could significantly raise global sea levels. Ultimately, both serve as vital indicators of Earth’s ecological health, emphasising the need for global action for climate change.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 4,
+      "source_page": 153,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q005",
+      "type": "single",
+      "question": "Which of the following most accurately compares the Arctic and Antarctic according to the passage'",
+      "options": {
+        "A": "The Antarctic is less affected by climate change than the Arctic, which has a thicker ice sheet and higher elevation.",
+        "B": "The Arctic is more integrated into global affairs, whereas the Antarctic remains distant and has limited human interaction.",
+        "C": "Due to its geographical position, the Antarctic does not experience as extreme a climate as the Arctic.",
+        "D": "Both the Arctic and Antarctic have similar ecosystems, with large populations of terrestrial wildlife, including polar bears and penguins.",
+        "E": "The Arctic and Antarctic both support marine life, but the former has much more diversity than the latter."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "151 TEST 29 The Arctic and Antarctic are both characterised by extreme cold and ice but differ markedly in geography, ecosystems, and human impact. The Arctic is a region bordered by landmasses and countries like Canada, Russia, and Greenland, making it geopolitically and ecologically unique. In contrast, the Antarctic includes an isolated, icy continent enclosed by the Southern Ocean, with an even more inhospitable climate due to its elevation and extensive ice sheet. The Arctic experiences relatively milder conditions influenced by the surrounding oceanic currents and hosts diverse species such as polar bears, Arctic foxes, and tundra plants. Conversely, the Antarctic is almost entirely devoid of terrestrial life, with only resilient microorganisms and a few species of moss enduring its harsh land conditions. However, its surrounding waters support marine species like krill, seals, and emperor penguins. Notwithstanding these contrasts, both regions face the same threat: global warming. Melting sea ice in the Arctic threatens wildlife and indigenous communities and may accelerate environmental degradation. In the Antarctic, rising temperatures and collapsing ice shelves could significantly raise global sea levels. Ultimately, both serve as vital indicators of Earth’s ecological health, emphasising the need for global action for climate change.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 5,
+      "source_page": 153,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q006",
+      "type": "single",
+      "question": "It is understood from the passage that global warming ----.",
+      "options": {
+        "A": "influences both the Arctic and Antarctic, but the Arctic’s ice is increasing due to colder waters, leading to healthier ecosystems",
+        "B": "primarily affects the Arctic, where ice loss is harming wildlife, while the Antarctic’s larger ice cover prevents any significant impact",
+        "C": "increases the temperatures of the Arctic and Antarctic, but the surrounding ocean considerably reduces the effect on the Arctic",
+        "D": "is driving the melting of ice in both the Arctic and Antarctic, underscoring the necessity for coordinated global efforts",
+        "E": "leads to a faster disintegration of ice shelves in the Arctic than in the Antarctic, with the latter’s local people suffering more"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "151 TEST 29 The Arctic and Antarctic are both characterised by extreme cold and ice but differ markedly in geography, ecosystems, and human impact. The Arctic is a region bordered by landmasses and countries like Canada, Russia, and Greenland, making it geopolitically and ecologically unique. In contrast, the Antarctic includes an isolated, icy continent enclosed by the Southern Ocean, with an even more inhospitable climate due to its elevation and extensive ice sheet. The Arctic experiences relatively milder conditions influenced by the surrounding oceanic currents and hosts diverse species such as polar bears, Arctic foxes, and tundra plants. Conversely, the Antarctic is almost entirely devoid of terrestrial life, with only resilient microorganisms and a few species of moss enduring its harsh land conditions. However, its surrounding waters support marine species like krill, seals, and emperor penguins. Notwithstanding these contrasts, both regions face the same threat: global warming. Melting sea ice in the Arctic threatens wildlife and indigenous communities and may accelerate environmental degradation. In the Antarctic, rising temperatures and collapsing ice shelves could significantly raise global sea levels. Ultimately, both serve as vital indicators of Earth’s ecological health, emphasising the need for global action for climate change.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 6,
+      "source_page": 153,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q007",
+      "type": "single",
+      "question": "Which statement is true about the Nazca Lines according to the passage'",
+      "options": {
+        "A": "They are thought to have been created around the 1st century AD across an extensive stretch of the Nazca Desert.",
+        "B": "The colourful stones that cover the desert were used to make these lines, which depict animals, geometric forms, and human-like figures.",
+        "C": "They were designed to mirror specific astronomical patterns that could be observed only from above.",
+        "D": "They have become a UNESCO World Heritage Site since they are the best surviving example of ancient geoglyphs in South America.",
+        "E": "Their carving methods have been fully resolved by scholars, though debates still persist about their exact purpose and significance."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "152 The Nazca Lines, massive geoglyphs carved into the arid terrain of southern Peru, are among the ancient world’s most captivating mysteries. Created over 2,000 years ago by the Nazca culture, these intricate designs span more than 80 kilometres of the Nazca Desert. The geoglyphs include animals, geometric shapes, and humanoid figures and were crafted by clearing reddish-brown pebbles to reveal the pale earth. Some designs stretch over 300 metres, which are fully discernible only from above—a perspective first achieved with 20th-century aerial photography. The purpose of these geoglyphs remains a subject of debate. Theories suggest that the lines may be astronomical markers aligned with celestial events to aid agricultural planning, ceremonial pathways for religious rituals, or indicators of underground water sources or territorial boundaries. Their construction also puzzles researchers, as the lines show remarkable precision without advanced tools. It is believed that simple tools like ropes and stakes, combined with generational knowledge, made them possible. Declared a UNESCO World Heritage Site in 1994, the Nazca Lines remain an enduring symbol of the ingenuity and mystery of the Nazca civilisation, fascinating researchers and visitors alike.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 7,
+      "source_page": 154,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q008",
+      "type": "single",
+      "question": "According to the passage, the geoglyphs in the Nazca Desert ----.",
+      "options": {
+        "A": "represent an intricate system of irrigation channels devised by the Nazca people to ensure a consistent water supply for agriculture",
+        "B": "were constructed using advanced surveying equipment and mathematical calculations that allowed the Nazca people to achieve remarkable precision",
+        "C": "primarily functioned as territorial markers that defined the boundaries between distinct communities existing within the Nazca civilisation",
+        "D": "were only recognised for their full scale and significance in the 20th century following the development of innovative satellite imaging technologies",
+        "E": "were likely created for various purposes, such as helping in farming organisations, serving water-related functions, and facilitating religious practices"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "152 The Nazca Lines, massive geoglyphs carved into the arid terrain of southern Peru, are among the ancient world’s most captivating mysteries. Created over 2,000 years ago by the Nazca culture, these intricate designs span more than 80 kilometres of the Nazca Desert. The geoglyphs include animals, geometric shapes, and humanoid figures and were crafted by clearing reddish-brown pebbles to reveal the pale earth. Some designs stretch over 300 metres, which are fully discernible only from above—a perspective first achieved with 20th-century aerial photography. The purpose of these geoglyphs remains a subject of debate. Theories suggest that the lines may be astronomical markers aligned with celestial events to aid agricultural planning, ceremonial pathways for religious rituals, or indicators of underground water sources or territorial boundaries. Their construction also puzzles researchers, as the lines show remarkable precision without advanced tools. It is believed that simple tools like ropes and stakes, combined with generational knowledge, made them possible. Declared a UNESCO World Heritage Site in 1994, the Nazca Lines remain an enduring symbol of the ingenuity and mystery of the Nazca civilisation, fascinating researchers and visitors alike.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 8,
+      "source_page": 154,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q009",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "Marks on the Nazca Desert: Deciphering the Purpose of the Nazca Lines",
+        "B": "The Nazca Lines: A Cosmic Puzzle Carved into the Earth",
+        "C": "Tracing the Enigmatic Culture of Peru’s Nazca People",
+        "D": "Decoding the Past: The Geoglyphs That Define the Nazca Civilisation",
+        "E": "Paths Across the Nazca Desert: The Birthplace of Ancient Astronomy"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "152 The Nazca Lines, massive geoglyphs carved into the arid terrain of southern Peru, are among the ancient world’s most captivating mysteries. Created over 2,000 years ago by the Nazca culture, these intricate designs span more than 80 kilometres of the Nazca Desert. The geoglyphs include animals, geometric shapes, and humanoid figures and were crafted by clearing reddish-brown pebbles to reveal the pale earth. Some designs stretch over 300 metres, which are fully discernible only from above—a perspective first achieved with 20th-century aerial photography. The purpose of these geoglyphs remains a subject of debate. Theories suggest that the lines may be astronomical markers aligned with celestial events to aid agricultural planning, ceremonial pathways for religious rituals, or indicators of underground water sources or territorial boundaries. Their construction also puzzles researchers, as the lines show remarkable precision without advanced tools. It is believed that simple tools like ropes and stakes, combined with generational knowledge, made them possible. Declared a UNESCO World Heritage Site in 1994, the Nazca Lines remain an enduring symbol of the ingenuity and mystery of the Nazca civilisation, fascinating researchers and visitors alike.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 9,
+      "source_page": 154,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q010",
+      "type": "single",
+      "question": "Which of the following is true about Anıtkabir'",
+      "options": {
+        "A": "Anıtkabir incorporates various elements that evoke notions such as freedom, solidarity, and perseverance.",
+        "B": "The figures in the Independence Tower suggest that the struggle for liberty is an eternal, universal concept.",
+        "C": "The integration of lions and eagles into Anıtkabir’s composition represents the ancient Turkish warrior culture.",
+        "D": "Anıtkabir’s decorative stone ornaments were solely Ottoman-influenced, emphasising a distinct break from earlier styles.",
+        "E": "The 24 lion sculptures are a reflection of different historical eras in Türkiye’s journey towards independence."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "153 TEST 29 The idea of creating a mausoleum to honour Mustafa Kemal Atatürk, the great leader of the Turkish War of Independence and the founder of the Republic of Türkiye, emerged as the common wish of the Turkish nation. With this desire in heart, Anıtkabir’s construction began in 1944 and lasted over nine years. Anıtkabir combines modern Republican architecture with Seljuk and Ottoman decorative stone ornaments. It includes ten symmetrically placed towers with pyramid-shaped roofs and bronze spearheads at their tips, reminiscent of ancient Turkish tents. The Lion Road, with 24 Hittite-style lion statues evoking strength, leads to the Monument Block. Along the road, towers and statues embody themes of independence, unity, and resilience. For instance, the Independence Tower depicts a young man with a sword, signifying the Turkish nation’s defence of freedom, and an eagle, a symbol of power and liberty in mythology and Seljuk art. Nearby, a statue of three women reflects Turkish women’s resolve, even in mourning Atatürk’s passing. Similarly, the Liberty Tower features an angel with the Declaration of Independence and a rearing horse representing freedom. Other towers highlight significant themes and events, including the opening of the Grand National Assembly of Türkiye and the Republic’s founding reforms. Beyond being merely a mausoleum, Anıtkabir symbolises the Turkish nation’s struggle for independence and commitment to modernisation, embodying Atatürk’s ideals.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 10,
+      "source_page": 155,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q011",
+      "type": "single",
+      "question": "One can understand from the passage that Anıtkabir’s architectural style ----.",
+      "options": {
+        "A": "implies that the Republic aimed to remain neutral, avoiding any commitment to either traditional or modern influences in the country’s development",
+        "B": "reflects a design that honours the nation’s cultural heritage while simultaneously embracing modernity and the principles of the Republic",
+        "C": "mainly focuses on symbolic representations of historical events, with minimal consideration for the aesthetic features of the building",
+        "D": "draws primarily from the art and structures of other nations yet integrates elements of Turkish history to create a unique place",
+        "E": "places an emphasis on military accomplishments above all else, without addressing other aspects of the Turkish nation"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "153 TEST 29 The idea of creating a mausoleum to honour Mustafa Kemal Atatürk, the great leader of the Turkish War of Independence and the founder of the Republic of Türkiye, emerged as the common wish of the Turkish nation. With this desire in heart, Anıtkabir’s construction began in 1944 and lasted over nine years. Anıtkabir combines modern Republican architecture with Seljuk and Ottoman decorative stone ornaments. It includes ten symmetrically placed towers with pyramid-shaped roofs and bronze spearheads at their tips, reminiscent of ancient Turkish tents. The Lion Road, with 24 Hittite-style lion statues evoking strength, leads to the Monument Block. Along the road, towers and statues embody themes of independence, unity, and resilience. For instance, the Independence Tower depicts a young man with a sword, signifying the Turkish nation’s defence of freedom, and an eagle, a symbol of power and liberty in mythology and Seljuk art. Nearby, a statue of three women reflects Turkish women’s resolve, even in mourning Atatürk’s passing. Similarly, the Liberty Tower features an angel with the Declaration of Independence and a rearing horse representing freedom. Other towers highlight significant themes and events, including the opening of the Grand National Assembly of Türkiye and the Republic’s founding reforms. Beyond being merely a mausoleum, Anıtkabir symbolises the Turkish nation’s struggle for independence and commitment to modernisation, embodying Atatürk’s ideals.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 11,
+      "source_page": 155,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q012",
+      "type": "single",
+      "question": "What is the primary purpose of the author'",
+      "options": {
+        "A": "To explore the influence of Seljuk and Ottoman architectural styles on Anıtkabir’s overall design and symbolic representation",
+        "B": "To describe the role of Anıtkabir as a central monument in preserving and commemorating Mustafa Kemal Atatürk’s legacy",
+        "C": "To explain how Anıtkabir serves as a symbol of the national identity of Turkish people and their historical values",
+        "D": "To discuss the specific historical events represented through Anıtkabir’s statues and monuments",
+        "E": "To emphasise the aesthetic qualities of Anıtkabir as a stunning example of modern Turkish architecture"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "153 TEST 29 The idea of creating a mausoleum to honour Mustafa Kemal Atatürk, the great leader of the Turkish War of Independence and the founder of the Republic of Türkiye, emerged as the common wish of the Turkish nation. With this desire in heart, Anıtkabir’s construction began in 1944 and lasted over nine years. Anıtkabir combines modern Republican architecture with Seljuk and Ottoman decorative stone ornaments. It includes ten symmetrically placed towers with pyramid-shaped roofs and bronze spearheads at their tips, reminiscent of ancient Turkish tents. The Lion Road, with 24 Hittite-style lion statues evoking strength, leads to the Monument Block. Along the road, towers and statues embody themes of independence, unity, and resilience. For instance, the Independence Tower depicts a young man with a sword, signifying the Turkish nation’s defence of freedom, and an eagle, a symbol of power and liberty in mythology and Seljuk art. Nearby, a statue of three women reflects Turkish women’s resolve, even in mourning Atatürk’s passing. Similarly, the Liberty Tower features an angel with the Declaration of Independence and a rearing horse representing freedom. Other towers highlight significant themes and events, including the opening of the Grand National Assembly of Türkiye and the Republic’s founding reforms. Beyond being merely a mausoleum, Anıtkabir symbolises the Turkish nation’s struggle for independence and commitment to modernisation, embodying Atatürk’s ideals.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 12,
+      "source_page": 155,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q013",
+      "type": "single",
+      "question": "According to the passage, which of the following is true about the transformation of writing'",
+      "options": {
+        "A": "The Phoenician alphabet was the first writing system to incorporate vowels, which simplified communication.",
+        "B": "Chinese characters evolved to represent only phonetic sounds, losing their symbolic nature over time.",
+        "C": "Writing systems have enabled societies to preserve and convey legislation and commerce throughout the ages.",
+        "D": "Early writing systems often combined visual symbols with sounds to improve communication efficiency.",
+        "E": "The digital age has rendered traditional writing systems obsolete and turned them into relics of the past."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "154 TEST 29 Writing has been a cornerstone of human civilisation, evolving from simple pictographs—simple images symbolising objects like crops or animals—to the diverse alphabets we use today. This transformation reflects humanity’s need to record and share ideas. The earliest writing, over 5,000 years ago in Mesopotamia, began as pictographs. Similarly, while ancient Egyptian hieroglyphs blended pictures and phonetics, early Chinese characters were also completely logographic, with each symbol representing a word or concept. A major leap occurred around 1000 BCE with the Phoenician alphabet, which introduced symbols for sounds rather than objects. This innovation streamlined writing and influenced the creation of the Greek and Latin alphabets. The Greeks refined the system by adding vowels, and the Romans adapted it to develop the Latin script, which forms the basis of many modern languages. As a result, writing systems revolutionised communication, enabling societies to document laws, preserve history, and facilitate trade. As writing evolved, it transitioned from simple representations to developed systems designed to communicate intricate ideas. However, the essence of conveying meaning through symbols remains even in the modern era, with emojis serving as a contemporary echo of ancient pictographs. In conclusion, from pictographs to alphabets, the evolution of writing indicates humanity’s ingenuity in overcoming communication challenges and conserving knowledge for future generations.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 13,
+      "source_page": 156,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q014",
+      "type": "single",
+      "question": "Writing has contributed to the advancement of human civilisation by ----.",
+      "options": {
+        "A": "focusing primarily on aesthetic forms of expression rather than practical communication needs",
+        "B": "creating a universally accepted script that allowed cultures to communicate seamlessly",
+        "C": "replacing verbal communication with visual symbols to enhance understanding",
+        "D": "serving primarily as a tool for documenting legal forms in ancient Mesopotamia",
+        "E": "fostering the exchange of ideas and ensuring the preservation of knowledge through written records"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "154 TEST 29 Writing has been a cornerstone of human civilisation, evolving from simple pictographs—simple images symbolising objects like crops or animals—to the diverse alphabets we use today. This transformation reflects humanity’s need to record and share ideas. The earliest writing, over 5,000 years ago in Mesopotamia, began as pictographs. Similarly, while ancient Egyptian hieroglyphs blended pictures and phonetics, early Chinese characters were also completely logographic, with each symbol representing a word or concept. A major leap occurred around 1000 BCE with the Phoenician alphabet, which introduced symbols for sounds rather than objects. This innovation streamlined writing and influenced the creation of the Greek and Latin alphabets. The Greeks refined the system by adding vowels, and the Romans adapted it to develop the Latin script, which forms the basis of many modern languages. As a result, writing systems revolutionised communication, enabling societies to document laws, preserve history, and facilitate trade. As writing evolved, it transitioned from simple representations to developed systems designed to communicate intricate ideas. However, the essence of conveying meaning through symbols remains even in the modern era, with emojis serving as a contemporary echo of ancient pictographs. In conclusion, from pictographs to alphabets, the evolution of writing indicates humanity’s ingenuity in overcoming communication challenges and conserving knowledge for future generations.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 14,
+      "source_page": 156,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_29_q015",
+      "type": "single",
+      "question": "What is the main purpose of the passage'",
+      "options": {
+        "A": "To examine how different cultures adapted writing systems to reflect their unique societal needs",
+        "B": "To trace the history of writing systems and highlight their significance in communication",
+        "C": "To compare the complexity of ancient and modern writing systems in different societies",
+        "D": "To argue the superiority of modern digital communication over traditional writing systems",
+        "E": "To highlight the differences between pictographic and phonetic writing"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "154 TEST 29 Writing has been a cornerstone of human civilisation, evolving from simple pictographs—simple images symbolising objects like crops or animals—to the diverse alphabets we use today. This transformation reflects humanity’s need to record and share ideas. The earliest writing, over 5,000 years ago in Mesopotamia, began as pictographs. Similarly, while ancient Egyptian hieroglyphs blended pictures and phonetics, early Chinese characters were also completely logographic, with each symbol representing a word or concept. A major leap occurred around 1000 BCE with the Phoenician alphabet, which introduced symbols for sounds rather than objects. This innovation streamlined writing and influenced the creation of the Greek and Latin alphabets. The Greeks refined the system by adding vowels, and the Romans adapted it to develop the Latin script, which forms the basis of many modern languages. As a result, writing systems revolutionised communication, enabling societies to document laws, preserve history, and facilitate trade. As writing evolved, it transitioned from simple representations to developed systems designed to communicate intricate ideas. However, the essence of conveying meaning through symbols remains even in the modern era, with emojis serving as a contemporary echo of ancient pictographs. In conclusion, from pictographs to alphabets, the evolution of writing indicates humanity’s ingenuity in overcoming communication challenges and conserving knowledge for future generations.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_29",
+      "source_question": 15,
+      "source_page": 156,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

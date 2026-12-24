@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_16",
+  "title": "Vocabulary Test 16",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_16_q001",
+      "type": "single",
+      "question": "The Mongol invasion of Europe in the 13th century brought widespread devastation, but it also had the positive ---- of promoting trade between the East and the West.",
+      "options": {
+        "A": "association",
+        "B": "dimension",
+        "C": "consequence",
+        "D": "permission",
+        "E": "requirement"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 1,
+      "source_page": 41,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q002",
+      "type": "single",
+      "question": "Black holes are ---- to the naked eye because no light can escape from them, yet their presence is detected by observing the effects of their gravitational pull on nearby objects.",
+      "options": {
+        "A": "relevant",
+        "B": "invisible",
+        "C": "sensitive",
+        "D": "available",
+        "E": "evident"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 2,
+      "source_page": 41,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q003",
+      "type": "single",
+      "question": "A recently developed blood test has shown a 90% accuracy rate in identifying Alzheimer's disease, which could ---- make it a standard tool for early detection.",
+      "options": {
+        "A": "absolutely",
+        "B": "primarily",
+        "C": "appropriately",
+        "D": "potentially",
+        "E": "defensively"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 3,
+      "source_page": 41,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q004",
+      "type": "single",
+      "question": "Many Turkish folk poets have used love, migration, and nature's beauty as themes in their poems, in addition to ---- the emotions and experiences of the Anatolian people.",
+      "options": {
+        "A": "expressing",
+        "B": "informing",
+        "C": "admitting",
+        "D": "confusing",
+        "E": "affecting"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 4,
+      "source_page": 41,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q005",
+      "type": "single",
+      "question": "Because trust and understanding are essential qualities for building strong connections and creating a sense of community, social relationships ---- them.",
+      "options": {
+        "A": "cool down",
+        "B": "turn over",
+        "C": "give away",
+        "D": "fight off",
+        "E": "centre on"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 5,
+      "source_page": 41,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q006",
+      "type": "single",
+      "question": "One of the ---- for the rise in winter tourism is the desire of people to experience activities like skiing and snowboarding in fantastic landscapes.",
+      "options": {
+        "A": "proposals",
+        "B": "images",
+        "C": "reasons",
+        "D": "estimates",
+        "E": "responses"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 6,
+      "source_page": 41,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q007",
+      "type": "single",
+      "question": "In the workplace, it is important to avoid ---- comments and behaviour, as they can create an unfriendly environment and impact everyone's productivity negatively.",
+      "options": {
+        "A": "offensive",
+        "B": "permanent",
+        "C": "convenient",
+        "D": "transparent",
+        "E": "remarkable"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 7,
+      "source_page": 41,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q008",
+      "type": "single",
+      "question": "Global warming is ---- rising temperatures worldwide, and this causes significant changes in weather patterns and affects ecosystems and human activities.",
+      "options": {
+        "A": "usefully",
+        "B": "temporarily",
+        "C": "passively",
+        "D": "steadily",
+        "E": "readily"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 8,
+      "source_page": 41,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q009",
+      "type": "single",
+      "question": "Businesses implement various strategies to ---- sales, yet they must also consider the long-term effects of these tactics on customer loyalty and brand reputation.",
+      "options": {
+        "A": "target",
+        "B": "boost",
+        "C": "release",
+        "D": "reduce",
+        "E": "illustrate"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 9,
+      "source_page": 42,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q010",
+      "type": "single",
+      "question": "The slight modifications in the school curriculum may seem insignificant at first, but they will ---- much in terms of enhancing children's learning experiences.",
+      "options": {
+        "A": "try on",
+        "B": "mix up",
+        "C": "come out",
+        "D": "put aside",
+        "E": "amount to"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 10,
+      "source_page": 42,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q011",
+      "type": "single",
+      "question": "The deliberate manipulation of rules in different contexts, such as business or sports, can bring unfair advantages and lead to ---- and disagreements.",
+      "options": {
+        "A": "conflicts",
+        "B": "functions",
+        "C": "placements",
+        "D": "assessments",
+        "E": "forecasts"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 11,
+      "source_page": 42,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q012",
+      "type": "single",
+      "question": "Archaeologists have discovered ---- evidence suggesting that the ancient city of Pompeii was a major trade hub in the Campania region of Italy.",
+      "options": {
+        "A": "delicate",
+        "B": "appropriate",
+        "C": "constant",
+        "D": "fresh",
+        "E": "profitable"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 12,
+      "source_page": 42,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q013",
+      "type": "single",
+      "question": "Certain plants, such as roses, need careful nurturing to maintain their optimal health, whereas wildflowers ---- adapt to their environments without external support.",
+      "options": {
+        "A": "artificially",
+        "B": "attentively",
+        "C": "relatively",
+        "D": "naturally",
+        "E": "vividly"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 13,
+      "source_page": 42,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q014",
+      "type": "single",
+      "question": "A controlled drying process that lowers the water content of fresh apricots while preserving their original tastes must be used to ---- moisture and create dried ones.",
+      "options": {
+        "A": "acquire",
+        "B": "increase",
+        "C": "extract",
+        "D": "specify",
+        "E": "endure"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 14,
+      "source_page": 42,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q015",
+      "type": "single",
+      "question": "During the Chernobyl nuclear disaster, the reactor explosion ---- large amounts of radioactive substances, posing severe health risks to nearby populations.",
+      "options": {
+        "A": "handed over",
+        "B": "gave off",
+        "C": "passed on",
+        "D": "took up",
+        "E": "put out"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 15,
+      "source_page": 42,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_16_q016",
+      "type": "single",
+      "question": "The Olympics' organisational success relies on the coordination ---- the Olympic Committee and local authorities working ---- each other to ensure the games' safety and efficiency.",
+      "options": {
+        "A": "among / against",
+        "B": "of / throughout",
+        "C": "between / alongside",
+        "D": "by / towards",
+        "E": "through / beside"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_16",
+      "source_question": 16,
+      "source_page": 42,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_30",
+  "title": "Reading Test 30",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_30_q001",
+      "type": "single",
+      "question": "Which of the following can be concluded about the relationship between age and balance'",
+      "options": {
+        "A": "Older adults can maintain balance better with their dominant leg than their non-dominant leg.",
+        "B": "Balancing ability remains consistent with each passing decade after the age of 50.",
+        "C": "When eyes are closed, the ability to stand still increases twofold, regardless of age.",
+        "D": "The 30-second balance test is the only predictor of life expectancy in older adults.",
+        "E": "The loss of muscle strength influences age-related swaying more than neuromuscular ageing."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "155 TEST 30 Balancing on one leg may seem simple, but recent research has found that how long you can maintain this posture reflects the rate at which your neuromuscular sensory system is declining, especially for the elderly. This system comprises the nerves that connect your muscles to your brain and spinal cord, enabling smooth and controlled movements. When it weakens, your motions and reflexes slow down. Balancing for 30 seconds does not require significant muscle strength, but it does demand good neuromuscular control. Unfortunately, as people age, both muscle strength and neuromuscular function deteriorate, leading to increased swaying and shorter balancing times. In another study, researchers tested the ability of 40 volunteers aged from 50 to 80 to balance on one leg. Each participant performed four 30-second tests—twice on each leg: once with their eyes open and once with their eyes closed. The results showed that with every additional decade of age, swaying increased by 6.3% with eyes open and 10.5% with eyes closed. Additionally, balancing time decreased by an average of 2.2 seconds per decade on the non-dominant leg and 1.7 seconds on the dominant leg. Could we counteract this age-related decline' Numerous studies have shown that balance exercises and cardiovascular activities like swimming, running, or cycling can help mitigate it, preserving both balance and overall neuromuscular health.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 1,
+      "source_page": 157,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q002",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "Cardiovascular exercises are more effective than other forms of physical activity in reducing ageing effects.",
+        "B": "Neuromuscular decline is inevitable but can be slowed with proper intervention.",
+        "C": "Age-related balance issues are caused by external environmental factors.",
+        "D": "There are no differences in the length of time a person can stand on one leg across different age groups.",
+        "E": "Testing with open eyes entirely eliminates the subject’s risk of falling, indicating the crucial role of vision in balance."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "155 TEST 30 Balancing on one leg may seem simple, but recent research has found that how long you can maintain this posture reflects the rate at which your neuromuscular sensory system is declining, especially for the elderly. This system comprises the nerves that connect your muscles to your brain and spinal cord, enabling smooth and controlled movements. When it weakens, your motions and reflexes slow down. Balancing for 30 seconds does not require significant muscle strength, but it does demand good neuromuscular control. Unfortunately, as people age, both muscle strength and neuromuscular function deteriorate, leading to increased swaying and shorter balancing times. In another study, researchers tested the ability of 40 volunteers aged from 50 to 80 to balance on one leg. Each participant performed four 30-second tests—twice on each leg: once with their eyes open and once with their eyes closed. The results showed that with every additional decade of age, swaying increased by 6.3% with eyes open and 10.5% with eyes closed. Additionally, balancing time decreased by an average of 2.2 seconds per decade on the non-dominant leg and 1.7 seconds on the dominant leg. Could we counteract this age-related decline' Numerous studies have shown that balance exercises and cardiovascular activities like swimming, running, or cycling can help mitigate it, preserving both balance and overall neuromuscular health.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 2,
+      "source_page": 157,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q003",
+      "type": "single",
+      "question": "The passage mainly deals with ----.",
+      "options": {
+        "A": "the exercises to prevent balance-related issues in ageing individuals",
+        "B": "the physiological mechanisms behind balance control",
+        "C": "the relationship between sensory systems and balance, independent of ageing",
+        "D": "the decline in balancing ability as a marker of ageing",
+        "E": "research methodology used to measure balance performance"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "155 TEST 30 Balancing on one leg may seem simple, but recent research has found that how long you can maintain this posture reflects the rate at which your neuromuscular sensory system is declining, especially for the elderly. This system comprises the nerves that connect your muscles to your brain and spinal cord, enabling smooth and controlled movements. When it weakens, your motions and reflexes slow down. Balancing for 30 seconds does not require significant muscle strength, but it does demand good neuromuscular control. Unfortunately, as people age, both muscle strength and neuromuscular function deteriorate, leading to increased swaying and shorter balancing times. In another study, researchers tested the ability of 40 volunteers aged from 50 to 80 to balance on one leg. Each participant performed four 30-second tests—twice on each leg: once with their eyes open and once with their eyes closed. The results showed that with every additional decade of age, swaying increased by 6.3% with eyes open and 10.5% with eyes closed. Additionally, balancing time decreased by an average of 2.2 seconds per decade on the non-dominant leg and 1.7 seconds on the dominant leg. Could we counteract this age-related decline' Numerous studies have shown that balance exercises and cardiovascular activities like swimming, running, or cycling can help mitigate it, preserving both balance and overall neuromuscular health.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 3,
+      "source_page": 157,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q004",
+      "type": "single",
+      "question": "According to the passage, which of the following is true about altocumulus clouds'",
+      "options": {
+        "A": "Since they are mainly composed of liquid water, they are heavier and have higher densities compared to the cirrus clouds.",
+        "B": "Much as they tend to appear in clear skies, their presence in huge quantities might be a sign of an approaching harsh weather event.",
+        "C": "While many other types of clouds can vary in height, these clouds remain confined within a specific altitude range and do not exceed it.",
+        "D": "Unlike the cumulonimbus clouds, these clouds may contain either water droplets or ice crystals, but not both at the same time.",
+        "E": "High clouds are the coldest ones, but altocumulus clouds may exhibit temperatures that are even lower than theirs."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "156 TEST 30 All clouds are made of fundamentally the same thing: water droplets or ice crystals in the sky. However, each differs slightly, and sometimes, these differences can be used to predict a change in the weather. Most clouds fall into one of three categories: high, mid-level, or low, depending on the height of the cloud’s base above the surface of the Earth. High clouds are typically found at altitudes ranging from 5,000 to 13,700 metres. They are often thin and wispy, formed mainly of ice crystals due to the frigid temperatures at such heights. One prominent example of this type is the cirrus cloud. It can signal weather changes, such as a shift in temperature or the approach of a warm front. Mid-level clouds occur between 2,000 and 7,000 metres and can be composed of either liquid water droplets, ice crystals, or a combination of the two. A common type of this cloud is the altocumulus cloud. It is usually seen during fair weather, but when observed in large numbers, it may indicate the possibility of thunderstorms or unsettled weather in the coming hours. Low clouds are formed at altitudes lower than 2,000 metres. They are generally denser and have a greater effect on the weather near the Earth’s surface. A notable type of low cloud is the cumulonimbus cloud, which is mostly associated with severe weather. Cumulonimbus clouds can extend through the entire troposphere and are capable of producing heavy rainfall, lightning, hail, and strong winds.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 4,
+      "source_page": 158,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q005",
+      "type": "single",
+      "question": "One can understand from the passage that ----.",
+      "options": {
+        "A": "the temperature at the height where a cloud is located has no relation to the type of precipitation it will produce",
+        "B": "only when cumulonimbus clouds completely cover the troposphere does a fierce storm break",
+        "C": "the higher the clouds’ altitude, the less their influence on the Earth’s surface weather",
+        "D": "all clouds are strictly divided into three distinct categories, with no exceptions",
+        "E": "mid-level clouds are capable of changing their direction to lower altitudes as soon as they encounter a hot air mass"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "156 TEST 30 All clouds are made of fundamentally the same thing: water droplets or ice crystals in the sky. However, each differs slightly, and sometimes, these differences can be used to predict a change in the weather. Most clouds fall into one of three categories: high, mid-level, or low, depending on the height of the cloud’s base above the surface of the Earth. High clouds are typically found at altitudes ranging from 5,000 to 13,700 metres. They are often thin and wispy, formed mainly of ice crystals due to the frigid temperatures at such heights. One prominent example of this type is the cirrus cloud. It can signal weather changes, such as a shift in temperature or the approach of a warm front. Mid-level clouds occur between 2,000 and 7,000 metres and can be composed of either liquid water droplets, ice crystals, or a combination of the two. A common type of this cloud is the altocumulus cloud. It is usually seen during fair weather, but when observed in large numbers, it may indicate the possibility of thunderstorms or unsettled weather in the coming hours. Low clouds are formed at altitudes lower than 2,000 metres. They are generally denser and have a greater effect on the weather near the Earth’s surface. A notable type of low cloud is the cumulonimbus cloud, which is mostly associated with severe weather. Cumulonimbus clouds can extend through the entire troposphere and are capable of producing heavy rainfall, lightning, hail, and strong winds.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 5,
+      "source_page": 158,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q006",
+      "type": "single",
+      "question": "The author’s primary purpose is to ----.",
+      "options": {
+        "A": "show why cloud formations are of supreme importance for detecting variations in the atmosphere",
+        "B": "inform readers about the three basic categories of clouds and their profound effect on recurring weather patterns",
+        "C": "compare the varying weather conditions caused by a wide array of clouds and the way they impact the climate",
+        "D": "prove that the weather cycles are wholly predictable by analysing the shapes of clouds that occur at certain heights",
+        "E": "provide an explanation of how different cloud types are classified and their potential role in weather forecasting"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "156 TEST 30 All clouds are made of fundamentally the same thing: water droplets or ice crystals in the sky. However, each differs slightly, and sometimes, these differences can be used to predict a change in the weather. Most clouds fall into one of three categories: high, mid-level, or low, depending on the height of the cloud’s base above the surface of the Earth. High clouds are typically found at altitudes ranging from 5,000 to 13,700 metres. They are often thin and wispy, formed mainly of ice crystals due to the frigid temperatures at such heights. One prominent example of this type is the cirrus cloud. It can signal weather changes, such as a shift in temperature or the approach of a warm front. Mid-level clouds occur between 2,000 and 7,000 metres and can be composed of either liquid water droplets, ice crystals, or a combination of the two. A common type of this cloud is the altocumulus cloud. It is usually seen during fair weather, but when observed in large numbers, it may indicate the possibility of thunderstorms or unsettled weather in the coming hours. Low clouds are formed at altitudes lower than 2,000 metres. They are generally denser and have a greater effect on the weather near the Earth’s surface. A notable type of low cloud is the cumulonimbus cloud, which is mostly associated with severe weather. Cumulonimbus clouds can extend through the entire troposphere and are capable of producing heavy rainfall, lightning, hail, and strong winds.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 6,
+      "source_page": 158,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q007",
+      "type": "single",
+      "question": "According to the passage, ocean acidification affects marine organisms adversely because ----.",
+      "options": {
+        "A": "increased acidity makes it difficult for the ones with shells to maintain their structural integrity, leading to impairment",
+        "B": "the shift in ocean pH causes certain species to overproduce calcium carbonate, resulting in fragile and unstable structures",
+        "C": "it reduces the CO2 levels in the water, depriving marine species of a necessary resource for growth and survival",
+        "D": "a decrease in pH forces them to migrate to deeper waters where calcium carbonate is less affected by acidity",
+        "E": "it regulates the proliferation of toxins in the water, which attack the shells and skeletons of calcium carbonate-reliant species"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "157 TEST 30 Ocean acidification is a critical environmental challenge, often overlooked despite its profound impacts on marine life. This process refers to the ongoing decrease in the pH levels of the ocean, making it more acidic as it absorbs excess carbon dioxide (CO2 ) from the atmosphere. Human activities like burning fossil fuels and deforestation increase the CO2 levels absorbed by the oceans, leading to the formation of carbonic acid. Studies have shown that since the Industrial Revolution, the pH of the oceans has dropped by about 0.1 units, representing approximately a 30% increase in acidity. While this may seem minor, it has detrimental consequences for marine organisms, particularly for those that rely on calcium carbonate to build their shells, such as oysters and certain plankton species. It is also noted that coral reefs, often referred to as the ‘rainforests of the sea’, are especially vulnerable to this danger. Ocean acidification not only weakens calcium carbonate-dependent organisms but also disrupts marine food webs and threatens biodiversity. To combat this issue, global efforts must prioritise reducing CO2 emissions through renewable energy sources, reforestation, and carbon capture technologies. Additionally, establishing marine protected areas and enhancing conservation efforts for endangered species can help build resilience against ocean acidification. Without immediate action, this crisis will have devastating effects on marine ecosystems and the biodiversity they support.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 7,
+      "source_page": 159,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q008",
+      "type": "single",
+      "question": "According to the passage, what are the potential consequences of ocean acidification unless it is prevented'",
+      "options": {
+        "A": "Rising sea levels due to climate change might be accompanied by a reduction in ocean salinity over time.",
+        "B": "A temporary decline in rainforests can alter local climates, leading to severe impacts for surrounding ecosystems.",
+        "C": "The complete destruction of coral reefs could cause the immediate collapse of marine food webs, including the loss of all plankton populations.",
+        "D": "The deterioration of marine organisms and ecosystems can disrupt the delicate balance of marine life and threaten biodiversity.",
+        "E": "The disappearance of all vulnerable fish species and a permanent increase in ocean temperatures may result in irreversible damage to ecosystems."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "157 TEST 30 Ocean acidification is a critical environmental challenge, often overlooked despite its profound impacts on marine life. This process refers to the ongoing decrease in the pH levels of the ocean, making it more acidic as it absorbs excess carbon dioxide (CO2 ) from the atmosphere. Human activities like burning fossil fuels and deforestation increase the CO2 levels absorbed by the oceans, leading to the formation of carbonic acid. Studies have shown that since the Industrial Revolution, the pH of the oceans has dropped by about 0.1 units, representing approximately a 30% increase in acidity. While this may seem minor, it has detrimental consequences for marine organisms, particularly for those that rely on calcium carbonate to build their shells, such as oysters and certain plankton species. It is also noted that coral reefs, often referred to as the ‘rainforests of the sea’, are especially vulnerable to this danger. Ocean acidification not only weakens calcium carbonate-dependent organisms but also disrupts marine food webs and threatens biodiversity. To combat this issue, global efforts must prioritise reducing CO2 emissions through renewable energy sources, reforestation, and carbon capture technologies. Additionally, establishing marine protected areas and enhancing conservation efforts for endangered species can help build resilience against ocean acidification. Without immediate action, this crisis will have devastating effects on marine ecosystems and the biodiversity they support.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 8,
+      "source_page": 159,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q009",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The chemistry behind the formation of carbonic acid and its influence on marine biodiversity and ocean acidification",
+        "B": "How global efforts like the establishment of marine protected areas can help address the challenges of ocean acidification",
+        "C": "The vulnerability of coral reefs to environmental changes, including ocean acidification and rising temperatures",
+        "D": "The process, causes, and consequences of ocean acidification, along with potential solutions to lessen its impact",
+        "E": "The role of human activities, such as burning fossil fuels and deforestation, in increasing CO2 levels and driving ocean acidification"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "157 TEST 30 Ocean acidification is a critical environmental challenge, often overlooked despite its profound impacts on marine life. This process refers to the ongoing decrease in the pH levels of the ocean, making it more acidic as it absorbs excess carbon dioxide (CO2 ) from the atmosphere. Human activities like burning fossil fuels and deforestation increase the CO2 levels absorbed by the oceans, leading to the formation of carbonic acid. Studies have shown that since the Industrial Revolution, the pH of the oceans has dropped by about 0.1 units, representing approximately a 30% increase in acidity. While this may seem minor, it has detrimental consequences for marine organisms, particularly for those that rely on calcium carbonate to build their shells, such as oysters and certain plankton species. It is also noted that coral reefs, often referred to as the ‘rainforests of the sea’, are especially vulnerable to this danger. Ocean acidification not only weakens calcium carbonate-dependent organisms but also disrupts marine food webs and threatens biodiversity. To combat this issue, global efforts must prioritise reducing CO2 emissions through renewable energy sources, reforestation, and carbon capture technologies. Additionally, establishing marine protected areas and enhancing conservation efforts for endangered species can help build resilience against ocean acidification. Without immediate action, this crisis will have devastating effects on marine ecosystems and the biodiversity they support.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 9,
+      "source_page": 159,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q010",
+      "type": "single",
+      "question": "According to the passage, which of the following is true about the ancient Roman traffic system'",
+      "options": {
+        "A": "Some evidence points to a particular conclusion without explicitly proving it through formal documentation or clear records.",
+        "B": "Roman influence stretched into all other ancient civilisations, including the conventions for road use.",
+        "C": "The design and handling of horse-drawn carriages influenced the practical choice of left-hand traffic.",
+        "D": "One of the main reasons why ancient Romans drove on the left side of the road was the need for self-defence.",
+        "E": "The ancient Romans were mostly left-handed, leading to the widespread adoption of left-hand traffic out of personal preference."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "158 Once people started utilising vehicles such as carts pulled by oxen or horses, the issue of whether oncoming traffic should pass on the left or right side emerged. One can reasonably conclude that even the earliest civilisations had a consensus on this road traffic rule. However, it remains unclear which side ancient civilisations like Egypt, Assyria, or Greece preferred. Even the ancient Romans, renowned for their sophisticated legal system, did not provide clear rules on this matter. Some indirect evidence indicates that ancient Rome adopted left-hand traffic. For instance, in 1998, an ancient Roman quarry was uncovered in England, revealing that the left side of the road was more worn than the right one. This suggests that heavily loaded carts departing from the quarry travelled on the left. Furthermore, representations on Roman coins illustrate horse riders positioned on the left side, which implies left-hand traffic in certain Roman contexts. Until the 18th century, left-hand traffic prevailed in much of the world, likely as a legacy of Roman customs. However, a shift towards right-hand traffic began to occur in Europe during the late mediaeval period, driven by changes in transportation needs. One widely accepted explanation is that as larger horse-drawn carriages became more common, the need for better coordination increased. Drivers often using their dominant right hand found it easier to guide reins from the right. Since most individuals are right-handed, this led to a gradual shift toward keeping to the right side of the road. With the rise of automobiles, this informal guideline was formalised through legislation in many countries.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 10,
+      "source_page": 160,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q011",
+      "type": "single",
+      "question": "Which could be understood from the passage'",
+      "options": {
+        "A": "Traffic regulations in ancient Rome were largely determined by the structure of their legal system, which explicitly dictated how roads and vehicles should be managed.",
+        "B": "Following a legal amendment in the 18th century, right-hand traffic was adopted across all European civilisations, with no regional exceptions or variations.",
+        "C": "The tradition of left-hand driving in England is a historical legacy that originated only from ancient Roman practices.",
+        "D": "The widespread adoption of right-hand traffic in mediaeval Europe was primarily a consequence of Roman law being directly imposed across Europe.",
+        "E": "The use of horse-drawn carriages during the Middle Ages in Europe likely contributed to driving on the right side of the road."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "158 Once people started utilising vehicles such as carts pulled by oxen or horses, the issue of whether oncoming traffic should pass on the left or right side emerged. One can reasonably conclude that even the earliest civilisations had a consensus on this road traffic rule. However, it remains unclear which side ancient civilisations like Egypt, Assyria, or Greece preferred. Even the ancient Romans, renowned for their sophisticated legal system, did not provide clear rules on this matter. Some indirect evidence indicates that ancient Rome adopted left-hand traffic. For instance, in 1998, an ancient Roman quarry was uncovered in England, revealing that the left side of the road was more worn than the right one. This suggests that heavily loaded carts departing from the quarry travelled on the left. Furthermore, representations on Roman coins illustrate horse riders positioned on the left side, which implies left-hand traffic in certain Roman contexts. Until the 18th century, left-hand traffic prevailed in much of the world, likely as a legacy of Roman customs. However, a shift towards right-hand traffic began to occur in Europe during the late mediaeval period, driven by changes in transportation needs. One widely accepted explanation is that as larger horse-drawn carriages became more common, the need for better coordination increased. Drivers often using their dominant right hand found it easier to guide reins from the right. Since most individuals are right-handed, this led to a gradual shift toward keeping to the right side of the road. With the rise of automobiles, this informal guideline was formalised through legislation in many countries.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 11,
+      "source_page": 160,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q012",
+      "type": "single",
+      "question": "Which of the following would be the most appropriate title for the passage'",
+      "options": {
+        "A": "The Evolution of Left-Hand Traffic in Ancient Civilisations",
+        "B": "Roman Influence on Mediaeval and Modern Traffic Rules",
+        "C": "Right-Hand Versus Left-Hand Traffic: A Historical Perspective",
+        "D": "The Role of Horse-Drawn Carriages in Shaping Traffic Practices",
+        "E": "Uncovering the Effects of Right- and Left-Hand Road Traffic Across Societies"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "158 Once people started utilising vehicles such as carts pulled by oxen or horses, the issue of whether oncoming traffic should pass on the left or right side emerged. One can reasonably conclude that even the earliest civilisations had a consensus on this road traffic rule. However, it remains unclear which side ancient civilisations like Egypt, Assyria, or Greece preferred. Even the ancient Romans, renowned for their sophisticated legal system, did not provide clear rules on this matter. Some indirect evidence indicates that ancient Rome adopted left-hand traffic. For instance, in 1998, an ancient Roman quarry was uncovered in England, revealing that the left side of the road was more worn than the right one. This suggests that heavily loaded carts departing from the quarry travelled on the left. Furthermore, representations on Roman coins illustrate horse riders positioned on the left side, which implies left-hand traffic in certain Roman contexts. Until the 18th century, left-hand traffic prevailed in much of the world, likely as a legacy of Roman customs. However, a shift towards right-hand traffic began to occur in Europe during the late mediaeval period, driven by changes in transportation needs. One widely accepted explanation is that as larger horse-drawn carriages became more common, the need for better coordination increased. Drivers often using their dominant right hand found it easier to guide reins from the right. Since most individuals are right-handed, this led to a gradual shift toward keeping to the right side of the road. With the rise of automobiles, this informal guideline was formalised through legislation in many countries.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 12,
+      "source_page": 160,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q013",
+      "type": "single",
+      "question": "According to the passage, individuals with prosopagnosia ----.",
+      "options": {
+        "A": "develop coping strategies that completely eliminate the social challenges caused by the condition",
+        "B": "experience the same level of trouble identifying people, with no variation from person to person",
+        "C": "may struggle to recognise familiar faces despite retaining other sensory information about them",
+        "D": "can always distinguish the faces of their close relatives from those of new acquaintances",
+        "E": "rely solely on visual cues to identify people without any difficulty in unknown situations or settings"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "159 Prosopagnosia, commonly known as face blindness, is a neurological condition that impairs an individual’s ability to recognise faces, even those of close friends or family members. This condition can vary in severity, from difficulty in identifying unfamiliar faces to an inability to recognise one’s own reflection. It can result from brain injuries such as strokes or trauma, but the majority of cases are congenital, meaning individuals are born with the condition. Contrary to what one might initially assume, prosopagnosia is not linked to general vision problems or memory impairments. Those with the condition can often recall specific details about a person, such as their voice, clothing, or hairstyle, but have trouble identifying their face. This raises an important question: how does the brain compensate for such a specific deficit, and what alternative cues become most reliable for identification' Research suggests that those with prosopagnosia develop coping strategies, like focusing on contextual clues or distinctive features, to navigate social interactions. Despite these adaptations, the condition can still lead to serious challenges in daily life, including social anxiety and worries about sustaining relationships. Scientists are still exploring the genetic and developmental factors underlying prosopagnosia, aiming to improve diagnostic tools and interventions for those affected.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 13,
+      "source_page": 161,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q014",
+      "type": "single",
+      "question": "Which of the following can be said about the cause of prosopagnosia'",
+      "options": {
+        "A": "The condition can be either acquired or congenital, depending on the individual case.",
+        "B": "Memory loss affecting the recognition of faces is a key reason for prosopagnosia.",
+        "C": "Emotional trauma experienced during childhood can result in prosopagnosia.",
+        "D": "Vision problems, such as impaired eyesight, are directly responsible for prosopagnosia.",
+        "E": "Prosopagnosia is often linked to psychological issues arising from reduced social interactions."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "159 Prosopagnosia, commonly known as face blindness, is a neurological condition that impairs an individual’s ability to recognise faces, even those of close friends or family members. This condition can vary in severity, from difficulty in identifying unfamiliar faces to an inability to recognise one’s own reflection. It can result from brain injuries such as strokes or trauma, but the majority of cases are congenital, meaning individuals are born with the condition. Contrary to what one might initially assume, prosopagnosia is not linked to general vision problems or memory impairments. Those with the condition can often recall specific details about a person, such as their voice, clothing, or hairstyle, but have trouble identifying their face. This raises an important question: how does the brain compensate for such a specific deficit, and what alternative cues become most reliable for identification' Research suggests that those with prosopagnosia develop coping strategies, like focusing on contextual clues or distinctive features, to navigate social interactions. Despite these adaptations, the condition can still lead to serious challenges in daily life, including social anxiety and worries about sustaining relationships. Scientists are still exploring the genetic and developmental factors underlying prosopagnosia, aiming to improve diagnostic tools and interventions for those affected.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 14,
+      "source_page": 161,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_30_q015",
+      "type": "single",
+      "question": "What is the primary purpose of the passage'",
+      "options": {
+        "A": "To explain the social difficulties faced by those with prosopagnosia and the methods they employ to manage these obstacles",
+        "B": "To present an overview of prosopagnosia, its impact on individuals, and ongoing scientific efforts to aid affected people",
+        "C": "To discuss the latest advancements in research aimed at diagnosing and better understanding prosopagnosia",
+        "D": "To examine the potential influence of genetics on the development and severity of prosopagnosia symptoms",
+        "E": "To inform the reader about the neurological factors contributing to prosopagnosia and their effect on brain function"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "159 Prosopagnosia, commonly known as face blindness, is a neurological condition that impairs an individual’s ability to recognise faces, even those of close friends or family members. This condition can vary in severity, from difficulty in identifying unfamiliar faces to an inability to recognise one’s own reflection. It can result from brain injuries such as strokes or trauma, but the majority of cases are congenital, meaning individuals are born with the condition. Contrary to what one might initially assume, prosopagnosia is not linked to general vision problems or memory impairments. Those with the condition can often recall specific details about a person, such as their voice, clothing, or hairstyle, but have trouble identifying their face. This raises an important question: how does the brain compensate for such a specific deficit, and what alternative cues become most reliable for identification' Research suggests that those with prosopagnosia develop coping strategies, like focusing on contextual clues or distinctive features, to navigate social interactions. Despite these adaptations, the condition can still lead to serious challenges in daily life, including social anxiety and worries about sustaining relationships. Scientists are still exploring the genetic and developmental factors underlying prosopagnosia, aiming to improve diagnostic tools and interventions for those affected.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_30",
+      "source_question": 15,
+      "source_page": 161,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_28",
+  "title": "Vocabulary Test 28",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_28_q001",
+      "type": "single",
+      "question": "Farmers are increasingly concerned about the ---- of soil, a serious issue that typically occurs when the land is overused and loses its ability to support crops effectively.",
+      "options": {
+        "A": "quality",
+        "B": "structure",
+        "C": "degradation",
+        "D": "moisture",
+        "E": "variety"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 1,
+      "source_page": 65,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q002",
+      "type": "single",
+      "question": "The law of gravity is universally ---- because it consistently affects all objects across the entire planet and beyond, regardless of their size, mass, or location.",
+      "options": {
+        "A": "valid",
+        "B": "flexible",
+        "C": "unstable",
+        "D": "convertible",
+        "E": "inconvenient"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 2,
+      "source_page": 65,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q003",
+      "type": "single",
+      "question": "Although the computer was made for ---- academic research purposes at first, it then attracted the attention of many professionals for its potential applications.",
+      "options": {
+        "A": "severely",
+        "B": "defensively",
+        "C": "purely",
+        "D": "frequently",
+        "E": "closely"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 3,
+      "source_page": 65,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q004",
+      "type": "single",
+      "question": "Adapting to new conditions can be tough, so most people prefer to stick to their usual routines and ---- change, even when it might give better results.",
+      "options": {
+        "A": "expect",
+        "B": "resist",
+        "C": "consider",
+        "D": "assess",
+        "E": "replace"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 4,
+      "source_page": 65,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q005",
+      "type": "single",
+      "question": "The extraordinary durability of certain ancient ceramics, which have survived for millennia, is believed to ---- the unique chemical composition of the clay used in their creation.",
+      "options": {
+        "A": "cool down",
+        "B": "fall apart",
+        "C": "sell through",
+        "D": "divide up",
+        "E": "result from"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 5,
+      "source_page": 65,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q006",
+      "type": "single",
+      "question": "Online museums offer numerous ---- that provide users with invaluable experiences and make access to cultural content easier with premium images and artwork.",
+      "options": {
+        "A": "declines",
+        "B": "features",
+        "C": "placements",
+        "D": "diversions",
+        "E": "suspicions"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 6,
+      "source_page": 65,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q007",
+      "type": "single",
+      "question": "While organic foods have some notable safety advantages, there is not enough strong evidence to prove that they are richer in nutrients than ---- ones.",
+      "options": {
+        "A": "additional",
+        "B": "immediate",
+        "C": "intentional",
+        "D": "conventional",
+        "E": "adequate"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 7,
+      "source_page": 65,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q008",
+      "type": "single",
+      "question": "Stepping out of your comfort zone can ---- promote your personal growth since it often leads to new experiences and skills that might otherwise remain unexplored.",
+      "options": {
+        "A": "delicately",
+        "B": "controversially",
+        "C": "desperately",
+        "D": "sincerely",
+        "E": "significantly"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 8,
+      "source_page": 65,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q009",
+      "type": "single",
+      "question": "When Louis Pasteur first introduced the germ theory of disease, the medical community ---- his ideas with doubt until it was proved by further experiments.",
+      "options": {
+        "A": "distinguished",
+        "B": "substituted",
+        "C": "approached",
+        "D": "estimated",
+        "E": "sentenced"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 9,
+      "source_page": 66,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q010",
+      "type": "single",
+      "question": "If you notice unusual noises coming from your car while driving, it is advisable to ---- at the nearest safe spot and check the vehicle to avoid any potential damage or accidents.",
+      "options": {
+        "A": "break into",
+        "B": "stand for",
+        "C": "take out",
+        "D": "pull over",
+        "E": "amount to"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 10,
+      "source_page": 66,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q011",
+      "type": "single",
+      "question": "Atatürk's transformative vision gained such great ---- worldwide that his ideas and reforms have been studied by many nations aiming for modernisation and progress.",
+      "options": {
+        "A": "admiration",
+        "B": "objective",
+        "C": "prescription",
+        "D": "interruption",
+        "E": "deformity"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 11,
+      "source_page": 66,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q012",
+      "type": "single",
+      "question": "Writer's block is a common condition in which a writer experiences a ---- inability to produce new work or ideas because of various factors such as stress or external pressures.",
+      "options": {
+        "A": "descriptive",
+        "B": "committed",
+        "C": "deliberate",
+        "D": "favourable",
+        "E": "temporary"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 12,
+      "source_page": 66,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q013",
+      "type": "single",
+      "question": "In Japan, many customs and traditions are ---- established in everyday life, as they reflect a deep respect for their history, family values, and the public.",
+      "options": {
+        "A": "hesitantly",
+        "B": "firmly",
+        "C": "merely",
+        "D": "virtually",
+        "E": "separately"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 13,
+      "source_page": 66,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q014",
+      "type": "single",
+      "question": "Recent research ---- that the Mesopotamian civilisation was a highly developed society, with innovations in many fields that influenced later cultures.",
+      "options": {
+        "A": "confirms",
+        "B": "disrupts",
+        "C": "pollutes",
+        "D": "interacts",
+        "E": "endures"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 14,
+      "source_page": 66,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q015",
+      "type": "single",
+      "question": "Since open communication helps build trust and guides parents and their children through developmental stages, they should not ---- important conversations.",
+      "options": {
+        "A": "put off",
+        "B": "run up",
+        "C": "switch on",
+        "D": "get over",
+        "E": "look out"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 15,
+      "source_page": 66,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_28_q016",
+      "type": "single",
+      "question": "Robotics and artificial intelligence are advancing rapidly, achieving tasks ---- human capabilities and solving complex problems ---- innovative algorithms.",
+      "options": {
+        "A": "from / with",
+        "B": "behind / off",
+        "C": "down / opposite",
+        "D": "above / via",
+        "E": "beyond / around"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_28",
+      "source_question": 16,
+      "source_page": 66,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

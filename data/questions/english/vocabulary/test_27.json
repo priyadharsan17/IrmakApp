@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_27",
+  "title": "Vocabulary Test 27",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_27_q001",
+      "type": "single",
+      "question": "To prevent potential traffic ---- between electric scooters and pedestrians, research suggests that their operations on pavements should be banned, but alternatives are thus required.",
+      "options": {
+        "A": "symptoms",
+        "B": "circumstances",
+        "C": "adjustments",
+        "D": "conflicts",
+        "E": "investments"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 1,
+      "source_page": 63,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q002",
+      "type": "single",
+      "question": "According to a recent study, ---- headlines delivered in a narrative style can boost article engagement and clicks compared with those using complex language.",
+      "options": {
+        "A": "identical",
+        "B": "straightforward",
+        "C": "considerable",
+        "D": "affordable",
+        "E": "embarrassing"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 2,
+      "source_page": 63,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q003",
+      "type": "single",
+      "question": "As the seas have absorbed much of the excess heat that human-produced greenhouse gases have trapped in the atmosphere, ocean temperatures have increased ---- over time.",
+      "options": {
+        "A": "steadily",
+        "B": "instantly",
+        "C": "attentively",
+        "D": "smoothly",
+        "E": "coincidentally"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 3,
+      "source_page": 63,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q004",
+      "type": "single",
+      "question": "Although the brain begins developing even before birth and is ready for certain experiences, it still ---- the ability to engage in many basic physical and mental activities in the newborn period.",
+      "options": {
+        "A": "strengthens",
+        "B": "lacks",
+        "C": "removes",
+        "D": "performs",
+        "E": "avoids"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 4,
+      "source_page": 63,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q005",
+      "type": "single",
+      "question": "A new government strategy ---- reducing unemployment by pushing organisations to employ more people and spend on job training programmes.",
+      "options": {
+        "A": "falls for",
+        "B": "focuses on",
+        "C": "gives up",
+        "D": "keeps away",
+        "E": "figures out"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 5,
+      "source_page": 63,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q006",
+      "type": "single",
+      "question": "Teenagers suffer from social media ---- and spending too much time online, which can cause problems with academic performance and personal relationships.",
+      "options": {
+        "A": "complaint",
+        "B": "demand",
+        "C": "remedy",
+        "D": "excuse",
+        "E": "addiction"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 6,
+      "source_page": 63,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q007",
+      "type": "single",
+      "question": "To stop paying ---- costs for extra baggage, travellers often use compression bags or packing cubes to maximise space and reduce the weight of their luggage.",
+      "options": {
+        "A": "estimated",
+        "B": "minor",
+        "C": "additional",
+        "D": "average",
+        "E": "limited"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 7,
+      "source_page": 63,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q008",
+      "type": "single",
+      "question": "When creating a new menu, a chef prioritises flavour and presentation, more ---- emphasising the use of locally-produced components to improve taste and sustainability.",
+      "options": {
+        "A": "importantly",
+        "B": "temporarily",
+        "C": "accidentally",
+        "D": "suspiciously",
+        "E": "alternatively"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 8,
+      "source_page": 63,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q009",
+      "type": "single",
+      "question": "Saiga antelopes are well-adapted to their dry environment and are able to ---- for extended periods without water by getting it from the plants they consume.",
+      "options": {
+        "A": "explore",
+        "B": "decline",
+        "C": "endure",
+        "D": "float",
+        "E": "emerge"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 9,
+      "source_page": 64,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q010",
+      "type": "single",
+      "question": "In ancient astronomy, scholars recorded their observations and ---- the documentation, which meant all findings were confirmed before being submitted.",
+      "options": {
+        "A": "made up for",
+        "B": "looked up to",
+        "C": "got away with",
+        "D": "signed off on",
+        "E": "came out of"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 10,
+      "source_page": 64,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q011",
+      "type": "single",
+      "question": "The discovery of the glowing fungi in rainforests has provided researchers with ---- for developing innovative lighting technologies that reduce energy consumption.",
+      "options": {
+        "A": "obligation",
+        "B": "recovery",
+        "C": "reluctance",
+        "D": "inspiration",
+        "E": "adversity"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 11,
+      "source_page": 64,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q012",
+      "type": "single",
+      "question": "Archaeological data from Patagonia suggesting a new theory about early human migration patterns has led to some confusion, making the subject ----.",
+      "options": {
+        "A": "controversial",
+        "B": "worthwhile",
+        "C": "sophisticated",
+        "D": "predictable",
+        "E": "threatening"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 12,
+      "source_page": 64,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q013",
+      "type": "single",
+      "question": "Experts warn that some products can ---- be natural, pure, or organic, but in fact, they may still contain hazardous synthetic ingredients or chemicals.",
+      "options": {
+        "A": "accurately",
+        "B": "cautiously",
+        "C": "apparently",
+        "D": "promptly",
+        "E": "formerly"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 13,
+      "source_page": 64,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q014",
+      "type": "single",
+      "question": "The increasing volume of air traffic has sparked many discussions about ---- new regulations or policies to ensure safety, efficiency, and environmental sustainability.",
+      "options": {
+        "A": "forbidding",
+        "B": "adopting",
+        "C": "admiring",
+        "D": "spoiling",
+        "E": "defeating"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 14,
+      "source_page": 64,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q015",
+      "type": "single",
+      "question": "Financial education fosters a useful approach to investment, equipping you with the knowledge and tools necessary to manage, decrease, and finally ---- your debt.",
+      "options": {
+        "A": "pull up",
+        "B": "get into",
+        "C": "set out",
+        "D": "move on",
+        "E": "pay off"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 15,
+      "source_page": 64,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_27_q016",
+      "type": "single",
+      "question": "You can reach ---- your limits, achieve more than you thought possible, and celebrate your progress ---- disappointment if you follow some critical strategies.",
+      "options": {
+        "A": "besides / towards",
+        "B": "into / behind",
+        "C": "for / at",
+        "D": "beyond / without",
+        "E": "up / against"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_27",
+      "source_question": 16,
+      "source_page": 64,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

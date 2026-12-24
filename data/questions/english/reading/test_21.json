@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_21",
+  "title": "Reading Test 21",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_21_q001",
+      "type": "single",
+      "question": "Which of the following is true about the first timekeeping devices'",
+      "options": {
+        "A": "Their primary function was to facilitate international scheduling and communication coordination.",
+        "B": "They were used in religious or ceremonial contexts, reflecting cultural significance.",
+        "C": "They depended on natural events like the movements of the celestial bodies to segment the day.",
+        "D": "They were created to regulate factory schedules and support the demands of industrial work.",
+        "E": "They were not widely used and were mainly limited to technologically advanced societies."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "110 TEST 21 The history of timekeeping blends art and science, transforming how humans experience and organise life. In ancient times, people relied on natural cycles like the Sun and Moon to measure time. Early timekeeping devices, such as sundials and water clocks, helped divide the day into measurable intervals. However, mechanical clocks were not developed until the Middle Ages. The first ones, invented in the 13th century, were large and found in church towers, marking a shift towards more precise time measurement. The Industrial Revolution brought a demand for greater accuracy, as factories and railroads needed synchronised schedules. This led to the creation of standard time systems and the establishment of time zones, allowing for more efficient coordination worldwide. With the invention of atomic clocks in the 20th century, timekeeping became more exact than ever. These clocks, based on atomic vibrations, are crucial for technologies like GPS and global communications providing unparalleled precision. Timekeeping has also been an art form, with intricate designs in pocket watches and clocks reflecting artistry and creativity. Over time, clocks have evolved from simple tools to symbols of human achievement and innovation. In conclusion, timekeeping has not only shaped industries and societies but also reflects the human drive to understand and control time. Its development continues to influence how we live, work, and connect with the world.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 1,
+      "source_page": 112,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q002",
+      "type": "single",
+      "question": "It can be understood from the passage that clocks ----.",
+      "options": {
+        "A": "were originally intended for use only in scientific research and technological innovation",
+        "B": "originated as simple instruments and have transformed into symbols of advancement and human accomplishment",
+        "C": "were initially developed to communicate universally at the same time and find ways to support global transportation systems",
+        "D": "were designed for religious observance, with little consideration for social or economic issues",
+        "E": "became an important part of people in the 1200s when mechanical clocks were invented to arrange shifts for workers"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "110 TEST 21 The history of timekeeping blends art and science, transforming how humans experience and organise life. In ancient times, people relied on natural cycles like the Sun and Moon to measure time. Early timekeeping devices, such as sundials and water clocks, helped divide the day into measurable intervals. However, mechanical clocks were not developed until the Middle Ages. The first ones, invented in the 13th century, were large and found in church towers, marking a shift towards more precise time measurement. The Industrial Revolution brought a demand for greater accuracy, as factories and railroads needed synchronised schedules. This led to the creation of standard time systems and the establishment of time zones, allowing for more efficient coordination worldwide. With the invention of atomic clocks in the 20th century, timekeeping became more exact than ever. These clocks, based on atomic vibrations, are crucial for technologies like GPS and global communications providing unparalleled precision. Timekeeping has also been an art form, with intricate designs in pocket watches and clocks reflecting artistry and creativity. Over time, clocks have evolved from simple tools to symbols of human achievement and innovation. In conclusion, timekeeping has not only shaped industries and societies but also reflects the human drive to understand and control time. Its development continues to influence how we live, work, and connect with the world.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 2,
+      "source_page": 112,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q003",
+      "type": "single",
+      "question": "Which of the following could be the main idea of this passage'",
+      "options": {
+        "A": "Timekeeping devices have been exclusively artistic symbols throughout history, despite a few new technical adjustments.",
+        "B": "The development of clocks reflects the human desire to control and understand the passage of time.",
+        "C": "Clocks became important tools in technology and global communication just after the Industrial Revolution.",
+        "D": "Timekeeping innovations have largely shaped industries and societies in the modern world.",
+        "E": "The evolution of timekeeping devices has influenced both practical needs and cultural values."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "110 TEST 21 The history of timekeeping blends art and science, transforming how humans experience and organise life. In ancient times, people relied on natural cycles like the Sun and Moon to measure time. Early timekeeping devices, such as sundials and water clocks, helped divide the day into measurable intervals. However, mechanical clocks were not developed until the Middle Ages. The first ones, invented in the 13th century, were large and found in church towers, marking a shift towards more precise time measurement. The Industrial Revolution brought a demand for greater accuracy, as factories and railroads needed synchronised schedules. This led to the creation of standard time systems and the establishment of time zones, allowing for more efficient coordination worldwide. With the invention of atomic clocks in the 20th century, timekeeping became more exact than ever. These clocks, based on atomic vibrations, are crucial for technologies like GPS and global communications providing unparalleled precision. Timekeeping has also been an art form, with intricate designs in pocket watches and clocks reflecting artistry and creativity. Over time, clocks have evolved from simple tools to symbols of human achievement and innovation. In conclusion, timekeeping has not only shaped industries and societies but also reflects the human drive to understand and control time. Its development continues to influence how we live, work, and connect with the world.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 3,
+      "source_page": 112,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q004",
+      "type": "single",
+      "question": "It can be understood from the passage that ----.",
+      "options": {
+        "A": "Tanni Grey-Thompson’s success was mainly due to advancements in wheelchair technology",
+        "B": "achievements by individuals with disabilities are mostly confined to personal successes rather than inspiring wider audiences",
+        "C": "physical disabilities do not prevent individuals from making great accomplishments in diverse fields",
+        "D": "the success of disabled individuals often depends on public support and external encouragement",
+        "E": "individuals with impairments frequently avoid competitive sports owing to societal expectations"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "111 TEST 21 Physical disabilities often present significant challenges, but countless individuals have proven that determination, resilience, and passion can triumph over any obstacle. Their stories are not just tales of personal achievement but also reminders of the boundless potential of the human spirit. In the world of sports, British wheelchair racer Tanni Grey-Thompson is an example. Although born with spina bifida—a birth defect affecting the spinal cord and backbone—she won 16 medals, including 11 golds, in five Paralympic Games. Despite her physical challenges, her relentless training, which involved consistent effort and determination, has motivated many disabled and non-disabled people. Art history is also filled with stories of disabled individuals who overcame adversity to leave an indelible mark. Frida Kahlo, the celebrated Mexican painter, endured lifelong physical pain after a bus accident left her severely injured. Rather than allowing her disability to define her, she poured her emotions into her art, creating vivid self-portraits that continue to captivate audiences worldwide. In the realm of music, the legendary Ray Charles proved that blindness was no barrier to greatness. Despite losing his sight young, he created a unique style that blended jazz, blues, gospel, and country, giving him the nickname ‘The Genius’. These stories emphasise that success in art, sports, or any field is not contingent upon physical ability but upon the courage to dream and the determination to act.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 4,
+      "source_page": 113,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q005",
+      "type": "single",
+      "question": "The underlined word ‘relentless’ is closest in meaning to ----.",
+      "options": {
+        "A": "persistent",
+        "B": "domestic",
+        "C": "hesitant",
+        "D": "cautious",
+        "E": "sufficient"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "111 TEST 21 Physical disabilities often present significant challenges, but countless individuals have proven that determination, resilience, and passion can triumph over any obstacle. Their stories are not just tales of personal achievement but also reminders of the boundless potential of the human spirit. In the world of sports, British wheelchair racer Tanni Grey-Thompson is an example. Although born with spina bifida—a birth defect affecting the spinal cord and backbone—she won 16 medals, including 11 golds, in five Paralympic Games. Despite her physical challenges, her relentless training, which involved consistent effort and determination, has motivated many disabled and non-disabled people. Art history is also filled with stories of disabled individuals who overcame adversity to leave an indelible mark. Frida Kahlo, the celebrated Mexican painter, endured lifelong physical pain after a bus accident left her severely injured. Rather than allowing her disability to define her, she poured her emotions into her art, creating vivid self-portraits that continue to captivate audiences worldwide. In the realm of music, the legendary Ray Charles proved that blindness was no barrier to greatness. Despite losing his sight young, he created a unique style that blended jazz, blues, gospel, and country, giving him the nickname ‘The Genius’. These stories emphasise that success in art, sports, or any field is not contingent upon physical ability but upon the courage to dream and the determination to act.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 5,
+      "source_page": 113,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q006",
+      "type": "single",
+      "question": "Which of the following can be concluded from the passage'",
+      "options": {
+        "A": "Recognition in some fields is frequently limited to those without physical challenges.",
+        "B": "Overcoming physical challenges often requires a combination of perseverance and great dedication.",
+        "C": "Success stories of disabled individuals like Ray Charles always inspire those with similar challenges.",
+        "D": "Achievements in sports are more impactful than those in art or music for the disabled.",
+        "E": "Frida Kahlo and Ray Charles are the only two people in the history of art who exemplify perseverance and persistence."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "111 TEST 21 Physical disabilities often present significant challenges, but countless individuals have proven that determination, resilience, and passion can triumph over any obstacle. Their stories are not just tales of personal achievement but also reminders of the boundless potential of the human spirit. In the world of sports, British wheelchair racer Tanni Grey-Thompson is an example. Although born with spina bifida—a birth defect affecting the spinal cord and backbone—she won 16 medals, including 11 golds, in five Paralympic Games. Despite her physical challenges, her relentless training, which involved consistent effort and determination, has motivated many disabled and non-disabled people. Art history is also filled with stories of disabled individuals who overcame adversity to leave an indelible mark. Frida Kahlo, the celebrated Mexican painter, endured lifelong physical pain after a bus accident left her severely injured. Rather than allowing her disability to define her, she poured her emotions into her art, creating vivid self-portraits that continue to captivate audiences worldwide. In the realm of music, the legendary Ray Charles proved that blindness was no barrier to greatness. Despite losing his sight young, he created a unique style that blended jazz, blues, gospel, and country, giving him the nickname ‘The Genius’. These stories emphasise that success in art, sports, or any field is not contingent upon physical ability but upon the courage to dream and the determination to act.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 6,
+      "source_page": 113,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q007",
+      "type": "single",
+      "question": "Which of the following is true about music therapy'",
+      "options": {
+        "A": "Music therapy in the Ottoman Empire relied on the calming effects of natural sounds rather than musical instruments.",
+        "B": "Ottoman hospitals used ney and tanbur, which were believed to be effective because of their cultural significance.",
+        "C": "Ottoman music therapy aimed to treat both mental and physical conditions by carefully using specific maqams.",
+        "D": "Doctors in the Ottoman Empire believed that the same musical scales were universally effective for all types of ailments.",
+        "E": "Music therapy in the Ottoman era focused on entertaining patients rather than providing actual medical benefits."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "112 TEST 21 The Ottoman Empire was renowned not only for its contributions to science and art but also for its innovative use of music as a therapeutic tool. Music therapy was practised in hospitals known as darushifas, where melodies and rhythms were carefully selected to treat various physical and mental ailments. Doctors believed that specific maqams, or musical scales, had distinct effects on the human psyche and could help alleviate conditions such as melancholy, insomnia, and even physical pain. For example, the Rast maqam was thought to bring tranquillity, while the Hicaz maqam was associated with evoking deep emotions. Patients were treated in serene courtyards where the soothing sounds of instruments like the ney—reed flute—and the tanbur—long-necked lute—complemented the natural healing environment. This integration of music and medicine reflected the empire’s holistic approach to health, blending scientific knowledge with an understanding of the human spirit. It also highlights the enduring power of music to heal, a legacy that continues to inspire modern therapeutic practices.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 7,
+      "source_page": 114,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q008",
+      "type": "single",
+      "question": "According to the passage, patients were treated ----.",
+      "options": {
+        "A": "in isolated rooms with complete silence, which was thought to help individuals recover faster by minimising irrelevant distractions",
+        "B": "in specially designed therapeutic spaces with calming instrument sounds and serene natural surroundings in addition to medicine",
+        "C": "by having popular folk songs performed to uplift their spirits, without much consideration for the type of melody or rhythm used",
+        "D": "with randomly selected melodies, as doctors were experimenting to discover the effects of different musical patterns",
+        "E": "in areas filled with noise and interruptions, where various instruments were played to create a diverse auditory experience"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "112 TEST 21 The Ottoman Empire was renowned not only for its contributions to science and art but also for its innovative use of music as a therapeutic tool. Music therapy was practised in hospitals known as darushifas, where melodies and rhythms were carefully selected to treat various physical and mental ailments. Doctors believed that specific maqams, or musical scales, had distinct effects on the human psyche and could help alleviate conditions such as melancholy, insomnia, and even physical pain. For example, the Rast maqam was thought to bring tranquillity, while the Hicaz maqam was associated with evoking deep emotions. Patients were treated in serene courtyards where the soothing sounds of instruments like the ney—reed flute—and the tanbur—long-necked lute—complemented the natural healing environment. This integration of music and medicine reflected the empire’s holistic approach to health, blending scientific knowledge with an understanding of the human spirit. It also highlights the enduring power of music to heal, a legacy that continues to inspire modern therapeutic practices.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 8,
+      "source_page": 114,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q009",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The Ottoman Empire’s unique healthcare method uniting music and medicine",
+        "B": "The history of maqams in Ottoman culture and their impact on spiritual and artistic traditions",
+        "C": "Darushifas’ architectural brilliance combining beauty and function to aid patient rehabilitation",
+        "D": "The influence of Ottoman music therapy on modern medicine, particularly mental health and neuroscience",
+        "E": "Advanced Ottoman musical instruments used in creativity and therapeutic practices"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "112 TEST 21 The Ottoman Empire was renowned not only for its contributions to science and art but also for its innovative use of music as a therapeutic tool. Music therapy was practised in hospitals known as darushifas, where melodies and rhythms were carefully selected to treat various physical and mental ailments. Doctors believed that specific maqams, or musical scales, had distinct effects on the human psyche and could help alleviate conditions such as melancholy, insomnia, and even physical pain. For example, the Rast maqam was thought to bring tranquillity, while the Hicaz maqam was associated with evoking deep emotions. Patients were treated in serene courtyards where the soothing sounds of instruments like the ney—reed flute—and the tanbur—long-necked lute—complemented the natural healing environment. This integration of music and medicine reflected the empire’s holistic approach to health, blending scientific knowledge with an understanding of the human spirit. It also highlights the enduring power of music to heal, a legacy that continues to inspire modern therapeutic practices.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 9,
+      "source_page": 114,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q010",
+      "type": "single",
+      "question": "Which of the following is true about optical illusions according to the passage'",
+      "options": {
+        "A": "They show how visual perception can be influenced by past events and patterns in the brain.",
+        "B": "They function exclusively as humorous illusions without any additional applications in science or art.",
+        "C": "They depend on simple optical effects rather than involving complex neurological processes.",
+        "D": "They demonstrate that our comprehension of visual reality is totally trustworthy and rarely mistaken.",
+        "E": "They can be created with the help of AI systems and have benefited from researchers’ attempts."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "113 Optical illusions are fascinating because they reveal how our brains can be tricked into seeing things that are not actually there or interpreting images in a way that defies logic. Our brains rely on visual cues, such as light, shadow, and colour, to make sense of the world around us. Sometimes, these cues can interact in ways that lead to confusion in our perception. For instance, an image might appear to be moving, even though it is perfectly still, or two lines of equal length may seem unequal due to surrounding patterns. These illusions occur because the brain processes visual information based on patterns and prior experiences, which can lead to confusion. Interestingly, optical illusions are not just tricks; they are valuable tools in neuroscience and psychology for studying the complexities of human perception. Research into illusions has also contributed to advancements in artificial intelligence (AI), as scientists attempt to replicate human visual processing in machines. Furthermore, they are used in art and design to create attractive effects that challenge our understanding of reality. By studying illusions, scientists gain valuable insights into how the brain works and how we perceive our environment, reminding us that looking is not always seeing.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 10,
+      "source_page": 115,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q011",
+      "type": "single",
+      "question": "It can be inferred from the passage that ----.",
+      "options": {
+        "A": "cultural differences play a significant role in how optical illusions are perceived",
+        "B": "optical illusions are irrelevant to understanding the link between art and science",
+        "C": "machines that imitate visual processing have already exceeded human perception",
+        "D": "the study of optical illusions has provided an understanding of how the brain interprets visual information",
+        "E": "optical illusions are only effective when viewed under appropriate lighting conditions"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "113 Optical illusions are fascinating because they reveal how our brains can be tricked into seeing things that are not actually there or interpreting images in a way that defies logic. Our brains rely on visual cues, such as light, shadow, and colour, to make sense of the world around us. Sometimes, these cues can interact in ways that lead to confusion in our perception. For instance, an image might appear to be moving, even though it is perfectly still, or two lines of equal length may seem unequal due to surrounding patterns. These illusions occur because the brain processes visual information based on patterns and prior experiences, which can lead to confusion. Interestingly, optical illusions are not just tricks; they are valuable tools in neuroscience and psychology for studying the complexities of human perception. Research into illusions has also contributed to advancements in artificial intelligence (AI), as scientists attempt to replicate human visual processing in machines. Furthermore, they are used in art and design to create attractive effects that challenge our understanding of reality. By studying illusions, scientists gain valuable insights into how the brain works and how we perceive our environment, reminding us that looking is not always seeing.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 11,
+      "source_page": 115,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q012",
+      "type": "single",
+      "question": "What is the main purpose of the author'",
+      "options": {
+        "A": "To explore how optical illusions can be used to deceive people for entertainment",
+        "B": "To argue that optical illusions are becoming obsolete in modern neuroscience",
+        "C": "To describe the practical, scientific, and artistic significance of optical illusions",
+        "D": "To highlight the dangers of relying on optical illusions in AI",
+        "E": "To explain why the human brain cannot adapt to processing optical illusions"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "113 Optical illusions are fascinating because they reveal how our brains can be tricked into seeing things that are not actually there or interpreting images in a way that defies logic. Our brains rely on visual cues, such as light, shadow, and colour, to make sense of the world around us. Sometimes, these cues can interact in ways that lead to confusion in our perception. For instance, an image might appear to be moving, even though it is perfectly still, or two lines of equal length may seem unequal due to surrounding patterns. These illusions occur because the brain processes visual information based on patterns and prior experiences, which can lead to confusion. Interestingly, optical illusions are not just tricks; they are valuable tools in neuroscience and psychology for studying the complexities of human perception. Research into illusions has also contributed to advancements in artificial intelligence (AI), as scientists attempt to replicate human visual processing in machines. Furthermore, they are used in art and design to create attractive effects that challenge our understanding of reality. By studying illusions, scientists gain valuable insights into how the brain works and how we perceive our environment, reminding us that looking is not always seeing.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 12,
+      "source_page": 115,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q013",
+      "type": "single",
+      "question": "What can be inferred from the passage about procrastination'",
+      "options": {
+        "A": "It is a behavioural pattern in which individuals escape from tasks they perceive as challenging or uncomfortable.",
+        "B": "Procrastination is primarily caused by external pressures such as deadlines or societal expectations.",
+        "C": "Individuals unfamiliar with the Pomodoro technique often struggle to establish objectives or attain achievement in their lives.",
+        "D": "It is a term employed by lazy people who try to attribute it to cognitive processes and emotional factors to disguise their lack of effort.",
+        "E": "Procrastination is a random habit that occurs without any psychological basis, making it impossible to understand or tackle."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "114 TEST 21 Procrastination, putting things off till later, is often misunderstood as mere laziness, yet it frequently stems from deeper psychological factors, such as fear of failure, perfectionism, or a lack of confidence in one’s abilities. This avoidance behaviour is reinforced by the temporary sense of relief procrastinators feel, perpetuating a cycle that hinders productivity. Moreover, procrastination can increase anxiety, creating a feedback loop where looming deadlines amplify feelings of overwhelm. While these psychological factors shape behaviour, neuroscience research offers insights into the brain’s role in procrastination. It highlights the role of the prefrontal cortex, responsible for decision-making and impulse control, which struggles to compete with the limbic system’s drive for immediate satisfaction. Recognising these underlying mechanisms is essential for addressing procrastination effectively. Breaking free from this pattern requires cultivating self-awareness and managing emotions. Employing strategies such as breaking tasks into smaller, manageable steps and using techniques like the Pomodoro method can be highly effective. This method involves working in focused intervals, typically 25 minutes, followed by short breaks. Understanding procrastination as a psychological coping mechanism rather than a moral failing empowers individuals to address its root causes and adopt healthier habits for effective time management and personal growth.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 13,
+      "source_page": 116,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q014",
+      "type": "single",
+      "question": "Which of the following is not true about procrastination'",
+      "options": {
+        "A": "Procrastination can be a psychological response driven by fear or perfectionism, which creates a temporary sense of relief but hinders long-term productivity.",
+        "B": "An inner conflict between the planning regions and reward-seeking regions of the brain, known as the limbic system, contributes to procrastination.",
+        "C": "Effective techniques for overcoming procrastination, such as breaking tasks into smaller steps or using time management strategies, can help cultivate better habits.",
+        "D": "Recognising procrastination as a psychological coping mechanism can help individuals manage their emotions and adopt healthier behaviours.",
+        "E": "While procrastination has psychological and neurological roots, it primarily enhances creativity by allowing the brain more time to process complex tasks."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "114 TEST 21 Procrastination, putting things off till later, is often misunderstood as mere laziness, yet it frequently stems from deeper psychological factors, such as fear of failure, perfectionism, or a lack of confidence in one’s abilities. This avoidance behaviour is reinforced by the temporary sense of relief procrastinators feel, perpetuating a cycle that hinders productivity. Moreover, procrastination can increase anxiety, creating a feedback loop where looming deadlines amplify feelings of overwhelm. While these psychological factors shape behaviour, neuroscience research offers insights into the brain’s role in procrastination. It highlights the role of the prefrontal cortex, responsible for decision-making and impulse control, which struggles to compete with the limbic system’s drive for immediate satisfaction. Recognising these underlying mechanisms is essential for addressing procrastination effectively. Breaking free from this pattern requires cultivating self-awareness and managing emotions. Employing strategies such as breaking tasks into smaller, manageable steps and using techniques like the Pomodoro method can be highly effective. This method involves working in focused intervals, typically 25 minutes, followed by short breaks. Understanding procrastination as a psychological coping mechanism rather than a moral failing empowers individuals to address its root causes and adopt healthier habits for effective time management and personal growth.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 14,
+      "source_page": 116,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_21_q015",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "Understanding the Complex Relationship Between Anxiety and Productivity",
+        "B": "Breaking the Cycle of Avoidance: Psychological Insights into Procrastination",
+        "C": "The Hidden Costs of Delayed Decision-Making in Everyday Life",
+        "D": "Overcoming Emotional Obstacles in Trying to Stop Procrastination",
+        "E": "The Pomodoro Method to Eliminate Procrastination"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "114 TEST 21 Procrastination, putting things off till later, is often misunderstood as mere laziness, yet it frequently stems from deeper psychological factors, such as fear of failure, perfectionism, or a lack of confidence in one’s abilities. This avoidance behaviour is reinforced by the temporary sense of relief procrastinators feel, perpetuating a cycle that hinders productivity. Moreover, procrastination can increase anxiety, creating a feedback loop where looming deadlines amplify feelings of overwhelm. While these psychological factors shape behaviour, neuroscience research offers insights into the brain’s role in procrastination. It highlights the role of the prefrontal cortex, responsible for decision-making and impulse control, which struggles to compete with the limbic system’s drive for immediate satisfaction. Recognising these underlying mechanisms is essential for addressing procrastination effectively. Breaking free from this pattern requires cultivating self-awareness and managing emotions. Employing strategies such as breaking tasks into smaller, manageable steps and using techniques like the Pomodoro method can be highly effective. This method involves working in focused intervals, typically 25 minutes, followed by short breaks. Understanding procrastination as a psychological coping mechanism rather than a moral failing empowers individuals to address its root causes and adopt healthier habits for effective time management and personal growth.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_21",
+      "source_question": 15,
+      "source_page": 116,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

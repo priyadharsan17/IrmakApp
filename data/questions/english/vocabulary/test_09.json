@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_09",
+  "title": "Vocabulary Test 9",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_09_q001",
+      "type": "single",
+      "question": "Having comprehensive ---- against unexpected events, such as natural disasters or medical emergencies, can provide financial security and peace of mind.",
+      "options": {
+        "A": "movement",
+        "B": "admiration",
+        "C": "insurance",
+        "D": "calculation",
+        "E": "distinction"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 1,
+      "source_page": 27,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q002",
+      "type": "single",
+      "question": "Most bacteria and viruses are ---- to the human eye, requiring specialised microscopes and laboratory techniques for scientists to identify them correctly.",
+      "options": {
+        "A": "doubtful",
+        "B": "invisible",
+        "C": "harmful",
+        "D": "offensive",
+        "E": "virtual"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 2,
+      "source_page": 27,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q003",
+      "type": "single",
+      "question": "In dynamic markets, companies often compete ---- to gain the attention and loyalty of consumers and use a wide range of tactics to beat others in the industry.",
+      "options": {
+        "A": "fiercely",
+        "B": "admirably",
+        "C": "annually",
+        "D": "usefully",
+        "E": "miserably"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 3,
+      "source_page": 27,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q004",
+      "type": "single",
+      "question": "Multinational corporations are looking to Africa to ---- and optimise the production of commodity crops such as oil palm and soy in response to increasing global demand.",
+      "options": {
+        "A": "establish",
+        "B": "impose",
+        "C": "expand",
+        "D": "reduce",
+        "E": "assume"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 4,
+      "source_page": 27,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q005",
+      "type": "single",
+      "question": "Güllaç, which ---- milk, sugar, rose water, and thin sheets of dough, is a traditional Turkish dessert, especially consumed during Ramadan as a refreshing way to end a meal after fasting.",
+      "options": {
+        "A": "mixes up",
+        "B": "tries on",
+        "C": "finds out",
+        "D": "consists of",
+        "E": "hands in"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 5,
+      "source_page": 27,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q006",
+      "type": "single",
+      "question": "Effective communication is essential in any workplace because it allows ---- that are working together on similar tasks to solve problems more efficiently.",
+      "options": {
+        "A": "explorers",
+        "B": "colleagues",
+        "C": "strangers",
+        "D": "ancestors",
+        "E": "passengers"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 6,
+      "source_page": 27,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q007",
+      "type": "single",
+      "question": "Although physical exercise is known to be beneficial for health, people often report feeling ---- after intense workout sessions, deterring them from exercising regularly.",
+      "options": {
+        "A": "reasonable",
+        "B": "unreliable",
+        "C": "exhausted",
+        "D": "redundant",
+        "E": "independent"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 7,
+      "source_page": 27,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q008",
+      "type": "single",
+      "question": "The Magna Carta, ---- intended as a peace treaty in 1215, later became a key document in the development of constitutional law and the principles of individual rights.",
+      "options": {
+        "A": "instantly",
+        "B": "fluently",
+        "C": "originally",
+        "D": "hardly",
+        "E": "frankly"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 8,
+      "source_page": 27,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q009",
+      "type": "single",
+      "question": "It is customary in numerous cultures to ---- gifts on special occasions as a gesture of appreciation and to strengthen both personal and social bonds.",
+      "options": {
+        "A": "apply",
+        "B": "install",
+        "C": "tackle",
+        "D": "maintain",
+        "E": "exchange"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 9,
+      "source_page": 28,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q010",
+      "type": "single",
+      "question": "Children may sometimes ---- in class by being disruptive or refusing to follow instructions when they are seeking attention from their teachers and peers.",
+      "options": {
+        "A": "fight off",
+        "B": "take over",
+        "C": "cool down",
+        "D": "act out",
+        "E": "carry away"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 10,
+      "source_page": 28,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q011",
+      "type": "single",
+      "question": "For a proper evaluation, doctors rely on the ---- of medical tests since exact results are critical for determining a treatment plan that addresses patients' needs.",
+      "options": {
+        "A": "accuracy",
+        "B": "exception",
+        "C": "recovery",
+        "D": "separation",
+        "E": "prediction"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 11,
+      "source_page": 28,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q012",
+      "type": "single",
+      "question": "Archivists must handle ancient manuscripts with care, as they are ---- and can be easily damaged by improper handling or adverse environmental conditions.",
+      "options": {
+        "A": "severe",
+        "B": "delicate",
+        "C": "relevant",
+        "D": "trivial",
+        "E": "suspicious"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 12,
+      "source_page": 28,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q013",
+      "type": "single",
+      "question": "While on Earth, seasons are ---- spread over the year, lasting three months, those on Mars last almost twice as long, and the length of each season varies.",
+      "options": {
+        "A": "apparently",
+        "B": "evenly",
+        "C": "occasionally",
+        "D": "gradually",
+        "E": "particularly"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 13,
+      "source_page": 28,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q014",
+      "type": "single",
+      "question": "In the NBA playoffs, a team must win four out of seven games in a series to ---- to the next round since this system helps ensure consistent performance.",
+      "options": {
+        "A": "adjust",
+        "B": "extract",
+        "C": "respond",
+        "D": "advance",
+        "E": "spread"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 14,
+      "source_page": 28,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q015",
+      "type": "single",
+      "question": "Innovations in technology frequently ---- costs for consumers by lowering production expenses, which allows for more competitive pricing in the market.",
+      "options": {
+        "A": "catch up",
+        "B": "fall for",
+        "C": "get through",
+        "D": "put away",
+        "E": "bring down"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 15,
+      "source_page": 28,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_09_q016",
+      "type": "single",
+      "question": "Educational reforms should be based ---- sound evidence acquired through research projects and include feedback ---- teachers and students in all their aspects.",
+      "options": {
+        "A": "upon / for",
+        "B": "in / through",
+        "C": "with / to",
+        "D": "at / by",
+        "E": "on / from"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_09",
+      "source_question": 16,
+      "source_page": 28,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

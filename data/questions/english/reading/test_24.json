@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_24",
+  "title": "Reading Test 24",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_24_q001",
+      "type": "single",
+      "question": "One can understand from the passage that ----.",
+      "options": {
+        "A": "digital games always lead to solitary experiences, where players engage in virtual environments to limit direct human interaction",
+        "B": "board games’ popularity in entertainment, education, and connection with others stems from their ability to combat technology",
+        "C": "digital games can be just as helpful as board games for scenario preparation and strategy development",
+        "D": "modern people prefer digital games since they have fewer and easier-to-follow rules than board games",
+        "E": "digital games may provide less mental stimulation, as they often lack the strategic depth found in board games"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "125 TEST 24 Board games have long been a source of entertainment and intellectual challenge, offering opportunities for meaningful social connections. Unlike digital games, which often isolate players behind screens, board games encourage face-to-face interaction and collaboration. One of the main appeals of board games is their ability to stimulate critical thinking and problem-solving. Many games require players to plan strategies, anticipate their opponents’ moves, and adapt to changing scenarios—more relevant than digital games. Furthermore, they promote cognitive health by engaging the mind and reducing the risks of mental decline. Despite these benefits, some argue that board games feel outdated in today’s digital age. First of all, reliance on physical pieces and manual setup can seem inconvenient compared to the instant accessibility of online games. Secondly, board games often require significant time and patience, which may not align with the fast-paced nature of modern life. Moreover, some games can be complex to learn and discourage casual participants. Lastly, the number of players can be restrictive, preventing larger groups from joining in. Nevertheless, supporters suggest that these challenges actually enhance the value of board games, as they encourage concentration and reduce technological distractions. In this way, they remain timeless tools for recreation, learning, and social bonding.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 1,
+      "source_page": 127,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q002",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "Board games are gaining popularity again, although they may be regarded as complex and time-consuming for modern lifestyles.",
+        "B": "Board games are more effective than digital games in preparing people for the obstacles they would face in real life.",
+        "C": "Board games are primarily attractive thanks to their ability to entertain large groups of people at once.",
+        "D": "The reliance on physical components can limit collaboration in board games compared to the consistent interaction of digital games.",
+        "E": "Digital games offer more value than board games by encouraging deeper social connections and faster interactions."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "125 TEST 24 Board games have long been a source of entertainment and intellectual challenge, offering opportunities for meaningful social connections. Unlike digital games, which often isolate players behind screens, board games encourage face-to-face interaction and collaboration. One of the main appeals of board games is their ability to stimulate critical thinking and problem-solving. Many games require players to plan strategies, anticipate their opponents’ moves, and adapt to changing scenarios—more relevant than digital games. Furthermore, they promote cognitive health by engaging the mind and reducing the risks of mental decline. Despite these benefits, some argue that board games feel outdated in today’s digital age. First of all, reliance on physical pieces and manual setup can seem inconvenient compared to the instant accessibility of online games. Secondly, board games often require significant time and patience, which may not align with the fast-paced nature of modern life. Moreover, some games can be complex to learn and discourage casual participants. Lastly, the number of players can be restrictive, preventing larger groups from joining in. Nevertheless, supporters suggest that these challenges actually enhance the value of board games, as they encourage concentration and reduce technological distractions. In this way, they remain timeless tools for recreation, learning, and social bonding.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 2,
+      "source_page": 127,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q003",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The advantages of board games for social bonding, excluding any drawbacks related to game duration or complexity",
+        "B": "The preference for digital games over traditional board games due to their quick access and pace",
+        "C": "The diminishing popularity of board games owing to their deficiency in terms of cognitive or social benefits",
+        "D": "The importance of board games in promoting strategic thinking, despite their complexity and lengthy playtime",
+        "E": "The positive and negative aspects of board games, including mental stimulation, social interaction, and time management"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "125 TEST 24 Board games have long been a source of entertainment and intellectual challenge, offering opportunities for meaningful social connections. Unlike digital games, which often isolate players behind screens, board games encourage face-to-face interaction and collaboration. One of the main appeals of board games is their ability to stimulate critical thinking and problem-solving. Many games require players to plan strategies, anticipate their opponents’ moves, and adapt to changing scenarios—more relevant than digital games. Furthermore, they promote cognitive health by engaging the mind and reducing the risks of mental decline. Despite these benefits, some argue that board games feel outdated in today’s digital age. First of all, reliance on physical pieces and manual setup can seem inconvenient compared to the instant accessibility of online games. Secondly, board games often require significant time and patience, which may not align with the fast-paced nature of modern life. Moreover, some games can be complex to learn and discourage casual participants. Lastly, the number of players can be restrictive, preventing larger groups from joining in. Nevertheless, supporters suggest that these challenges actually enhance the value of board games, as they encourage concentration and reduce technological distractions. In this way, they remain timeless tools for recreation, learning, and social bonding.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 3,
+      "source_page": 127,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q004",
+      "type": "single",
+      "question": "It is pointed out in the passage that galactic studies are ----.",
+      "options": {
+        "A": "overstated in terms of comprehending where we stand in our galaxy and the underlying processes that form it",
+        "B": "criticised for diverting resources from addressing serious global challenges, such as environmental and social issues",
+        "C": "praised for explaining the distribution of dark matter to ordinary people without contradicting present scientific knowledge",
+        "D": "believed to motivate humanity to transcend its limitations and seek solutions to the obstacles it encounters",
+        "E": "thought to help scientists discover new stars and galaxies other than the Milky Way by providing precious data"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "126 TEST 24 The Milky Way, our galaxy, is a vast and intricate collection of stars, planets, and cosmic phenomena. Besides its breathtaking beauty that has been impressive for centuries, its scientific significance is beyond dispute. Astronomers argue that studying the Milky Way is essential for understanding both our place in the universe and the fundamental forces that shape it. For example, the galaxy’s structure offers key insights into the distribution of dark matter. This mysterious substance continues to puzzle scientists, as its behaviour contradicts present scientific knowledge. However, some researchers question the practicality of prioritising galactic research when urgent problems on Earth remain unresolved. They claim that the resources used to explore phenomena billions of light-years away could instead be directed towards addressing critical issues such as climate change or poverty. Yet, proponents of space exploration indicate that astrophysical studies frequently yield indirect but significant benefits on Earth. For instance, technological advancements such as satellite imaging and medical innovations often originate from projects aimed at investigating our galaxy. Ultimately, the Milky Way is not only a subject of scientific curiosity but also a source of inspiration, reminding us of humanity’s capacity to tackle challenges, both terrestrial and cosmic.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 4,
+      "source_page": 128,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q005",
+      "type": "single",
+      "question": "Which of the following conclusions could be drawn from the passage'",
+      "options": {
+        "A": "Space exploration focuses solely on the practical benefits it can provide to everyday human life.",
+        "B": "Studies in astrophysics often lead to innovations in various fields, showing its far-reaching influence beyond studying the galaxy.",
+        "C": "Astrophysical research aims primarily to improve Earth’s environmental conditions immediately rather than exploring other aspects of space.",
+        "D": "Advancements in space exploration, mainly driven by the desire to exploit resources from other planets, are undermined by most people.",
+        "E": "Research into the Milky Way has little relevance to improving life on Earth or solving global issues."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "126 TEST 24 The Milky Way, our galaxy, is a vast and intricate collection of stars, planets, and cosmic phenomena. Besides its breathtaking beauty that has been impressive for centuries, its scientific significance is beyond dispute. Astronomers argue that studying the Milky Way is essential for understanding both our place in the universe and the fundamental forces that shape it. For example, the galaxy’s structure offers key insights into the distribution of dark matter. This mysterious substance continues to puzzle scientists, as its behaviour contradicts present scientific knowledge. However, some researchers question the practicality of prioritising galactic research when urgent problems on Earth remain unresolved. They claim that the resources used to explore phenomena billions of light-years away could instead be directed towards addressing critical issues such as climate change or poverty. Yet, proponents of space exploration indicate that astrophysical studies frequently yield indirect but significant benefits on Earth. For instance, technological advancements such as satellite imaging and medical innovations often originate from projects aimed at investigating our galaxy. Ultimately, the Milky Way is not only a subject of scientific curiosity but also a source of inspiration, reminding us of humanity’s capacity to tackle challenges, both terrestrial and cosmic.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 5,
+      "source_page": 128,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q006",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "Galactic Mysteries: How the Milky Way Has Shaped Human Civilisation",
+        "B": "The Milky Way as the Centre of Space Research Funding Debates",
+        "C": "The History of Human Fascination with the Milky Way",
+        "D": "The Milky Way: Scientific Exploration and Its Broader Impacts",
+        "E": "Dark Matter and the Structural Secrets of the Milky Way"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "126 TEST 24 The Milky Way, our galaxy, is a vast and intricate collection of stars, planets, and cosmic phenomena. Besides its breathtaking beauty that has been impressive for centuries, its scientific significance is beyond dispute. Astronomers argue that studying the Milky Way is essential for understanding both our place in the universe and the fundamental forces that shape it. For example, the galaxy’s structure offers key insights into the distribution of dark matter. This mysterious substance continues to puzzle scientists, as its behaviour contradicts present scientific knowledge. However, some researchers question the practicality of prioritising galactic research when urgent problems on Earth remain unresolved. They claim that the resources used to explore phenomena billions of light-years away could instead be directed towards addressing critical issues such as climate change or poverty. Yet, proponents of space exploration indicate that astrophysical studies frequently yield indirect but significant benefits on Earth. For instance, technological advancements such as satellite imaging and medical innovations often originate from projects aimed at investigating our galaxy. Ultimately, the Milky Way is not only a subject of scientific curiosity but also a source of inspiration, reminding us of humanity’s capacity to tackle challenges, both terrestrial and cosmic.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 6,
+      "source_page": 128,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q007",
+      "type": "single",
+      "question": "Which of the following is not true according to the passage'",
+      "options": {
+        "A": "Oral traditions are more changeable than written records since they rely on memory and performance.",
+        "B": "The disappearance of oral traditions may be linked to the disinterest of younger generations and forced migrations.",
+        "C": "Technology frequently favours written and digital forms of communication and plays little part in sustaining oral traditions.",
+        "D": "In order to safeguard their past, religious principles, and practical experience, indigenous groups keep practising oral traditions.",
+        "E": "Oral storytelling can strengthen social bonds by encouraging participation through listening, acting, and recounting."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "127 TEST 24 Oral traditions, deeply rooted in human history, have played a key role in protecting cultural identity and passing down knowledge across generations. Unlike written records, which require literacy and accessibility, oral storytelling depends on memory and performance, making it a flexible and adaptable form of communication. This flexibility allows stories, songs, and proverbs to evolve, which reflects the changing needs and values of the societies that maintain them. Nevertheless, oral traditions face significant challenges in the modern world. They are at risk of disappearing when communities are forced to relocate or when younger generations show less interest in preserving their cultural heritage. Despite these threats, oral traditions continue to flourish in many parts of the world, especially among indigenous communities, where they serve as living records of history, spirituality, and practical knowledge. Moreover, oral traditions bring people together, fostering a sense of connection and community through active participation, whether by listening, performing, or retelling. Many critics claim that modern technology undermines these traditions by prioritising written and digital communication. However, others argue that technology can also be an ally, helping to record and share oral histories in addition to ensuring their survival. In this way, oral traditions remain invaluable as dynamic, living archives of human experience.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 7,
+      "source_page": 129,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q008",
+      "type": "single",
+      "question": "The underlined word ‘flourish’ in the passage is closest in meaning to ----.",
+      "options": {
+        "A": "fluctuate",
+        "B": "reside",
+        "C": "decline",
+        "D": "thrive",
+        "E": "vanish"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "127 TEST 24 Oral traditions, deeply rooted in human history, have played a key role in protecting cultural identity and passing down knowledge across generations. Unlike written records, which require literacy and accessibility, oral storytelling depends on memory and performance, making it a flexible and adaptable form of communication. This flexibility allows stories, songs, and proverbs to evolve, which reflects the changing needs and values of the societies that maintain them. Nevertheless, oral traditions face significant challenges in the modern world. They are at risk of disappearing when communities are forced to relocate or when younger generations show less interest in preserving their cultural heritage. Despite these threats, oral traditions continue to flourish in many parts of the world, especially among indigenous communities, where they serve as living records of history, spirituality, and practical knowledge. Moreover, oral traditions bring people together, fostering a sense of connection and community through active participation, whether by listening, performing, or retelling. Many critics claim that modern technology undermines these traditions by prioritising written and digital communication. However, others argue that technology can also be an ally, helping to record and share oral histories in addition to ensuring their survival. In this way, oral traditions remain invaluable as dynamic, living archives of human experience.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 8,
+      "source_page": 129,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q009",
+      "type": "single",
+      "question": "Which of the following can be concluded from the passage'",
+      "options": {
+        "A": "By virtue of technological advancements, young people are eager to conserve their cultural legacy.",
+        "B": "Record-keeping and oral storytelling are equally effective in protecting the culture and transferring data between generations.",
+        "C": "In many societies, the continuation of written records is in danger due to various factors, like migration and urbanisation.",
+        "D": "The balance between traditional practices and technological integration has nothing to do with the survival of oral traditions.",
+        "E": "Communities facing displacement or modernisation are at a high risk of losing their oral traditions and cultural identity."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "127 TEST 24 Oral traditions, deeply rooted in human history, have played a key role in protecting cultural identity and passing down knowledge across generations. Unlike written records, which require literacy and accessibility, oral storytelling depends on memory and performance, making it a flexible and adaptable form of communication. This flexibility allows stories, songs, and proverbs to evolve, which reflects the changing needs and values of the societies that maintain them. Nevertheless, oral traditions face significant challenges in the modern world. They are at risk of disappearing when communities are forced to relocate or when younger generations show less interest in preserving their cultural heritage. Despite these threats, oral traditions continue to flourish in many parts of the world, especially among indigenous communities, where they serve as living records of history, spirituality, and practical knowledge. Moreover, oral traditions bring people together, fostering a sense of connection and community through active participation, whether by listening, performing, or retelling. Many critics claim that modern technology undermines these traditions by prioritising written and digital communication. However, others argue that technology can also be an ally, helping to record and share oral histories in addition to ensuring their survival. In this way, oral traditions remain invaluable as dynamic, living archives of human experience.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 9,
+      "source_page": 129,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q010",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "High population numbers in rural areas lead to overcrowding and increased pressure on local resources, similar to cities.",
+        "B": "Population growth necessitates strategies that can address resource challenges while fostering opportunities for sustainable development.",
+        "C": "Regions with low population levels experience economic stagnation but can provide basic public services efficiently.",
+        "D": "Rising population leads to better educational opportunities and improved healthcare access throughout the world.",
+        "E": "An urban population with a qualified workforce may promote technological advancements and support global cooperation."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "128 TEST 24 The global population, which has grown dramatically over the past century, presents many challenges for people around the world. In 1950, it was about 2.5 billion, but by 2024, it had exceeded 8 billion, with projections suggesting it may reach 10 billion by 2050. This rapid growth raises critical concerns about sustainability and resource management. For example, regions like South Asia, home to some of the world’s most crowded cities, suffer from high population density, resulting in resource depletion and environmental damage. They also face unique struggles, including challenges in maintaining essential services such as healthcare, education, and transportation infrastructure, which can hinder economic growth. Another problem is that urban areas, where populations often concentrate, are particularly affected by housing shortages, traffic congestion, and pollution, all of which reduce the quality of life. Addressing these issues requires strategies on education, family planning, and sustainable resource management. By promoting fair development and enhancing international cooperation, societies can effectively mitigate the negative consequences of population growth while preparing for future demands.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 10,
+      "source_page": 130,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q011",
+      "type": "single",
+      "question": "It can be inferred from the passage that ----.",
+      "options": {
+        "A": "uncontrolled population growth cannot exacerbate inequality between regions due to limited resources and unequally distributed services",
+        "B": "economic development in areas with low populations may slow population increase naturally by drawing in larger workforces",
+        "C": "the number of people has little effect on resource distribution and environmental quality in both urban and rural areas",
+        "D": "population growth is a primary cause of unemployment and poverty, leading to economic stagnation worldwide",
+        "E": "urbanisation can strain existing infrastructure, making it difficult for cities to maintain the necessary services for growing populations"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "128 TEST 24 The global population, which has grown dramatically over the past century, presents many challenges for people around the world. In 1950, it was about 2.5 billion, but by 2024, it had exceeded 8 billion, with projections suggesting it may reach 10 billion by 2050. This rapid growth raises critical concerns about sustainability and resource management. For example, regions like South Asia, home to some of the world’s most crowded cities, suffer from high population density, resulting in resource depletion and environmental damage. They also face unique struggles, including challenges in maintaining essential services such as healthcare, education, and transportation infrastructure, which can hinder economic growth. Another problem is that urban areas, where populations often concentrate, are particularly affected by housing shortages, traffic congestion, and pollution, all of which reduce the quality of life. Addressing these issues requires strategies on education, family planning, and sustainable resource management. By promoting fair development and enhancing international cooperation, societies can effectively mitigate the negative consequences of population growth while preparing for future demands.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 11,
+      "source_page": 130,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q012",
+      "type": "single",
+      "question": "What is the main purpose of the author'",
+      "options": {
+        "A": "To emphasise the benefits of rising population while ignoring its negative consequences",
+        "B": "To propose specific economic policies to control increasing population numbers in urban and rural areas",
+        "C": "To compare the living conditions in densely and sparsely populated regions across the world",
+        "D": "To analyse the unfavourable effects of population growth and suggest solutions for related challenges",
+        "E": "To criticise governments for failing to effectively manage the consequences of rapid population expansion"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "128 TEST 24 The global population, which has grown dramatically over the past century, presents many challenges for people around the world. In 1950, it was about 2.5 billion, but by 2024, it had exceeded 8 billion, with projections suggesting it may reach 10 billion by 2050. This rapid growth raises critical concerns about sustainability and resource management. For example, regions like South Asia, home to some of the world’s most crowded cities, suffer from high population density, resulting in resource depletion and environmental damage. They also face unique struggles, including challenges in maintaining essential services such as healthcare, education, and transportation infrastructure, which can hinder economic growth. Another problem is that urban areas, where populations often concentrate, are particularly affected by housing shortages, traffic congestion, and pollution, all of which reduce the quality of life. Addressing these issues requires strategies on education, family planning, and sustainable resource management. By promoting fair development and enhancing international cooperation, societies can effectively mitigate the negative consequences of population growth while preparing for future demands.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 12,
+      "source_page": 130,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q013",
+      "type": "single",
+      "question": "According to the passage, ----.",
+      "options": {
+        "A": "the public transportation system in Singapore is so efficient and eco-friendly that it allows seamless travel across any city with minimal environmental impact",
+        "B": "Singapore’s tourism thrives mostly on its natural parks and outdoor activities, while urban landmarks play a minimal role",
+        "C": "Singapore’s diverse food culture, shaped by various ethnic influences, plays a central role in its social structure",
+        "D": "cultural festivals in Singapore celebrate the traditions of a single ethnic group, with little involvement from other communities",
+        "E": "Singapore prioritises traditional practices and limits the adoption of technological progress in most sectors, despite the potential for modern advancements"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "129 TEST 24 Known for its economic success and forward-thinking attitude, Singapore exemplifies the harmonious blend of tradition and progress. The city-state’s cultural diversity, shaped by Chinese, Malay, Indian, and Western influences, defines its unique character. This diversity is particularly evident in its cuisine, where popular dishes combine different culinary styles, reflecting the city’s multicultural heritage. Local food markets, recognised globally for their diverse richness, not only show Singapore’s vibrant food culture but also highlight its strong sense of community and togetherness. Moreover, tourism mirrors this careful balance of heritage and innovation. Visitors can explore historic districts that offer a glimpse into the country’s rich past, while modern landmarks feature its innovative future. Cultural celebrations bring people together, reinforcing the nation’s multicultural nature. Events like the Singapore Food Festival attract tourists from around the world, which boosts the city’s reputation as a global culinary hub. As tourism continues to grow, it also improves the city’s urban design and infrastructure, as well as benefiting both locals and visitors. In addition to its cultural vibrancy, Singapore’s efficient public transport system and expansive green spaces reflect its commitment to sustainability and thoughtful urban planning. By preserving its cultural heritage while embracing development, Singapore demonstrates that progress can coexist with preservation. This balance offers valuable lessons for other nations navigating the complexities of modernisation while maintaining their cultural identity.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 13,
+      "source_page": 131,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q014",
+      "type": "single",
+      "question": "One can conclude from the passage that ----.",
+      "options": {
+        "A": "modern landmarks in Singapore were designed to replace historical areas, removing traces of the country’s heritage",
+        "B": "the mix of various cultural influences has contributed to a distinctive national identity that embraces diversity",
+        "C": "Singapore’s economic prosperity stems entirely from its emphasis on culinary tourism and international food festivals",
+        "D": "public transportation in Singapore predominantly serves tourists and reflects the city-state’s focus on foreign visitors over locals",
+        "E": "Singapore used to have trouble establishing a balance between urbanisation and conserving its historical and cultural character"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "129 TEST 24 Known for its economic success and forward-thinking attitude, Singapore exemplifies the harmonious blend of tradition and progress. The city-state’s cultural diversity, shaped by Chinese, Malay, Indian, and Western influences, defines its unique character. This diversity is particularly evident in its cuisine, where popular dishes combine different culinary styles, reflecting the city’s multicultural heritage. Local food markets, recognised globally for their diverse richness, not only show Singapore’s vibrant food culture but also highlight its strong sense of community and togetherness. Moreover, tourism mirrors this careful balance of heritage and innovation. Visitors can explore historic districts that offer a glimpse into the country’s rich past, while modern landmarks feature its innovative future. Cultural celebrations bring people together, reinforcing the nation’s multicultural nature. Events like the Singapore Food Festival attract tourists from around the world, which boosts the city’s reputation as a global culinary hub. As tourism continues to grow, it also improves the city’s urban design and infrastructure, as well as benefiting both locals and visitors. In addition to its cultural vibrancy, Singapore’s efficient public transport system and expansive green spaces reflect its commitment to sustainability and thoughtful urban planning. By preserving its cultural heritage while embracing development, Singapore demonstrates that progress can coexist with preservation. This balance offers valuable lessons for other nations navigating the complexities of modernisation while maintaining their cultural identity.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 14,
+      "source_page": 131,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_24_q015",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "Singapore’s struggle to maintain its traditional food culture amidst rapid modernisation and globalisation",
+        "B": "How Singapore’s historical monuments influence its tourism industry more than its contemporary attractions",
+        "C": "The challenge of achieving both sustainability and economic growth in Singapore as a result of poor infrastructure",
+        "D": "The balance between preserving cultural heritage and embracing modern progress in Singapore’s development",
+        "E": "The role of cultural festivals in shaping Singapore’s international political relationships and trade agreements"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "129 TEST 24 Known for its economic success and forward-thinking attitude, Singapore exemplifies the harmonious blend of tradition and progress. The city-state’s cultural diversity, shaped by Chinese, Malay, Indian, and Western influences, defines its unique character. This diversity is particularly evident in its cuisine, where popular dishes combine different culinary styles, reflecting the city’s multicultural heritage. Local food markets, recognised globally for their diverse richness, not only show Singapore’s vibrant food culture but also highlight its strong sense of community and togetherness. Moreover, tourism mirrors this careful balance of heritage and innovation. Visitors can explore historic districts that offer a glimpse into the country’s rich past, while modern landmarks feature its innovative future. Cultural celebrations bring people together, reinforcing the nation’s multicultural nature. Events like the Singapore Food Festival attract tourists from around the world, which boosts the city’s reputation as a global culinary hub. As tourism continues to grow, it also improves the city’s urban design and infrastructure, as well as benefiting both locals and visitors. In addition to its cultural vibrancy, Singapore’s efficient public transport system and expansive green spaces reflect its commitment to sustainability and thoughtful urban planning. By preserving its cultural heritage while embracing development, Singapore demonstrates that progress can coexist with preservation. This balance offers valuable lessons for other nations navigating the complexities of modernisation while maintaining their cultural identity.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_24",
+      "source_question": 15,
+      "source_page": 131,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

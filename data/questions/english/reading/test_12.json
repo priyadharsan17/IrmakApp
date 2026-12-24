@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_12",
+  "title": "Reading Test 12",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_12_q001",
+      "type": "single",
+      "question": "It is clearly pointed out in the passage that people ----.",
+      "options": {
+        "A": "should prefer to greet sunrises alone because mornings are quieter",
+        "B": "need to spend time outdoors to appreciate nature’s beauty",
+        "C": "can realise the cycle of time and the potential for fresh starts during sunrise",
+        "D": "must watch sunrises rather than sunsets due to their relaxing atmosphere",
+        "E": "may find sunsets and sunrises enjoyable only when shared with loved ones"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "65 TEST 12 Sunsets and sunrises hold a unique magic that fascinates people worldwide. A sunrise symbolises the start of a new day, bringing fresh opportunities and a sense of renewal. The calm morning air is often filled with the sound of birds singing, which creates a peaceful and energising atmosphere. In contrast, sunsets are associated with closure and reflection. The sky transforms into a stunning palette of warm and vibrant colours, which offers a perfect moment to relax after a busy day. These natural events not only provide visual beauty but also evoke deep emotions and inspire people to appreciate life’s brief moments. They are reminders of the rhythm of time and teach us that every ending carries the promise of a new beginning and vice versa. Moreover, people spend these moments in different ways—some prefer watching them alone, while others enjoy sharing the experience with loved ones. Whether it is the deep silence of dawn or the calm farewell of sunset, both moments connect us to the timeless beauty of nature.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 1,
+      "source_page": 67,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q002",
+      "type": "single",
+      "question": "One can conclude from the passage that sunsets and sunrises ----.",
+      "options": {
+        "A": "stimulate a sense of completion and self-awareness",
+        "B": "inspire the same emotions in everyone who experiences them",
+        "C": "are primarily appreciated for their bright and vibrant colours",
+        "D": "offer moments of beauty and inspiration that touch people deeply",
+        "E": "are frequently neglected in today’s fast-paced world"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "65 TEST 12 Sunsets and sunrises hold a unique magic that fascinates people worldwide. A sunrise symbolises the start of a new day, bringing fresh opportunities and a sense of renewal. The calm morning air is often filled with the sound of birds singing, which creates a peaceful and energising atmosphere. In contrast, sunsets are associated with closure and reflection. The sky transforms into a stunning palette of warm and vibrant colours, which offers a perfect moment to relax after a busy day. These natural events not only provide visual beauty but also evoke deep emotions and inspire people to appreciate life’s brief moments. They are reminders of the rhythm of time and teach us that every ending carries the promise of a new beginning and vice versa. Moreover, people spend these moments in different ways—some prefer watching them alone, while others enjoy sharing the experience with loved ones. Whether it is the deep silence of dawn or the calm farewell of sunset, both moments connect us to the timeless beauty of nature.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 2,
+      "source_page": 67,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q003",
+      "type": "single",
+      "question": "What is the primary purpose of the author'",
+      "options": {
+        "A": "To highlight the emotional and symbolic significance of sunsets and sunrises",
+        "B": "To compare the advantages of sunrises over sunsets in terms of beauty and meaning",
+        "C": "To explain how sunsets and sunrises affect the physical environment",
+        "D": "To argue that sunsets and sunrises are similar as they remind us of natural cycles",
+        "E": "To describe scientific facts about the occurrence of sunsets and sunrises"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "65 TEST 12 Sunsets and sunrises hold a unique magic that fascinates people worldwide. A sunrise symbolises the start of a new day, bringing fresh opportunities and a sense of renewal. The calm morning air is often filled with the sound of birds singing, which creates a peaceful and energising atmosphere. In contrast, sunsets are associated with closure and reflection. The sky transforms into a stunning palette of warm and vibrant colours, which offers a perfect moment to relax after a busy day. These natural events not only provide visual beauty but also evoke deep emotions and inspire people to appreciate life’s brief moments. They are reminders of the rhythm of time and teach us that every ending carries the promise of a new beginning and vice versa. Moreover, people spend these moments in different ways—some prefer watching them alone, while others enjoy sharing the experience with loved ones. Whether it is the deep silence of dawn or the calm farewell of sunset, both moments connect us to the timeless beauty of nature.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 3,
+      "source_page": 67,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q004",
+      "type": "single",
+      "question": "According to the passage, ----.",
+      "options": {
+        "A": "crossed arms and handshake convey similar meanings at a meeting",
+        "B": "body language may have a more significant impact than verbal expression",
+        "C": "cultural differences rarely influence how body language is perceived",
+        "D": "smiling during a conversation is always a sign of honesty",
+        "E": "non-verbal cues are usually intentional and carefully planned"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "66 TEST 12 Body language is a powerful form of communication that can often convey more than words. Through gestures, facial expressions, and posture, people can express emotions, build connections, and even influence others without saying a word. For example, a smile can show friendliness and openness, while crossed arms may suggest defensiveness or discomfort. Similarly, maintaining eye contact during a conversation signals confidence and interest, whereas avoiding it might indicate shyness or dishonesty. Understanding body language is essential to building relationships. A warm handshake, for instance, can create a positive first impression, but playing with a pen during a meeting might suggest boredom or disinterest. However, body language is not universal and can vary across cultures. In Western cultures, nodding typically means agreement or “yes,” but in some cultures, a head nod can actually mean “no.” Therefore, being aware of cultural differences is key to effective non-verbal communication. In conclusion, body language, intentional or subconscious, is a powerful tool that shapes how we interact with others.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 4,
+      "source_page": 68,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q005",
+      "type": "single",
+      "question": "Which of the following is true about body language'",
+      "options": {
+        "A": "Since body language conveys the same meaning everywhere, it is understandable.",
+        "B": "Non-verbal communication often requires spoken words to clarify the meaning.",
+        "C": "Avoiding eye contact can sometimes be interpreted as a lack of confidence.",
+        "D": "Body language is only effective in personal relationships, not in professional settings.",
+        "E": "Playing with a pen always indicates a defensive or negative attitude."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "66 TEST 12 Body language is a powerful form of communication that can often convey more than words. Through gestures, facial expressions, and posture, people can express emotions, build connections, and even influence others without saying a word. For example, a smile can show friendliness and openness, while crossed arms may suggest defensiveness or discomfort. Similarly, maintaining eye contact during a conversation signals confidence and interest, whereas avoiding it might indicate shyness or dishonesty. Understanding body language is essential to building relationships. A warm handshake, for instance, can create a positive first impression, but playing with a pen during a meeting might suggest boredom or disinterest. However, body language is not universal and can vary across cultures. In Western cultures, nodding typically means agreement or “yes,” but in some cultures, a head nod can actually mean “no.” Therefore, being aware of cultural differences is key to effective non-verbal communication. In conclusion, body language, intentional or subconscious, is a powerful tool that shapes how we interact with others.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 5,
+      "source_page": 68,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q006",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "Mastering the Art of Verbal Communication",
+        "B": "Non-Verbal Cues: Building Bridges Across Cultures",
+        "C": "The Power of Body Language in Everyday Life",
+        "D": "The Secrets Behind Non-Verbal Communication",
+        "E": "How to Avoid Miscommunication in Body Language"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "66 TEST 12 Body language is a powerful form of communication that can often convey more than words. Through gestures, facial expressions, and posture, people can express emotions, build connections, and even influence others without saying a word. For example, a smile can show friendliness and openness, while crossed arms may suggest defensiveness or discomfort. Similarly, maintaining eye contact during a conversation signals confidence and interest, whereas avoiding it might indicate shyness or dishonesty. Understanding body language is essential to building relationships. A warm handshake, for instance, can create a positive first impression, but playing with a pen during a meeting might suggest boredom or disinterest. However, body language is not universal and can vary across cultures. In Western cultures, nodding typically means agreement or “yes,” but in some cultures, a head nod can actually mean “no.” Therefore, being aware of cultural differences is key to effective non-verbal communication. In conclusion, body language, intentional or subconscious, is a powerful tool that shapes how we interact with others.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 6,
+      "source_page": 68,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q007",
+      "type": "single",
+      "question": "It can be understood from the passage that to create a harmonising aroma, ----.",
+      "options": {
+        "A": "only natural extracts should be used for their longevity",
+        "B": "synthetic ingredients must dominate the composition for consistency",
+        "C": "a balanced combination of scents from different layers must be achieved",
+        "D": "the focus should only be on creating a long-lasting base note",
+        "E": "the top notes should be stronger than the other layers of scent"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "67 TEST 12 The creation of perfume is a delicate and elegant process that combines art, science, and creativity. At its core, perfume-making involves blending various essential oils, natural extracts, and synthetic compounds to craft a harmonious scent. These components are categorised into top, middle, and base notes—each contributing to the perfume’s complexity and longevity. The top notes are the first to be detected and fade quickly, while the middle ones emerge as the heart of the perfume, and the base notes provide depth and last the longest. Perfume-making is not just about pleasing smells; it is about evoking emotions and memories. A single essence can remind someone of a cherished moment, a loved one, or even a distant place. This emotional connection is why perfumers often spend years perfecting a single smell. The process requires not only a sensitive nose but also an understanding of how different ingredients interact. Ultimately, perfume-making is an art form that transforms simple scents into timeless creations that are valuable for people.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 7,
+      "source_page": 69,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q008",
+      "type": "single",
+      "question": "Which of the following best describes the relationship between smell and emotions'",
+      "options": {
+        "A": "Smells are scientifically proven to improve mood instantly.",
+        "B": "Some scents can bring feelings that are deeply tied to personal experiences.",
+        "C": "Emotions are entirely unaffected by aromas unless they are intense.",
+        "D": "Smells are meant to please the feelings and make people feel positive.",
+        "E": "Specific scents are universally associated with the exact locations for everyone."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "67 TEST 12 The creation of perfume is a delicate and elegant process that combines art, science, and creativity. At its core, perfume-making involves blending various essential oils, natural extracts, and synthetic compounds to craft a harmonious scent. These components are categorised into top, middle, and base notes—each contributing to the perfume’s complexity and longevity. The top notes are the first to be detected and fade quickly, while the middle ones emerge as the heart of the perfume, and the base notes provide depth and last the longest. Perfume-making is not just about pleasing smells; it is about evoking emotions and memories. A single essence can remind someone of a cherished moment, a loved one, or even a distant place. This emotional connection is why perfumers often spend years perfecting a single smell. The process requires not only a sensitive nose but also an understanding of how different ingredients interact. Ultimately, perfume-making is an art form that transforms simple scents into timeless creations that are valuable for people.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 8,
+      "source_page": 69,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q009",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The history of perfume-making and its cultural importance",
+        "B": "The technical challenges of producing synthetic perfumes",
+        "C": "The process of blending expertise with artistry in perfume creation",
+        "D": "The role of essential oils in improving mental well-being",
+        "E": "How perfumes are marketed to create strong brand loyalty"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "67 TEST 12 The creation of perfume is a delicate and elegant process that combines art, science, and creativity. At its core, perfume-making involves blending various essential oils, natural extracts, and synthetic compounds to craft a harmonious scent. These components are categorised into top, middle, and base notes—each contributing to the perfume’s complexity and longevity. The top notes are the first to be detected and fade quickly, while the middle ones emerge as the heart of the perfume, and the base notes provide depth and last the longest. Perfume-making is not just about pleasing smells; it is about evoking emotions and memories. A single essence can remind someone of a cherished moment, a loved one, or even a distant place. This emotional connection is why perfumers often spend years perfecting a single smell. The process requires not only a sensitive nose but also an understanding of how different ingredients interact. Ultimately, perfume-making is an art form that transforms simple scents into timeless creations that are valuable for people.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 9,
+      "source_page": 69,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q010",
+      "type": "single",
+      "question": "It is pointed out in the passage that ----.",
+      "options": {
+        "A": "myths are no longer popular in contemporary creative works",
+        "B": "video games based on mythology represent the history accurately",
+        "C": "modern films use elements from Greek mythology to make the story realistic",
+        "D": "themes from ancient legends are rarely adapted for modern audiences",
+        "E": "ancient myths have inspired various forms of current entertainment"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "68 TEST 12 Ancient myths and legends have left a remarkable impact on modern pop culture, shaping countless films, books, and video games. For example, stories from Greek, Norse, and Egyptian mythology continue to inspire designers worldwide. Characters like Zeus, Thor, and Anubis have found new life in blockbuster films, while epic myths such as The Odyssey or The Epic of Gilgamesh are retold in modern literature with fresh twists. Mythological settings and characters are also often used in video games. They make the games more immersive and allow players to explore lost worlds and connect with legendary beings. This influence goes beyond entertainment, as myths provide timeless themes like heroism, betrayal, and the battle between good and evil, themes that resonate deeply with audiences. By revising these age-old tales, designers not only keep them relevant for new generations but also introduce their own cultural and artistic perspectives. All in all, myths serve as a rich source of inspiration, bridging the past and present in ways that captivate and unite us all.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 10,
+      "source_page": 70,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q011",
+      "type": "single",
+      "question": "It can be understood from the passage that myths are essential tools of creation because they ----.",
+      "options": {
+        "A": "provide universal themes that influence new versions in modern works",
+        "B": "emphasise authenticity over imagination in artistic projects",
+        "C": "prevent designers from using characters and settings from ancient cultures",
+        "D": "enable designers to explore original and innovative ideas",
+        "E": "focus solely on the historical accuracy of ancient traditions"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "68 TEST 12 Ancient myths and legends have left a remarkable impact on modern pop culture, shaping countless films, books, and video games. For example, stories from Greek, Norse, and Egyptian mythology continue to inspire designers worldwide. Characters like Zeus, Thor, and Anubis have found new life in blockbuster films, while epic myths such as The Odyssey or The Epic of Gilgamesh are retold in modern literature with fresh twists. Mythological settings and characters are also often used in video games. They make the games more immersive and allow players to explore lost worlds and connect with legendary beings. This influence goes beyond entertainment, as myths provide timeless themes like heroism, betrayal, and the battle between good and evil, themes that resonate deeply with audiences. By revising these age-old tales, designers not only keep them relevant for new generations but also introduce their own cultural and artistic perspectives. All in all, myths serve as a rich source of inspiration, bridging the past and present in ways that captivate and unite us all.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 11,
+      "source_page": 70,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q012",
+      "type": "single",
+      "question": "The underlined verb ‘resonate’ is closest in meaning to ----.",
+      "options": {
+        "A": "disturb",
+        "B": "compete",
+        "C": "negotiate",
+        "D": "connect",
+        "E": "struggle"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "68 TEST 12 Ancient myths and legends have left a remarkable impact on modern pop culture, shaping countless films, books, and video games. For example, stories from Greek, Norse, and Egyptian mythology continue to inspire designers worldwide. Characters like Zeus, Thor, and Anubis have found new life in blockbuster films, while epic myths such as The Odyssey or The Epic of Gilgamesh are retold in modern literature with fresh twists. Mythological settings and characters are also often used in video games. They make the games more immersive and allow players to explore lost worlds and connect with legendary beings. This influence goes beyond entertainment, as myths provide timeless themes like heroism, betrayal, and the battle between good and evil, themes that resonate deeply with audiences. By revising these age-old tales, designers not only keep them relevant for new generations but also introduce their own cultural and artistic perspectives. All in all, myths serve as a rich source of inspiration, bridging the past and present in ways that captivate and unite us all.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 12,
+      "source_page": 70,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q013",
+      "type": "single",
+      "question": "According to the passage, flowers ----.",
+      "options": {
+        "A": "are mostly used in modern times for decoration rather than communication",
+        "B": "hold the same meaning across all regions and traditions",
+        "C": "play a role in conveying emotions that are difficult to put into words",
+        "D": "have lost their significance in representing human feelings",
+        "E": "are used to express sadness in ceremonies in the Far East"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "69 TEST 12 Throughout history, flowers have been used to express emotions and convey messages, forming a symbolic language that varies across cultures. In Victorian England, this practice was known as floriography, where flowers were chosen carefully to demonstrate feelings that words cannot express. Although some meanings have changed over time, many remain the same. For example, in many cultures, red roses still symbolise love and passion, while white lilies represent purity and virtue. Cherry blossoms are a sign of the temporary beauty of life in Japan’s hanakotoba, an art form that uses the symbolism of flowers to convey emotions and messages. Meanwhile, marigolds in Indian culture are often associated with devotion and used in religious ceremonies. Flowers also express sympathy or remembrance; for instance, in some parts of Europe, chrysanthemums are linked to mourning. Even though some traditions have faded over time, giving flowers is still a universal way to celebrate, comfort, and connect. Understanding the cultural meanings of flowers not only deepens our appreciation for their beauty but also enhances the way we communicate through nature’s most delicate creations.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 13,
+      "source_page": 71,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q014",
+      "type": "single",
+      "question": "What can be inferred from the passage about cultural practices involving flowers'",
+      "options": {
+        "A": "Flowers are mainly used as a luxury for celebrations in modern cultures.",
+        "B": "The meaning of flowers is influenced by a society’s beliefs and traditions.",
+        "C": "The practice of assigning meanings to flowers is limited to specific ceremonies.",
+        "D": "The use of flowers as symbols is a recent trend in today’s cultures.",
+        "E": "Giving flowers to express feelings is exclusive to Asian traditions."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "69 TEST 12 Throughout history, flowers have been used to express emotions and convey messages, forming a symbolic language that varies across cultures. In Victorian England, this practice was known as floriography, where flowers were chosen carefully to demonstrate feelings that words cannot express. Although some meanings have changed over time, many remain the same. For example, in many cultures, red roses still symbolise love and passion, while white lilies represent purity and virtue. Cherry blossoms are a sign of the temporary beauty of life in Japan’s hanakotoba, an art form that uses the symbolism of flowers to convey emotions and messages. Meanwhile, marigolds in Indian culture are often associated with devotion and used in religious ceremonies. Flowers also express sympathy or remembrance; for instance, in some parts of Europe, chrysanthemums are linked to mourning. Even though some traditions have faded over time, giving flowers is still a universal way to celebrate, comfort, and connect. Understanding the cultural meanings of flowers not only deepens our appreciation for their beauty but also enhances the way we communicate through nature’s most delicate creations.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 14,
+      "source_page": 71,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_12_q015",
+      "type": "single",
+      "question": "Which of the following could be the main idea of this passage'",
+      "options": {
+        "A": "Flowers’ cultural meanings enrich their beauty and promote their role in communication.",
+        "B": "Red roses and white lilies are the most widely recognised flowers across the globe.",
+        "C": "Flowers are primarily used for religious purposes in various societies.",
+        "D": "The possibility of communication with the flowers depends on the country in which you live.",
+        "E": "The physical appearance of flowers is used as a symbol in communication."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "69 TEST 12 Throughout history, flowers have been used to express emotions and convey messages, forming a symbolic language that varies across cultures. In Victorian England, this practice was known as floriography, where flowers were chosen carefully to demonstrate feelings that words cannot express. Although some meanings have changed over time, many remain the same. For example, in many cultures, red roses still symbolise love and passion, while white lilies represent purity and virtue. Cherry blossoms are a sign of the temporary beauty of life in Japan’s hanakotoba, an art form that uses the symbolism of flowers to convey emotions and messages. Meanwhile, marigolds in Indian culture are often associated with devotion and used in religious ceremonies. Flowers also express sympathy or remembrance; for instance, in some parts of Europe, chrysanthemums are linked to mourning. Even though some traditions have faded over time, giving flowers is still a universal way to celebrate, comfort, and connect. Understanding the cultural meanings of flowers not only deepens our appreciation for their beauty but also enhances the way we communicate through nature’s most delicate creations.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_12",
+      "source_question": 15,
+      "source_page": 71,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

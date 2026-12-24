@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_05",
+  "title": "Vocabulary Test 5",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_05_q001",
+      "type": "single",
+      "question": "The Mediterranean diet is renowned for its nutritional ----, emphasising a balanced intake of fruits, vegetables, whole grains, and healthy fats.",
+      "options": {
+        "A": "value",
+        "B": "comment",
+        "C": "difficulty",
+        "D": "fallacy",
+        "E": "taste"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 1,
+      "source_page": 19,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q002",
+      "type": "single",
+      "question": "Investors see renewable energy as an important part of the ---- green economy, which promises long-term growth and innovation.",
+      "options": {
+        "A": "temporary",
+        "B": "dangerous",
+        "C": "developing",
+        "D": "previous",
+        "E": "challenging"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 2,
+      "source_page": 19,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q003",
+      "type": "single",
+      "question": "---- all patients with type 2 diabetes experience symptoms like increased thirst and tiredness, commonly described in medical resources.",
+      "options": {
+        "A": "Slightly",
+        "B": "Especially",
+        "C": "Fairly",
+        "D": "Nearly",
+        "E": "Only"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 3,
+      "source_page": 19,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q004",
+      "type": "single",
+      "question": "Researchers often ---- scientific teams during expeditions worldwide so that they can provide support and analysis to ensure the mission's success.",
+      "options": {
+        "A": "entertain",
+        "B": "improve",
+        "C": "collect",
+        "D": "replace",
+        "E": "accompany"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 4,
+      "source_page": 19,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q005",
+      "type": "single",
+      "question": "As a result of the rise of artificial intelligence, some people are concerned that it will replace humans, and they may ---- losing their jobs.",
+      "options": {
+        "A": "put out",
+        "B": "switch on",
+        "C": "end up",
+        "D": "give in",
+        "E": "turn into"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 5,
+      "source_page": 19,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q006",
+      "type": "single",
+      "question": "A new type of camera that mimics the vision of a bird for better object identification has a wide ---- of potential applications in various industries.",
+      "options": {
+        "A": "range",
+        "B": "receipt",
+        "C": "attitude",
+        "D": "prescription",
+        "E": "inquiry"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 6,
+      "source_page": 19,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q007",
+      "type": "single",
+      "question": "Although blue colouration is frequently observed in certain insects, such as bees, wasps, beetles, and butterflies, it is relatively ---- in ants.",
+      "options": {
+        "A": "common",
+        "B": "traditional",
+        "C": "cosy",
+        "D": "separate",
+        "E": "rare"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 7,
+      "source_page": 19,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q008",
+      "type": "single",
+      "question": "Simulation is used to model objects, systems, or processes with the aim of predicting their behaviours and performance in different scenarios as ---- as possible.",
+      "options": {
+        "A": "quickly",
+        "B": "accurately",
+        "C": "curiously",
+        "D": "obviously",
+        "E": "sincerely"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 8,
+      "source_page": 19,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q009",
+      "type": "single",
+      "question": "Before adding new exercises to your routine, make sure your healthcare provider ---- that they are safe and effective for you.",
+      "options": {
+        "A": "invents",
+        "B": "approves",
+        "C": "refuses",
+        "D": "predicts",
+        "E": "discovers"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 9,
+      "source_page": 20,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q010",
+      "type": "single",
+      "question": "To save energy and decrease electricity costs, it is important to ---- all electronic devices when they are not in use, especially overnight.",
+      "options": {
+        "A": "call for",
+        "B": "find out",
+        "C": "switch off",
+        "D": "get back",
+        "E": "fill in"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 10,
+      "source_page": 20,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q011",
+      "type": "single",
+      "question": "To gain ---- to a conservatoire, candidates must complete an application process and meet specific criteria, which guarantees that only qualified ones attend.",
+      "options": {
+        "A": "difference",
+        "B": "approach",
+        "C": "conclusion",
+        "D": "conformity",
+        "E": "admission"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 11,
+      "source_page": 20,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q012",
+      "type": "single",
+      "question": "On a play's premiere night, after long rehearsals, actors may feel ---- about their performance and the audience's possible reactions.",
+      "options": {
+        "A": "anxious",
+        "B": "injured",
+        "C": "common",
+        "D": "ancient",
+        "E": "exhausted"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 12,
+      "source_page": 20,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q013",
+      "type": "single",
+      "question": "A study of coral reefs in Papua New Guinea reveals that ocean acidification damages coral structure, which makes the habitat undesirable, ---- for some fish species.",
+      "options": {
+        "A": "hopefully",
+        "B": "briefly",
+        "C": "particularly",
+        "D": "fortunately",
+        "E": "honestly"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 13,
+      "source_page": 20,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q014",
+      "type": "single",
+      "question": "Despite the vast amount of safety information available online, many people do not ---- the potential risks associated with internet security.",
+      "options": {
+        "A": "explain",
+        "B": "defend",
+        "C": "treat",
+        "D": "recognise",
+        "E": "develop"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 14,
+      "source_page": 20,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q015",
+      "type": "single",
+      "question": "Researchers believe that the loss of stem cells causes organs and tissues to ---- gradually because they are unable to replace their lost cells.",
+      "options": {
+        "A": "wear out",
+        "B": "take off",
+        "C": "knock down",
+        "D": "split up",
+        "E": "pass on"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 15,
+      "source_page": 20,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_05_q016",
+      "type": "single",
+      "question": "Glassblowing, which is particularly famous ---- Gaziantep, is a traditional craft that involves shaping molten glass ---- various forms using a blowpipe.",
+      "options": {
+        "A": "for / to",
+        "B": "via / on",
+        "C": "around / by",
+        "D": "beside / under",
+        "E": "in / into"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_05",
+      "source_question": 16,
+      "source_page": 20,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

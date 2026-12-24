@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_02",
+  "title": "Reading Test 2",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_02_q001",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "Heavy workouts cause the body to have a lot of pain.",
+        "B": "The type of activity we do before bedtime affects how well we sleep.",
+        "C": "Challenging exercises are more beneficial only for adults.",
+        "D": "It is best to avoid workouts before bed, as they may tighten muscles.",
+        "E": "Doing exercise in the early hours should be preferred."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "15 TEST 2 Exercise before sleep can have both positive and negative effects on us. Which exercise is better depends on the kind of activity itself. Light exercise, like stretching, can be beneficial before bedtime. These activities can release tension in the muscles and prepare the body for sleep. Moreover, effective breathing techniques in these activities promote mental peace and comfortable sleep. On the other hand, challenging exercises like weightlifting, jogging, or rock climbing may have the opposite impact. Vigorous workouts make it more difficult to relax and go to sleep since they increase body temperature and heart rate. Therefore, experts often suggest finishing heavy workouts at least one to two hours before bed, which in turn gives the body enough time to cool down and get ready for rest. In summary, light exercise before bed can have a positive effect on sleep quality, but it is best to avoid hard workouts right before going to sleep.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 1,
+      "source_page": 17,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q002",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "People who regularly exercise will fall asleep earlier.",
+        "B": "One should always consult an expert before taking up an extreme sport.",
+        "C": "There are certain activities that may offer both mental and physical relaxation.",
+        "D": "Light exercise may relieve muscles, but it is not as good as challenging ones.",
+        "E": "Stretching includes many techniques that can increase the risk of internal injuries."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "15 TEST 2 Exercise before sleep can have both positive and negative effects on us. Which exercise is better depends on the kind of activity itself. Light exercise, like stretching, can be beneficial before bedtime. These activities can release tension in the muscles and prepare the body for sleep. Moreover, effective breathing techniques in these activities promote mental peace and comfortable sleep. On the other hand, challenging exercises like weightlifting, jogging, or rock climbing may have the opposite impact. Vigorous workouts make it more difficult to relax and go to sleep since they increase body temperature and heart rate. Therefore, experts often suggest finishing heavy workouts at least one to two hours before bed, which in turn gives the body enough time to cool down and get ready for rest. In summary, light exercise before bed can have a positive effect on sleep quality, but it is best to avoid hard workouts right before going to sleep.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 2,
+      "source_page": 17,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q003",
+      "type": "single",
+      "question": "The underlined word ‘vigorous’ in the passage is closest in meaning to ----.",
+      "options": {
+        "A": "irregular",
+        "B": "simple",
+        "C": "unhealthy",
+        "D": "tough",
+        "E": "relaxing"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "15 TEST 2 Exercise before sleep can have both positive and negative effects on us. Which exercise is better depends on the kind of activity itself. Light exercise, like stretching, can be beneficial before bedtime. These activities can release tension in the muscles and prepare the body for sleep. Moreover, effective breathing techniques in these activities promote mental peace and comfortable sleep. On the other hand, challenging exercises like weightlifting, jogging, or rock climbing may have the opposite impact. Vigorous workouts make it more difficult to relax and go to sleep since they increase body temperature and heart rate. Therefore, experts often suggest finishing heavy workouts at least one to two hours before bed, which in turn gives the body enough time to cool down and get ready for rest. In summary, light exercise before bed can have a positive effect on sleep quality, but it is best to avoid hard workouts right before going to sleep.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 3,
+      "source_page": 17,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q004",
+      "type": "single",
+      "question": "Which of the following can be said about the Romans'",
+      "options": {
+        "A": "Until they invaded Africa and Asia in 27 BCE, they were a small empire.",
+        "B": "The first civilisation to establish city-states throughout the world was the Romans.",
+        "C": "All of their buildings are still strong and well preserved.",
+        "D": "They had a wide range of achievements that affected many civilisations.",
+        "E": "Powerful generals and rich citizens controlled the empire."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "16 TEST 2 The Romans were an ancient civilisation that began in a small town called ‘Rome’, which is now in Italy. They became an empire around 27 BCE and grew to include many countries across Europe, North Africa, and parts of Asia. They were famous for their impressive achievements in many areas, such as architecture, engineering, and government. The Romans built roads, bridges, and many other structures to transport goods and water, as well as beautiful buildings like the Colosseum and the Pantheon. Because they controlled a vast territory, the Romans maintained a strong army and appointed governors to different regions. The organisation of Roman society into separate classes played a crucial role in the control of all these areas and the distribution of wealth and power. It is known that they have influenced many aspects of our lives today, and the impact of Roman civilisation continues to be evident in our modern world.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 4,
+      "source_page": 18,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q005",
+      "type": "single",
+      "question": "According to the passage, the Roman Empire ----.",
+      "options": {
+        "A": "distributed its wealth to mighty governors",
+        "B": "was founded in the late first century BCE",
+        "C": "focused mostly on its famous architecture",
+        "D": "only existed in Rome, Italy",
+        "E": "could invade all of Africa and Asia"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "16 TEST 2 The Romans were an ancient civilisation that began in a small town called ‘Rome’, which is now in Italy. They became an empire around 27 BCE and grew to include many countries across Europe, North Africa, and parts of Asia. They were famous for their impressive achievements in many areas, such as architecture, engineering, and government. The Romans built roads, bridges, and many other structures to transport goods and water, as well as beautiful buildings like the Colosseum and the Pantheon. Because they controlled a vast territory, the Romans maintained a strong army and appointed governors to different regions. The organisation of Roman society into separate classes played a crucial role in the control of all these areas and the distribution of wealth and power. It is known that they have influenced many aspects of our lives today, and the impact of Roman civilisation continues to be evident in our modern world.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 5,
+      "source_page": 18,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q006",
+      "type": "single",
+      "question": "What is the author’s attitude towards the Roman Empire and Romans'",
+      "options": {
+        "A": "Tolerant",
+        "B": "Critical",
+        "C": "Envious",
+        "D": "Hopeful",
+        "E": "Respectful"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "16 TEST 2 The Romans were an ancient civilisation that began in a small town called ‘Rome’, which is now in Italy. They became an empire around 27 BCE and grew to include many countries across Europe, North Africa, and parts of Asia. They were famous for their impressive achievements in many areas, such as architecture, engineering, and government. The Romans built roads, bridges, and many other structures to transport goods and water, as well as beautiful buildings like the Colosseum and the Pantheon. Because they controlled a vast territory, the Romans maintained a strong army and appointed governors to different regions. The organisation of Roman society into separate classes played a crucial role in the control of all these areas and the distribution of wealth and power. It is known that they have influenced many aspects of our lives today, and the impact of Roman civilisation continues to be evident in our modern world.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 6,
+      "source_page": 18,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q007",
+      "type": "single",
+      "question": "According to the passage, the illnesses on a submarine ----.",
+      "options": {
+        "A": "could still emerge in spite of strict hygiene protocols",
+        "B": "stem from the crew members’ insufficient care despite being rare",
+        "C": "are varied and can spread quickly due to poor living conditions",
+        "D": "may lead to many deaths among the crew if they are not treated immediately",
+        "E": "are sure to make medical personnel feel tired and extremely weak"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "17 TEST 2 It is not surprising that submarines, which travel underwater, are ideal places for diseases to appear. Because submarines are small and crowded, illnesses can easily spread among the crew. The most prevalent diseases include common colds and the flu, as they can pass quickly from one person to another. The lack of sunlight is another disadvantage of being on a submarine. It causes a vitamin D shortage and may make crew members feel worn out and weak. Moreover, the air quality in submarines can sometimes be poor, and it may lead to respiratory illnesses such as asthma and bronchitis. Despite having medical supplies and trained medical personnel on board, the crew constantly faces the risk of catching a disease due to the limited space and extended underwater time.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 7,
+      "source_page": 19,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q008",
+      "type": "single",
+      "question": "It can be inferred from the passage that ----.",
+      "options": {
+        "A": "the crew members on a submarine could develop breathing problems",
+        "B": "submarines continuously travel underwater for months and even years",
+        "C": "the lack of vitamin D is one of the most common conditions in the world",
+        "D": "too little sunlight will make the crew breathe with difficulty and feel sick",
+        "E": "the air quality on submarines is so poor that all the crew needs medical supplies"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "17 TEST 2 It is not surprising that submarines, which travel underwater, are ideal places for diseases to appear. Because submarines are small and crowded, illnesses can easily spread among the crew. The most prevalent diseases include common colds and the flu, as they can pass quickly from one person to another. The lack of sunlight is another disadvantage of being on a submarine. It causes a vitamin D shortage and may make crew members feel worn out and weak. Moreover, the air quality in submarines can sometimes be poor, and it may lead to respiratory illnesses such as asthma and bronchitis. Despite having medical supplies and trained medical personnel on board, the crew constantly faces the risk of catching a disease due to the limited space and extended underwater time.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 8,
+      "source_page": 19,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q009",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "Sailing on a Submarine",
+        "B": "Health Challenges on a Submarine",
+        "C": "Problems on Board and Their Outcomes",
+        "D": "The Hidden Dangers of Marine Life",
+        "E": "How Submarines Improve Crew Health"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "17 TEST 2 It is not surprising that submarines, which travel underwater, are ideal places for diseases to appear. Because submarines are small and crowded, illnesses can easily spread among the crew. The most prevalent diseases include common colds and the flu, as they can pass quickly from one person to another. The lack of sunlight is another disadvantage of being on a submarine. It causes a vitamin D shortage and may make crew members feel worn out and weak. Moreover, the air quality in submarines can sometimes be poor, and it may lead to respiratory illnesses such as asthma and bronchitis. Despite having medical supplies and trained medical personnel on board, the crew constantly faces the risk of catching a disease due to the limited space and extended underwater time.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 9,
+      "source_page": 19,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q010",
+      "type": "single",
+      "question": "According to some scholars, Beowulf ----.",
+      "options": {
+        "A": "may have been written during the seventh century AD",
+        "B": "is about brave warriors who lived in Sweden’s Gotaland",
+        "C": "is the oldest and most important poem in English literature",
+        "D": "is an epic poem with no fewer than four thousand lines",
+        "E": "has had a great impact on Scandinavia’s culture and morals"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "18 TEST 2 Beowulf is an epic poem that was written in Old English. This poem is composed of 3,182 lines in a style characteristic of Old English poetry. It holds its place as one of the earliest poems that are still in existence in the English literature. The poem’s author is unknown and is commonly referred to as the Beowulf poet. Although the poem’s exact date remains uncertain, some literary critics argue that it was written as early as the seventh century AD. This literary work tells the story of Beowulf, a mythical member of the Geats; they were a North Germanic people who lived in what is now southern Sweden’s Gotaland. The poem describes the hero as a bold and strong warrior who possesses bravery and loyalty. The importance of Beowulf goes beyond its narrative. It is one of the major and ancient pieces of English literature because the poem highlights not only early mediaeval Scandinavia’s culture and morals but also its heroism and storytelling traditions.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 10,
+      "source_page": 20,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q011",
+      "type": "single",
+      "question": "It is understood from the passage that ----.",
+      "options": {
+        "A": "English literature holds a remarkable place in world literature",
+        "B": "the poem consists of a few lines about mediaeval Scandinavia",
+        "C": "Beowulf is both the name of the poem and a mythical hero",
+        "D": "some critics have linked the Beowulf poet to a North Germanic people",
+        "E": "this epic poem has been able to survive thanks to the Scandinavian people"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "18 TEST 2 Beowulf is an epic poem that was written in Old English. This poem is composed of 3,182 lines in a style characteristic of Old English poetry. It holds its place as one of the earliest poems that are still in existence in the English literature. The poem’s author is unknown and is commonly referred to as the Beowulf poet. Although the poem’s exact date remains uncertain, some literary critics argue that it was written as early as the seventh century AD. This literary work tells the story of Beowulf, a mythical member of the Geats; they were a North Germanic people who lived in what is now southern Sweden’s Gotaland. The poem describes the hero as a bold and strong warrior who possesses bravery and loyalty. The importance of Beowulf goes beyond its narrative. It is one of the major and ancient pieces of English literature because the poem highlights not only early mediaeval Scandinavia’s culture and morals but also its heroism and storytelling traditions.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 11,
+      "source_page": 20,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q012",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The importance of a mythical hero in English literature",
+        "B": "The arguments that poetry researchers propose regarding the emergence of poems",
+        "C": "The heroism of Germanic people of Scandinavian origin",
+        "D": "The unknown poet of an Old English and Swedish poem",
+        "E": "An example of a classic and important piece in English literature"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "18 TEST 2 Beowulf is an epic poem that was written in Old English. This poem is composed of 3,182 lines in a style characteristic of Old English poetry. It holds its place as one of the earliest poems that are still in existence in the English literature. The poem’s author is unknown and is commonly referred to as the Beowulf poet. Although the poem’s exact date remains uncertain, some literary critics argue that it was written as early as the seventh century AD. This literary work tells the story of Beowulf, a mythical member of the Geats; they were a North Germanic people who lived in what is now southern Sweden’s Gotaland. The poem describes the hero as a bold and strong warrior who possesses bravery and loyalty. The importance of Beowulf goes beyond its narrative. It is one of the major and ancient pieces of English literature because the poem highlights not only early mediaeval Scandinavia’s culture and morals but also its heroism and storytelling traditions.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 12,
+      "source_page": 20,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q013",
+      "type": "single",
+      "question": "What can be inferred about the local population of Bali'",
+      "options": {
+        "A": "Their work in agriculture has contributed to the national economy in Indonesia.",
+        "B": "They lead a peaceful and quiet life in the suburbs, away from the tourist areas.",
+        "C": "They are no longer engaged in any agricultural activities.",
+        "D": "Their kindness has helped Bali become a rich and popular place.",
+        "E": "Their income has increased, and they all have earned a good deal of money."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "19 TEST 2 With more than 270 million inhabitants, Indonesia is the fourth most populous country in the world. There are more than 17,000 islands in it, with Bali being one of the most well-known. Bali is famous for its beautiful beaches, rich culture, and gentle people. The local people of Bali, known for their warmth and friendliness, host a large number of tourists each year and create a welcoming atmosphere for visitors. In the 1970s, the Balinese economy was mainly based on agriculture; however, now it chiefly depends on tourism. The shift from agriculture to tourism has greatly benefited Bali. Since then, it has become one of Indonesia’s wealthiest regions and most popular travel spots, with tourism serving as the primary source of income. The development of tourism has also improved education and healthcare for many Balinese people.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 13,
+      "source_page": 21,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q014",
+      "type": "single",
+      "question": "One can conclude from the passage that ----.",
+      "options": {
+        "A": "the Balinese economy benefited not from agriculture but from tourism",
+        "B": "Indonesia has become the world’s most populous island nation thanks to Bali",
+        "C": "the natural beauty and the unique culture in Bali have been damaged by tourists",
+        "D": "Indonesia is a popular country with its pleasant weather and kind inhabitants",
+        "E": "Bali’s transformation to a tourism-based economy has contributed to its wealth"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "19 TEST 2 With more than 270 million inhabitants, Indonesia is the fourth most populous country in the world. There are more than 17,000 islands in it, with Bali being one of the most well-known. Bali is famous for its beautiful beaches, rich culture, and gentle people. The local people of Bali, known for their warmth and friendliness, host a large number of tourists each year and create a welcoming atmosphere for visitors. In the 1970s, the Balinese economy was mainly based on agriculture; however, now it chiefly depends on tourism. The shift from agriculture to tourism has greatly benefited Bali. Since then, it has become one of Indonesia’s wealthiest regions and most popular travel spots, with tourism serving as the primary source of income. The development of tourism has also improved education and healthcare for many Balinese people.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 14,
+      "source_page": 21,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_02_q015",
+      "type": "single",
+      "question": "What is the author’s primary purpose in this passage'",
+      "options": {
+        "A": "To inform readers about the history of Indonesia",
+        "B": "To explain the impact of tourism on Bali’s economy",
+        "C": "To present agricultural practices in Bali during the 1970s",
+        "D": "To draw attention to population growth in Indonesia",
+        "E": "To persuade tourists to visit the islands that make up Indonesia"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "19 TEST 2 With more than 270 million inhabitants, Indonesia is the fourth most populous country in the world. There are more than 17,000 islands in it, with Bali being one of the most well-known. Bali is famous for its beautiful beaches, rich culture, and gentle people. The local people of Bali, known for their warmth and friendliness, host a large number of tourists each year and create a welcoming atmosphere for visitors. In the 1970s, the Balinese economy was mainly based on agriculture; however, now it chiefly depends on tourism. The shift from agriculture to tourism has greatly benefited Bali. Since then, it has become one of Indonesia’s wealthiest regions and most popular travel spots, with tourism serving as the primary source of income. The development of tourism has also improved education and healthcare for many Balinese people.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_02",
+      "source_question": 15,
+      "source_page": 21,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

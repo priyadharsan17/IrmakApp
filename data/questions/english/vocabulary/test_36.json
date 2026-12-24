@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_36",
+  "title": "Vocabulary Test 36",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_36_q001",
+      "type": "single",
+      "question": "Emergency responders strive to arrive as promptly as possible when the ---- of a natural catastrophe, such as a hurricane or earthquake, exceeds the capabilities of regional services and endangers the safety of the affected individuals.",
+      "options": {
+        "A": "component",
+        "B": "segregation",
+        "C": "neglect",
+        "D": "transmission",
+        "E": "severity"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 1,
+      "source_page": 81,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q002",
+      "type": "single",
+      "question": "Effective communication usually relies on verbal messages and ---- cues, and the ability to understand both can significantly impact interpersonal relationships and the success of various endeavours.",
+      "options": {
+        "A": "implicit",
+        "B": "irrational",
+        "C": "illegible",
+        "D": "uneven",
+        "E": "inaccessible"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 2,
+      "source_page": 81,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q003",
+      "type": "single",
+      "question": "Individuals may complete tasks ---- or fail to follow established procedures when they lack the necessary skills, which can lead to increased errors and a decrease in total productivity and morale.",
+      "options": {
+        "A": "plentifully",
+        "B": "extraordinarily",
+        "C": "incompetently",
+        "D": "considerately",
+        "E": "unprecedentedly"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 3,
+      "source_page": 81,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q004",
+      "type": "single",
+      "question": "Researchers may seriously hinder their capability to create groundbreaking explanations for complex problems unless they consistently ---- their approaches and respond to recent data.",
+      "options": {
+        "A": "refine",
+        "B": "articulate",
+        "C": "yield",
+        "D": "allot",
+        "E": "worsen"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 4,
+      "source_page": 81,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q005",
+      "type": "single",
+      "question": "Smartwatch technology has greatly ---- advancements in both electronics and software engineering, as well as centuries of craftsmanship, to enhance functionality and user experience.",
+      "options": {
+        "A": "handed over",
+        "B": "drawn on",
+        "C": "fallen behind",
+        "D": "stood by",
+        "E": "called off"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 5,
+      "source_page": 81,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q006",
+      "type": "single",
+      "question": "Because of the potential environmental ---- that may occur during the extraction of underground resources, it is vital to limit actions that could cause ecological damage in order to ensure sustainability.",
+      "options": {
+        "A": "preservation",
+        "B": "assumption",
+        "C": "awareness",
+        "D": "degradation",
+        "E": "sanction"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 6,
+      "source_page": 81,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q007",
+      "type": "single",
+      "question": "The ---- weather changes during outdoor races demonstrate the events' vulnerability to external factors, revealing how unpredictable conditions can affect pre-planned tactics and overall results.",
+      "options": {
+        "A": "negligible",
+        "B": "detectable",
+        "C": "abrupt",
+        "D": "explicable",
+        "E": "rigid"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 7,
+      "source_page": 81,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q008",
+      "type": "single",
+      "question": "In performing arts, lighting can ---- influence audience perception; for example, while a dim stage may evoke a sense of mystery, a bright set can create an atmosphere of clarity and openness.",
+      "options": {
+        "A": "respectively",
+        "B": "promisingly",
+        "C": "recklessly",
+        "D": "hazardously",
+        "E": "profoundly"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 8,
+      "source_page": 81,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q009",
+      "type": "single",
+      "question": "In almost all military systems, enlisted personnel must complete rigorous training programmes and demonstrate exemplary performance in their current roles in order to be ---- as officers.",
+      "options": {
+        "A": "appointed",
+        "B": "consulted",
+        "C": "preceded",
+        "D": "relieved",
+        "E": "attributed"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 9,
+      "source_page": 82,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q010",
+      "type": "single",
+      "question": "When there is too large a volume of content presented at once, students may find it hard to ---- all the information and need additional time to thoroughly understand the material.",
+      "options": {
+        "A": "send out",
+        "B": "rush into",
+        "C": "set back",
+        "D": "take in",
+        "E": "hold on"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 10,
+      "source_page": 82,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q011",
+      "type": "single",
+      "question": "By using a ---- system to organise their collections, libraries allow users to quickly find and retrieve books and materials according to their subject categories or genres.",
+      "options": {
+        "A": "resistance",
+        "B": "classification",
+        "C": "superiority",
+        "D": "proficiency",
+        "E": "discrimination"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 11,
+      "source_page": 82,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q012",
+      "type": "single",
+      "question": "---- river valleys have historically been the sites of major human settlements, as their rich soil and abundant water resources promote agricultural activities and the growth of large populations.",
+      "options": {
+        "A": "Fierce",
+        "B": "Eligible",
+        "C": "Fertile",
+        "D": "Durable",
+        "E": "Hostile"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 12,
+      "source_page": 82,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q013",
+      "type": "single",
+      "question": "Some people start fitness activities ----, unsure of the effort required, but over time, they come to appreciate the benefits and make exercise a regular part of their daily routines.",
+      "options": {
+        "A": "synthetically",
+        "B": "reluctantly",
+        "C": "pleasingly",
+        "D": "adversely",
+        "E": "deficiently"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 13,
+      "source_page": 82,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q014",
+      "type": "single",
+      "question": "Many museums require visitors to ---- their tickets upon arrival to ensure proper admission, which helps in maintaining accurate records and streamlining the check-in process.",
+      "options": {
+        "A": "magnify",
+        "B": "restrict",
+        "C": "unify",
+        "D": "validate",
+        "E": "escalate"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 14,
+      "source_page": 82,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q015",
+      "type": "single",
+      "question": "Some humanitarian organisations ---- innovative solutions to address global challenges because they aim to improve living conditions and provide essential support to communities in need.",
+      "options": {
+        "A": "get into",
+        "B": "draw up",
+        "C": "interfere with",
+        "D": "put forward",
+        "E": "adhere to"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 15,
+      "source_page": 82,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_36_q016",
+      "type": "single",
+      "question": "In water sports, athletes often compete ---- the powerful forces of nature, navigating ---- strong currents, which necessitates great skill and endurance to succeed.",
+      "options": {
+        "A": "against / through",
+        "B": "among / beyond",
+        "C": "over / past",
+        "D": "under / down",
+        "E": "around / across"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_36",
+      "source_question": 16,
+      "source_page": 82,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

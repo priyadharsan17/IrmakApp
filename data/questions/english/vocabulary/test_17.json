@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_17",
+  "title": "Vocabulary Test 17",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_17_q001",
+      "type": "single",
+      "question": "The machinery must undergo frequent checks and repairs as part of its ---- programme to keep it running smoothly and avoid unexpected malfunctions.",
+      "options": {
+        "A": "attachment",
+        "B": "maintenance",
+        "C": "breakdown",
+        "D": "conservation",
+        "E": "inspiration"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 1,
+      "source_page": 43,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q002",
+      "type": "single",
+      "question": "The extreme heat during the summer months can become ----, making it difficult for people to stay outside for long periods without feeling exhausted and becoming dehydrated.",
+      "options": {
+        "A": "inconvenient",
+        "B": "irregular",
+        "C": "unbearable",
+        "D": "independent",
+        "E": "improper"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 2,
+      "source_page": 43,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q003",
+      "type": "single",
+      "question": "Chemists handle the explosive substances ---- during laboratory research to prevent any accidental reactions or spills and keep everyone safe in the room.",
+      "options": {
+        "A": "excitedly",
+        "B": "cautiously",
+        "C": "favourably",
+        "D": "relatively",
+        "E": "fluently"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 3,
+      "source_page": 43,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q004",
+      "type": "single",
+      "question": "Researchers ---- with animal species in their natural environments to better understand their behaviour by seeing their daily routines and social systems.",
+      "options": {
+        "A": "argue",
+        "B": "compete",
+        "C": "conflict",
+        "D": "cooperate",
+        "E": "interact"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 4,
+      "source_page": 43,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q005",
+      "type": "single",
+      "question": "Designing products for reuse, recycling, or upcycling ---- as the most promising option for the future in order to reduce the amount of waste produced.",
+      "options": {
+        "A": "stands out",
+        "B": "slows down",
+        "C": "keeps off",
+        "D": "counts against",
+        "E": "settles into"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 5,
+      "source_page": 43,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q006",
+      "type": "single",
+      "question": "Since the ---- of traffic rules, such as speeding and running red lights, can lead to accidents and serious injuries, drivers must adhere strictly to regulations.",
+      "options": {
+        "A": "violation",
+        "B": "admiration",
+        "C": "recession",
+        "D": "obligation",
+        "E": "construction"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 6,
+      "source_page": 43,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q007",
+      "type": "single",
+      "question": "In small apartments where maximising space is necessary, ---- sofas, which can be easily transformed into beds, are often preferred, especially by large families.",
+      "options": {
+        "A": "controversial",
+        "B": "redundant",
+        "C": "transparent",
+        "D": "convertible",
+        "E": "accessible"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 7,
+      "source_page": 43,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q008",
+      "type": "single",
+      "question": "The Kemeraltı Bazaar in İzmir is ---- charming to visitors thanks to its historic and vibrant atmosphere that reflects Türkiye's rich cultural heritage.",
+      "options": {
+        "A": "desperately",
+        "B": "firmly",
+        "C": "slightly",
+        "D": "widely",
+        "E": "doubtfully"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 8,
+      "source_page": 43,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q009",
+      "type": "single",
+      "question": "Preserving natural resources is the main goal of sustainable agriculture, which ---- the production of healthy foods without damaging the land and destroying the soil.",
+      "options": {
+        "A": "ensures",
+        "B": "abuses",
+        "C": "wanders",
+        "D": "endures",
+        "E": "ignores"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 9,
+      "source_page": 44,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q010",
+      "type": "single",
+      "question": "As technology develops, remote work has transformed the traditional workplace, and many people are ---- different ways of doing their tasks from anywhere.",
+      "options": {
+        "A": "bringing upon",
+        "B": "making out",
+        "C": "looking into",
+        "D": "giving up",
+        "E": "reflecting on"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 10,
+      "source_page": 44,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q011",
+      "type": "single",
+      "question": "The ---- of time management on success is beyond question because it helps people to use time efficiently and develop work standards by setting deadlines.",
+      "options": {
+        "A": "incident",
+        "B": "influence",
+        "C": "appeal",
+        "D": "delusion",
+        "E": "alleviation"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 11,
+      "source_page": 44,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q012",
+      "type": "single",
+      "question": "Each participant's unique idea is ---- for maintaining a project effectively, as it is one of the essential parts of being successful in project management.",
+      "options": {
+        "A": "trivial",
+        "B": "crucial",
+        "C": "definite",
+        "D": "entitled",
+        "E": "massive"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 12,
+      "source_page": 44,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q013",
+      "type": "single",
+      "question": "Hosting international events ---- contributes to spreading traditional cultural values, promoting job opportunities, investment in infrastructure, and tourism growth.",
+      "options": {
+        "A": "initially",
+        "B": "roughly",
+        "C": "suspiciously",
+        "D": "significantly",
+        "E": "readily"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 13,
+      "source_page": 44,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q014",
+      "type": "single",
+      "question": "As part of conservation efforts to lower biodiversity loss, countries might create protected area networks that ---- shark fishing, concentrating on important locations where sharks can roam.",
+      "options": {
+        "A": "release",
+        "B": "distract",
+        "C": "forbid",
+        "D": "qualify",
+        "E": "extract"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 14,
+      "source_page": 44,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q015",
+      "type": "single",
+      "question": "In a world faced with scarcity of non-renewable sources, it is predicted that resources such as oil, coal, natural gas, soil, and phosphorus will ---- in the future.",
+      "options": {
+        "A": "hold on",
+        "B": "look ahead",
+        "C": "run out",
+        "D": "make up",
+        "E": "call off"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 15,
+      "source_page": 44,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_17_q016",
+      "type": "single",
+      "question": "In order to impact consumer choices in various contexts, smart marketers often use distinction bias to trick us ---- paying more ---- products we do not need.",
+      "options": {
+        "A": "of / to",
+        "B": "about / with",
+        "C": "through / on",
+        "D": "into / for",
+        "E": "upon / in"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_17",
+      "source_question": 16,
+      "source_page": 44,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

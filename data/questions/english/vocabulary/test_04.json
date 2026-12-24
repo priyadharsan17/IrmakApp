@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_04",
+  "title": "Vocabulary Test 4",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_04_q001",
+      "type": "single",
+      "question": "There has been a big effort to find alternative ways to prevent certain skin illnesses because sunscreens provide only moderate ----.",
+      "options": {
+        "A": "variety",
+        "B": "abundance",
+        "C": "qualification",
+        "D": "shield",
+        "E": "opportunity"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 1,
+      "source_page": 17,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q002",
+      "type": "single",
+      "question": "In the early 1980s, it was discovered that quasicrystals, a type of crystal, can form organised structures without ---- patterns, which means each of them is unique.",
+      "options": {
+        "A": "repeating",
+        "B": "irregular",
+        "C": "improper",
+        "D": "simple",
+        "E": "available"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 2,
+      "source_page": 17,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q003",
+      "type": "single",
+      "question": "Farmers must follow agricultural instructions ---- to have a good harvest and keep the soil healthy, and this also helps them grow more crops.",
+      "options": {
+        "A": "carefully",
+        "B": "kindly",
+        "C": "artificially",
+        "D": "quickly",
+        "E": "recently"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 3,
+      "source_page": 17,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q004",
+      "type": "single",
+      "question": "To safeguard the environment and ensure a healthier planet for future generations, every individual must ---- and minimise their plastic usage.",
+      "options": {
+        "A": "protect",
+        "B": "admit",
+        "C": "recycle",
+        "D": "consider",
+        "E": "operate"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 4,
+      "source_page": 17,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q005",
+      "type": "single",
+      "question": "Ecomuseums aim to ---- nearly forgotten traditions so that cultural identity and community bonds become stronger thanks to the reintroduction of these practices.",
+      "options": {
+        "A": "end up",
+        "B": "bring back",
+        "C": "give away",
+        "D": "leave behind",
+        "E": "put down"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 5,
+      "source_page": 17,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q006",
+      "type": "single",
+      "question": "Accurate ---- of global temperature changes and the creation of ecologically friendly policies are essential for reducing the risk of severe potential consequences.",
+      "options": {
+        "A": "composition",
+        "B": "practice",
+        "C": "condition",
+        "D": "analysis",
+        "E": "permission"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 6,
+      "source_page": 17,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q007",
+      "type": "single",
+      "question": "Due to the ---- movement of nomadic communities, neither fixed settlements nor permanent facilities are suitable for their traditional lifestyles.",
+      "options": {
+        "A": "similar",
+        "B": "frequent",
+        "C": "rare",
+        "D": "familiar",
+        "E": "strict"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 7,
+      "source_page": 17,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q008",
+      "type": "single",
+      "question": "With the rapid advancement of medical technology, scientists have developed such innovative tools that many ---- untreatable conditions are now under control.",
+      "options": {
+        "A": "sincerely",
+        "B": "fortunately",
+        "C": "previously",
+        "D": "regularly",
+        "E": "suddenly"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 8,
+      "source_page": 17,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q009",
+      "type": "single",
+      "question": "Studies that focus only on verbal communication strategies and do not include non-verbal signals ---- to capture all elements of social interaction.",
+      "options": {
+        "A": "expect",
+        "B": "predict",
+        "C": "fail",
+        "D": "manage",
+        "E": "choose"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 9,
+      "source_page": 18,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q010",
+      "type": "single",
+      "question": "Wildfires burn out of control because they can grow quickly due to wind and dry conditions, making them difficult for firefighters to ----.",
+      "options": {
+        "A": "pick up",
+        "B": "throw away",
+        "C": "call for",
+        "D": "put out",
+        "E": "get off"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 10,
+      "source_page": 18,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q011",
+      "type": "single",
+      "question": "An effective solution to the growing space waste problem is urgently needed, as broken pieces from satellites or rockets endanger the ---- of space missions.",
+      "options": {
+        "A": "benefit",
+        "B": "difficulty",
+        "C": "advantage",
+        "D": "safety",
+        "E": "purpose"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 11,
+      "source_page": 18,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q012",
+      "type": "single",
+      "question": "In ancient times, people used ---- tools made from stones and sticks to help them in their daily activities, such as hunting for food and building shelters.",
+      "options": {
+        "A": "thin",
+        "B": "wide",
+        "C": "damaging",
+        "D": "gentle",
+        "E": "basic"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 12,
+      "source_page": 18,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q013",
+      "type": "single",
+      "question": "To decide the correct dosage of medication, it is important to measure the amount ---- according to the prescription because it can affect the outcome.",
+      "options": {
+        "A": "lately",
+        "B": "briefly",
+        "C": "exactly",
+        "D": "nearly",
+        "E": "easily"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 13,
+      "source_page": 18,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q014",
+      "type": "single",
+      "question": "The Mesopotamians, who ---- their cities along the rivers, developed advanced irrigation systems to improve agricultural productivity.",
+      "options": {
+        "A": "founded",
+        "B": "achieved",
+        "C": "attached",
+        "D": "collected",
+        "E": "admired"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 14,
+      "source_page": 18,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q015",
+      "type": "single",
+      "question": "Owing to intensive use, printer ink cartridges typically ---- faster in high-volume printers compared to those used for lighter printing tasks.",
+      "options": {
+        "A": "turn down",
+        "B": "wear out",
+        "C": "switch on",
+        "D": "run up",
+        "E": "put away"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 15,
+      "source_page": 18,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_04_q016",
+      "type": "single",
+      "question": "Antibiotics can cure some illnesses ---- animals, but they work best in the early stages and should be used ---- the shortest period of time possible.",
+      "options": {
+        "A": "from / during",
+        "B": "with / through",
+        "C": "in / for",
+        "D": "among / on",
+        "E": "by / about"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_04",
+      "source_question": 16,
+      "source_page": 18,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

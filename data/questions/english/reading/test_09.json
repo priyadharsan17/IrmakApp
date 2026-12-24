@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_09",
+  "title": "Reading Test 9",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_09_q001",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "The Moon is smaller than the stars, as it is farther from the Earth.",
+        "B": "The continued pursuit of the Moon greatly aided the growth of space exploration.",
+        "C": "Neil Armstrong’s historic walk on the Moon ended the exploration of space travel.",
+        "D": "People did not use to pay attention to the Moon as much as they do today.",
+        "E": "The Moon is unsuitable for living primarily because of its extreme temperatures."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "50 For centuries, people have been captivated by the Moon. It is Earth’s closest neighbour in space, and so appears to be nearly the same size as the Sun, so it looks much larger than the stars in the sky. Unlike the Earth, the Moon cannot support life because it lacks oxygen, water, and wind. Its surface experiences extreme temperatures, and becomes very hot during the day and cold at night. Throughout history, humans have observed and studied the Moon to create calendars and keep track of time. This permanent curiosity led to a significant achievement when astronaut Neil Armstrong became the first human to walk on its surface in 1969. Moon missions have since revealed findings about its origins, the presence of frozen water, and its influence on Earth’s tides. As explorations continue, our understanding of the Moon and the solar system grows, revealing new possibilities for future space travels.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 1,
+      "source_page": 52,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q002",
+      "type": "single",
+      "question": "One can infer from the passage that moon missions ----.",
+      "options": {
+        "A": "have shown humanity that the Moon is a better place to live than the Earth",
+        "B": "are not on the agenda in the near future due to their high costs",
+        "C": "have not contributed much to our understanding of the solar system",
+        "D": "are no longer necessary since we have already gathered enough information",
+        "E": "have provided valuable information about the Moon and its relationship with the Earth"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "50 For centuries, people have been captivated by the Moon. It is Earth’s closest neighbour in space, and so appears to be nearly the same size as the Sun, so it looks much larger than the stars in the sky. Unlike the Earth, the Moon cannot support life because it lacks oxygen, water, and wind. Its surface experiences extreme temperatures, and becomes very hot during the day and cold at night. Throughout history, humans have observed and studied the Moon to create calendars and keep track of time. This permanent curiosity led to a significant achievement when astronaut Neil Armstrong became the first human to walk on its surface in 1969. Moon missions have since revealed findings about its origins, the presence of frozen water, and its influence on Earth’s tides. As explorations continue, our understanding of the Moon and the solar system grows, revealing new possibilities for future space travels.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 2,
+      "source_page": 52,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q003",
+      "type": "single",
+      "question": "The underlined word ‘curiosity’ is closest in meaning to ----.",
+      "options": {
+        "A": "survey",
+        "B": "effort",
+        "C": "existence",
+        "D": "interest",
+        "E": "background"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "50 For centuries, people have been captivated by the Moon. It is Earth’s closest neighbour in space, and so appears to be nearly the same size as the Sun, so it looks much larger than the stars in the sky. Unlike the Earth, the Moon cannot support life because it lacks oxygen, water, and wind. Its surface experiences extreme temperatures, and becomes very hot during the day and cold at night. Throughout history, humans have observed and studied the Moon to create calendars and keep track of time. This permanent curiosity led to a significant achievement when astronaut Neil Armstrong became the first human to walk on its surface in 1969. Moon missions have since revealed findings about its origins, the presence of frozen water, and its influence on Earth’s tides. As explorations continue, our understanding of the Moon and the solar system grows, revealing new possibilities for future space travels.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 3,
+      "source_page": 52,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q004",
+      "type": "single",
+      "question": "Which of the following is not true according to the passage'",
+      "options": {
+        "A": "Numerous organisations are looking for ways to maintain the natural habitats of tigers.",
+        "B": "Forest loss and habitat destruction pose significant threats to tigers.",
+        "C": "Smaller animals, like fish and birds, are occasionally preferred as prey by tigers.",
+        "D": "Tigers assist in the regulation of the population of other animals.",
+        "E": "All authorities agree on the urgent need to protect tigers and their habitats."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "51 Tigers are among the most impressive and feared wild animals, and they play a crucial role in the ecosystem. These powerful animals mainly hunt deer, wild boar, and sometimes smaller animals like birds and fish. Some people believe that tigers are a threat to humans, but in reality, they rarely attack unless they feel threatened. Instead, they help control the population of other animals, preventing excessive feeding on vegetation and maintaining balance in their natural environment. However, tigers face serious threats from deforestation and habitat loss. Conservation efforts are critical to their survival, so many organisations work to protect their habitats and stop hunting. Some critics believe that protecting tigers is less important than solving other problems. However, supporters say that saving tigers is essential for preserving the variety of plants and animals in nature and keeping ecosystems healthy. Stronger action is needed to ensure their survival and the preservation of the entire ecosystem they support.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 4,
+      "source_page": 53,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q005",
+      "type": "single",
+      "question": "Which of the following can be concluded from the passage about the tigers'",
+      "options": {
+        "A": "The current efforts are not enough to keep them completely safe.",
+        "B": "Their negative impact on ecosystem health is increasing day by day.",
+        "C": "Their role in the environment can easily be played by other wild animals.",
+        "D": "They are considered the strongest animals in the wild.",
+        "E": "Not many people are afraid of encountering them in nature."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "51 Tigers are among the most impressive and feared wild animals, and they play a crucial role in the ecosystem. These powerful animals mainly hunt deer, wild boar, and sometimes smaller animals like birds and fish. Some people believe that tigers are a threat to humans, but in reality, they rarely attack unless they feel threatened. Instead, they help control the population of other animals, preventing excessive feeding on vegetation and maintaining balance in their natural environment. However, tigers face serious threats from deforestation and habitat loss. Conservation efforts are critical to their survival, so many organisations work to protect their habitats and stop hunting. Some critics believe that protecting tigers is less important than solving other problems. However, supporters say that saving tigers is essential for preserving the variety of plants and animals in nature and keeping ecosystems healthy. Stronger action is needed to ensure their survival and the preservation of the entire ecosystem they support.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 5,
+      "source_page": 53,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q006",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "Tigers: The Most Dangerous Animals on Earth",
+        "B": "The Efforts to Stop Hunting Wild Animals and Save Natural Habitats",
+        "C": "The Importance of Protecting Tigers for Ecosystem Balance",
+        "D": "Why Tigers are a Threat to Other Animals in the Ecosystem",
+        "E": "How to Solve the Problem of Deforestation and Habitat Loss"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "51 Tigers are among the most impressive and feared wild animals, and they play a crucial role in the ecosystem. These powerful animals mainly hunt deer, wild boar, and sometimes smaller animals like birds and fish. Some people believe that tigers are a threat to humans, but in reality, they rarely attack unless they feel threatened. Instead, they help control the population of other animals, preventing excessive feeding on vegetation and maintaining balance in their natural environment. However, tigers face serious threats from deforestation and habitat loss. Conservation efforts are critical to their survival, so many organisations work to protect their habitats and stop hunting. Some critics believe that protecting tigers is less important than solving other problems. However, supporters say that saving tigers is essential for preserving the variety of plants and animals in nature and keeping ecosystems healthy. Stronger action is needed to ensure their survival and the preservation of the entire ecosystem they support.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 6,
+      "source_page": 53,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q007",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "It is essential to have your phone with you while working if you need it.",
+        "B": "Planning and organising are more critical than using active learning techniques.",
+        "C": "Achieving academic goals relies entirely on how long you study each day.",
+        "D": "A well-organised study environment contributes to concentration and efficiency.",
+        "E": "A lack of sleep has no influence on your ability to remember information."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "52 Effective studying is a skill that can be developed with the right tactics. To begin with, having a clear and organised study strategy is essential. Planning helps you manage your time better and ensures you cover all the necessary topics before an exam or a deadline. As another important step, choosing a quiet and neat place allows you to focus entirely on your tasks. Therefore, make sure your desk is tidy and well-lit, and keep any interruptions, like your phone, out of reach. Besides these, using active learning techniques can make studying more effective. Instead of simply reading your notes, you may try brainstorming or playing games like puzzles to remember concepts better. Last but not least, get enough sleep, eat nutritious meals, and exercise regularly. These habits boost your energy and concentration, making it easier to store information. By following these tips, you can develop better study habits and achieve your academic goals more efficiently. Remember, successful studying is not about how long you study but how well you use your time.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 7,
+      "source_page": 54,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q008",
+      "type": "single",
+      "question": "Which of the following conclusions could be drawn from the passage'",
+      "options": {
+        "A": "Time management is unnecessary as long as the study environment is peaceful.",
+        "B": "Brainstorming is an encouraging technique that significantly improves learning outcomes.",
+        "C": "Prioritising sleep and exercise is more critical than focusing on study techniques.",
+        "D": "A disorganised study routine is unlikely to impact overall academic success.",
+        "E": "Modern technologies help students develop effective study habits."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "52 Effective studying is a skill that can be developed with the right tactics. To begin with, having a clear and organised study strategy is essential. Planning helps you manage your time better and ensures you cover all the necessary topics before an exam or a deadline. As another important step, choosing a quiet and neat place allows you to focus entirely on your tasks. Therefore, make sure your desk is tidy and well-lit, and keep any interruptions, like your phone, out of reach. Besides these, using active learning techniques can make studying more effective. Instead of simply reading your notes, you may try brainstorming or playing games like puzzles to remember concepts better. Last but not least, get enough sleep, eat nutritious meals, and exercise regularly. These habits boost your energy and concentration, making it easier to store information. By following these tips, you can develop better study habits and achieve your academic goals more efficiently. Remember, successful studying is not about how long you study but how well you use your time.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 8,
+      "source_page": 54,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q009",
+      "type": "single",
+      "question": "What is the author’s attitude towards effective studying according to the passage'",
+      "options": {
+        "A": "Supportive",
+        "B": "Indifferent",
+        "C": "Suspicious",
+        "D": "Pessimistic",
+        "E": "Admiring"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "52 Effective studying is a skill that can be developed with the right tactics. To begin with, having a clear and organised study strategy is essential. Planning helps you manage your time better and ensures you cover all the necessary topics before an exam or a deadline. As another important step, choosing a quiet and neat place allows you to focus entirely on your tasks. Therefore, make sure your desk is tidy and well-lit, and keep any interruptions, like your phone, out of reach. Besides these, using active learning techniques can make studying more effective. Instead of simply reading your notes, you may try brainstorming or playing games like puzzles to remember concepts better. Last but not least, get enough sleep, eat nutritious meals, and exercise regularly. These habits boost your energy and concentration, making it easier to store information. By following these tips, you can develop better study habits and achieve your academic goals more efficiently. Remember, successful studying is not about how long you study but how well you use your time.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 9,
+      "source_page": 54,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q010",
+      "type": "single",
+      "question": "According to the passage, which of the following is true about smart rings'",
+      "options": {
+        "A": "They use sensors to discover illnesses correctly and then treat them.",
+        "B": "They can help users make better decisions about their overall health.",
+        "C": "They have no connection with smartphones, as they are small devices.",
+        "D": "They can store all the users’ information for a long time for medical advice.",
+        "E": "They are the only popular wearable devices that monitor your daily activities."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "53 Wearable wireless technology for health management is becoming increasingly popular. One example of this technology is smart rings, which fit on a finger. These are designed to monitor health, fitness, and daily activities. They use sensors to watch heart rate, body temperature, blood oxygen levels, and sleep patterns, then send this data to users’ smartphones or tablets. This information allows them to make the right decisions about when to exercise, how hard to work out, when to sleep, and when to wake up. These rings are especially beneficial for following sleep quality, assessing stress levels, and reminding users to drink water; therefore, they can support overall health. With their simple design and long battery life, they are comfortable to wear all day. They are also water-resistant and suitable for handwashing and swimming. In conclusion, smart rings provide a practical and efficient way to monitor health, and they are an ideal choice for modern lifestyles.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 10,
+      "source_page": 55,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q011",
+      "type": "single",
+      "question": "It is stated in the passage that smart rings ----.",
+      "options": {
+        "A": "require special care despite having a simple design",
+        "B": "can be effective on condition that you wear them all day",
+        "C": "are convenient for long-term, daily wear without discomfort",
+        "D": "will not need to be charged because they have long battery life",
+        "E": "are not ideal for activities involving water, such as swimming"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "53 Wearable wireless technology for health management is becoming increasingly popular. One example of this technology is smart rings, which fit on a finger. These are designed to monitor health, fitness, and daily activities. They use sensors to watch heart rate, body temperature, blood oxygen levels, and sleep patterns, then send this data to users’ smartphones or tablets. This information allows them to make the right decisions about when to exercise, how hard to work out, when to sleep, and when to wake up. These rings are especially beneficial for following sleep quality, assessing stress levels, and reminding users to drink water; therefore, they can support overall health. With their simple design and long battery life, they are comfortable to wear all day. They are also water-resistant and suitable for handwashing and swimming. In conclusion, smart rings provide a practical and efficient way to monitor health, and they are an ideal choice for modern lifestyles.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 11,
+      "source_page": 55,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q012",
+      "type": "single",
+      "question": "What is the main purpose of the author'",
+      "options": {
+        "A": "To persuade readers to buy the latest models of smart rings for their health",
+        "B": "To inform readers about smart rings as an effective option for health monitoring",
+        "C": "To argue that smart rings are the best devices for monitoring health",
+        "D": "To give a detailed description of the scientific method behind how smart rings work",
+        "E": "To demonstrate how smart rings are better than traditional methods for health management"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "53 Wearable wireless technology for health management is becoming increasingly popular. One example of this technology is smart rings, which fit on a finger. These are designed to monitor health, fitness, and daily activities. They use sensors to watch heart rate, body temperature, blood oxygen levels, and sleep patterns, then send this data to users’ smartphones or tablets. This information allows them to make the right decisions about when to exercise, how hard to work out, when to sleep, and when to wake up. These rings are especially beneficial for following sleep quality, assessing stress levels, and reminding users to drink water; therefore, they can support overall health. With their simple design and long battery life, they are comfortable to wear all day. They are also water-resistant and suitable for handwashing and swimming. In conclusion, smart rings provide a practical and efficient way to monitor health, and they are an ideal choice for modern lifestyles.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 12,
+      "source_page": 55,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q013",
+      "type": "single",
+      "question": "According to the passage, what was one of the original purposes of calligraphy in early times'",
+      "options": {
+        "A": "To improve people’s handwriting skills",
+        "B": "To compose religious scripts",
+        "C": "To write letters to family members",
+        "D": "To make simple decorations for homes",
+        "E": "To teach children how to write"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "54 Calligraphy is the art of beautiful handwriting, and it involves special techniques to create artistic letters and words. This ancient skill has been practised for thousands of years and is found in cultures all around the world. In early history, people used calligraphy not only for decoration but also for the creation of important documents, religious texts, and art pieces. Different regions developed their unique styles, with each reflecting the values and aesthetics of its culture. For example, Chinese calligraphy often emphasises the flow of brushstrokes, while Arabic calligraphy highlights curves and symmetry. This style has been used in many Islamic manuscripts and on the walls of mosques too. Today, calligraphy is popular for wedding invitations, greeting cards, and even digital designs and social media posts. Many people enjoy learning calligraphy as a hobby because it offers a relaxing way to escape from their daily routines and express creativity. Although modern technology has changed the way we write calligraphy, it remains a respected art form and continues to inspire people worldwide.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 13,
+      "source_page": 56,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q014",
+      "type": "single",
+      "question": "It can be understood from the passage that each style of calligraphy ----.",
+      "options": {
+        "A": "uses the same symbols and techniques",
+        "B": "avoids using curves and symmetry",
+        "C": "is influenced by modern technology",
+        "D": "is based only on religious practices",
+        "E": "reflects the unique values of its culture"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "54 Calligraphy is the art of beautiful handwriting, and it involves special techniques to create artistic letters and words. This ancient skill has been practised for thousands of years and is found in cultures all around the world. In early history, people used calligraphy not only for decoration but also for the creation of important documents, religious texts, and art pieces. Different regions developed their unique styles, with each reflecting the values and aesthetics of its culture. For example, Chinese calligraphy often emphasises the flow of brushstrokes, while Arabic calligraphy highlights curves and symmetry. This style has been used in many Islamic manuscripts and on the walls of mosques too. Today, calligraphy is popular for wedding invitations, greeting cards, and even digital designs and social media posts. Many people enjoy learning calligraphy as a hobby because it offers a relaxing way to escape from their daily routines and express creativity. Although modern technology has changed the way we write calligraphy, it remains a respected art form and continues to inspire people worldwide.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 14,
+      "source_page": 56,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_09_q015",
+      "type": "single",
+      "question": "What can be concluded from the passage about the impact of technology on calligraphy'",
+      "options": {
+        "A": "Technology has replaced the need for calligraphy.",
+        "B": "Calligraphy has become less important today because of technology.",
+        "C": "Technology has inspired new ways of using calligraphy.",
+        "D": "Traditional calligraphy styles have been completely erased by technology.",
+        "E": "Technology has led to a decline in interest in calligraphy."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "54 Calligraphy is the art of beautiful handwriting, and it involves special techniques to create artistic letters and words. This ancient skill has been practised for thousands of years and is found in cultures all around the world. In early history, people used calligraphy not only for decoration but also for the creation of important documents, religious texts, and art pieces. Different regions developed their unique styles, with each reflecting the values and aesthetics of its culture. For example, Chinese calligraphy often emphasises the flow of brushstrokes, while Arabic calligraphy highlights curves and symmetry. This style has been used in many Islamic manuscripts and on the walls of mosques too. Today, calligraphy is popular for wedding invitations, greeting cards, and even digital designs and social media posts. Many people enjoy learning calligraphy as a hobby because it offers a relaxing way to escape from their daily routines and express creativity. Although modern technology has changed the way we write calligraphy, it remains a respected art form and continues to inspire people worldwide.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_09",
+      "source_question": 15,
+      "source_page": 56,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

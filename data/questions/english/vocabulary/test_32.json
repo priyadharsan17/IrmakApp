@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_32",
+  "title": "Vocabulary Test 32",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_32_q001",
+      "type": "single",
+      "question": "During the early 20th century, ---- on voting rights based on race and gender were gradually eliminated because society was shifting towards a greater emphasis on equality and universal suffrage.",
+      "options": {
+        "A": "restrictions",
+        "B": "capabilities",
+        "C": "triumphs",
+        "D": "initiatives",
+        "E": "accusations"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 1,
+      "source_page": 73,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q002",
+      "type": "single",
+      "question": "Wildfires have ---- effects on wildlife, as animals may lose their habitats, face starvation due to the destruction of food sources, and suffer increased mortality from the extreme heat and smoke inhalation.",
+      "options": {
+        "A": "hospitable",
+        "B": "preliminary",
+        "C": "hesitant",
+        "D": "explanatory",
+        "E": "devastating"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 2,
+      "source_page": 73,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q003",
+      "type": "single",
+      "question": "Given that ---- grown crops rely on synthetic fertilisers and pesticides, more consumers prefer organic options to reduce exposure to chemicals and support sustainable farming practices.",
+      "options": {
+        "A": "notoriously",
+        "B": "exaggeratedly",
+        "C": "conventionally",
+        "D": "tediously",
+        "E": "spontaneously"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 3,
+      "source_page": 73,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q004",
+      "type": "single",
+      "question": "Over decades of research and numerous space missions, we have ---- a large amount of information about space, from the composition of distant galaxies to the behaviour of cosmic radiation.",
+      "options": {
+        "A": "designated",
+        "B": "accumulated",
+        "C": "excavated",
+        "D": "contradicted",
+        "E": "undermined"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 4,
+      "source_page": 73,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q005",
+      "type": "single",
+      "question": "In football, players have to ---- through challenging moments in a match, using their strength to maintain possession and create scoring opportunities when facing strong opponents.",
+      "options": {
+        "A": "pass into",
+        "B": "hold on",
+        "C": "send out",
+        "D": "result in",
+        "E": "derive from"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 5,
+      "source_page": 73,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q006",
+      "type": "single",
+      "question": "Some nomadic tribes create ---- sites to honour their ancestors, viewing these places as a way to remember their heritage and keep their traditions alive, even when they travel across different landscapes.",
+      "options": {
+        "A": "acceptance",
+        "B": "negotiation",
+        "C": "memorial",
+        "D": "rebellion",
+        "E": "prevalence"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 6,
+      "source_page": 73,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q007",
+      "type": "single",
+      "question": "Climate change leads to ---- consequences around the world, such as severe storms, droughts, and rising sea levels, which all threaten the stability of ecosystems and the livelihoods of millions.",
+      "options": {
+        "A": "legitimate",
+        "B": "disastrous",
+        "C": "mediocre",
+        "D": "variable",
+        "E": "reactive"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 7,
+      "source_page": 73,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q008",
+      "type": "single",
+      "question": "Renewable energy sources need to be ---- integrated into national policies and daily practices to maximise their benefits, reduce environmental impact, and support long-term sustainability.",
+      "options": {
+        "A": "confidentially",
+        "B": "arguably",
+        "C": "ironically",
+        "D": "scarcely",
+        "E": "consistently"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 8,
+      "source_page": 73,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q009",
+      "type": "single",
+      "question": "If a comprehensive healthcare system ---- preventive care, early diagnosis, and effective treatment options, it can significantly improve overall public health outcomes and quality of life.",
+      "options": {
+        "A": "eradicates",
+        "B": "implies",
+        "C": "dissolves",
+        "D": "comprises",
+        "E": "protects"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 9,
+      "source_page": 74,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q010",
+      "type": "single",
+      "question": "Although Winston Churchill ---- making strategic mistakes during World War II, his courageous leadership and inspiring speeches were instrumental in rallying the British people and securing victory.",
+      "options": {
+        "A": "ended up",
+        "B": "went against",
+        "C": "passed on",
+        "D": "stayed out",
+        "E": "aimed at"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 10,
+      "source_page": 74,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q011",
+      "type": "single",
+      "question": "In order to effectually manage ---- to education caused by unforeseen circumstances, schools frequently utilise flexible teaching methods and enrich support services for students.",
+      "options": {
+        "A": "materials",
+        "B": "substitutions",
+        "C": "resources",
+        "D": "disruptions",
+        "E": "incidents"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 11,
+      "source_page": 74,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q012",
+      "type": "single",
+      "question": "Scientific evidence highlights the urgent need for environmental action, but some people still hold ---- opinions about climate change, which hinders progress towards effective solutions.",
+      "options": {
+        "A": "descriptive",
+        "B": "explicable",
+        "C": "widespread",
+        "D": "thoughtful",
+        "E": "sceptical"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 12,
+      "source_page": 74,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q013",
+      "type": "single",
+      "question": "Most of the pesticides are persistent in nature, leading to long-term contamination of soil and water, ---- affecting both agricultural productivity and ecosystems, as well as causing human health issues.",
+      "options": {
+        "A": "convincingly",
+        "B": "deficiently",
+        "C": "decisively",
+        "D": "forcefully",
+        "E": "profoundly"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 13,
+      "source_page": 74,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q014",
+      "type": "single",
+      "question": "To enhance vessel performance and stay ahead in the competitive maritime industry, shipyards must adopt innovative technologies that ---- the construction process and boost efficiency.",
+      "options": {
+        "A": "conceal",
+        "B": "withdraw",
+        "C": "accelerate",
+        "D": "validate",
+        "E": "launch"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 14,
+      "source_page": 74,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q015",
+      "type": "single",
+      "question": "Atatürk's educational reforms, which modernised the curriculum and promoted scientific inquiry, ---- contemporary practices to align the Turkish education system with global standards.",
+      "options": {
+        "A": "set back",
+        "B": "fell behind",
+        "C": "rooted out",
+        "D": "handed over",
+        "E": "drew on"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 15,
+      "source_page": 74,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_32_q016",
+      "type": "single",
+      "question": "Farmers can capture distinct flavours and textures by harvesting grapes at different times ---- the season, which allows for a variety of other uses for the fruit ---- fresh consumption.",
+      "options": {
+        "A": "within / along",
+        "B": "throughout / beyond",
+        "C": "in / opposite",
+        "D": "during / around",
+        "E": "over / beneath"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_32",
+      "source_question": 16,
+      "source_page": 74,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

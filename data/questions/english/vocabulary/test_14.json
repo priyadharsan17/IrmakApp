@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_14",
+  "title": "Vocabulary Test 14",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_14_q001",
+      "type": "single",
+      "question": "The Inca Empire was greatly affected by the Spanish ----, which led to the downfall of their civilisation and serious changes in their culture and way of life.",
+      "options": {
+        "A": "invasion",
+        "B": "expense",
+        "C": "capacity",
+        "D": "investment",
+        "E": "profit"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 1,
+      "source_page": 37,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q002",
+      "type": "single",
+      "question": "In engineering and design, each project often has its ---- issues which require unique solutions and creative thinking to reach the desired outcome.",
+      "options": {
+        "A": "ancient",
+        "B": "brief",
+        "C": "challenging",
+        "D": "sympathetic",
+        "E": "public"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 2,
+      "source_page": 37,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q003",
+      "type": "single",
+      "question": "Heritage conservation efforts must ---- adapt to new threats, such as climate change and urban development to protect cultural sites for future generations.",
+      "options": {
+        "A": "excitedly",
+        "B": "constantly",
+        "C": "clearly",
+        "D": "loyally",
+        "E": "socially"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 3,
+      "source_page": 37,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q004",
+      "type": "single",
+      "question": "Readers can easily ---- different literary genres by looking at specific elements like themes, writing styles, and settings which distinguish each one from the others.",
+      "options": {
+        "A": "adopt",
+        "B": "raise",
+        "C": "identify",
+        "D": "confuse",
+        "E": "conduct"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 4,
+      "source_page": 37,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q005",
+      "type": "single",
+      "question": "During stressful circumstances, we can always ---- our closest friends for assistance and direction because they are dependable and genuinely concerned about our well-being.",
+      "options": {
+        "A": "look into",
+        "B": "cool down",
+        "C": "aim at",
+        "D": "pertain to",
+        "E": "count upon"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 5,
+      "source_page": 37,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q006",
+      "type": "single",
+      "question": "The ---- of short-term memory is critical in daily activities, as it enables one to store information briefly, such as remembering a phone number long enough to dial it.",
+      "options": {
+        "A": "function",
+        "B": "impression",
+        "C": "balance",
+        "D": "interruption",
+        "E": "invention"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 6,
+      "source_page": 37,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q007",
+      "type": "single",
+      "question": "Since not getting enough sleep can have a ---- effect on our mood and ability to cope with stress, it is important to create a consistent sleep schedule.",
+      "options": {
+        "A": "precious",
+        "B": "compulsory",
+        "C": "significant",
+        "D": "favourable",
+        "E": "relaxing"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 7,
+      "source_page": 37,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q008",
+      "type": "single",
+      "question": "Although the molecules that make up gases exhibit ---- complex motions, their temperature and other characteristics follow very basic rules.",
+      "options": {
+        "A": "highly",
+        "B": "globally",
+        "C": "moderately",
+        "D": "virtually",
+        "E": "purely"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 8,
+      "source_page": 37,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q009",
+      "type": "single",
+      "question": "One of the most comprehensive studies on bluefin tuna populations highlights the urgent need for worldwide conservation efforts to ---- the effects of habitat destruction.",
+      "options": {
+        "A": "approve",
+        "B": "decrease",
+        "C": "expand",
+        "D": "complain",
+        "E": "ignore"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 9,
+      "source_page": 38,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q010",
+      "type": "single",
+      "question": "Given their potential to offer shelter and protection from harsh lunar conditions, the Moon caves are thought to be suitable environments to ---- permanent bases.",
+      "options": {
+        "A": "leave behind",
+        "B": "figure out",
+        "C": "put back",
+        "D": "switch on",
+        "E": "set up"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 10,
+      "source_page": 38,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q011",
+      "type": "single",
+      "question": "Due to its dense seaweed layers, which often caused ships to become stuck and delay their voyages, the Sargasso Sea created a navigational ---- for early explorers.",
+      "options": {
+        "A": "achievement",
+        "B": "compulsion",
+        "C": "difficulty",
+        "D": "advantage",
+        "E": "recession"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 11,
+      "source_page": 38,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q012",
+      "type": "single",
+      "question": "After enduring severe drought and dust storms during the Dust Bowl, many American farmers migrated in search of more ---- land and better living conditions.",
+      "options": {
+        "A": "productive",
+        "B": "impartial",
+        "C": "affordable",
+        "D": "unstable",
+        "E": "predictable"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 12,
+      "source_page": 38,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q013",
+      "type": "single",
+      "question": "Paleontological and geological evidence supports the idea that the present-day continents of Earth were ---- joined together in a supercontinent called ‘Pangaea'.",
+      "options": {
+        "A": "doubtfully",
+        "B": "externally",
+        "C": "currently",
+        "D": "formerly",
+        "E": "eventually"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 13,
+      "source_page": 38,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q014",
+      "type": "single",
+      "question": "Assistive communication devices ---- individuals with speech impairments by offering alternative methods for them to express themselves and interact with others.",
+      "options": {
+        "A": "benefit",
+        "B": "specify",
+        "C": "contain",
+        "D": "overlook",
+        "E": "interrupt"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 14,
+      "source_page": 38,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q015",
+      "type": "single",
+      "question": "Red blood cells, carrying oxygen throughout the body, have a lifespan of about 120 days before they are ---- and replaced by new cells produced in the bone marrow.",
+      "options": {
+        "A": "made up",
+        "B": "broken down",
+        "C": "gone through",
+        "D": "passed out",
+        "E": "built on"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 15,
+      "source_page": 38,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_14_q016",
+      "type": "single",
+      "question": "At its height, the Roman Empire controlled vast territories ---- its borders and extended its influence ---- military conquest and diplomatic alliances.",
+      "options": {
+        "A": "beyond / upon",
+        "B": "of / between",
+        "C": "within / through",
+        "D": "outside / into",
+        "E": "above / over"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_14",
+      "source_question": 16,
+      "source_page": 38,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

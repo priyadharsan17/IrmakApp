@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_07",
+  "title": "Reading Test 7",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_07_q001",
+      "type": "single",
+      "question": "It can be understood from the passage that swordfish and marlin ----.",
+      "options": {
+        "A": "are often preferred because they contain lower levels of chemicals",
+        "B": "possibly have high amounts of chemical pollutants as deep-sea species",
+        "C": "provide valuable nutrients and are recommended for regular meals",
+        "D": "can negatively impact mental performance despite promoting heart health",
+        "E": "are among the seafood that is generally safe for pregnant women to eat"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "40 Fish are highly valued for their nutritional benefits, providing protein, vitamins, minerals, and omega-3 fatty acids that support brain and heart health. Regular consumption of fish has been linked to a reduced risk of heart disease and improved mental function. However, not all types are equally beneficial. For example, deep-sea fish, such as swordfish and marlin, may contain high levels of heavy metals, including lead or mercury, due to pollution in ocean depths. That is because industrial waste and chemicals flow into the oceans and sink to the bottom, polluting the habitats of deep-sea species. Since these fish live long and feed on smaller fish, toxins build up in their bodies over time. When humans eat them, they risk taking in harmful substances, which may lead to health issues, especially in children and pregnant women. Therefore, while fish can be an excellent source of nutrition, it is crucial to choose types that are low in pollutants to fully benefit from their health advantages.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 1,
+      "source_page": 42,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q002",
+      "type": "single",
+      "question": "The underlined phrasal verb ‘build up’ is closest in meaning to ----.",
+      "options": {
+        "A": "observe",
+        "B": "maintain",
+        "C": "produce",
+        "D": "remove",
+        "E": "increase"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "40 Fish are highly valued for their nutritional benefits, providing protein, vitamins, minerals, and omega-3 fatty acids that support brain and heart health. Regular consumption of fish has been linked to a reduced risk of heart disease and improved mental function. However, not all types are equally beneficial. For example, deep-sea fish, such as swordfish and marlin, may contain high levels of heavy metals, including lead or mercury, due to pollution in ocean depths. That is because industrial waste and chemicals flow into the oceans and sink to the bottom, polluting the habitats of deep-sea species. Since these fish live long and feed on smaller fish, toxins build up in their bodies over time. When humans eat them, they risk taking in harmful substances, which may lead to health issues, especially in children and pregnant women. Therefore, while fish can be an excellent source of nutrition, it is crucial to choose types that are low in pollutants to fully benefit from their health advantages.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 2,
+      "source_page": 42,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q003",
+      "type": "single",
+      "question": "The author’s primary purpose is to ----.",
+      "options": {
+        "A": "inform readers about the health risks of consuming deep-sea fish",
+        "B": "encourage readers to choose safer seafood options for mental health",
+        "C": "argue that most seafood should be avoided due to pollution",
+        "D": "highlight the nutritional benefits of consuming various fish types",
+        "E": "explain the methods used to measure toxins in deep-sea fish"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "40 Fish are highly valued for their nutritional benefits, providing protein, vitamins, minerals, and omega-3 fatty acids that support brain and heart health. Regular consumption of fish has been linked to a reduced risk of heart disease and improved mental function. However, not all types are equally beneficial. For example, deep-sea fish, such as swordfish and marlin, may contain high levels of heavy metals, including lead or mercury, due to pollution in ocean depths. That is because industrial waste and chemicals flow into the oceans and sink to the bottom, polluting the habitats of deep-sea species. Since these fish live long and feed on smaller fish, toxins build up in their bodies over time. When humans eat them, they risk taking in harmful substances, which may lead to health issues, especially in children and pregnant women. Therefore, while fish can be an excellent source of nutrition, it is crucial to choose types that are low in pollutants to fully benefit from their health advantages.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 3,
+      "source_page": 42,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q004",
+      "type": "single",
+      "question": "According to the passage, why was salt regarded as valuable in ancient times'",
+      "options": {
+        "A": "Its mining process was a challenging task, and it was quite rare.",
+        "B": "Armies relied on it to protect their military supplies during campaigns.",
+        "C": "It was primarily used as a flavour enhancer in cooking.",
+        "D": "It helped people keep their food for a longer time without going bad.",
+        "E": "Many nations widely recognised it as a common currency."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "41 TEST 7 According to common theory, the word ‘salary’ has an interesting origin that dates back to ancient Rome. It is believed to have come from the Latin term salarium argentum, which means ‘salt money’. Since salt was essential for preserving food, it was considered extremely valuable and even used as currency. Roman soldiers, spending long periods away on military campaigns, needed salt for their health, as it prevented their food from spoiling. For this reason, it is assumed that they received their pay in the form of salt. On the other hand, some sources suggest that the soldiers may have been paid to purchase salt instead of receiving salt directly. In other words, rather than being paid in salt, they might have been given money that could be used to buy salt. Overall, in spite of the etymological connection between salary and salt, the precise method of payment for Roman soldiers remains unconfirmed. This lack of clear proof leaves room for theories about the actual practices of the time.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 4,
+      "source_page": 43,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q005",
+      "type": "single",
+      "question": "One can understand from the passage that ----.",
+      "options": {
+        "A": "there is no proven evidence regarding the origin of the word ‘salt’",
+        "B": "most people received their salaries in the form of salt in ancient times",
+        "C": "there are different opinions on how Roman soldiers were paid",
+        "D": "the word ‘salary’ originates from the Greek word for ‘money’",
+        "E": "salt was considered valuable only by the Romans and not by other cultures"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "41 TEST 7 According to common theory, the word ‘salary’ has an interesting origin that dates back to ancient Rome. It is believed to have come from the Latin term salarium argentum, which means ‘salt money’. Since salt was essential for preserving food, it was considered extremely valuable and even used as currency. Roman soldiers, spending long periods away on military campaigns, needed salt for their health, as it prevented their food from spoiling. For this reason, it is assumed that they received their pay in the form of salt. On the other hand, some sources suggest that the soldiers may have been paid to purchase salt instead of receiving salt directly. In other words, rather than being paid in salt, they might have been given money that could be used to buy salt. Overall, in spite of the etymological connection between salary and salt, the precise method of payment for Roman soldiers remains unconfirmed. This lack of clear proof leaves room for theories about the actual practices of the time.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 5,
+      "source_page": 43,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q006",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The economic value of salt in daily life during the Roman Empire",
+        "B": "The historical significance of salt and its connection to the word ‘salary’",
+        "C": "The average amount of salary received by soldiers in ancient Rome",
+        "D": "The methods of salt production and storage in ancient times",
+        "E": "The lack of evidence on the payment methods of Roman soldiers"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "41 TEST 7 According to common theory, the word ‘salary’ has an interesting origin that dates back to ancient Rome. It is believed to have come from the Latin term salarium argentum, which means ‘salt money’. Since salt was essential for preserving food, it was considered extremely valuable and even used as currency. Roman soldiers, spending long periods away on military campaigns, needed salt for their health, as it prevented their food from spoiling. For this reason, it is assumed that they received their pay in the form of salt. On the other hand, some sources suggest that the soldiers may have been paid to purchase salt instead of receiving salt directly. In other words, rather than being paid in salt, they might have been given money that could be used to buy salt. Overall, in spite of the etymological connection between salary and salt, the precise method of payment for Roman soldiers remains unconfirmed. This lack of clear proof leaves room for theories about the actual practices of the time.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 6,
+      "source_page": 43,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q007",
+      "type": "single",
+      "question": "It is stated in the passage that Yuka was in complete condition because ----.",
+      "options": {
+        "A": "the locals of Yukaghir handled the mummy with great care",
+        "B": "her fur was thick, keeping the skin and muscles unharmed",
+        "C": "the extreme cold preserved her body impressively well",
+        "D": "she had successfully adapted to the Ice Age environment",
+        "E": "scientists were able to protect her with their anatomical knowledge"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "42 TEST 7 Yuka is one of the most well-preserved woolly mammoth mummies ever found. She was discovered near the village of Yukaghir, Siberia, in 2010 by local people and was named after the village. Yuka was surprisingly complete; parts of her fur, skin, and even muscle tissue were undamaged. According to scientists, she is around 28,000 years old, and they think that the freezing temperatures helped keep Yuka’s body in such remarkable condition. The discovery has provided researchers with valuable information about woolly mammoths and their environment during the Ice Age. By studying Yuka, scientists have gained a better understanding of woolly mammoth anatomy, diet, and possible reasons for their dying out. Some researchers are even exploring the possibility of using Yuka’s DNA to bring mammoths back through cloning. Although this idea is complicated and raises ethical questions, Yuka’s discovery continues to help us learn more about prehistoric life and Earth’s ancient climates.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 7,
+      "source_page": 44,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q008",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "The oldest mammoth mummy is 28,000 years old.",
+        "B": "The Ice Age conditions were not suitable for mammoths.",
+        "C": "Most mammoth species lived around Siberia.",
+        "D": "There are other mammoth mummies too.",
+        "E": "Woolly mammoths could not survive in hot regions."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "42 TEST 7 Yuka is one of the most well-preserved woolly mammoth mummies ever found. She was discovered near the village of Yukaghir, Siberia, in 2010 by local people and was named after the village. Yuka was surprisingly complete; parts of her fur, skin, and even muscle tissue were undamaged. According to scientists, she is around 28,000 years old, and they think that the freezing temperatures helped keep Yuka’s body in such remarkable condition. The discovery has provided researchers with valuable information about woolly mammoths and their environment during the Ice Age. By studying Yuka, scientists have gained a better understanding of woolly mammoth anatomy, diet, and possible reasons for their dying out. Some researchers are even exploring the possibility of using Yuka’s DNA to bring mammoths back through cloning. Although this idea is complicated and raises ethical questions, Yuka’s discovery continues to help us learn more about prehistoric life and Earth’s ancient climates.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 8,
+      "source_page": 44,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q009",
+      "type": "single",
+      "question": "What is the author’s attitude towards the idea of cloning Yuka'",
+      "options": {
+        "A": "Doubtful",
+        "B": "Pessimistic",
+        "C": "Impartial",
+        "D": "Supportive",
+        "E": "Hopeful"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "42 TEST 7 Yuka is one of the most well-preserved woolly mammoth mummies ever found. She was discovered near the village of Yukaghir, Siberia, in 2010 by local people and was named after the village. Yuka was surprisingly complete; parts of her fur, skin, and even muscle tissue were undamaged. According to scientists, she is around 28,000 years old, and they think that the freezing temperatures helped keep Yuka’s body in such remarkable condition. The discovery has provided researchers with valuable information about woolly mammoths and their environment during the Ice Age. By studying Yuka, scientists have gained a better understanding of woolly mammoth anatomy, diet, and possible reasons for their dying out. Some researchers are even exploring the possibility of using Yuka’s DNA to bring mammoths back through cloning. Although this idea is complicated and raises ethical questions, Yuka’s discovery continues to help us learn more about prehistoric life and Earth’s ancient climates.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 9,
+      "source_page": 44,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q010",
+      "type": "single",
+      "question": "It can be inferred from the passage that the players ----.",
+      "options": {
+        "A": "do not need to have special physical skills at all",
+        "B": "were once recognised even in rural areas of Malaysia",
+        "C": "rely only on their foot strength to control the ball",
+        "D": "can be more than three, depending on the rules of the tournament",
+        "E": "are not allowed to use their hands during the game"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "43 TEST 7 Sepak Takraw is a sport native to Southeast Asia that brings together features of volleyball, football, and martial arts. It emerged in Malaysia approximately 500 years ago. In the 15th century, it was played mainly by the royals. The game then spread beyond the country around the 16th century. It became more formal in the 1940s when Thailand and Malaysia adopted official rules. Historical sources show that it was rather popular among villagers in those regions, who played it with a woven ball and without a net. In the modern game, each team called a regu has three players, and the aim is to get the ball over the net using only feet, knees, shoulders, and head. The sport requires flexibility, balance, and outstanding foot-eye coordination, as players make complex moves and acrobatic kicks that keep audiences captivated. Today, it is part of the Asian Games and has tournaments, particularly in Asia. It has also started to gain international popularity and is being played in many countries. In the US, for example, there is already a Sepak Takraw community that is promoting the game across the nation.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 10,
+      "source_page": 45,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q011",
+      "type": "single",
+      "question": "Which of the following is not true about Sepak Takraw'",
+      "options": {
+        "A": "Each match requires at least three regus.",
+        "B": "It has been played for around five centuries.",
+        "C": "Its fame is now beyond its original region.",
+        "D": "It did not have standardised rules until the 20th century.",
+        "E": "Unlike its past version, it is played with a net today."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "43 TEST 7 Sepak Takraw is a sport native to Southeast Asia that brings together features of volleyball, football, and martial arts. It emerged in Malaysia approximately 500 years ago. In the 15th century, it was played mainly by the royals. The game then spread beyond the country around the 16th century. It became more formal in the 1940s when Thailand and Malaysia adopted official rules. Historical sources show that it was rather popular among villagers in those regions, who played it with a woven ball and without a net. In the modern game, each team called a regu has three players, and the aim is to get the ball over the net using only feet, knees, shoulders, and head. The sport requires flexibility, balance, and outstanding foot-eye coordination, as players make complex moves and acrobatic kicks that keep audiences captivated. Today, it is part of the Asian Games and has tournaments, particularly in Asia. It has also started to gain international popularity and is being played in many countries. In the US, for example, there is already a Sepak Takraw community that is promoting the game across the nation.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 11,
+      "source_page": 45,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q012",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The differences between Sepak Takraw and volleyball",
+        "B": "The history, rules, and popularity of Sepak Takraw",
+        "C": "Sepak Takraw’s growing popularity throughout the US",
+        "D": "The unusual techniques used by Sepak Takraw players",
+        "E": "Sepak Takraw’s impact on Southeast Asian culture"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "43 TEST 7 Sepak Takraw is a sport native to Southeast Asia that brings together features of volleyball, football, and martial arts. It emerged in Malaysia approximately 500 years ago. In the 15th century, it was played mainly by the royals. The game then spread beyond the country around the 16th century. It became more formal in the 1940s when Thailand and Malaysia adopted official rules. Historical sources show that it was rather popular among villagers in those regions, who played it with a woven ball and without a net. In the modern game, each team called a regu has three players, and the aim is to get the ball over the net using only feet, knees, shoulders, and head. The sport requires flexibility, balance, and outstanding foot-eye coordination, as players make complex moves and acrobatic kicks that keep audiences captivated. Today, it is part of the Asian Games and has tournaments, particularly in Asia. It has also started to gain international popularity and is being played in many countries. In the US, for example, there is already a Sepak Takraw community that is promoting the game across the nation.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 12,
+      "source_page": 45,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q013",
+      "type": "single",
+      "question": "It is stated in the passage that Gale Crater ----.",
+      "options": {
+        "A": "is where Curiosity ’s mission will end",
+        "B": "provided all the answers about Mars’s climate",
+        "C": "is located away from Mount Sharp",
+        "D": "was the rover’s main landing spot",
+        "E": "will be the site of future human exploration"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "44 TEST 7 Curiosity, NASA’s Mars rover—a small spacecraft often controlled from the Earth—has been exploring Mars since its dramatic landing in 2012. It was designed to investigate whether Mars once had conditions that could support life. Evidence suggested that Gale Crater, the rover’s primary landing site, used to hold a lake. Within a year of landing, Curiosity confirmed that Gale Crater indeed had ancient water and the right chemical ingredients to support microbial life. The rover’s mission expanded after its initial findings, and it has continued its journey up Mount Sharp, a central peak within Gale Crater. Curiosity is analysing how Mars went from a wetter, more Earth-like environment to the dry desert it is now. This involves studying rock layers, atmospheric conditions, and radiation levels, which are necessary for planning future human missions to Mars. The rover also uses various advanced tools, such as its drill and on-board lab, to analyse rock samples for organic materials. Some of these materials could be signs of past life, but more research is needed to understand their significance.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 13,
+      "source_page": 46,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q014",
+      "type": "single",
+      "question": "It is pointed out in the passage that Curiosity’s analysis ----.",
+      "options": {
+        "A": "involves only basic tools to take rock samples from Mars",
+        "B": "has shown that Mars has the ideal conditions for microbial life",
+        "C": "focuses on collecting information on Mars’s environmental changes",
+        "D": "indicates the necessity of a more developed lab for the mission",
+        "E": "is limited to investigating the weather conditions on Mars"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "44 TEST 7 Curiosity, NASA’s Mars rover—a small spacecraft often controlled from the Earth—has been exploring Mars since its dramatic landing in 2012. It was designed to investigate whether Mars once had conditions that could support life. Evidence suggested that Gale Crater, the rover’s primary landing site, used to hold a lake. Within a year of landing, Curiosity confirmed that Gale Crater indeed had ancient water and the right chemical ingredients to support microbial life. The rover’s mission expanded after its initial findings, and it has continued its journey up Mount Sharp, a central peak within Gale Crater. Curiosity is analysing how Mars went from a wetter, more Earth-like environment to the dry desert it is now. This involves studying rock layers, atmospheric conditions, and radiation levels, which are necessary for planning future human missions to Mars. The rover also uses various advanced tools, such as its drill and on-board lab, to analyse rock samples for organic materials. Some of these materials could be signs of past life, but more research is needed to understand their significance.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 14,
+      "source_page": 46,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_07_q015",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "Curiosity ’s Search for Life on Mars",
+        "B": "Curiosity ’s Drill and Rock Samples",
+        "C": "Understanding Mars’s Radiation",
+        "D": "Curiosity ’s Journey to Mount Sharp",
+        "E": "The Evidence of a Martian Lake"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "44 TEST 7 Curiosity, NASA’s Mars rover—a small spacecraft often controlled from the Earth—has been exploring Mars since its dramatic landing in 2012. It was designed to investigate whether Mars once had conditions that could support life. Evidence suggested that Gale Crater, the rover’s primary landing site, used to hold a lake. Within a year of landing, Curiosity confirmed that Gale Crater indeed had ancient water and the right chemical ingredients to support microbial life. The rover’s mission expanded after its initial findings, and it has continued its journey up Mount Sharp, a central peak within Gale Crater. Curiosity is analysing how Mars went from a wetter, more Earth-like environment to the dry desert it is now. This involves studying rock layers, atmospheric conditions, and radiation levels, which are necessary for planning future human missions to Mars. The rover also uses various advanced tools, such as its drill and on-board lab, to analyse rock samples for organic materials. Some of these materials could be signs of past life, but more research is needed to understand their significance.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_07",
+      "source_question": 15,
+      "source_page": 46,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

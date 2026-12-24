@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_06",
+  "title": "Reading Test 6",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_06_q001",
+      "type": "single",
+      "question": "According to the passage, which of the following is true'",
+      "options": {
+        "A": "The Maasai people do not think wasting food is a big problem.",
+        "B": "Poor food supply and high consumption are major causes of food loss.",
+        "C": "Most food waste and loss happens in traditional societies.",
+        "D": "About 20% of food is wasted in shops, restaurants, and homes.",
+        "E": "The United Nations aims to cut food production by half to reduce waste."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "35 TEST 6 In some traditional societies, people try to make use of every part of an animal or plant that is suitable to eat. For example, research among the Maasai in northern Tanzania shows that they regard wasting food as morally unacceptable. Food waste is also a significant problem in many other parts of the world. According to the United Nations Environment Programme, around one-fifth of the food available to consumers worldwide is wasted at the retail, food service, and household levels. Food can also be lost earlier in the supply chain for various reasons, such as improper harvesting techniques or poor storage. Although the world produces enough food to meet global needs, many people still experience hunger because they cannot reliably access or afford sufficient food. The United Nations aims to halve per-person food waste at the retail and consumer levels and reduce food losses along production and supply chains, including after harvest. However, achieving these goals remains a challenge.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 1,
+      "source_page": 37,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q002",
+      "type": "single",
+      "question": "What is the main purpose of the passage'",
+      "options": {
+        "A": "To compare food waste in traditional and industrialised societies",
+        "B": "To highlight the issue of food loss and waste and their global impact",
+        "C": "To give a detailed history of food production",
+        "D": "To outline different approaches to reducing global hunger",
+        "E": "To explain how market demand affects food prices worldwide"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "35 TEST 6 In some traditional societies, people try to make use of every part of an animal or plant that is suitable to eat. For example, research among the Maasai in northern Tanzania shows that they regard wasting food as morally unacceptable. Food waste is also a significant problem in many other parts of the world. According to the United Nations Environment Programme, around one-fifth of the food available to consumers worldwide is wasted at the retail, food service, and household levels. Food can also be lost earlier in the supply chain for various reasons, such as improper harvesting techniques or poor storage. Although the world produces enough food to meet global needs, many people still experience hunger because they cannot reliably access or afford sufficient food. The United Nations aims to halve per-person food waste at the retail and consumer levels and reduce food losses along production and supply chains, including after harvest. However, achieving these goals remains a challenge.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 2,
+      "source_page": 37,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q003",
+      "type": "single",
+      "question": "What is the author’s attitude towards food waste'",
+      "options": {
+        "A": "Emotional",
+        "B": "Optimistic",
+        "C": "Objective",
+        "D": "Indifferent",
+        "E": "Humorous"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "35 TEST 6 In some traditional societies, people try to make use of every part of an animal or plant that is suitable to eat. For example, research among the Maasai in northern Tanzania shows that they regard wasting food as morally unacceptable. Food waste is also a significant problem in many other parts of the world. According to the United Nations Environment Programme, around one-fifth of the food available to consumers worldwide is wasted at the retail, food service, and household levels. Food can also be lost earlier in the supply chain for various reasons, such as improper harvesting techniques or poor storage. Although the world produces enough food to meet global needs, many people still experience hunger because they cannot reliably access or afford sufficient food. The United Nations aims to halve per-person food waste at the retail and consumer levels and reduce food losses along production and supply chains, including after harvest. However, achieving these goals remains a challenge.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 3,
+      "source_page": 37,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q004",
+      "type": "single",
+      "question": "According to the passage, the reason for the vast number of species in tropical rainforests is ----.",
+      "options": {
+        "A": "the thick and dense layers of plants",
+        "B": "the different kinds of food they provide",
+        "C": "the constant temperatures all year round",
+        "D": "their location far from the equator",
+        "E": "the large area of land they cover"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "36 TEST 6 Tropical rainforests are found in places like West and Central Africa, Central and South America, Southeast Asia, and northeastern Australia. They cover only about 7% of Earth’s surface, but they are home to many different species. More than half of the world’s terrestrial vertebrate species live in these rainforests. Because the climate has stayed warm and stable for millions of years, these rainforests are home to many forms of life. Unlike regions affected by ice ages, tropical places remained warm, so fewer species disappeared. Not all rainforests are tropical, however. Temperate rainforests, which are mostly found in areas by the sea, such as the Atlantic coast of northern Europe and the Pacific coasts of North America and Eurasia, have cooler temperatures and less rainfall than tropical ones. Although these forests are green and dense like tropical rainforests, they have fewer species. Despite this, temperate rainforests are as essential as tropical forests and have active ecosystems.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 4,
+      "source_page": 38,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q005",
+      "type": "single",
+      "question": "Which of the following is not a feature of temperate rainforests mentioned in the passage'",
+      "options": {
+        "A": "They are more common in colder areas.",
+        "B": "The rainfall is not as high as it is in tropical rainforests.",
+        "C": "They have a lower diversity of animals and plants.",
+        "D": "The temperatures remain stable throughout the year.",
+        "E": "They have highly valued ecosystems."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "36 TEST 6 Tropical rainforests are found in places like West and Central Africa, Central and South America, Southeast Asia, and northeastern Australia. They cover only about 7% of Earth’s surface, but they are home to many different species. More than half of the world’s terrestrial vertebrate species live in these rainforests. Because the climate has stayed warm and stable for millions of years, these rainforests are home to many forms of life. Unlike regions affected by ice ages, tropical places remained warm, so fewer species disappeared. Not all rainforests are tropical, however. Temperate rainforests, which are mostly found in areas by the sea, such as the Atlantic coast of northern Europe and the Pacific coasts of North America and Eurasia, have cooler temperatures and less rainfall than tropical ones. Although these forests are green and dense like tropical rainforests, they have fewer species. Despite this, temperate rainforests are as essential as tropical forests and have active ecosystems.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 5,
+      "source_page": 38,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q006",
+      "type": "single",
+      "question": "Which could be inferred from the passage'",
+      "options": {
+        "A": "Temperate rainforests are warm and wet.",
+        "B": "Ice ages negatively affected the diversity of species.",
+        "C": "All rainforests are found in equatorial regions.",
+        "D": "Temperate rainforests are less important than tropical forests.",
+        "E": "Coastal and mountainous regions are more biologically diverse."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "36 TEST 6 Tropical rainforests are found in places like West and Central Africa, Central and South America, Southeast Asia, and northeastern Australia. They cover only about 7% of Earth’s surface, but they are home to many different species. More than half of the world’s terrestrial vertebrate species live in these rainforests. Because the climate has stayed warm and stable for millions of years, these rainforests are home to many forms of life. Unlike regions affected by ice ages, tropical places remained warm, so fewer species disappeared. Not all rainforests are tropical, however. Temperate rainforests, which are mostly found in areas by the sea, such as the Atlantic coast of northern Europe and the Pacific coasts of North America and Eurasia, have cooler temperatures and less rainfall than tropical ones. Although these forests are green and dense like tropical rainforests, they have fewer species. Despite this, temperate rainforests are as essential as tropical forests and have active ecosystems.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 6,
+      "source_page": 38,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q007",
+      "type": "single",
+      "question": "According to the passage, what is the primary reason why chameleons change colour'",
+      "options": {
+        "A": "To camouflage themselves against a background",
+        "B": "To communicate with other chameleons",
+        "C": "To run away from potential threats",
+        "D": "To indicate that they are hungry",
+        "E": "To become more visible in the dark"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "37 TEST 6 Many people think chameleons change colour to match the world around them. This view does not show how complex this unique ability genuinely is. In fact, these fascinating lizards mainly change colour to communicate with each other, express their mood, or send different messages. Male chameleons, for example, show bright shades to show strength to a competitor, while less dominant males indicate darker tones. Additionally, the chameleon’s skin colour can become different based on humidity, temperature, or light. To control its body temperature, a cold chameleon may become darker to absorb more heat, whereas a hotter chameleon may turn lighter to reflect it. So, while it is nice to think chameleons alter colour only to blend in, their skill actually serves many purposes, helping them adapt well in the wild.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 7,
+      "source_page": 39,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q008",
+      "type": "single",
+      "question": "Which of the following statements about male chameleons is true according to the passage'",
+      "options": {
+        "A": "They may turn pale to threaten other chameleons.",
+        "B": "They can reflect just a few colours.",
+        "C": "They change colour only to hide from other animals.",
+        "D": "They can generate their body heat.",
+        "E": "They exhibit vivid colours as a sign of power."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "37 TEST 6 Many people think chameleons change colour to match the world around them. This view does not show how complex this unique ability genuinely is. In fact, these fascinating lizards mainly change colour to communicate with each other, express their mood, or send different messages. Male chameleons, for example, show bright shades to show strength to a competitor, while less dominant males indicate darker tones. Additionally, the chameleon’s skin colour can become different based on humidity, temperature, or light. To control its body temperature, a cold chameleon may become darker to absorb more heat, whereas a hotter chameleon may turn lighter to reflect it. So, while it is nice to think chameleons alter colour only to blend in, their skill actually serves many purposes, helping them adapt well in the wild.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 8,
+      "source_page": 39,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q009",
+      "type": "single",
+      "question": "What could be the best title for the passage'",
+      "options": {
+        "A": "Chameleons: Masters of Disguising Themselves for Safety",
+        "B": "The Simplicity of Chameleon Colour Adaptations",
+        "C": "Chameleons’ Different Shapes and Sizes",
+        "D": "The Most Common Chameleon Colours",
+        "E": "The Various Functions of Chameleon Colour Change"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "37 TEST 6 Many people think chameleons change colour to match the world around them. This view does not show how complex this unique ability genuinely is. In fact, these fascinating lizards mainly change colour to communicate with each other, express their mood, or send different messages. Male chameleons, for example, show bright shades to show strength to a competitor, while less dominant males indicate darker tones. Additionally, the chameleon’s skin colour can become different based on humidity, temperature, or light. To control its body temperature, a cold chameleon may become darker to absorb more heat, whereas a hotter chameleon may turn lighter to reflect it. So, while it is nice to think chameleons alter colour only to blend in, their skill actually serves many purposes, helping them adapt well in the wild.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 9,
+      "source_page": 39,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q010",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "Chocolate was a common drink for all classes in Mesoamerica.",
+        "B": "The Olmec civilisation used chocolate primarily for casual occasions.",
+        "C": "Columbus’s introduction of cocoa beans to Europe initially failed to make an impact.",
+        "D": "Chocolate was affordable for most Europeans before the Industrial Revolution.",
+        "E": "The Spaniards disliked the bitterness of cocoa beans and rejected them."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "38 TEST 6 People have been consuming chocolate for over 3,000 years. It all began in ancient Mesoamerica, where the first cacao plants were grown. The Olmec people, who lived from around 1200 to 400 BCE, were probably the first to make chocolate. They used cocoa beans to create a bitter drink that was used during ceremonies and as medicine. In the early 1500s, Christopher Columbus took cocoa beans from the Americas to Europe. However, people did not pay much attention to them because his ship was carrying other valuable items. It was later, in 1528, that the Spanish explorer Don Hernán Cortés realised the potential of cocoa beans and brought them to Spain. The Spaniards mixed the beans with sugar, vanilla, or honey, and the excellent drink they made quickly became popular, especially among Europe’s wealthy people. Chocolate remained a luxury drink until the Industrial Revolution. During this time, various technological advancements rapidly transformed it into the chocolate we know today. The first chocolate bar was created by an English company in 1847. Since then, chocolate has spread worldwide and been processed into different products and forms.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 10,
+      "source_page": 40,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q011",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "Don Hernán Cortés’s discovery led to chocolate’s increasing popularity in Europe.",
+        "B": "Chocolate’s availability was limited to the Americas until the 19th century.",
+        "C": "Chocolate was a common beverage for everyone in Europe after its introduction.",
+        "D": "The Olmec people were the first to introduce chocolate as a sweetened drink.",
+        "E": "Chocolate bars were consumed before the Industrial Revolution."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "38 TEST 6 People have been consuming chocolate for over 3,000 years. It all began in ancient Mesoamerica, where the first cacao plants were grown. The Olmec people, who lived from around 1200 to 400 BCE, were probably the first to make chocolate. They used cocoa beans to create a bitter drink that was used during ceremonies and as medicine. In the early 1500s, Christopher Columbus took cocoa beans from the Americas to Europe. However, people did not pay much attention to them because his ship was carrying other valuable items. It was later, in 1528, that the Spanish explorer Don Hernán Cortés realised the potential of cocoa beans and brought them to Spain. The Spaniards mixed the beans with sugar, vanilla, or honey, and the excellent drink they made quickly became popular, especially among Europe’s wealthy people. Chocolate remained a luxury drink until the Industrial Revolution. During this time, various technological advancements rapidly transformed it into the chocolate we know today. The first chocolate bar was created by an English company in 1847. Since then, chocolate has spread worldwide and been processed into different products and forms.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 11,
+      "source_page": 40,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q012",
+      "type": "single",
+      "question": "What is the main idea of the passage'",
+      "options": {
+        "A": "Chocolate has always been an inexpensive and widely available product.",
+        "B": "Chocolate’s historical journey involved many changes.",
+        "C": "In ancient Mesoamerica, cacao was used for various purposes.",
+        "D": "The health benefits of chocolate led to its popularity.",
+        "E": "Chocolate production has remained unchanged since the time of the Olmec."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "38 TEST 6 People have been consuming chocolate for over 3,000 years. It all began in ancient Mesoamerica, where the first cacao plants were grown. The Olmec people, who lived from around 1200 to 400 BCE, were probably the first to make chocolate. They used cocoa beans to create a bitter drink that was used during ceremonies and as medicine. In the early 1500s, Christopher Columbus took cocoa beans from the Americas to Europe. However, people did not pay much attention to them because his ship was carrying other valuable items. It was later, in 1528, that the Spanish explorer Don Hernán Cortés realised the potential of cocoa beans and brought them to Spain. The Spaniards mixed the beans with sugar, vanilla, or honey, and the excellent drink they made quickly became popular, especially among Europe’s wealthy people. Chocolate remained a luxury drink until the Industrial Revolution. During this time, various technological advancements rapidly transformed it into the chocolate we know today. The first chocolate bar was created by an English company in 1847. Since then, chocolate has spread worldwide and been processed into different products and forms.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 12,
+      "source_page": 40,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q013",
+      "type": "single",
+      "question": "It is clearly pointed out in the passage that ----.",
+      "options": {
+        "A": "cats generally need more training than dogs to be smart",
+        "B": "dogs are likely to be less skilled than cats in finding food",
+        "C": "as dogs are social animals, they can understand more words than cats",
+        "D": "intelligence is only measurable by the number of neurones",
+        "E": "cats are unable to survive on their own without human assistance"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "39 TEST 6 The question of whether cats or dogs are more intelligent is a long-lasting debate. It is true that dogs generally have more neurones, which suggests they could be more intelligent. However, intelligence is a complex characteristic that depends on many different factors and situations. It is also important to think about intelligence beyond a human-centred view. One way to approach this question is to ask if cats and dogs could survive on their own without human help. In this case, most cats would likely manage well and could quickly find food, but many dogs might struggle. On the other hand, if we measure their intelligence by mental ability, dogs can learn over 150 words, but cats can only understand around 20 to 40 words. Naturally, individual differences exist, and their genetics, socialisation, early experiences, and daily life all make a difference. Nevertheless, one factor that can significantly enhance their intelligence is training. Even cats can be trained to form good behaviours with rewards. Ultimately, cats and dogs are smart in their own ways, and it is our responsibility to help them reach their full potential.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 13,
+      "source_page": 41,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q014",
+      "type": "single",
+      "question": "Which of the following can be inferred from the passage'",
+      "options": {
+        "A": "It is usually more difficult to train cats compared to dogs.",
+        "B": "Intelligence is easy to measure accurately in animals.",
+        "C": "Cats and dogs have identical abilities when it comes to vocabulary learning.",
+        "D": "Cats are smarter than dogs because they are independent.",
+        "E": "The qualities of animals are naturally determined and cannot be improved."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "39 TEST 6 The question of whether cats or dogs are more intelligent is a long-lasting debate. It is true that dogs generally have more neurones, which suggests they could be more intelligent. However, intelligence is a complex characteristic that depends on many different factors and situations. It is also important to think about intelligence beyond a human-centred view. One way to approach this question is to ask if cats and dogs could survive on their own without human help. In this case, most cats would likely manage well and could quickly find food, but many dogs might struggle. On the other hand, if we measure their intelligence by mental ability, dogs can learn over 150 words, but cats can only understand around 20 to 40 words. Naturally, individual differences exist, and their genetics, socialisation, early experiences, and daily life all make a difference. Nevertheless, one factor that can significantly enhance their intelligence is training. Even cats can be trained to form good behaviours with rewards. Ultimately, cats and dogs are smart in their own ways, and it is our responsibility to help them reach their full potential.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 14,
+      "source_page": 41,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_06_q015",
+      "type": "single",
+      "question": "What is the primary purpose of the author in the passage'",
+      "options": {
+        "A": "To emphasise that cats are better suited to survival than dogs",
+        "B": "To show that brain size determines intelligence in animals",
+        "C": "To explore different factors that affect the cleverness of cats and dogs",
+        "D": "To give information about how we should train and interact with our pets",
+        "E": "To highlight the limitations of comparing animals to human standards"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "39 TEST 6 The question of whether cats or dogs are more intelligent is a long-lasting debate. It is true that dogs generally have more neurones, which suggests they could be more intelligent. However, intelligence is a complex characteristic that depends on many different factors and situations. It is also important to think about intelligence beyond a human-centred view. One way to approach this question is to ask if cats and dogs could survive on their own without human help. In this case, most cats would likely manage well and could quickly find food, but many dogs might struggle. On the other hand, if we measure their intelligence by mental ability, dogs can learn over 150 words, but cats can only understand around 20 to 40 words. Naturally, individual differences exist, and their genetics, socialisation, early experiences, and daily life all make a difference. Nevertheless, one factor that can significantly enhance their intelligence is training. Even cats can be trained to form good behaviours with rewards. Ultimately, cats and dogs are smart in their own ways, and it is our responsibility to help them reach their full potential.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_06",
+      "source_question": 15,
+      "source_page": 41,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

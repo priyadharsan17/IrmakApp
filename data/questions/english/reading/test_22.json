@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_22",
+  "title": "Reading Test 22",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_22_q001",
+      "type": "single",
+      "question": "According to the passage, which scenario best illustrates a combination of intrinsic and extrinsic motivation'",
+      "options": {
+        "A": "A musician who practises an instrument as they find joy in playing and the process of improving their skills and creativity",
+        "B": "A worker who meticulously follows company procedures and meets deadlines for fear of receiving a poor performance review or losing their job",
+        "C": "A reader who picks up a book merely due to their passion for exploring new ideas and expanding their knowledge to broaden their horizons",
+        "D": "An actor who takes on roles in various films and television shows to gain fame and the opportunity for higher-paying roles in the future",
+        "E": "An artist who paints since they genuinely enjoy expressing their emotions and hopes to sell their artwork and gain recognition in galleries"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "115 TEST 22 Motivation is an important aspect of understanding human behaviour, and it plays a central role in achieving success. It can be categorised into two types: intrinsic and extrinsic motivation. Intrinsic motivation refers to an internal drive to engage in activities for their inherent satisfaction or enjoyment. For instance, an individual might read a book out of curiosity or pursue creative writing due to a genuine passion for storytelling. Conversely, extrinsic motivation involves performing tasks to attain external outcomes, like gaining benefits or avoiding negative consequences. Examples include a student studying diligently to get high academic grades or an employee working overtime to earn a financial bonus. The distinction between intrinsic and extrinsic motivation lies in their sources. Intrinsic motivation arises from internal gratification, whereas extrinsic motivation is driven by external factors, such as rewards or sanctions. Studies indicate a strong correlation between intrinsic motivation and long-term satisfaction, creativity, and sustained engagement, underscoring its crucial role in promoting self-development and innovation. In contrast, extrinsic motivation is often more effective for reaching specific, short-term objectives, particularly in structured environments where external incentives play a key role. To summarise, both intrinsic and extrinsic motivation are essential for shaping behaviour and reaching goals. While intrinsic motivation promotes passion, creativity, and personal growth, extrinsic motivation provides guidance and reinforcement to accomplish externally defined objectives.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 1,
+      "source_page": 117,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q002",
+      "type": "single",
+      "question": "Which of the following can be said about motivation'",
+      "options": {
+        "A": "Extrinsic motivation is always superior to intrinsic motivation in attaining inherent objectives.",
+        "B": "Rewards and punishments are among the most effective mechanisms for influencing human behaviour.",
+        "C": "Both intrinsic and extrinsic motivation have distinct and complementary roles in facilitating the achievement of success.",
+        "D": "Contrary to general belief, intrinsically motivated individuals never require external incentives such as promotion.",
+        "E": "There is no situation in which either internal or extrinsic motivation is less significant than the other."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "115 TEST 22 Motivation is an important aspect of understanding human behaviour, and it plays a central role in achieving success. It can be categorised into two types: intrinsic and extrinsic motivation. Intrinsic motivation refers to an internal drive to engage in activities for their inherent satisfaction or enjoyment. For instance, an individual might read a book out of curiosity or pursue creative writing due to a genuine passion for storytelling. Conversely, extrinsic motivation involves performing tasks to attain external outcomes, like gaining benefits or avoiding negative consequences. Examples include a student studying diligently to get high academic grades or an employee working overtime to earn a financial bonus. The distinction between intrinsic and extrinsic motivation lies in their sources. Intrinsic motivation arises from internal gratification, whereas extrinsic motivation is driven by external factors, such as rewards or sanctions. Studies indicate a strong correlation between intrinsic motivation and long-term satisfaction, creativity, and sustained engagement, underscoring its crucial role in promoting self-development and innovation. In contrast, extrinsic motivation is often more effective for reaching specific, short-term objectives, particularly in structured environments where external incentives play a key role. To summarise, both intrinsic and extrinsic motivation are essential for shaping behaviour and reaching goals. While intrinsic motivation promotes passion, creativity, and personal growth, extrinsic motivation provides guidance and reinforcement to accomplish externally defined objectives.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 2,
+      "source_page": 117,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q003",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "The Role of Motivation Types: A Path to Achieving Success",
+        "B": "Motivation as a Key to Short-Term and Long-Term Goals",
+        "C": "Intrinsic and Extrinsic Motivation: The Key to Rewards",
+        "D": "How to Use Motivation to Control Human Behaviour",
+        "E": "Understanding Motivation: Why Internal Drivers Are Superior"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "115 TEST 22 Motivation is an important aspect of understanding human behaviour, and it plays a central role in achieving success. It can be categorised into two types: intrinsic and extrinsic motivation. Intrinsic motivation refers to an internal drive to engage in activities for their inherent satisfaction or enjoyment. For instance, an individual might read a book out of curiosity or pursue creative writing due to a genuine passion for storytelling. Conversely, extrinsic motivation involves performing tasks to attain external outcomes, like gaining benefits or avoiding negative consequences. Examples include a student studying diligently to get high academic grades or an employee working overtime to earn a financial bonus. The distinction between intrinsic and extrinsic motivation lies in their sources. Intrinsic motivation arises from internal gratification, whereas extrinsic motivation is driven by external factors, such as rewards or sanctions. Studies indicate a strong correlation between intrinsic motivation and long-term satisfaction, creativity, and sustained engagement, underscoring its crucial role in promoting self-development and innovation. In contrast, extrinsic motivation is often more effective for reaching specific, short-term objectives, particularly in structured environments where external incentives play a key role. To summarise, both intrinsic and extrinsic motivation are essential for shaping behaviour and reaching goals. While intrinsic motivation promotes passion, creativity, and personal growth, extrinsic motivation provides guidance and reinforcement to accomplish externally defined objectives.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 3,
+      "source_page": 117,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q004",
+      "type": "single",
+      "question": "According to the passage, emotion chips can ----.",
+      "options": {
+        "A": "help robots understand human speech without interruption",
+        "B": "create more efficient robots performing physical tasks in daily activities",
+        "C": "make robots interpret human emotions more naturally and empathetically",
+        "D": "facilitate robots in feeling emotions to give only positive feedback",
+        "E": "develop robots’ own emotional experiences through special hardware"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "116 TEST 22 In recent years, many people have been discussing whether robots, powered by advancements in artificial intelligence, could one day experience emotions similarly to humans. Today, modern robots equipped with specially developed hardware can predict emotions from facial expressions, posture, walking patterns, or tone of voice. Based on this data, they can react in ways that show awareness of a person’s emotions and foster a more responsive interaction. To achieve this, software engineers are creating ‘emotion chips’ that enable machines to detect and interpret various states, such as happiness, sadness, excitement, and fatigue. These chips can allow a robot to recognise stress by analysing body language and tone of voice, prompting it to respond with calming words or suggest relaxing activities. If the system detects excitement, it may replicate the enthusiasm and provide encouraging feedback. While truly emotion-responsive robots are not yet a reality, the rapid progress in this kind of technology suggests we may see machines capable of identifying and addressing complex tasks in the near future.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 4,
+      "source_page": 118,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q005",
+      "type": "single",
+      "question": "Which of the following can be understood from the passage about the future of emotional intelligence in robots'",
+      "options": {
+        "A": "Robots may be able to simulate human-like emotions as technology advances within the next decade.",
+        "B": "Emotions in robots could remain basic and limited to simple responses since machines are different from humans.",
+        "C": "Current technology can make robots predict future emotions of humans by detecting them in advance.",
+        "D": "Robots may have advanced emotional intelligence, improving their interactions and performance in the short term.",
+        "E": "Emotional intelligence can play a minor role in the development of robots despite the efforts of software engineers."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "116 TEST 22 In recent years, many people have been discussing whether robots, powered by advancements in artificial intelligence, could one day experience emotions similarly to humans. Today, modern robots equipped with specially developed hardware can predict emotions from facial expressions, posture, walking patterns, or tone of voice. Based on this data, they can react in ways that show awareness of a person’s emotions and foster a more responsive interaction. To achieve this, software engineers are creating ‘emotion chips’ that enable machines to detect and interpret various states, such as happiness, sadness, excitement, and fatigue. These chips can allow a robot to recognise stress by analysing body language and tone of voice, prompting it to respond with calming words or suggest relaxing activities. If the system detects excitement, it may replicate the enthusiasm and provide encouraging feedback. While truly emotion-responsive robots are not yet a reality, the rapid progress in this kind of technology suggests we may see machines capable of identifying and addressing complex tasks in the near future.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 5,
+      "source_page": 118,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q006",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The development of emotional intelligence technology in robots",
+        "B": "How robots can be programmed to imitate human behaviour",
+        "C": "The physical expressions of robots as they respond to emotions",
+        "D": "The ethical concerns surrounding human-robot interaction",
+        "E": "The history of artificial intelligence and its influence on robots with emotions"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "116 TEST 22 In recent years, many people have been discussing whether robots, powered by advancements in artificial intelligence, could one day experience emotions similarly to humans. Today, modern robots equipped with specially developed hardware can predict emotions from facial expressions, posture, walking patterns, or tone of voice. Based on this data, they can react in ways that show awareness of a person’s emotions and foster a more responsive interaction. To achieve this, software engineers are creating ‘emotion chips’ that enable machines to detect and interpret various states, such as happiness, sadness, excitement, and fatigue. These chips can allow a robot to recognise stress by analysing body language and tone of voice, prompting it to respond with calming words or suggest relaxing activities. If the system detects excitement, it may replicate the enthusiasm and provide encouraging feedback. While truly emotion-responsive robots are not yet a reality, the rapid progress in this kind of technology suggests we may see machines capable of identifying and addressing complex tasks in the near future.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 6,
+      "source_page": 118,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q007",
+      "type": "single",
+      "question": "The underlined verb ‘imperil’ is closest in meaning to ----.",
+      "options": {
+        "A": "violate",
+        "B": "menace",
+        "C": "intervene",
+        "D": "penetrate",
+        "E": "neglect"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "117 Space debris has become a growing threat to our planet’s orbit, which could imperil both satellites and future space missions. As more nations and private companies have explored space, the amount of waste has steadily increased. Currently, millions of fragments encircle the Earth, ranging from tiny chips to large satellite components. They may pose a significant risk to operational satellites and the International Space Station, as even small pieces can cause serious harm at high speeds. This accumulation is primarily due to the absence of systems for recycling or deorbiting non-functional objects, as well as collisions between existing debris. To address this concern, researchers are seeking several solutions. One approach involves designing satellites and rockets with features that enable safe deorbiting at the end of their missions. Another promising method is the development of technologies like robotic arms or nets to capture and get rid of space junk, as demonstrated by the European Space Agency, which has initiated a mission to test this technique. Governments and private organisations are also working together to combat this global challenge. With ongoing innovation and international cooperation, solving this problem is not only achievable but also vital for the future of space exploration.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 7,
+      "source_page": 119,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q008",
+      "type": "single",
+      "question": "Which of the following statements about space debris is not true according to the passage'",
+      "options": {
+        "A": "Tiny fragments, despite their size, can result in substantial damage due to their rapid movement.",
+        "B": "Space junk is a rising problem that may create a major hazard to missions in the future.",
+        "C": "Greater involvement in space exploration contributes to the accumulation of debris.",
+        "D": "Current strategies for space debris disposal are experimental and in the development phase.",
+        "E": "Methods to tackle the problem focus mainly on the prevention of new debris rather than removal."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "117 Space debris has become a growing threat to our planet’s orbit, which could imperil both satellites and future space missions. As more nations and private companies have explored space, the amount of waste has steadily increased. Currently, millions of fragments encircle the Earth, ranging from tiny chips to large satellite components. They may pose a significant risk to operational satellites and the International Space Station, as even small pieces can cause serious harm at high speeds. This accumulation is primarily due to the absence of systems for recycling or deorbiting non-functional objects, as well as collisions between existing debris. To address this concern, researchers are seeking several solutions. One approach involves designing satellites and rockets with features that enable safe deorbiting at the end of their missions. Another promising method is the development of technologies like robotic arms or nets to capture and get rid of space junk, as demonstrated by the European Space Agency, which has initiated a mission to test this technique. Governments and private organisations are also working together to combat this global challenge. With ongoing innovation and international cooperation, solving this problem is not only achievable but also vital for the future of space exploration.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 8,
+      "source_page": 119,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q009",
+      "type": "single",
+      "question": "It is pointed out in the passage that ----.",
+      "options": {
+        "A": "stricter regulations to address debris have already been widely implemented",
+        "B": "international collaboration guarantees a solution to space junk",
+        "C": "space debris is expanding due to a lack of proper waste management systems",
+        "D": "solving the waste issue would eliminate costs associated with satellite launches",
+        "E": "managing space pollution will make interplanetary travel accessible to all nations"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "117 Space debris has become a growing threat to our planet’s orbit, which could imperil both satellites and future space missions. As more nations and private companies have explored space, the amount of waste has steadily increased. Currently, millions of fragments encircle the Earth, ranging from tiny chips to large satellite components. They may pose a significant risk to operational satellites and the International Space Station, as even small pieces can cause serious harm at high speeds. This accumulation is primarily due to the absence of systems for recycling or deorbiting non-functional objects, as well as collisions between existing debris. To address this concern, researchers are seeking several solutions. One approach involves designing satellites and rockets with features that enable safe deorbiting at the end of their missions. Another promising method is the development of technologies like robotic arms or nets to capture and get rid of space junk, as demonstrated by the European Space Agency, which has initiated a mission to test this technique. Governments and private organisations are also working together to combat this global challenge. With ongoing innovation and international cooperation, solving this problem is not only achievable but also vital for the future of space exploration.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 9,
+      "source_page": 119,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q010",
+      "type": "single",
+      "question": "It is clear from the passage that CVS ----.",
+      "options": {
+        "A": "is more likely to increase in those spending over three hours of screen time daily",
+        "B": "can be lessened by decreasing the frequency of blinking while using screens",
+        "C": "primarily occurs due to hereditary factors and cannot be influenced by environmental conditions",
+        "D": "is inevitable for anyone who uses digital devices regularly, regardless of preventive measures",
+        "E": "impacts vision permanently, with no possibility of improvement through lifestyle changes"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "118 TEST 22 Computer Vision Syndrome (CVS), also known as digital eye strain, has emerged as a common health issue in today’s technology-driven world. It refers to a range of eye and vision problems caused by prolonged use of electronic devices like computers, smartphones, and tablets. Research shows that approximately 65% of adults in Türkiye and 59% in the United States experience symptoms of CVS, with prevalence rates even higher among individuals who spend more than three hours a day on digital devices. As more people devote extended periods to staring at screens for work, study, and entertainment, this condition affects millions worldwide. The primary causes of CVS include poor screen ergonomics, inadequate lighting, and sustained focus on digital screens without regular breaks. Constant exposure to bright screens reduces blinking rates, often leading to symptoms such as dry eyes, headaches, and blurry vision. Fortunately, this syndrome is manageable and preventable through simple habits. Following the 20-20-20 rule—looking at an object 20 feet (approximately 6 metres) away for 20 seconds every 20 minutes—can significantly ease visual fatigue. Additionally, maintaining proper lighting, adjusting screen settings, and using blue light-blocking glasses can aid in alleviating discomfort. Adopting these small but effective strategies can help individuals protect their eyes from screen-related strain and support long-term visual health.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 10,
+      "source_page": 120,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q011",
+      "type": "single",
+      "question": "Which of the following conclusions could be drawn from the passage'",
+      "options": {
+        "A": "Younger individuals are more prone to experience severe symptoms of digital eye strain compared to adults.",
+        "B": "The overuse of smartphones or tablets with high screen brightness is strongly associated with vision loss.",
+        "C": "People who use digital devices for work-related tasks have fewer opportunities to implement the 20-20-20 rule during the day.",
+        "D": "With simple yet consistent modifications to screen use and lifestyle, individuals can effectively minimise the risk of eye problems.",
+        "E": "The key solution to preventing CVS lies in developing more advanced technology for smarter screens."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "118 TEST 22 Computer Vision Syndrome (CVS), also known as digital eye strain, has emerged as a common health issue in today’s technology-driven world. It refers to a range of eye and vision problems caused by prolonged use of electronic devices like computers, smartphones, and tablets. Research shows that approximately 65% of adults in Türkiye and 59% in the United States experience symptoms of CVS, with prevalence rates even higher among individuals who spend more than three hours a day on digital devices. As more people devote extended periods to staring at screens for work, study, and entertainment, this condition affects millions worldwide. The primary causes of CVS include poor screen ergonomics, inadequate lighting, and sustained focus on digital screens without regular breaks. Constant exposure to bright screens reduces blinking rates, often leading to symptoms such as dry eyes, headaches, and blurry vision. Fortunately, this syndrome is manageable and preventable through simple habits. Following the 20-20-20 rule—looking at an object 20 feet (approximately 6 metres) away for 20 seconds every 20 minutes—can significantly ease visual fatigue. Additionally, maintaining proper lighting, adjusting screen settings, and using blue light-blocking glasses can aid in alleviating discomfort. Adopting these small but effective strategies can help individuals protect their eyes from screen-related strain and support long-term visual health.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 11,
+      "source_page": 120,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q012",
+      "type": "single",
+      "question": "The main purpose of this passage is to ----.",
+      "options": {
+        "A": "discuss how to diagnose and treat typical eye problems universally",
+        "B": "inform readers about a common vision problem and give some practical advice",
+        "C": "highlight the importance of regular eye check-ups in the long term",
+        "D": "emphasise the harmful effects of excessive screen time on overall health",
+        "E": "present sustainable medication methods to promote eye muscle strength"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "118 TEST 22 Computer Vision Syndrome (CVS), also known as digital eye strain, has emerged as a common health issue in today’s technology-driven world. It refers to a range of eye and vision problems caused by prolonged use of electronic devices like computers, smartphones, and tablets. Research shows that approximately 65% of adults in Türkiye and 59% in the United States experience symptoms of CVS, with prevalence rates even higher among individuals who spend more than three hours a day on digital devices. As more people devote extended periods to staring at screens for work, study, and entertainment, this condition affects millions worldwide. The primary causes of CVS include poor screen ergonomics, inadequate lighting, and sustained focus on digital screens without regular breaks. Constant exposure to bright screens reduces blinking rates, often leading to symptoms such as dry eyes, headaches, and blurry vision. Fortunately, this syndrome is manageable and preventable through simple habits. Following the 20-20-20 rule—looking at an object 20 feet (approximately 6 metres) away for 20 seconds every 20 minutes—can significantly ease visual fatigue. Additionally, maintaining proper lighting, adjusting screen settings, and using blue light-blocking glasses can aid in alleviating discomfort. Adopting these small but effective strategies can help individuals protect their eyes from screen-related strain and support long-term visual health.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 12,
+      "source_page": 120,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q013",
+      "type": "single",
+      "question": "According to the passage, what was the historical significance of the ‘Statute of Anne’'",
+      "options": {
+        "A": "It made it impossible for others to use the works by providing owners with unlimited rights to their works.",
+        "B": "It introduced the concept of public domain, allowing all works to be freely accessed and utilised by the public without restriction.",
+        "C": "It led to the widespread adoption of international patent laws to promote global consistency across Europe and other continents.",
+        "D": "It was the first official attempt to establish intellectual property rights for authors, granting them control over their works for a definite period.",
+        "E": "It was new legislation that recognised copyright as a perpetual and inviolable right for creators to ensure their exclusive ownership of their works."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "119 Copyright is a legal framework that grants creators exclusive rights to their original works, including literature, music, and artwork. By safeguarding these creations from unauthorised reproduction, distribution, or performance, the owners of the works can retain control and protect them from misuse. Copyright has its origins in the early 18th century, specifically with Britain’s enactment of the ‘Statute of Anne’ in 1710. This groundbreaking law provided authors with control over their works for a limited period, marking the first formal effort to secure intellectual property. It also paved the way for modern legal systems by recognising the need to balance artistic ownership with public access. The 1774 case of Donaldson vs. Beckett was another significant event in history. The British court ruled that property protection was not indefinite, establishing the principle that producers’ rights eventually expire to allow public access. This decision became a cornerstone for copyright systems worldwide. In the modern era, these types of laws have expanded globally, with international agreements like the Berne Convention standardising coverage across borders. In conclusion, copyright remains vital in fostering creativity and innovation while striking a delicate balance between protecting creators’ rights and ensuring public access to knowledge and art.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 13,
+      "source_page": 121,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q014",
+      "type": "single",
+      "question": "Which of the following statements about the 1774 case of Donaldson vs. Beckett is true according to the passage'",
+      "options": {
+        "A": "It established the idea that all works should be permanently protected by legal rights.",
+        "B": "It determined that intellectual rights were not everlasting and ultimately granted public access.",
+        "C": "It supported the standardisation of international treaties to safeguard legal ownership.",
+        "D": "It invalidated the ‘Statute of Anne’ and created standard copyright legislation in Europe.",
+        "E": "It focused on the financial benefits of copyright regulations for authors."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "119 Copyright is a legal framework that grants creators exclusive rights to their original works, including literature, music, and artwork. By safeguarding these creations from unauthorised reproduction, distribution, or performance, the owners of the works can retain control and protect them from misuse. Copyright has its origins in the early 18th century, specifically with Britain’s enactment of the ‘Statute of Anne’ in 1710. This groundbreaking law provided authors with control over their works for a limited period, marking the first formal effort to secure intellectual property. It also paved the way for modern legal systems by recognising the need to balance artistic ownership with public access. The 1774 case of Donaldson vs. Beckett was another significant event in history. The British court ruled that property protection was not indefinite, establishing the principle that producers’ rights eventually expire to allow public access. This decision became a cornerstone for copyright systems worldwide. In the modern era, these types of laws have expanded globally, with international agreements like the Berne Convention standardising coverage across borders. In conclusion, copyright remains vital in fostering creativity and innovation while striking a delicate balance between protecting creators’ rights and ensuring public access to knowledge and art.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 14,
+      "source_page": 121,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_22_q015",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The development of the ‘Statute of Anne’ in Britain and its universal impact on copyright law",
+        "B": "The vast expansion of copyright laws across various industries in modern times",
+        "C": "The clear distinction between artistic ownership and property laws in the legal system",
+        "D": "The global standardisation of copyright protection through international agreements",
+        "E": "The history, purpose, and development of copyright for protecting intellectual property"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "119 Copyright is a legal framework that grants creators exclusive rights to their original works, including literature, music, and artwork. By safeguarding these creations from unauthorised reproduction, distribution, or performance, the owners of the works can retain control and protect them from misuse. Copyright has its origins in the early 18th century, specifically with Britain’s enactment of the ‘Statute of Anne’ in 1710. This groundbreaking law provided authors with control over their works for a limited period, marking the first formal effort to secure intellectual property. It also paved the way for modern legal systems by recognising the need to balance artistic ownership with public access. The 1774 case of Donaldson vs. Beckett was another significant event in history. The British court ruled that property protection was not indefinite, establishing the principle that producers’ rights eventually expire to allow public access. This decision became a cornerstone for copyright systems worldwide. In the modern era, these types of laws have expanded globally, with international agreements like the Berne Convention standardising coverage across borders. In conclusion, copyright remains vital in fostering creativity and innovation while striking a delicate balance between protecting creators’ rights and ensuring public access to knowledge and art.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_22",
+      "source_question": 15,
+      "source_page": 121,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

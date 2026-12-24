@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_28",
+  "title": "Reading Test 28",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_28_q001",
+      "type": "single",
+      "question": "According to the passage, comparing modern information with that of the 17th century is problematic because ----.",
+      "options": {
+        "A": "a newspaper publishes more factual knowledge than any other source",
+        "B": "written knowledge is far more accurate than information acquired through real-life experience",
+        "C": "it is challenging to equate different types of knowledge acquisition methods",
+        "D": "people living in the 17th century lacked any means of knowledge dissemination opportunities",
+        "E": "the Internet has made all historical knowledge obsolete and incomparable"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "145 TEST 28 In the 21st century, humans are constantly bombarded with information. It has been claimed that a single edition of a modern newspaper contains more information than the average English person in the 17th century would have encountered in their lifetime. While this claim may be debated—given the challenges of comparing knowledge gained through observation, conversation, and life experience with that found in written form—it highlights the tremendous amount of information we are exposed to today. But how does the human brain deal with this overwhelming volume of information' A 2016 study revealed that the brain’s memory capacity may be ten times greater than previously believed. Researchers suggest that the average human brain could store approximately one petabyte of information, equivalent to one quadrillion bytes or one million gigabytes. This is a staggering amount of storage—comparable to the total amount of data available on the Internet in 2016. Moreover, research in many areas of neuroscience has shown that our brains are built to learn and adjust to a changing world. A distinct method that the human brain employs to identify significant events is to select a few items that we observe or hear, retain them, and conduct a more thorough examination to gain a deeper understanding of them. This prevents us from being inundated with the numerous stimuli that we encounter. In conclusion, while the vast influx of information in our daily lives may seem overwhelming, the remarkable capacity of the human brain suggests that we are equipped to handle it.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 1,
+      "source_page": 147,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q002",
+      "type": "single",
+      "question": "It is pointed out in the passage that the brain’s memory capacity is ----.",
+      "options": {
+        "A": "likely to exceed previous estimates tenfold, allowing it to process immense amounts of data",
+        "B": "unable to keep up with the information overload of the 21st century",
+        "C": "insufficient to handle the amount of information found on the Internet today",
+        "D": "equal to the total amount of data available in modern written publications",
+        "E": "directly comparable to the information processed in the earlier centuries"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "145 TEST 28 In the 21st century, humans are constantly bombarded with information. It has been claimed that a single edition of a modern newspaper contains more information than the average English person in the 17th century would have encountered in their lifetime. While this claim may be debated—given the challenges of comparing knowledge gained through observation, conversation, and life experience with that found in written form—it highlights the tremendous amount of information we are exposed to today. But how does the human brain deal with this overwhelming volume of information' A 2016 study revealed that the brain’s memory capacity may be ten times greater than previously believed. Researchers suggest that the average human brain could store approximately one petabyte of information, equivalent to one quadrillion bytes or one million gigabytes. This is a staggering amount of storage—comparable to the total amount of data available on the Internet in 2016. Moreover, research in many areas of neuroscience has shown that our brains are built to learn and adjust to a changing world. A distinct method that the human brain employs to identify significant events is to select a few items that we observe or hear, retain them, and conduct a more thorough examination to gain a deeper understanding of them. This prevents us from being inundated with the numerous stimuli that we encounter. In conclusion, while the vast influx of information in our daily lives may seem overwhelming, the remarkable capacity of the human brain suggests that we are equipped to handle it.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 2,
+      "source_page": 147,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q003",
+      "type": "single",
+      "question": "What is the main idea of the passage'",
+      "options": {
+        "A": "Comparing modern information access to that of the 17th century highlights how knowledge acquisition has changed over time.",
+        "B": "The Information Age has brought challenges related to information technology and knowledge overload.",
+        "C": "The Internet contains more data than the human brain is capable of handling.",
+        "D": "The human brain’s extraordinary capacity enables it to handle the immense volume of data in the Information Age.",
+        "E": "Observational and conversational information are superior to written information."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "145 TEST 28 In the 21st century, humans are constantly bombarded with information. It has been claimed that a single edition of a modern newspaper contains more information than the average English person in the 17th century would have encountered in their lifetime. While this claim may be debated—given the challenges of comparing knowledge gained through observation, conversation, and life experience with that found in written form—it highlights the tremendous amount of information we are exposed to today. But how does the human brain deal with this overwhelming volume of information' A 2016 study revealed that the brain’s memory capacity may be ten times greater than previously believed. Researchers suggest that the average human brain could store approximately one petabyte of information, equivalent to one quadrillion bytes or one million gigabytes. This is a staggering amount of storage—comparable to the total amount of data available on the Internet in 2016. Moreover, research in many areas of neuroscience has shown that our brains are built to learn and adjust to a changing world. A distinct method that the human brain employs to identify significant events is to select a few items that we observe or hear, retain them, and conduct a more thorough examination to gain a deeper understanding of them. This prevents us from being inundated with the numerous stimuli that we encounter. In conclusion, while the vast influx of information in our daily lives may seem overwhelming, the remarkable capacity of the human brain suggests that we are equipped to handle it.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 3,
+      "source_page": 147,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q004",
+      "type": "single",
+      "question": "Which of the following best describes the relationship between the Thames Tunnel and the London Underground'",
+      "options": {
+        "A": "The Thames Tunnel was constructed to serve as a part of the first metro line.",
+        "B": "The invention of the tunnelling shield allowed for the creation of London’s underground railway system.",
+        "C": "The tunnel was the first tunnel for public traffic ever to be driven beneath a river.",
+        "D": "The Thames Tunnel was expanded to accommodate rail systems.",
+        "E": "The tunnelling shield from the Thames Tunnel was abandoned in favour of ‘cut-and-cover’ methods."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "146 TEST 28 The origins of metro systems date back to 19th-century London when the city’s population exceeded one million, and industrial expansion demanded more efficient means of transportation. Before the metro system, travellers had to rely on the Thames River’s main boat crossing while waggons and carts were forced to cross via London Bridge, two miles away. A tunnel under the river would be the best solution, but machinery and expertise to build an underground thoroughfare were not yet available. However, as one of the first attempts to exploit underground space, a pedestrian tunnel beneath the Thames was built between 1825 and 1843 using a novel technique. French-British architect Marc Isambard Brunel invented the tunnelling shield after witnessing shipworms digging tunnels in wood. This device, akin to a colossal iron worm, enabled labourers to excavate dirt and rock without compromising structural integrity, a design still used today. Inspired by the success of the underwater tunnel, which conveniently connected the two banks of the Thames, the London government decided to adopt similar technology for an underground rail system. The construction of the initial six-kilometre metro line commenced in 1860, utilising the traditional ‘cut-and-cover’ technique, although tunnelling shields were subsequently employed for other lines. The new mode of transportation was a huge success: in the first year of operations, 9.5 million passengers travelled on the underground despite the fact that steam locomotives smoked terribly—electric trains only appeared at the end of the 19th century. Currently, metro systems function not only in London but also in many major cities globally, accommodating millions of people each day, underscoring the lasting significance of this transformative advancement in urban transit.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 4,
+      "source_page": 148,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q005",
+      "type": "single",
+      "question": "Which of the following is not true according to the passage'",
+      "options": {
+        "A": "London Bridge was the only means of crossing the Thames before the construction of the underground railway.",
+        "B": "The technique that was employed to build the tunnel beneath the river continues to be used in the construction of tunnels.",
+        "C": "A pedestrian tunnel was constructed under the Thames River before the underground line.",
+        "D": "Early metro systems relied on steam locomotives before switching to electric trains.",
+        "E": "The ‘cut and cover’ method and tunnelling shields were used to build the London Underground."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "146 TEST 28 The origins of metro systems date back to 19th-century London when the city’s population exceeded one million, and industrial expansion demanded more efficient means of transportation. Before the metro system, travellers had to rely on the Thames River’s main boat crossing while waggons and carts were forced to cross via London Bridge, two miles away. A tunnel under the river would be the best solution, but machinery and expertise to build an underground thoroughfare were not yet available. However, as one of the first attempts to exploit underground space, a pedestrian tunnel beneath the Thames was built between 1825 and 1843 using a novel technique. French-British architect Marc Isambard Brunel invented the tunnelling shield after witnessing shipworms digging tunnels in wood. This device, akin to a colossal iron worm, enabled labourers to excavate dirt and rock without compromising structural integrity, a design still used today. Inspired by the success of the underwater tunnel, which conveniently connected the two banks of the Thames, the London government decided to adopt similar technology for an underground rail system. The construction of the initial six-kilometre metro line commenced in 1860, utilising the traditional ‘cut-and-cover’ technique, although tunnelling shields were subsequently employed for other lines. The new mode of transportation was a huge success: in the first year of operations, 9.5 million passengers travelled on the underground despite the fact that steam locomotives smoked terribly—electric trains only appeared at the end of the 19th century. Currently, metro systems function not only in London but also in many major cities globally, accommodating millions of people each day, underscoring the lasting significance of this transformative advancement in urban transit.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 5,
+      "source_page": 148,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q006",
+      "type": "single",
+      "question": "One can understand from the passage that ----.",
+      "options": {
+        "A": "the tunnelling shield was designed to address the environmental issues caused by steam locomotives",
+        "B": "the London Underground promptly adopted electric trains to reduce smoke emissions",
+        "C": "the introduction of the metro system offered a popular, albeit imperfect, solution to urban transportation challenges",
+        "D": "the popularity of the London Underground led to the total decline of other forms of public transport",
+        "E": "the invention of Marc Isambard Brunel’s novel technique revolutionised metro systems worldwide"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "146 TEST 28 The origins of metro systems date back to 19th-century London when the city’s population exceeded one million, and industrial expansion demanded more efficient means of transportation. Before the metro system, travellers had to rely on the Thames River’s main boat crossing while waggons and carts were forced to cross via London Bridge, two miles away. A tunnel under the river would be the best solution, but machinery and expertise to build an underground thoroughfare were not yet available. However, as one of the first attempts to exploit underground space, a pedestrian tunnel beneath the Thames was built between 1825 and 1843 using a novel technique. French-British architect Marc Isambard Brunel invented the tunnelling shield after witnessing shipworms digging tunnels in wood. This device, akin to a colossal iron worm, enabled labourers to excavate dirt and rock without compromising structural integrity, a design still used today. Inspired by the success of the underwater tunnel, which conveniently connected the two banks of the Thames, the London government decided to adopt similar technology for an underground rail system. The construction of the initial six-kilometre metro line commenced in 1860, utilising the traditional ‘cut-and-cover’ technique, although tunnelling shields were subsequently employed for other lines. The new mode of transportation was a huge success: in the first year of operations, 9.5 million passengers travelled on the underground despite the fact that steam locomotives smoked terribly—electric trains only appeared at the end of the 19th century. Currently, metro systems function not only in London but also in many major cities globally, accommodating millions of people each day, underscoring the lasting significance of this transformative advancement in urban transit.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 6,
+      "source_page": 148,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q007",
+      "type": "single",
+      "question": "Which of the following could be the best definition of ‘magnetosphere’ regarding the passage'",
+      "options": {
+        "A": "The region of space surrounding a celestial body that attracts other objects",
+        "B": "A gravitational pull that causes a moon to orbit a planet",
+        "C": "A layer of atmosphere that makes a planet or moon habitable",
+        "D": "A thick crust of ice and water found on moons in the solar system",
+        "E": "The magnetic field that protects a celestial body from solar particles"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "147 TEST 28 One of Jupiter’s moons, Ganymede, is the largest in our solar system. It is more than twice as massive as Earth’s moon and even surpasses both Mercury and Pluto in size. Based on its dimensions, Ganymede would be a planet if it orbited the Sun instead of Jupiter. It is remarkable not only for its size, but also for its unique characteristics and contributions to our perception of the universe. Discovered by Galileo in 1610, Ganymede was the first moon found orbiting a planet other than the Earth. This groundbreaking discovery demonstrated that other planets could have their own satellites, revolutionising our understanding of the solar system. Beyond its historical significance, Ganymede has distinctive features that set it apart. It is the only moon in our solar system with a magnetosphere, a comet-shaped area that traps or deflects charged particles streaming off the Sun, creating a kind of radiation belt. Another fascinating aspect is its vast subterranean ocean, which was revealed through observations made by the Hubble Space Telescope. This ocean, estimated to be 100 kilometres thick, is ten times deeper than the ones on Earth and is believed to contain more water than all of Earth’s oceans combined. However, it lies beneath a 150-kilometre-thick layer of ice and is thought to be extremely salty. Water is a critical indication in the quest for life beyond our planet, and numerous theories about Ganymede’s unique features have been proposed. For this reason, the European Space Agency has recently launched a mission to Jupiter’s icy moon to gather more information regarding potential habitability.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 7,
+      "source_page": 149,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q008",
+      "type": "single",
+      "question": "Which of the following conclusions could be drawn from the passage'",
+      "options": {
+        "A": "Ganymede’s size alone makes it the most important celestial body for astronomers.",
+        "B": "Before the discovery of Ganymede, it was believed that there were no moons orbiting other planets.",
+        "C": "Like Ganymede, the other planetary moons all possess magnetospheres.",
+        "D": "The European Space Agency’s mission to Ganymede aims to explore the moon’s size and gravity.",
+        "E": "The ocean in Ganymede provides the right conditions for a potential location for life."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "147 TEST 28 One of Jupiter’s moons, Ganymede, is the largest in our solar system. It is more than twice as massive as Earth’s moon and even surpasses both Mercury and Pluto in size. Based on its dimensions, Ganymede would be a planet if it orbited the Sun instead of Jupiter. It is remarkable not only for its size, but also for its unique characteristics and contributions to our perception of the universe. Discovered by Galileo in 1610, Ganymede was the first moon found orbiting a planet other than the Earth. This groundbreaking discovery demonstrated that other planets could have their own satellites, revolutionising our understanding of the solar system. Beyond its historical significance, Ganymede has distinctive features that set it apart. It is the only moon in our solar system with a magnetosphere, a comet-shaped area that traps or deflects charged particles streaming off the Sun, creating a kind of radiation belt. Another fascinating aspect is its vast subterranean ocean, which was revealed through observations made by the Hubble Space Telescope. This ocean, estimated to be 100 kilometres thick, is ten times deeper than the ones on Earth and is believed to contain more water than all of Earth’s oceans combined. However, it lies beneath a 150-kilometre-thick layer of ice and is thought to be extremely salty. Water is a critical indication in the quest for life beyond our planet, and numerous theories about Ganymede’s unique features have been proposed. For this reason, the European Space Agency has recently launched a mission to Jupiter’s icy moon to gather more information regarding potential habitability.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 8,
+      "source_page": 149,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q009",
+      "type": "single",
+      "question": "What is the main idea of the passage'",
+      "options": {
+        "A": "Ganymede’s unique properties, such as its size, magnetosphere, and subsurface ocean, make it similar to the Earth’s moon.",
+        "B": "Ganymede’s thick ice cover prevents it from being classified as a habitable moon.",
+        "C": "The origins of Jupiter’s moons are a mystery that scientists have been trying to solve for decades.",
+        "D": "Jupiter’s moon, Ganymede, could have played a role in shaping the planet itself.",
+        "E": "Ganymede’s discovery led to a better understanding of the solar system and paved the way for future discoveries."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "147 TEST 28 One of Jupiter’s moons, Ganymede, is the largest in our solar system. It is more than twice as massive as Earth’s moon and even surpasses both Mercury and Pluto in size. Based on its dimensions, Ganymede would be a planet if it orbited the Sun instead of Jupiter. It is remarkable not only for its size, but also for its unique characteristics and contributions to our perception of the universe. Discovered by Galileo in 1610, Ganymede was the first moon found orbiting a planet other than the Earth. This groundbreaking discovery demonstrated that other planets could have their own satellites, revolutionising our understanding of the solar system. Beyond its historical significance, Ganymede has distinctive features that set it apart. It is the only moon in our solar system with a magnetosphere, a comet-shaped area that traps or deflects charged particles streaming off the Sun, creating a kind of radiation belt. Another fascinating aspect is its vast subterranean ocean, which was revealed through observations made by the Hubble Space Telescope. This ocean, estimated to be 100 kilometres thick, is ten times deeper than the ones on Earth and is believed to contain more water than all of Earth’s oceans combined. However, it lies beneath a 150-kilometre-thick layer of ice and is thought to be extremely salty. Water is a critical indication in the quest for life beyond our planet, and numerous theories about Ganymede’s unique features have been proposed. For this reason, the European Space Agency has recently launched a mission to Jupiter’s icy moon to gather more information regarding potential habitability.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 9,
+      "source_page": 149,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q010",
+      "type": "single",
+      "question": "According to the passage, what can be inferred about the relationship between brain size and memory'",
+      "options": {
+        "A": "Animals with smaller brains have less reliable memory capabilities.",
+        "B": "Memory strength is not proportional to the physical size of the hippocampus.",
+        "C": "The size of an animal’s brain does not necessarily dictate its memory abilities.",
+        "D": "Elephants are far superior to hummingbirds in memory due to their larger brains.",
+        "E": "Episodic memory is a trait unique to animals with small brains."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "148 TEST 28 Hummingbirds, the smallest bird species on the planet, are remarkable creatures, known not only for their size but also for their memory. The tiniest hummingbird weighs 2 grammes, while the largest reaches 24 grammes, and a hummingbird’s brain is the size of a grain of rice and can weigh as little as 10 milligrammes. When it comes to good recollection in animals, elephants, with brains weighing around 5 kilogrammes, get the lion’s share of the glory, but now research on hummingbirds shows that intelligence is not solely a matter of brain size. Their hippocampus, the area of the brain responsible for learning and memory, is up to five times larger than that of other birds. This might explain how they can remember multiple aspects of their visits to different flowers. They feed on nectar and travel from flower to flower, gathering as much as they can. Timing is critical: if they return to a bloom too soon after draining it, the flower will not have enough time to replenish. On the other hand, when they wait too long, another creature might consume the nectar first. Observations have shown that these birds remember the locations of flowers in their territory and return only after the flowers have had time to refill. This demonstrates their use of episodic memory—the ability to recall unique experiences. Thought to be exclusive to humans, the talent in question suggests that hummingbirds, if they can accurately monitor their visits, also possess ‘a sense of self’.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 10,
+      "source_page": 150,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q011",
+      "type": "single",
+      "question": "What reasoning supports the conclusion that hummingbirds’ memory abilities may suggest a ‘sense of self’'",
+      "options": {
+        "A": "Hummingbirds exhibit a remarkable ability to learn and adapt to new environments, implying advanced cognitive functions.",
+        "B": "The hippocampus formation in hummingbirds is significantly larger than in other birds, which suggests complex memory systems.",
+        "C": "Hummingbirds keep track of colour, location, and sequence using basic maths while searching for nectar.",
+        "D": "Hummingbirds’ record-keeping skills indicate that they have an internal awareness of their experiences.",
+        "E": "Hummingbirds’ remembering which flowers they have visited and returning to them at the right time shows their ability to plan."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "148 TEST 28 Hummingbirds, the smallest bird species on the planet, are remarkable creatures, known not only for their size but also for their memory. The tiniest hummingbird weighs 2 grammes, while the largest reaches 24 grammes, and a hummingbird’s brain is the size of a grain of rice and can weigh as little as 10 milligrammes. When it comes to good recollection in animals, elephants, with brains weighing around 5 kilogrammes, get the lion’s share of the glory, but now research on hummingbirds shows that intelligence is not solely a matter of brain size. Their hippocampus, the area of the brain responsible for learning and memory, is up to five times larger than that of other birds. This might explain how they can remember multiple aspects of their visits to different flowers. They feed on nectar and travel from flower to flower, gathering as much as they can. Timing is critical: if they return to a bloom too soon after draining it, the flower will not have enough time to replenish. On the other hand, when they wait too long, another creature might consume the nectar first. Observations have shown that these birds remember the locations of flowers in their territory and return only after the flowers have had time to refill. This demonstrates their use of episodic memory—the ability to recall unique experiences. Thought to be exclusive to humans, the talent in question suggests that hummingbirds, if they can accurately monitor their visits, also possess ‘a sense of self’.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 11,
+      "source_page": 150,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q012",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "Small Brains, Big Memories: Hummingbirds Redefining Intelligence",
+        "B": "The Role of Episodic Memory in Animal Behaviour",
+        "C": "From Elephants to Hummingbirds: Brain Size and Intelligence",
+        "D": "Hummingbirds: Masters of Nectar and Navigation",
+        "E": "Hippocampus Formation and Its Role in Avian Memory"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "148 TEST 28 Hummingbirds, the smallest bird species on the planet, are remarkable creatures, known not only for their size but also for their memory. The tiniest hummingbird weighs 2 grammes, while the largest reaches 24 grammes, and a hummingbird’s brain is the size of a grain of rice and can weigh as little as 10 milligrammes. When it comes to good recollection in animals, elephants, with brains weighing around 5 kilogrammes, get the lion’s share of the glory, but now research on hummingbirds shows that intelligence is not solely a matter of brain size. Their hippocampus, the area of the brain responsible for learning and memory, is up to five times larger than that of other birds. This might explain how they can remember multiple aspects of their visits to different flowers. They feed on nectar and travel from flower to flower, gathering as much as they can. Timing is critical: if they return to a bloom too soon after draining it, the flower will not have enough time to replenish. On the other hand, when they wait too long, another creature might consume the nectar first. Observations have shown that these birds remember the locations of flowers in their territory and return only after the flowers have had time to refill. This demonstrates their use of episodic memory—the ability to recall unique experiences. Thought to be exclusive to humans, the talent in question suggests that hummingbirds, if they can accurately monitor their visits, also possess ‘a sense of self’.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 12,
+      "source_page": 150,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q013",
+      "type": "single",
+      "question": "It is pointed out in the passage that ----.",
+      "options": {
+        "A": "microplastics can pass through the stratum corneum but cannot reach deeper layers of the skin",
+        "B": "flame retardants, a chemical additive associated with microplastics, can be absorbed by the skin in significant amounts, posing serious health risks",
+        "C": "researchers have found that microplastics from synthetic clothing are more harmful when inhaled than when they come into contact with the skin",
+        "D": "the skin acts as a strong barrier, completely preventing microplastics and their chemical additives from entering the body",
+        "E": "microplastics have been detected in organs like the lungs, placenta, and breast milk, but their ability to enter the body through the skin remains unconfirmed"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "149 TEST 28 Microplastics, defined as plastic fragments smaller than 5 millimetres, and their associated chemicals are widely present in the air, water, and food, making human exposure a close certainty. Studies reveal the alarming extent to which microplastics can travel within the human body, with particles detected in the lungs, placenta, and even breast milk. While it is established that microplastics can be ingested and inhaled—potentially triggering allergic reactions, inflammation, and increasing the risk of certain diseases—the question remains: can they be absorbed through the skin' Synthetic clothing releases microplastics during washing, and these particles are not only harmful to our oceans but may also pose risks through skin contact. Our skin, designed to act as a protective barrier, is effective at keeping most external substances out. Current evidence suggests that microplastics cannot penetrate the skin’s outermost layer, also known as the stratum corneum. However, researchers have discovered microplastics beneath the skin, prompting further studies to determine whether they can enter the body this way. Microplastics are known to lodge in hair follicles and wrinkles but are unlikely to reach the bloodstream. Still, certain chemical additives in them can breach the skin barrier. For instance, flame retardants from furniture and electronics can penetrate the skin at very low levels, entering the bloodstream at less than 0.1% of the exposed amount. Ultimately, the complex interactions between microplastics, human biology, and the environment underscore their pervasive impact and the challenges they pose to health.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 13,
+      "source_page": 151,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q014",
+      "type": "single",
+      "question": "Which of the following conclusions could be drawn about future research on microplastics from the passage'",
+      "options": {
+        "A": "Future research will focus on the role of clothing in shedding microplastics and their effects on ocean pollution.",
+        "B": "Researchers will explore whether microplastics can cross the skin barrier into deeper layers of the body.",
+        "C": "Studies will investigate the specific diseases caused by inhaled and ingested microplastics.",
+        "D": "There will be an increased emphasis on the impact of chemical additives in microplastics on human health.",
+        "E": "Research will aim to determine the likelihood of microplastics reaching the bloodstream through hair follicles and wrinkles."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "149 TEST 28 Microplastics, defined as plastic fragments smaller than 5 millimetres, and their associated chemicals are widely present in the air, water, and food, making human exposure a close certainty. Studies reveal the alarming extent to which microplastics can travel within the human body, with particles detected in the lungs, placenta, and even breast milk. While it is established that microplastics can be ingested and inhaled—potentially triggering allergic reactions, inflammation, and increasing the risk of certain diseases—the question remains: can they be absorbed through the skin' Synthetic clothing releases microplastics during washing, and these particles are not only harmful to our oceans but may also pose risks through skin contact. Our skin, designed to act as a protective barrier, is effective at keeping most external substances out. Current evidence suggests that microplastics cannot penetrate the skin’s outermost layer, also known as the stratum corneum. However, researchers have discovered microplastics beneath the skin, prompting further studies to determine whether they can enter the body this way. Microplastics are known to lodge in hair follicles and wrinkles but are unlikely to reach the bloodstream. Still, certain chemical additives in them can breach the skin barrier. For instance, flame retardants from furniture and electronics can penetrate the skin at very low levels, entering the bloodstream at less than 0.1% of the exposed amount. Ultimately, the complex interactions between microplastics, human biology, and the environment underscore their pervasive impact and the challenges they pose to health.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 14,
+      "source_page": 151,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_28_q015",
+      "type": "single",
+      "question": "What is the primary purpose of the author'",
+      "options": {
+        "A": "To discuss the harmful effects of microplastics on human health and ecosystems",
+        "B": "To examine the chemical properties of microplastics and their ability to penetrate the skin",
+        "C": "To explain how microplastics are produced and their widespread presence in daily life",
+        "D": "To analyse the potential routes of microplastic exposure in humans and their impact on health",
+        "E": "To highlight the sources of primary microplastics and their distribution in the environment"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "149 TEST 28 Microplastics, defined as plastic fragments smaller than 5 millimetres, and their associated chemicals are widely present in the air, water, and food, making human exposure a close certainty. Studies reveal the alarming extent to which microplastics can travel within the human body, with particles detected in the lungs, placenta, and even breast milk. While it is established that microplastics can be ingested and inhaled—potentially triggering allergic reactions, inflammation, and increasing the risk of certain diseases—the question remains: can they be absorbed through the skin' Synthetic clothing releases microplastics during washing, and these particles are not only harmful to our oceans but may also pose risks through skin contact. Our skin, designed to act as a protective barrier, is effective at keeping most external substances out. Current evidence suggests that microplastics cannot penetrate the skin’s outermost layer, also known as the stratum corneum. However, researchers have discovered microplastics beneath the skin, prompting further studies to determine whether they can enter the body this way. Microplastics are known to lodge in hair follicles and wrinkles but are unlikely to reach the bloodstream. Still, certain chemical additives in them can breach the skin barrier. For instance, flame retardants from furniture and electronics can penetrate the skin at very low levels, entering the bloodstream at less than 0.1% of the exposed amount. Ultimately, the complex interactions between microplastics, human biology, and the environment underscore their pervasive impact and the challenges they pose to health.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_28",
+      "source_question": 15,
+      "source_page": 151,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

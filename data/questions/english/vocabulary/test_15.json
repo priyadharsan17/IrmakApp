@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_15",
+  "title": "Vocabulary Test 15",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_15_q001",
+      "type": "single",
+      "question": "Isaac Newton's formulation of the laws of motion and universal gravitation was a significant ---- in physics, as it laid the groundwork for classical mechanics.",
+      "options": {
+        "A": "treatment",
+        "B": "invitation",
+        "C": "attitude",
+        "D": "breakthrough",
+        "E": "prescription"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 1,
+      "source_page": 39,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q002",
+      "type": "single",
+      "question": "Agricultural productivity in a region relies on receiving a ---- amount of rainfall throughout the cultivation season so that crops will have the necessary water.",
+      "options": {
+        "A": "consequent",
+        "B": "debatable",
+        "C": "severe",
+        "D": "limiting",
+        "E": "sufficient"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 2,
+      "source_page": 39,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q003",
+      "type": "single",
+      "question": "A bilingual education programme includes academic content in two languages, and students are motivated to develop both language skills ----.",
+      "options": {
+        "A": "simultaneously",
+        "B": "coincidentally",
+        "C": "generously",
+        "D": "instinctively",
+        "E": "extraordinarily"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 3,
+      "source_page": 39,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q004",
+      "type": "single",
+      "question": "In a modern smart home, the thermostat is designed to ---- the temperature automatically for a comfortable environment without manual adjustments.",
+      "options": {
+        "A": "overtake",
+        "B": "reveal",
+        "C": "spoil",
+        "D": "regulate",
+        "E": "examine"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 4,
+      "source_page": 39,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q005",
+      "type": "single",
+      "question": "In the 19th century, without the technology to observe atoms directly, scientists struggled to ---- their true nature and confirm their existence.",
+      "options": {
+        "A": "look up",
+        "B": "pass over",
+        "C": "figure out",
+        "D": "put through",
+        "E": "scale down"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 5,
+      "source_page": 39,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q006",
+      "type": "single",
+      "question": "To create a clean and healthy environment, ---- of the greenhouse effect requires a comprehensive strategy that involves both industrial practices and individual actions.",
+      "options": {
+        "A": "reference",
+        "B": "prevention",
+        "C": "submission",
+        "D": "temptation",
+        "E": "variance"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 6,
+      "source_page": 39,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q007",
+      "type": "single",
+      "question": "Rainforests are incredibly rich in ecosystems because they are home to a ---- range of plant and animal species, each of which plays a distinct role in nature.",
+      "options": {
+        "A": "conflicting",
+        "B": "sentenced",
+        "C": "delicate",
+        "D": "diverse",
+        "E": "current"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 7,
+      "source_page": 39,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q008",
+      "type": "single",
+      "question": "----, the Earth formed billions of years ago from the dust and gas surrounding the young Sun, but gradually, as the planet cooled, the atmosphere started to stabilise.",
+      "options": {
+        "A": "Initially",
+        "B": "Merely",
+        "C": "Eligibly",
+        "D": "Adequately",
+        "E": "Reasonably"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 8,
+      "source_page": 39,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q009",
+      "type": "single",
+      "question": "Although most people agree that holidaymakers generate revenue, some cities around the world are busy implementing measures to ---- overtourism.",
+      "options": {
+        "A": "appreciate",
+        "B": "discourage",
+        "C": "highlight",
+        "D": "stimulate",
+        "E": "threaten"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 9,
+      "source_page": 40,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q010",
+      "type": "single",
+      "question": "According to simulations, when robot vehicles ---- 60% of traffic, they can optimise traffic flow as well as improve safety and energy consumption.",
+      "options": {
+        "A": "make up",
+        "B": "slow down",
+        "C": "leave out",
+        "D": "keep off",
+        "E": "go over"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 10,
+      "source_page": 40,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q011",
+      "type": "single",
+      "question": "Technology gives students ---- to a great amount of information and resources, helping them enhance research abilities and increase their knowledge base.",
+      "options": {
+        "A": "extension",
+        "B": "variety",
+        "C": "adoption",
+        "D": "access",
+        "E": "construction"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 11,
+      "source_page": 40,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q012",
+      "type": "single",
+      "question": "Geoengineering is the ---- large-scale alteration of an environmental process that influences the Earth's climate in order to lessen the effects of global warming.",
+      "options": {
+        "A": "precise",
+        "B": "ultimate",
+        "C": "deliberate",
+        "D": "bizarre",
+        "E": "wealthy"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 12,
+      "source_page": 40,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q013",
+      "type": "single",
+      "question": "Human involvement affects natural development processes when farmers ---- ripen their crops to meet market demands and ensure a regular supply during the year.",
+      "options": {
+        "A": "endlessly",
+        "B": "doubtfully",
+        "C": "honestly",
+        "D": "socially",
+        "E": "artificially"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 13,
+      "source_page": 40,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q014",
+      "type": "single",
+      "question": "In order to obtain accurate data on climate change, researchers must carefully ---- experiments and field studies to confirm the reliability and validity of their methods.",
+      "options": {
+        "A": "acquire",
+        "B": "conduct",
+        "C": "disturb",
+        "D": "estimate",
+        "E": "maintain"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 14,
+      "source_page": 40,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q015",
+      "type": "single",
+      "question": "The existence of several species in the marine ecosystem ---- the availability of nutrients in the water, which are vital for their growth and reproduction.",
+      "options": {
+        "A": "acts out",
+        "B": "calls back",
+        "C": "depends on",
+        "D": "fights off",
+        "E": "follows up"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 15,
+      "source_page": 40,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_15_q016",
+      "type": "single",
+      "question": "As a result of unforeseen conditions, an organisation may be forced to work ---- alternative resources while at the same time ---- pressure to meet crucial deadlines.",
+      "options": {
+        "A": "against / at",
+        "B": "via / up",
+        "C": "with / under",
+        "D": "from / beyond",
+        "E": "out of / on"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_15",
+      "source_question": 16,
+      "source_page": 40,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

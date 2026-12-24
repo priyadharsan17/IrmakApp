@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_27",
+  "title": "Reading Test 27",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_27_q001",
+      "type": "single",
+      "question": "What can be concluded from the passage'",
+      "options": {
+        "A": "AMR has the potential to destroy millions of human populations, more than any other disease in history.",
+        "B": "The main factors contributing to AMR are both human-induced and inherent in nature.",
+        "C": "Even with notable changes in practices and policies, the case of AMR will continue to deteriorate.",
+        "D": "Human interventions, particularly in agriculture and animal husbandry, will alleviate the natural process of AMR.",
+        "E": "The depletion of antibiotics is undoubtedly one of the reasons for the prevalence of AMR."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "140 TEST 27 For decades, scientists have been issuing warnings regarding the hazards of antimicrobial resistance (AMR). In 2019 alone, drug-resistant infections claimed the lives of nearly five million individuals, highlighting the severity of the problem. Recognising the scale of the threat, the World Health Organisation (WHO) declared AMR one of the top 10 global public health hazards in the same year. Furthermore, the United Nations (UN) has estimated that AMR could harm as many as 10 million people annually by 2050 if urgent action is not taken. AMR refers to the phenomenon where the remedies that were previously employed to combat bacteria, viruses, fungi, and other pathogens are no longer effective. Resistance develops naturally over time; however, the overuse or misuse of antimicrobial medications in agriculture and medicine accelerates the rate of evolution. For example, antibiotics are often used to promote growth and prevent disease in healthy animals, which can lead to the development of resistant bacteria. A focus on the welfare of humans, animals, and the environment will be necessary to resolve this issue. Both local and international cooperation is essential, as AMR transcends borders and can spread rapidly across countries and continents. Policies that encourage responsible antibiotic use, combined with improved infection prevention and control measures, can reduce the burden of AMR considerably.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 1,
+      "source_page": 142,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q002",
+      "type": "single",
+      "question": "It is clear from the passage that ----.",
+      "options": {
+        "A": "AMR is claimed to be a by-product of human actions that thwart the evolution of resistant pathogens",
+        "B": "there is a need for policies that secure borders to reduce the burden of AMR on farming and people’s well-being",
+        "C": "given its fatality rate, AMR is considered the greatest threat to human beings, according to WHO and the UN",
+        "D": "AMR is a key issue that will demand a comprehensive approach across various sectors and nations",
+        "E": "scientists have yet to find the root causes of AMR since its debut, and it continues to be an intriguing area of research"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "140 TEST 27 For decades, scientists have been issuing warnings regarding the hazards of antimicrobial resistance (AMR). In 2019 alone, drug-resistant infections claimed the lives of nearly five million individuals, highlighting the severity of the problem. Recognising the scale of the threat, the World Health Organisation (WHO) declared AMR one of the top 10 global public health hazards in the same year. Furthermore, the United Nations (UN) has estimated that AMR could harm as many as 10 million people annually by 2050 if urgent action is not taken. AMR refers to the phenomenon where the remedies that were previously employed to combat bacteria, viruses, fungi, and other pathogens are no longer effective. Resistance develops naturally over time; however, the overuse or misuse of antimicrobial medications in agriculture and medicine accelerates the rate of evolution. For example, antibiotics are often used to promote growth and prevent disease in healthy animals, which can lead to the development of resistant bacteria. A focus on the welfare of humans, animals, and the environment will be necessary to resolve this issue. Both local and international cooperation is essential, as AMR transcends borders and can spread rapidly across countries and continents. Policies that encourage responsible antibiotic use, combined with improved infection prevention and control measures, can reduce the burden of AMR considerably.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 2,
+      "source_page": 142,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q003",
+      "type": "single",
+      "question": "What is the author’s attitude towards antimicrobial resistance'",
+      "options": {
+        "A": "Satirical",
+        "B": "Disappointed",
+        "C": "Superficial",
+        "D": "Concerned",
+        "E": "Uncertain"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "140 TEST 27 For decades, scientists have been issuing warnings regarding the hazards of antimicrobial resistance (AMR). In 2019 alone, drug-resistant infections claimed the lives of nearly five million individuals, highlighting the severity of the problem. Recognising the scale of the threat, the World Health Organisation (WHO) declared AMR one of the top 10 global public health hazards in the same year. Furthermore, the United Nations (UN) has estimated that AMR could harm as many as 10 million people annually by 2050 if urgent action is not taken. AMR refers to the phenomenon where the remedies that were previously employed to combat bacteria, viruses, fungi, and other pathogens are no longer effective. Resistance develops naturally over time; however, the overuse or misuse of antimicrobial medications in agriculture and medicine accelerates the rate of evolution. For example, antibiotics are often used to promote growth and prevent disease in healthy animals, which can lead to the development of resistant bacteria. A focus on the welfare of humans, animals, and the environment will be necessary to resolve this issue. Both local and international cooperation is essential, as AMR transcends borders and can spread rapidly across countries and continents. Policies that encourage responsible antibiotic use, combined with improved infection prevention and control measures, can reduce the burden of AMR considerably.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 3,
+      "source_page": 142,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q004",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "Some countries have regulations that are less rigorous but still effective for drivers and pedestrians.",
+        "B": "The current infrastructure in several countries is no good at handling the strategic placement of surveillance systems.",
+        "C": "Traffic control devices boost motorist security by promoting responsible driving, in addition to lowering the incidence of collisions.",
+        "D": "There are public apprehensions regarding the potential cost of installing traffic cameras and their impact on confidentiality.",
+        "E": "Traffic cameras are omnipresent and evenly distributed, so drivers should bear this fact in mind to avert any penalties."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "141 TEST 27 Many cities around the world have adopted traffic enforcement cameras to help ensure that drivers follow speed limits and stop at red lights. These systems, while not equally prevalent, are essential for preventing significant safety threats by automatically capturing images of motorists that violate rules. For example, in Paris, the introduction of speed cameras has made a noticeable difference—drivers are less likely to speed, and this has led to fewer accidents and safer roads overall. Similarly, red-light cameras at busy intersections in Melbourne have reduced dangerous side-impact crashes, which often happen when drivers run lights. These cameras are not just about catching violators; they also act as a reminder to everyone on the road to drive responsibly. As a result, drivers typically tend to slow down when they are aware of these systems. Most of the time, the locations of these cameras are strategically chosen using data on pedestrian injuries, past accidents, and traffic violations to maximise their impact. Nevertheless, the implementation of these devices remains a subject of controversy. Some people argue that these cameras might not improve safety, especially when placed in areas with fewer accidents. Others worry about privacy and whether the cameras always get it right. Despite these concerns, traffic enforcement cameras continue to be a key tool in the advancement of safer driving practices and decreasing the risk of accidents.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 4,
+      "source_page": 143,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q005",
+      "type": "single",
+      "question": "One can conclude from the passage that ----.",
+      "options": {
+        "A": "the two cities that have benefited the most from cameras have been Paris and Melbourne, with a decrease in traffic-related incidents",
+        "B": "the final outcome of traffic enforcement cameras is rewarding because of the strategic urban planning that has ensured their uniformity",
+        "C": "failure to abide by traffic regulations will result in the permanent voiding of a driver’s license in the event of a fatal accident",
+        "D": "while it is ideal to take into account a variety of factors when deciding where to position the cameras, this is not always the case",
+        "E": "most drivers do not obey traffic rules as much as expected, which overshadows these systems’ success"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "141 TEST 27 Many cities around the world have adopted traffic enforcement cameras to help ensure that drivers follow speed limits and stop at red lights. These systems, while not equally prevalent, are essential for preventing significant safety threats by automatically capturing images of motorists that violate rules. For example, in Paris, the introduction of speed cameras has made a noticeable difference—drivers are less likely to speed, and this has led to fewer accidents and safer roads overall. Similarly, red-light cameras at busy intersections in Melbourne have reduced dangerous side-impact crashes, which often happen when drivers run lights. These cameras are not just about catching violators; they also act as a reminder to everyone on the road to drive responsibly. As a result, drivers typically tend to slow down when they are aware of these systems. Most of the time, the locations of these cameras are strategically chosen using data on pedestrian injuries, past accidents, and traffic violations to maximise their impact. Nevertheless, the implementation of these devices remains a subject of controversy. Some people argue that these cameras might not improve safety, especially when placed in areas with fewer accidents. Others worry about privacy and whether the cameras always get it right. Despite these concerns, traffic enforcement cameras continue to be a key tool in the advancement of safer driving practices and decreasing the risk of accidents.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 5,
+      "source_page": 143,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q006",
+      "type": "single",
+      "question": "The main purpose of this passage is to ----.",
+      "options": {
+        "A": "urge governments to install more cameras in places where there happen to be many accidents",
+        "B": "argue about the effectiveness of traffic systems in improving road safety despite not being ethical",
+        "C": "explain the undeniable role of traffic enforcement cameras while also addressing the controversy surrounding their use",
+        "D": "alert drivers to the safety regulations they must follow while driving in order to prevent fatal crashes",
+        "E": "give information about implementations of surveillance systems apart from monitoring activities or enhancing security"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "141 TEST 27 Many cities around the world have adopted traffic enforcement cameras to help ensure that drivers follow speed limits and stop at red lights. These systems, while not equally prevalent, are essential for preventing significant safety threats by automatically capturing images of motorists that violate rules. For example, in Paris, the introduction of speed cameras has made a noticeable difference—drivers are less likely to speed, and this has led to fewer accidents and safer roads overall. Similarly, red-light cameras at busy intersections in Melbourne have reduced dangerous side-impact crashes, which often happen when drivers run lights. These cameras are not just about catching violators; they also act as a reminder to everyone on the road to drive responsibly. As a result, drivers typically tend to slow down when they are aware of these systems. Most of the time, the locations of these cameras are strategically chosen using data on pedestrian injuries, past accidents, and traffic violations to maximise their impact. Nevertheless, the implementation of these devices remains a subject of controversy. Some people argue that these cameras might not improve safety, especially when placed in areas with fewer accidents. Others worry about privacy and whether the cameras always get it right. Despite these concerns, traffic enforcement cameras continue to be a key tool in the advancement of safer driving practices and decreasing the risk of accidents.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 6,
+      "source_page": 143,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q007",
+      "type": "single",
+      "question": "One can understand from the passage that ----.",
+      "options": {
+        "A": "the volcanic ashes from Mount Vesuvius’ eruption allowed the horse to remain intact for an extended period of time",
+        "B": "the Romans were a prosperous people who achieved a wide range of accomplishments in almost every field",
+        "C": "the owner of the villa and, by extension, the horse held a prominent position in the ruling class of Roman society",
+        "D": "archaeologists are still trying to find out the exact location of the once-bustling city of Pompeii, buried by Mount Vesuvius",
+        "E": "people used to ride horses in mainly religious processions, sometimes reflecting the wealth and power of Roman elites"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "142 TEST 27 In 2018, archaeologists made a groundbreaking discovery in the ancient city of Pompeii, Italy, which had been buried under volcanic ash since the catastrophic eruption of Mount Vesuvius in 79 AD. They unearthed a remarkably well-preserved horse in the stables of a grand villa, complete with its harness and saddle. This finding was astounding, as organic materials such as leather and textiles typically do not endure for such a long period. The horse’s perfect preservation was thanks to the rapid burial beneath volcanic ash, creating an ideal environment that significantly slowed down decomposition. Further examination of the horse revealed that it was of a type used by the Roman elite for ceremonial purposes, which indicates the wealth and high social status of the villa’s owner. The presence of the harness and saddle also provided valuable insights into the craftsmanship and materials used in Roman riding equipment. This discovery shed new light on the daily life and social structure of Pompeii before its destruction, revealing the extent of luxury and attention to detail in the lives of its affluent residents who had once inhabited this vibrant city. The site continues to be a rich source of information, with ongoing excavations and research efforts.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 7,
+      "source_page": 144,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q008",
+      "type": "single",
+      "question": "What conclusion could be drawn from the horse’s excavation findings'",
+      "options": {
+        "A": "The materials found beside the horse reflect the social status of the people, giving a broad hint about their modest lifestyles.",
+        "B": "Without decay creating a suitable environment, scientists would not have discovered the exceptional organic materials.",
+        "C": "The discovery of the horse and its equipment revealed the sophistication of Roman crafting and the materials used.",
+        "D": "A natural disaster was the culprit behind the damage that completely wiped out the ancient city of Pompeii with no trace.",
+        "E": "It challenges the long-held notion that the mastery of Romans was solely in their military and engineering skills."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "142 TEST 27 In 2018, archaeologists made a groundbreaking discovery in the ancient city of Pompeii, Italy, which had been buried under volcanic ash since the catastrophic eruption of Mount Vesuvius in 79 AD. They unearthed a remarkably well-preserved horse in the stables of a grand villa, complete with its harness and saddle. This finding was astounding, as organic materials such as leather and textiles typically do not endure for such a long period. The horse’s perfect preservation was thanks to the rapid burial beneath volcanic ash, creating an ideal environment that significantly slowed down decomposition. Further examination of the horse revealed that it was of a type used by the Roman elite for ceremonial purposes, which indicates the wealth and high social status of the villa’s owner. The presence of the harness and saddle also provided valuable insights into the craftsmanship and materials used in Roman riding equipment. This discovery shed new light on the daily life and social structure of Pompeii before its destruction, revealing the extent of luxury and attention to detail in the lives of its affluent residents who had once inhabited this vibrant city. The site continues to be a rich source of information, with ongoing excavations and research efforts.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 8,
+      "source_page": 144,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q009",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "A revealing look at the unexpected role of Mount Vesuvius’ eruption in preserving Pompeii’s complete past",
+        "B": "An unearthed horse and its equipment as fresh evidence of the society and position of the people in Pompeii",
+        "C": "The importance of enlarging a research area to achieve a definitive conclusion in archaeological excavations",
+        "D": "An excavation report’s significant contribution to the understanding and classification of ancient Roman life in detail",
+        "E": "The study of organic materials to ascertain the reason behind the disappearance of the historic city of Pompeii"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "142 TEST 27 In 2018, archaeologists made a groundbreaking discovery in the ancient city of Pompeii, Italy, which had been buried under volcanic ash since the catastrophic eruption of Mount Vesuvius in 79 AD. They unearthed a remarkably well-preserved horse in the stables of a grand villa, complete with its harness and saddle. This finding was astounding, as organic materials such as leather and textiles typically do not endure for such a long period. The horse’s perfect preservation was thanks to the rapid burial beneath volcanic ash, creating an ideal environment that significantly slowed down decomposition. Further examination of the horse revealed that it was of a type used by the Roman elite for ceremonial purposes, which indicates the wealth and high social status of the villa’s owner. The presence of the harness and saddle also provided valuable insights into the craftsmanship and materials used in Roman riding equipment. This discovery shed new light on the daily life and social structure of Pompeii before its destruction, revealing the extent of luxury and attention to detail in the lives of its affluent residents who had once inhabited this vibrant city. The site continues to be a rich source of information, with ongoing excavations and research efforts.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 9,
+      "source_page": 144,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q010",
+      "type": "single",
+      "question": "According to the passage, ----.",
+      "options": {
+        "A": "modern versions like the Vigenère cipher may be considered predecessors of the Caesar cipher",
+        "B": "it is out of the question that alternative substitution algorithms had been established earlier than the adoption of Caesar’s",
+        "C": "older encryption methods used to take longer for foes to decipher because of their phased procedures",
+        "D": "frequency analysis is one of the contemporary techniques that can accurately decode hidden messages in a nutshell",
+        "E": "early adoption of cryptographic systems would have aided in protecting sensitive ancient correspondence"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "143 TEST 27 The Caesar cipher, a classic encryption method, originated around 58 BCE and was devised by Julius Caesar, a Roman general and statesperson. He developed this technique for secure communication with his military officers. While Caesar’s was the first recorded use of this scheme, it is believed that other swapping algorithms had been in use prior to it. This simple substitution technique shifts letters of the alphabet by a fixed number or key. For instance, A becomes D when encrypted, and D becomes A when decrypted. Caesar himself used this system to shield his strategic plans from enemy interception and protect sensitive messages from adversaries. In history, the Caesar cipher was also utilised by spies and intelligence agents, particularly during times of war, as a simple yet effective way to communicate secretly. It is no longer used for high-level espionage or security because modern cryptanalysts can break the cipher in a matter of seconds, using methods such as frequency analysis to reveal the underlying message. However, such encryption methods have heavily influenced modern-day cryptographic systems that protect sensitive communications between governments, corporations, and individuals. Although modern encryption techniques have far surpassed their capabilities, the cipher’s legacy remains influential in the development of more complex systems like the Vigenère cipher and contemporary cryptographic algorithms. These modern forms rely on similar principles but are far more advanced.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 10,
+      "source_page": 145,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q011",
+      "type": "single",
+      "question": "It can be inferred from the passage that ----.",
+      "options": {
+        "A": "Caesar’s cryptography, for example, renders the message ‘Leave Rome’ as ‘Evael Emor’ because it uses an anticlockwise method",
+        "B": "the Caesar cipher, though outdated, may be applied by certain groups for sophisticated communication purposes",
+        "C": "during the World Wars, encoded messages were easily recognisable as a result of their excessive and indiscreet use by agents",
+        "D": "Caesar encryption is a great sample of cipher methods in history and is mainly based on an intricate code",
+        "E": "today, encryption is still employed, but in a different way, involving complex algorithms and digital keys"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "143 TEST 27 The Caesar cipher, a classic encryption method, originated around 58 BCE and was devised by Julius Caesar, a Roman general and statesperson. He developed this technique for secure communication with his military officers. While Caesar’s was the first recorded use of this scheme, it is believed that other swapping algorithms had been in use prior to it. This simple substitution technique shifts letters of the alphabet by a fixed number or key. For instance, A becomes D when encrypted, and D becomes A when decrypted. Caesar himself used this system to shield his strategic plans from enemy interception and protect sensitive messages from adversaries. In history, the Caesar cipher was also utilised by spies and intelligence agents, particularly during times of war, as a simple yet effective way to communicate secretly. It is no longer used for high-level espionage or security because modern cryptanalysts can break the cipher in a matter of seconds, using methods such as frequency analysis to reveal the underlying message. However, such encryption methods have heavily influenced modern-day cryptographic systems that protect sensitive communications between governments, corporations, and individuals. Although modern encryption techniques have far surpassed their capabilities, the cipher’s legacy remains influential in the development of more complex systems like the Vigenère cipher and contemporary cryptographic algorithms. These modern forms rely on similar principles but are far more advanced.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 11,
+      "source_page": 145,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q012",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "Cryptographic Techniques: From Primitive Substitution to Advanced Cipher Systems",
+        "B": "Securing Strategic Communications: The Role of the Cipher in Military Encryption Protocols",
+        "C": "Espionage and Encryption: The Strategic Application of Cipher in Covert Operations",
+        "D": "The Heritage of the Romans: Caesar’s Cryptography",
+        "E": "Classical Encryption Methods and Their Transition to Single-Stage Cipher Systems"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "143 TEST 27 The Caesar cipher, a classic encryption method, originated around 58 BCE and was devised by Julius Caesar, a Roman general and statesperson. He developed this technique for secure communication with his military officers. While Caesar’s was the first recorded use of this scheme, it is believed that other swapping algorithms had been in use prior to it. This simple substitution technique shifts letters of the alphabet by a fixed number or key. For instance, A becomes D when encrypted, and D becomes A when decrypted. Caesar himself used this system to shield his strategic plans from enemy interception and protect sensitive messages from adversaries. In history, the Caesar cipher was also utilised by spies and intelligence agents, particularly during times of war, as a simple yet effective way to communicate secretly. It is no longer used for high-level espionage or security because modern cryptanalysts can break the cipher in a matter of seconds, using methods such as frequency analysis to reveal the underlying message. However, such encryption methods have heavily influenced modern-day cryptographic systems that protect sensitive communications between governments, corporations, and individuals. Although modern encryption techniques have far surpassed their capabilities, the cipher’s legacy remains influential in the development of more complex systems like the Vigenère cipher and contemporary cryptographic algorithms. These modern forms rely on similar principles but are far more advanced.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 12,
+      "source_page": 145,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q013",
+      "type": "single",
+      "question": "What can be inferred from the passage'",
+      "options": {
+        "A": "Phosphorus plays a pivotal role in refreshing the aquatic environments for marine creatures.",
+        "B": "Both plant and animal species admirably flourished in the fully integrated ecosystems of the era.",
+        "C": "The rapid refinement of aquatic environments testified to a time of biological growth and variety.",
+        "D": "The early forests, those formed by Archaeopteris, were not as advanced or diverse as today’s forests.",
+        "E": "Algal blooms might have enhanced other organisms by creating oxygen-rich conditions in the water."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "144 TEST 27 Life thrived on our planet over 360 million years ago, with the first trees arising on land as fish and invertebrates populated the oceans. However, a succession of mass extinctions resulted in the loss of over half of all Earth’s species. Recent research has demonstrated that the emergence of trees, a key player in Earth’s history, may have influenced the beginning of these events. According to the principal author of a recent study, the development of land plants led to the growth of more intricate root systems that could reach deeper into the ground for water capture. Archaeopteris, an early type of tree similar to modern evergreen trees, grew in clusters or groups that formed primitive forests. Their deep tree roots drained the bedrock of essential minerals, including phosphorus, which subsequently decayed, forming mineral-rich soil. Large quantities of this soil were periodically swept into the seas and lakes, where the abrupt influx of phosphorus caused harmful algal blooms that drained oxygen from the water below. These algal blooms, which abounded in the excess phosphorus, created adverse conditions in aquatic environments with insufficient oxygen for marine life to survive. While trees and their complex root systems played an important role in shaping terrestrial landscapes, they also inadvertently triggered a series of ecological changes that disrupted marine habitats.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 13,
+      "source_page": 146,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q014",
+      "type": "single",
+      "question": "The underlined phrasal verb ‘abounded in’ is closest in meaning to ----.",
+      "options": {
+        "A": "delved into",
+        "B": "pinned down",
+        "C": "carried out",
+        "D": "counted against",
+        "E": "teemed with"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "144 TEST 27 Life thrived on our planet over 360 million years ago, with the first trees arising on land as fish and invertebrates populated the oceans. However, a succession of mass extinctions resulted in the loss of over half of all Earth’s species. Recent research has demonstrated that the emergence of trees, a key player in Earth’s history, may have influenced the beginning of these events. According to the principal author of a recent study, the development of land plants led to the growth of more intricate root systems that could reach deeper into the ground for water capture. Archaeopteris, an early type of tree similar to modern evergreen trees, grew in clusters or groups that formed primitive forests. Their deep tree roots drained the bedrock of essential minerals, including phosphorus, which subsequently decayed, forming mineral-rich soil. Large quantities of this soil were periodically swept into the seas and lakes, where the abrupt influx of phosphorus caused harmful algal blooms that drained oxygen from the water below. These algal blooms, which abounded in the excess phosphorus, created adverse conditions in aquatic environments with insufficient oxygen for marine life to survive. While trees and their complex root systems played an important role in shaping terrestrial landscapes, they also inadvertently triggered a series of ecological changes that disrupted marine habitats.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 14,
+      "source_page": 146,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_27_q015",
+      "type": "single",
+      "question": "It is pointed out in the passage that ----.",
+      "options": {
+        "A": "a majority of all Earth’s species went extinct over 360 million years ago due to successive natural disasters",
+        "B": "during their growth, the first trees developed more complex root systems that could penetrate deep into the Earth",
+        "C": "significant amounts of mineral-laden soils helped accelerate the maturation process of all marine creatures",
+        "D": "the mixture of minerals and oxygen in aquatic environments resulted in the emergence of harmless algal blooms",
+        "E": "the ecological fluctuations caused many habitats to disappear despite creating favourable conditions for some species"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "144 TEST 27 Life thrived on our planet over 360 million years ago, with the first trees arising on land as fish and invertebrates populated the oceans. However, a succession of mass extinctions resulted in the loss of over half of all Earth’s species. Recent research has demonstrated that the emergence of trees, a key player in Earth’s history, may have influenced the beginning of these events. According to the principal author of a recent study, the development of land plants led to the growth of more intricate root systems that could reach deeper into the ground for water capture. Archaeopteris, an early type of tree similar to modern evergreen trees, grew in clusters or groups that formed primitive forests. Their deep tree roots drained the bedrock of essential minerals, including phosphorus, which subsequently decayed, forming mineral-rich soil. Large quantities of this soil were periodically swept into the seas and lakes, where the abrupt influx of phosphorus caused harmful algal blooms that drained oxygen from the water below. These algal blooms, which abounded in the excess phosphorus, created adverse conditions in aquatic environments with insufficient oxygen for marine life to survive. While trees and their complex root systems played an important role in shaping terrestrial landscapes, they also inadvertently triggered a series of ecological changes that disrupted marine habitats.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_27",
+      "source_question": 15,
+      "source_page": 146,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_23",
+  "title": "Reading Test 23",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_23_q001",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "Police dogs perform amazingly well in forensic tasks, particularly because of their ability to process complex data independently.",
+        "B": "The bond between a police dog and its handler is firmly established through physical training.",
+        "C": "K-9s are specifically selected and trained for tasks that require high sensory perception, precision, and endurance.",
+        "D": "K-9s are predominantly used for public demonstrations and events, showcasing their controlling capabilities.",
+        "E": "Police dogs primarily contribute to the execution of law by intimidating suspects, reducing the need for human intervention."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "120 TEST 23 Police dogs, also known as K-9 units, are specially trained animals that play an indispensable role in modern law enforcement. These animals are chosen for their intelligence, physical strength, and absolute loyalty, with breeds like German Shepherds, Belgian Malinois, and sometimes Labrador Retrievers. Their keen senses, particularly their acute sense of smell, make them invaluable in situations that extend beyond human capabilities. Police dogs perform a wide range of tasks, including detecting dangerous materials, searching for missing persons, apprehending suspects, and assisting in crowd control. They are also trained in evidence recovery, often locating critical items at crime scenes that would otherwise remain undiscovered. Their ability to navigate challenging environments, such as collapsed buildings or dense forests, emphasises their versatility and agility. The training process for these dogs is rigorous, often lasting several months. During this time, they are conditioned to respond to commands under high-pressure scenarios and to work seamlessly with their handlers. A strong bond between the dog and its handler is essential, built on mutual trust, respect, and countless hours of practice. Despite the risks they face in the line of duty, police dogs discharge their responsibilities with remarkable dedication and courage. Truly, K-9 units are irreplaceable allies in the pursuit of justice, embodying the spirit of service and sacrifice.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 1,
+      "source_page": 122,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q002",
+      "type": "single",
+      "question": "It is pointed out in the passage that ----.",
+      "options": {
+        "A": "the training process for police dogs takes a reasonably short amount of time and is not complicated",
+        "B": "Labrador Retrievers are the most common breed used in K-9 units due to their physical strength and agility",
+        "C": "the specific duties assigned to K-9 dogs are determined according to their individual ability to socialise",
+        "D": "it is inevitable that a suspect will be caught when pursued by a trained K-9 dog during an operation",
+        "E": "the sensory capabilities of police dogs are significantly higher than those of human beings in some respects"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "120 TEST 23 Police dogs, also known as K-9 units, are specially trained animals that play an indispensable role in modern law enforcement. These animals are chosen for their intelligence, physical strength, and absolute loyalty, with breeds like German Shepherds, Belgian Malinois, and sometimes Labrador Retrievers. Their keen senses, particularly their acute sense of smell, make them invaluable in situations that extend beyond human capabilities. Police dogs perform a wide range of tasks, including detecting dangerous materials, searching for missing persons, apprehending suspects, and assisting in crowd control. They are also trained in evidence recovery, often locating critical items at crime scenes that would otherwise remain undiscovered. Their ability to navigate challenging environments, such as collapsed buildings or dense forests, emphasises their versatility and agility. The training process for these dogs is rigorous, often lasting several months. During this time, they are conditioned to respond to commands under high-pressure scenarios and to work seamlessly with their handlers. A strong bond between the dog and its handler is essential, built on mutual trust, respect, and countless hours of practice. Despite the risks they face in the line of duty, police dogs discharge their responsibilities with remarkable dedication and courage. Truly, K-9 units are irreplaceable allies in the pursuit of justice, embodying the spirit of service and sacrifice.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 2,
+      "source_page": 122,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q003",
+      "type": "single",
+      "question": "The word ‘discharge’ in the passage is closest in meaning to ----.",
+      "options": {
+        "A": "draw up",
+        "B": "stave off",
+        "C": "stem from",
+        "D": "carry out",
+        "E": "look through"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "120 TEST 23 Police dogs, also known as K-9 units, are specially trained animals that play an indispensable role in modern law enforcement. These animals are chosen for their intelligence, physical strength, and absolute loyalty, with breeds like German Shepherds, Belgian Malinois, and sometimes Labrador Retrievers. Their keen senses, particularly their acute sense of smell, make them invaluable in situations that extend beyond human capabilities. Police dogs perform a wide range of tasks, including detecting dangerous materials, searching for missing persons, apprehending suspects, and assisting in crowd control. They are also trained in evidence recovery, often locating critical items at crime scenes that would otherwise remain undiscovered. Their ability to navigate challenging environments, such as collapsed buildings or dense forests, emphasises their versatility and agility. The training process for these dogs is rigorous, often lasting several months. During this time, they are conditioned to respond to commands under high-pressure scenarios and to work seamlessly with their handlers. A strong bond between the dog and its handler is essential, built on mutual trust, respect, and countless hours of practice. Despite the risks they face in the line of duty, police dogs discharge their responsibilities with remarkable dedication and courage. Truly, K-9 units are irreplaceable allies in the pursuit of justice, embodying the spirit of service and sacrifice.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 3,
+      "source_page": 122,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q004",
+      "type": "single",
+      "question": "Which of the following best describes the function of the Laodicea Ancient Theatre in the 2nd century CE'",
+      "options": {
+        "A": "It was primarily a religious centre, hosting rituals and ceremonies that shaped the cultural identity of the ancient city.",
+        "B": "It served as a powerful symbol of Roman authority, with its grand architecture and capacity to host performances.",
+        "C": "It functioned exclusively as a venue for theatre plays that have a central role in the social dynamics of the city.",
+        "D": "It is an architectural marvel that was employed for activities such as drama, musical performances, and speeches.",
+        "E": "It was a symbol of Laodicea’s aristocracy, mainly used for private gatherings rather than public performances."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "121 TEST 23 Located near the Çürüksu River in present-day Denizli, Türkiye, the Laodicea Ancient Theatre is a remarkable testament to Roman architectural brilliance. It was constructed in the 2nd century CE during the Roman Empire and was central to the social and cultural life of Laodicea. The theatre hosted various events, including theatrical and musical performances besides public speeches, reflecting its multifunctional role in the community. Its intricate design features, such as beautifully carved friezes and columns, showcase the artistic expression of a bustling civic life. The semi-circular structure provides panoramic views of the surrounding area, enhancing the experience for visitors exploring the historical site. Most notably, the theatre’s design reflects an advanced understanding of acoustics, which ensures that sound reaches even the highest tiers of seating with absolute clarity. Today, the Laodicea Ancient Theatre stands as a symbol of the city’s historical significance and cultural vitality. Ongoing restoration efforts aim at preserving its architectural integrity and presenting its artistic splendour to audiences. The presence of the theatre serves as a bridge between ancient cultures and future generations and emphasises the lasting influence of the past on today. It also stands as a powerful reminder of the ingenuity of ancient civilisations, offering valuable insights into their artistic and architectural achievements.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 4,
+      "source_page": 123,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q005",
+      "type": "single",
+      "question": "What feature of the Laodicea Ancient Theatre is emphasised in the passage as crucial'",
+      "options": {
+        "A": "The mastery shown in the building’s ornamentation like carved friezes and columns",
+        "B": "Its clear sound distribution, even to the top sections of the theatre",
+        "C": "The large, open-air stage designed for outdoor performances",
+        "D": "The complex network of passageways and secret entrances",
+        "E": "Its isolated location away from the rest of the city that provides privacy"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "121 TEST 23 Located near the Çürüksu River in present-day Denizli, Türkiye, the Laodicea Ancient Theatre is a remarkable testament to Roman architectural brilliance. It was constructed in the 2nd century CE during the Roman Empire and was central to the social and cultural life of Laodicea. The theatre hosted various events, including theatrical and musical performances besides public speeches, reflecting its multifunctional role in the community. Its intricate design features, such as beautifully carved friezes and columns, showcase the artistic expression of a bustling civic life. The semi-circular structure provides panoramic views of the surrounding area, enhancing the experience for visitors exploring the historical site. Most notably, the theatre’s design reflects an advanced understanding of acoustics, which ensures that sound reaches even the highest tiers of seating with absolute clarity. Today, the Laodicea Ancient Theatre stands as a symbol of the city’s historical significance and cultural vitality. Ongoing restoration efforts aim at preserving its architectural integrity and presenting its artistic splendour to audiences. The presence of the theatre serves as a bridge between ancient cultures and future generations and emphasises the lasting influence of the past on today. It also stands as a powerful reminder of the ingenuity of ancient civilisations, offering valuable insights into their artistic and architectural achievements.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 5,
+      "source_page": 123,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q006",
+      "type": "single",
+      "question": "What can be said about the current status of the Laodicea Ancient Theatre'",
+      "options": {
+        "A": "The acoustic features of the theatre have been lost due to irreversible damage over time.",
+        "B": "The theatre has been fully returned to its original state and is now in perfect condition.",
+        "C": "Work is still being done to conserve and maintain the theatre’s historical features.",
+        "D": "The theatre is now used exclusively for private events and is not available for public viewing.",
+        "E": "The theatre has been completely modernised to cater to contemporary performances and activities."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "121 TEST 23 Located near the Çürüksu River in present-day Denizli, Türkiye, the Laodicea Ancient Theatre is a remarkable testament to Roman architectural brilliance. It was constructed in the 2nd century CE during the Roman Empire and was central to the social and cultural life of Laodicea. The theatre hosted various events, including theatrical and musical performances besides public speeches, reflecting its multifunctional role in the community. Its intricate design features, such as beautifully carved friezes and columns, showcase the artistic expression of a bustling civic life. The semi-circular structure provides panoramic views of the surrounding area, enhancing the experience for visitors exploring the historical site. Most notably, the theatre’s design reflects an advanced understanding of acoustics, which ensures that sound reaches even the highest tiers of seating with absolute clarity. Today, the Laodicea Ancient Theatre stands as a symbol of the city’s historical significance and cultural vitality. Ongoing restoration efforts aim at preserving its architectural integrity and presenting its artistic splendour to audiences. The presence of the theatre serves as a bridge between ancient cultures and future generations and emphasises the lasting influence of the past on today. It also stands as a powerful reminder of the ingenuity of ancient civilisations, offering valuable insights into their artistic and architectural achievements.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 6,
+      "source_page": 123,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q007",
+      "type": "single",
+      "question": "One can conclude from the passage that ----.",
+      "options": {
+        "A": "hygge’s emphasis on simplicity and mindfulness has made it challenging for people accustomed to fast-paced lifestyles",
+        "B": "the increased attention to hygge worldwide has completely shifted its focus towards consumerism, losing its original intent",
+        "C": "hygge has not extended to areas like interior design and remains confined to its original cultural context",
+        "D": "despite its growing popularity, hygge has largely remained confined to Danish traditions, failing to significantly influence global lifestyles",
+        "E": "the globalisation of hygge has transformed it into a product for profit, which some critics view negatively"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "122 Hygge is a concept that has gained global attention as a remedy for the stresses of modern life. Rooted in creating a sense of cosiness and well-being, it emphasises the importance of simplicity and mindfulness. Originating in Denmark, a country frequently ranked among the happiest in the world, hygge encourages people to prioritise experiences that foster togetherness and tranquillity. This philosophy aligns with a strong focus on work-life balance and communal living. At its core, hygge is about enjoying the present moment, whether through sharing a meal with loved ones, reading a good book, or relaxing in a softly lit room. Beyond its cultural origins, hygge has grown into an international movement, influencing lifestyle trends, interior design, and even approaches to mental well-being. It invites individuals to embrace imperfection and find joy in simplicity, offering an alternative to the pressures of materialism and constant busyness. While critics argue that its global commercialisation reduces hygge to a marketable trend, others believe its principles are still meaningful and impactful for many people all around the world. Consequently, as the world grows more chaotic, hygge reminds us of the importance of grounding ourselves in life’s simplest and most meaningful joys.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 7,
+      "source_page": 124,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q008",
+      "type": "single",
+      "question": "Based on the information given in the passage, which of the following activities could be an example of the concept of hygge'",
+      "options": {
+        "A": "Hosting a grand event with sophisticated decor and meticulous preparations",
+        "B": "Going for a stroll in the park while listening to the birds sing",
+        "C": "Rushing through a busy schedule to meet multiple deadlines",
+        "D": "Furnishing a home with pricey items to impress guests",
+        "E": "Shopping for elegant goods to enhance personal prestige"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "122 Hygge is a concept that has gained global attention as a remedy for the stresses of modern life. Rooted in creating a sense of cosiness and well-being, it emphasises the importance of simplicity and mindfulness. Originating in Denmark, a country frequently ranked among the happiest in the world, hygge encourages people to prioritise experiences that foster togetherness and tranquillity. This philosophy aligns with a strong focus on work-life balance and communal living. At its core, hygge is about enjoying the present moment, whether through sharing a meal with loved ones, reading a good book, or relaxing in a softly lit room. Beyond its cultural origins, hygge has grown into an international movement, influencing lifestyle trends, interior design, and even approaches to mental well-being. It invites individuals to embrace imperfection and find joy in simplicity, offering an alternative to the pressures of materialism and constant busyness. While critics argue that its global commercialisation reduces hygge to a marketable trend, others believe its principles are still meaningful and impactful for many people all around the world. Consequently, as the world grows more chaotic, hygge reminds us of the importance of grounding ourselves in life’s simplest and most meaningful joys.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 8,
+      "source_page": 124,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q009",
+      "type": "single",
+      "question": "What is the author’s attitude towards hygge'",
+      "options": {
+        "A": "Appreciative",
+        "B": "Neutral",
+        "C": "Sceptical",
+        "D": "Critical",
+        "E": "Dismissive"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "122 Hygge is a concept that has gained global attention as a remedy for the stresses of modern life. Rooted in creating a sense of cosiness and well-being, it emphasises the importance of simplicity and mindfulness. Originating in Denmark, a country frequently ranked among the happiest in the world, hygge encourages people to prioritise experiences that foster togetherness and tranquillity. This philosophy aligns with a strong focus on work-life balance and communal living. At its core, hygge is about enjoying the present moment, whether through sharing a meal with loved ones, reading a good book, or relaxing in a softly lit room. Beyond its cultural origins, hygge has grown into an international movement, influencing lifestyle trends, interior design, and even approaches to mental well-being. It invites individuals to embrace imperfection and find joy in simplicity, offering an alternative to the pressures of materialism and constant busyness. While critics argue that its global commercialisation reduces hygge to a marketable trend, others believe its principles are still meaningful and impactful for many people all around the world. Consequently, as the world grows more chaotic, hygge reminds us of the importance of grounding ourselves in life’s simplest and most meaningful joys.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 9,
+      "source_page": 124,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q010",
+      "type": "single",
+      "question": "It is pointed out in the passage that ----.",
+      "options": {
+        "A": "those interested in panda caretaking do not have to possess a veterinary background to handle medical care for pandas",
+        "B": "the main duties of the job include only feeding and cleaning the pandas without involvement in monitoring them",
+        "C": "China is the only country where panda nanny positions are available for those interested in this career",
+        "D": "physical strength and patience are essential traits for the job, as pandas need constant care and can be difficult to grip",
+        "E": "conservation efforts for pandas primarily involve relocating them to wildlife sanctuaries, with little focus on their natural habitat"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "123 A panda nanny is a specialised caretaker responsible for the well-being of giant pandas, ensuring their comfort and health in conservation centres, wildlife sanctuaries, and other facilities dedicated to the care and protection of pandas. Panda caregivers primarily work in China, home to the largest population of giant pandas, although the same job opportunities are available in other countries. To become a panda nanny, one typically needs a degree in zoology, biology, or animal science, along with relevant experience in animal care, particularly with large animals. It is also essential to have a deep passion for wildlife conservation. Since pandas can weigh over a hundred kilogrammes and need constant care, the job is physically demanding, requiring strong stamina and resilience. The daily responsibilities of a panda nanny include feeding the pandas with a specific diet, which mainly consists of bamboo, cleaning their enclosures, and monitoring their physical and behavioural health. Nannies must also track the pandas’ reproductive cycles to guarantee that they receive the proper care for successful breeding. These tasks are crucial, as pandas are unable to survive independently in the wild due to habitat loss or other environmental challenges. Additionally, nannies must exhibit patience and a calm demeanour because pandas are shy creatures and need gentle handling. In conclusion, being a panda nanny is a rare but vital role, and it offers the opportunity to contribute to the protection of one of the world’s most iconic species.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 10,
+      "source_page": 125,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q011",
+      "type": "single",
+      "question": "It can be understood from the passage that pandas ----.",
+      "options": {
+        "A": "are dependent on human intervention to meet their vital requirements since their natural habitat is limited",
+        "B": "require minimal upkeep despite their size, as their dietary and health needs are inherently simple and easy to manage in any context",
+        "C": "are naturally inclined to interact with humans, making them highly approachable animals with minimal stress",
+        "D": "reproduce effortlessly in zoos; thus, human oversight is unnecessary for the continuity of their population",
+        "E": "exhibit remarkable adaptability to diverse surroundings, thriving both in their habitats and captivity without specialised care"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "123 A panda nanny is a specialised caretaker responsible for the well-being of giant pandas, ensuring their comfort and health in conservation centres, wildlife sanctuaries, and other facilities dedicated to the care and protection of pandas. Panda caregivers primarily work in China, home to the largest population of giant pandas, although the same job opportunities are available in other countries. To become a panda nanny, one typically needs a degree in zoology, biology, or animal science, along with relevant experience in animal care, particularly with large animals. It is also essential to have a deep passion for wildlife conservation. Since pandas can weigh over a hundred kilogrammes and need constant care, the job is physically demanding, requiring strong stamina and resilience. The daily responsibilities of a panda nanny include feeding the pandas with a specific diet, which mainly consists of bamboo, cleaning their enclosures, and monitoring their physical and behavioural health. Nannies must also track the pandas’ reproductive cycles to guarantee that they receive the proper care for successful breeding. These tasks are crucial, as pandas are unable to survive independently in the wild due to habitat loss or other environmental challenges. Additionally, nannies must exhibit patience and a calm demeanour because pandas are shy creatures and need gentle handling. In conclusion, being a panda nanny is a rare but vital role, and it offers the opportunity to contribute to the protection of one of the world’s most iconic species.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 11,
+      "source_page": 125,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q012",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "The Role of Nannies: Ensuring Conservation of a Vulnerable Species",
+        "B": "Preserving Pandas: The Responsibilities and Challenges of Panda Nannies",
+        "C": "A Panda Caretaker: An Overtly Simple Job in Animal Care",
+        "D": "A Day of a Panda Caretaker: Working for Pandas in Captivity",
+        "E": "Pandas in the Wild: A Journey Through Their Natural Habitat"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "123 A panda nanny is a specialised caretaker responsible for the well-being of giant pandas, ensuring their comfort and health in conservation centres, wildlife sanctuaries, and other facilities dedicated to the care and protection of pandas. Panda caregivers primarily work in China, home to the largest population of giant pandas, although the same job opportunities are available in other countries. To become a panda nanny, one typically needs a degree in zoology, biology, or animal science, along with relevant experience in animal care, particularly with large animals. It is also essential to have a deep passion for wildlife conservation. Since pandas can weigh over a hundred kilogrammes and need constant care, the job is physically demanding, requiring strong stamina and resilience. The daily responsibilities of a panda nanny include feeding the pandas with a specific diet, which mainly consists of bamboo, cleaning their enclosures, and monitoring their physical and behavioural health. Nannies must also track the pandas’ reproductive cycles to guarantee that they receive the proper care for successful breeding. These tasks are crucial, as pandas are unable to survive independently in the wild due to habitat loss or other environmental challenges. Additionally, nannies must exhibit patience and a calm demeanour because pandas are shy creatures and need gentle handling. In conclusion, being a panda nanny is a rare but vital role, and it offers the opportunity to contribute to the protection of one of the world’s most iconic species.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 12,
+      "source_page": 125,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q013",
+      "type": "single",
+      "question": "According to the passage, which of the following is not true'",
+      "options": {
+        "A": "Nails with a pinkish look generally reflect proper blood flow throughout the body and sufficient nutrient intake.",
+        "B": "The presence of spoon nails that are in a concave shape is a condition that might be attributed to cardiac issues.",
+        "C": "Anomalies in the rate at which nails grow may suggest a problem connected with thyroid hormones.",
+        "D": "One of the most common symptoms of fungal infections is a change in the colour of the nails, such as yellowing.",
+        "E": "Noticeable changes in nail appearance, such as having longitudinal striations, are often signs of anaemia."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "124 TEST 23 Nails are more than just an aesthetic feature; they serve as an important indicator of one’s general well-being. Changes in their appearance, texture, or colour could be early warning signs of various health issues. For example, nails that appear pale or have a whitish hue could suggest anaemia, liver disease, or a lack of sufficient circulation. Yellowing nails are commonly associated with fungal infections but can also indicate more serious conditions such as diabetes, lung diseases, or thyroid disorders. A common condition called ‘spoon nails’—where the nails become concave, curving downwards—is frequently indicative of iron deficiency anaemia, as well as heart disease or hypothyroidism. Another concerning sign is the presence of vertical ridges, also known as ‘longitudinal striations’. While they simply indicate the natural ageing process, these ridges can sometimes be linked to malnutrition or stress. Additionally, nails that grow abnormally fast or slow may be a sign of thyroid dysfunction. Healthy nails should ideally be smooth, without discolouration or spots, and exhibit a consistent pinkish hue, reflecting good circulation and adequate nourishment. They also indicate a well-functioning body with the absence of signs of stress, infection, or chronic ailments. Therefore, regular monitoring of nail health can be an invaluable tool for recognising potential health issues at an early stage and for prompt medical intervention and prevention.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 13,
+      "source_page": 126,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q014",
+      "type": "single",
+      "question": "Which can be inferred from the passage'",
+      "options": {
+        "A": "Discolouration or structural deterioration of the nails might be the root cause of a broad range of health issues.",
+        "B": "Many people are unaware that colour or structural changes in their nails are indicators of certain ailments.",
+        "C": "The condition of nails is entirely related to lifestyle choices, such as diet, rather than medical conditions.",
+        "D": "Stress can cause some structural changes in the body, potentially leading to serious health problems.",
+        "E": "Temporary changes in nails result in permanent conditions, even if the underlying health issue is resolved."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "124 TEST 23 Nails are more than just an aesthetic feature; they serve as an important indicator of one’s general well-being. Changes in their appearance, texture, or colour could be early warning signs of various health issues. For example, nails that appear pale or have a whitish hue could suggest anaemia, liver disease, or a lack of sufficient circulation. Yellowing nails are commonly associated with fungal infections but can also indicate more serious conditions such as diabetes, lung diseases, or thyroid disorders. A common condition called ‘spoon nails’—where the nails become concave, curving downwards—is frequently indicative of iron deficiency anaemia, as well as heart disease or hypothyroidism. Another concerning sign is the presence of vertical ridges, also known as ‘longitudinal striations’. While they simply indicate the natural ageing process, these ridges can sometimes be linked to malnutrition or stress. Additionally, nails that grow abnormally fast or slow may be a sign of thyroid dysfunction. Healthy nails should ideally be smooth, without discolouration or spots, and exhibit a consistent pinkish hue, reflecting good circulation and adequate nourishment. They also indicate a well-functioning body with the absence of signs of stress, infection, or chronic ailments. Therefore, regular monitoring of nail health can be an invaluable tool for recognising potential health issues at an early stage and for prompt medical intervention and prevention.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 14,
+      "source_page": 126,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_23_q015",
+      "type": "single",
+      "question": "What is the main purpose of the author in this passage'",
+      "options": {
+        "A": "To explain the relationship between the condition of nails and early detection of underlying health issues",
+        "B": "To provide a detailed guide on how to maintain aesthetically pleasing nails",
+        "C": "To illustrate the process of nail growth and the impact of external factors on it",
+        "D": "To advocate for the use of specific treatments to address nail discolouration and texture changes",
+        "E": "To highlight the importance of regular nail care practices for improving nail strength and overall nail health"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "124 TEST 23 Nails are more than just an aesthetic feature; they serve as an important indicator of one’s general well-being. Changes in their appearance, texture, or colour could be early warning signs of various health issues. For example, nails that appear pale or have a whitish hue could suggest anaemia, liver disease, or a lack of sufficient circulation. Yellowing nails are commonly associated with fungal infections but can also indicate more serious conditions such as diabetes, lung diseases, or thyroid disorders. A common condition called ‘spoon nails’—where the nails become concave, curving downwards—is frequently indicative of iron deficiency anaemia, as well as heart disease or hypothyroidism. Another concerning sign is the presence of vertical ridges, also known as ‘longitudinal striations’. While they simply indicate the natural ageing process, these ridges can sometimes be linked to malnutrition or stress. Additionally, nails that grow abnormally fast or slow may be a sign of thyroid dysfunction. Healthy nails should ideally be smooth, without discolouration or spots, and exhibit a consistent pinkish hue, reflecting good circulation and adequate nourishment. They also indicate a well-functioning body with the absence of signs of stress, infection, or chronic ailments. Therefore, regular monitoring of nail health can be an invaluable tool for recognising potential health issues at an early stage and for prompt medical intervention and prevention.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_23",
+      "source_question": 15,
+      "source_page": 126,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

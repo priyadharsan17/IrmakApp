@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_25",
+  "title": "Reading Test 25",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_25_q001",
+      "type": "single",
+      "question": "Which of the following situations best illustrates the underlined expression ‘shedding crocodile tears’'",
+      "options": {
+        "A": "A classmate pretending to be happy about another’s excellent exam results but secretly feels envy",
+        "B": "A manager praising teamwork during a meeting but taking all the credit for a successful project afterwards",
+        "C": "A celebrity expressing concern for environmental issues but frequently flying on private jets for personal trips",
+        "D": "A neighbour offering to take care of a friend’s plants while they are away but forgetting to water them",
+        "E": "A person promising to help a friend with their work but making excuses and avoiding it when the time comes"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "130 TEST 25 You have probably heard the expression ‘shedding crocodile tears’. But have you ever wondered what it truly means or where it comes from' In everyday language, the expression is typically used to describe a situation where someone shows insincere emotions, especially fake sorrow. Historically, the origin of this phrase can be traced back to an ancient myth about crocodiles. It was once believed that crocodiles shed tears while consuming their prey, creating the false impression of regret. This notion can be found in various cultural and historical references. In the 14th century, for example, Sir John Mandeville’s travel accounts popularised the idea in Europe, describing crocodiles weeping to attract their victims or expressing false grief. However, science provides a different explanation for this. Crocodiles do, in fact, produce tears, but not because they feel anything. In a study conducted in Florida, scientists observed caimans—a close relative of crocodiles—as they were feeding and noticed that some animals appeared to weep during their meals. The researchers suggested that this could happen because warm air, forced through the sinuses while eating, stimulates the tear glands and causes fluid to be released into the eyes. In conclusion, science shows that the weeping associated with crocodiles during feeding may be a natural, physical reaction rather than a display of emotion.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 1,
+      "source_page": 132,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q002",
+      "type": "single",
+      "question": "Which could be understood from the passage'",
+      "options": {
+        "A": "The metaphoric meaning of ‘shedding crocodile tears’ holds a distinct interpretation in different cultures.",
+        "B": "Scientific revelations are insufficient to clarify why crocodiles appear to cry while eating.",
+        "C": "In addition to extreme emotional distress, crocodiles can also activate their tear glands to attract their prey.",
+        "D": "The commonly known myth about crocodile tears finds its roots exclusively in old European literature.",
+        "E": "Caimans may have been chosen for the study due to their shared characteristics with crocodiles."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "130 TEST 25 You have probably heard the expression ‘shedding crocodile tears’. But have you ever wondered what it truly means or where it comes from' In everyday language, the expression is typically used to describe a situation where someone shows insincere emotions, especially fake sorrow. Historically, the origin of this phrase can be traced back to an ancient myth about crocodiles. It was once believed that crocodiles shed tears while consuming their prey, creating the false impression of regret. This notion can be found in various cultural and historical references. In the 14th century, for example, Sir John Mandeville’s travel accounts popularised the idea in Europe, describing crocodiles weeping to attract their victims or expressing false grief. However, science provides a different explanation for this. Crocodiles do, in fact, produce tears, but not because they feel anything. In a study conducted in Florida, scientists observed caimans—a close relative of crocodiles—as they were feeding and noticed that some animals appeared to weep during their meals. The researchers suggested that this could happen because warm air, forced through the sinuses while eating, stimulates the tear glands and causes fluid to be released into the eyes. In conclusion, science shows that the weeping associated with crocodiles during feeding may be a natural, physical reaction rather than a display of emotion.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 2,
+      "source_page": 132,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q003",
+      "type": "single",
+      "question": "The author’s primary purpose is to ----.",
+      "options": {
+        "A": "highlight the scientific perspective on the meaning of ‘shedding crocodile tears’",
+        "B": "explore the potential physiological and emotional causes behind crocodiles weeping upon feeding",
+        "C": "analyse the popular misconceptions about crocodiles and the saying ‘shedding crocodile tears’ with a historical approach",
+        "D": "explain the phrase ‘shedding crocodile tears’ by linking its mythological roots to scientific findings",
+        "E": "demonstrate how humans and certain species of crocodiles react similarly to specific sensory stimuli"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "130 TEST 25 You have probably heard the expression ‘shedding crocodile tears’. But have you ever wondered what it truly means or where it comes from' In everyday language, the expression is typically used to describe a situation where someone shows insincere emotions, especially fake sorrow. Historically, the origin of this phrase can be traced back to an ancient myth about crocodiles. It was once believed that crocodiles shed tears while consuming their prey, creating the false impression of regret. This notion can be found in various cultural and historical references. In the 14th century, for example, Sir John Mandeville’s travel accounts popularised the idea in Europe, describing crocodiles weeping to attract their victims or expressing false grief. However, science provides a different explanation for this. Crocodiles do, in fact, produce tears, but not because they feel anything. In a study conducted in Florida, scientists observed caimans—a close relative of crocodiles—as they were feeding and noticed that some animals appeared to weep during their meals. The researchers suggested that this could happen because warm air, forced through the sinuses while eating, stimulates the tear glands and causes fluid to be released into the eyes. In conclusion, science shows that the weeping associated with crocodiles during feeding may be a natural, physical reaction rather than a display of emotion.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 3,
+      "source_page": 132,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q004",
+      "type": "single",
+      "question": "Which of the following can be said about the ‘human books’'",
+      "options": {
+        "A": "They can be invaluable tools to open new horizons for participants and help them strengthen their empathy skills.",
+        "B": "They generally come from diverse socioeconomic backgrounds, persuading readers to change their opinions.",
+        "C": "They serve as live resources in traditional libraries by offering unique perspectives that cannot be found in physical books.",
+        "D": "They must have proficient storytelling techniques in order to successfully convey their experiences to readers.",
+        "E": "They inspire people to look out for books that will lead them to a deeper understanding of the world around them."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "131 TEST 25 The Human Library is a global organisation that aims to embrace diversity through personal storytelling to create more inclusive and cohesive communities across cultural, religious, social, and ethnic differences. Founded in Denmark in 2000, it is currently active in over 80 countries. The concept replaces traditional books with ‘human books’—predominantly the individuals who challenge a stereotype, sharing their lived experiences and engaging in thought-provoking conversations with ‘readers’. Participants can ‘borrow’ a person—such as a refugee or a visually impaired individual—and ask questions to better understand their stories and perspectives within the safe space created by open dialogue and mutual respect. Although it is similar to a conventional library with readers, librarians, and catalogues, the Human Library is not permanent; instead, it mainly takes the form of events. Apart from its role in promoting social integration, it has also found practical applications in both educational and professional settings. For instance, a collaboration with the University of Glasgow encourages medical students to interact with human books to learn the skills needed as future doctors. To summarise, by providing a comfortable environment for constructive dialogue, the Human Library seeks to break down prejudices and nurture a collective sense of shared humanity.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 4,
+      "source_page": 133,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q005",
+      "type": "single",
+      "question": "It is clearly pointed out in the passage that the Human Library ----.",
+      "options": {
+        "A": "establishes voluntary partnerships specifically with higher education institutions across the world",
+        "B": "largely operates on a temporary basis rather than sustaining its activities on fixed occasions",
+        "C": "creates a catalogue to store detailed records of all its human books for future reference",
+        "D": "employs paid professionals to guide university students to gain practical insights through direct interaction",
+        "E": "condemns all sorts of discrimination while manipulating participants to adopt a certain viewpoint"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "131 TEST 25 The Human Library is a global organisation that aims to embrace diversity through personal storytelling to create more inclusive and cohesive communities across cultural, religious, social, and ethnic differences. Founded in Denmark in 2000, it is currently active in over 80 countries. The concept replaces traditional books with ‘human books’—predominantly the individuals who challenge a stereotype, sharing their lived experiences and engaging in thought-provoking conversations with ‘readers’. Participants can ‘borrow’ a person—such as a refugee or a visually impaired individual—and ask questions to better understand their stories and perspectives within the safe space created by open dialogue and mutual respect. Although it is similar to a conventional library with readers, librarians, and catalogues, the Human Library is not permanent; instead, it mainly takes the form of events. Apart from its role in promoting social integration, it has also found practical applications in both educational and professional settings. For instance, a collaboration with the University of Glasgow encourages medical students to interact with human books to learn the skills needed as future doctors. To summarise, by providing a comfortable environment for constructive dialogue, the Human Library seeks to break down prejudices and nurture a collective sense of shared humanity.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 5,
+      "source_page": 133,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q006",
+      "type": "single",
+      "question": "Which of the following sayings most appropriately reflects the philosophy of the Human Library Organisation'",
+      "options": {
+        "A": "If you don’t like to read, you haven’t found the right book.",
+        "B": "Drop by drop, you break the rock.",
+        "C": "A room without books is like a body without a soul.",
+        "D": "Actions speak louder than words.",
+        "E": "You can’t judge a book by its cover."
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "131 TEST 25 The Human Library is a global organisation that aims to embrace diversity through personal storytelling to create more inclusive and cohesive communities across cultural, religious, social, and ethnic differences. Founded in Denmark in 2000, it is currently active in over 80 countries. The concept replaces traditional books with ‘human books’—predominantly the individuals who challenge a stereotype, sharing their lived experiences and engaging in thought-provoking conversations with ‘readers’. Participants can ‘borrow’ a person—such as a refugee or a visually impaired individual—and ask questions to better understand their stories and perspectives within the safe space created by open dialogue and mutual respect. Although it is similar to a conventional library with readers, librarians, and catalogues, the Human Library is not permanent; instead, it mainly takes the form of events. Apart from its role in promoting social integration, it has also found practical applications in both educational and professional settings. For instance, a collaboration with the University of Glasgow encourages medical students to interact with human books to learn the skills needed as future doctors. To summarise, by providing a comfortable environment for constructive dialogue, the Human Library seeks to break down prejudices and nurture a collective sense of shared humanity.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 6,
+      "source_page": 133,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q007",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "The basic idea behind biomimicry is to replicate the behaviours of animals.",
+        "B": "Plants can be an inspiration for experts to develop water-saving solutions.",
+        "C": "Lotus leaves could be used to remove water and paint stains on glass surfaces.",
+        "D": "Termite mounds’ capability to create energy may come from the heat they generate.",
+        "E": "Shark skin has attracted the producers’ attention owing to its natural waterproof properties."
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "132 Biomimicry, the science of studying nature’s designs and processes to solve human problems, has become a growing field of innovation. It involves observing and imitating living organisms through reverse engineering to create original products and technologies in countless industries. For instance, the design of aeroplane wings has been influenced by the shape and formation of bird wings, allowing for greater aerodynamics and fuel efficiency. Similarly, high-performance swimsuits used by professional athletes are modelled after the texture of shark skin, which reduces drag and helps swimmers move faster through the water. Another fascinating example is the advent of self-cleaning surfaces, such as paint or glass, which mimic the lotus leaf’s ability to keep away water and dirt. Biomimicry is not just about copying nature but also about learning how to create sustainable and efficient designs in response to today’s deteriorating environmental conditions. For example, engineers are exploring how termite mounds regulate temperature to design energy-efficient buildings. Likewise, researchers are analysing the structure of certain plant roots, which can absorb and filter water effectively, to build systems that reduce water waste and improve irrigation practices in arid regions. To sum up, biomimicry proves that looking at the natural world can lead to remarkable advancements that benefit society.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 7,
+      "source_page": 134,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q008",
+      "type": "single",
+      "question": "What can be inferred from the passage about the potential of biomimicry'",
+      "options": {
+        "A": "It may increase dependence on technology while shifting focus away from global concerns.",
+        "B": "Due to the technical difficulties, biomimicry might be less prevalent than expected in the future.",
+        "C": "It is likely to contribute to many more creative approaches to addressing ecological issues.",
+        "D": "Conventional farming practices will be completely replaced by biomimicry techniques.",
+        "E": "It has the ability to solve almost all environmental problems without human intervention."
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "132 Biomimicry, the science of studying nature’s designs and processes to solve human problems, has become a growing field of innovation. It involves observing and imitating living organisms through reverse engineering to create original products and technologies in countless industries. For instance, the design of aeroplane wings has been influenced by the shape and formation of bird wings, allowing for greater aerodynamics and fuel efficiency. Similarly, high-performance swimsuits used by professional athletes are modelled after the texture of shark skin, which reduces drag and helps swimmers move faster through the water. Another fascinating example is the advent of self-cleaning surfaces, such as paint or glass, which mimic the lotus leaf’s ability to keep away water and dirt. Biomimicry is not just about copying nature but also about learning how to create sustainable and efficient designs in response to today’s deteriorating environmental conditions. For example, engineers are exploring how termite mounds regulate temperature to design energy-efficient buildings. Likewise, researchers are analysing the structure of certain plant roots, which can absorb and filter water effectively, to build systems that reduce water waste and improve irrigation practices in arid regions. To sum up, biomimicry proves that looking at the natural world can lead to remarkable advancements that benefit society.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 8,
+      "source_page": 134,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q009",
+      "type": "single",
+      "question": "What is the primary purpose of the author'",
+      "options": {
+        "A": "To argue that biomimicry is a superior alternative to traditional engineering methods",
+        "B": "To discuss the disadvantages of relying solely on biomimicry in innovation",
+        "C": "To compare the efficiency of natural designs with human-made ones",
+        "D": "To illustrate how nature affects technological and scientific developments",
+        "E": "To explain how biomimicry can be applied in a specific area, such as aviation"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "132 Biomimicry, the science of studying nature’s designs and processes to solve human problems, has become a growing field of innovation. It involves observing and imitating living organisms through reverse engineering to create original products and technologies in countless industries. For instance, the design of aeroplane wings has been influenced by the shape and formation of bird wings, allowing for greater aerodynamics and fuel efficiency. Similarly, high-performance swimsuits used by professional athletes are modelled after the texture of shark skin, which reduces drag and helps swimmers move faster through the water. Another fascinating example is the advent of self-cleaning surfaces, such as paint or glass, which mimic the lotus leaf’s ability to keep away water and dirt. Biomimicry is not just about copying nature but also about learning how to create sustainable and efficient designs in response to today’s deteriorating environmental conditions. For example, engineers are exploring how termite mounds regulate temperature to design energy-efficient buildings. Likewise, researchers are analysing the structure of certain plant roots, which can absorb and filter water effectively, to build systems that reduce water waste and improve irrigation practices in arid regions. To sum up, biomimicry proves that looking at the natural world can lead to remarkable advancements that benefit society.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 9,
+      "source_page": 134,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q010",
+      "type": "single",
+      "question": "Which of the following is true about handedness'",
+      "options": {
+        "A": "Right-handed individuals exhibit a more symmetrical brain structure than left-handed ones.",
+        "B": "Ultrasound images can demonstrate which hand will be preferred by a person long before birth.",
+        "C": "A substantial portion of the population is able to skillfully use both hands, easily switching between hands for any task.",
+        "D": "The inclination to favour one hand commonly develops at a young age and persists consistently into adulthood.",
+        "E": "The most prevalent hypothesis about handedness is that it is entirely a learnt behaviour acquired through cultural practices."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "133 TEST 25 Handedness, the tendency to prefer one hand over the other, is a characteristic that varies across individuals and is often defined by the hand one uses for writing. About 85–90% of people are right-handed, while around 10–15% are left-handed, and a very small percentage are ambidextrous—able to use both hands equally well. The hand preference typically emerges in early childhood and remains stable throughout a person’s life. Scientists suggest that a combination of biological, genetic, environmental, and social factors could influence handedness. It is thought to be closely tied to brain lateralisation, a process in which each hemisphere of the brain regulates movement on the opposite side of the body. Additionally, recent research indicates that up to 40 genes may contribute to this trait, potentially causing the right-left asymmetry in the body. Environmental factors can also play a significant role. For example, prenatal conditions, such as synthetic hormone exposure in the foetus, may impact brain development and hand preference. Another theory argues that ultrasound screenings during pregnancy could affect the dominant hand, potentially leading to higher rates of left-handed children. Moreover, it can also be determined by cultural norms; certain societies discourage or deem the use of the left hand inappropriate in specific social settings. In short, handedness can be the result of the complex interaction of various elements that collectively determine an individual’s preferential use of one hand.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 10,
+      "source_page": 135,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q011",
+      "type": "single",
+      "question": "One can understand from the passage that ----.",
+      "options": {
+        "A": "the left hemisphere of the brain is probably less involved in controlling the left hand",
+        "B": "more than 40 genes were previously believed to influence handedness, pointing to a strong genetic determination",
+        "C": "mental processes and handedness should be considered as completely independent phenomena",
+        "D": "the use of the right hand is always encouraged by society without any negative connotations or restrictions",
+        "E": "by merely looking at the hand a person uses for writing, it is impossible to tell their overall hand preference"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "133 TEST 25 Handedness, the tendency to prefer one hand over the other, is a characteristic that varies across individuals and is often defined by the hand one uses for writing. About 85–90% of people are right-handed, while around 10–15% are left-handed, and a very small percentage are ambidextrous—able to use both hands equally well. The hand preference typically emerges in early childhood and remains stable throughout a person’s life. Scientists suggest that a combination of biological, genetic, environmental, and social factors could influence handedness. It is thought to be closely tied to brain lateralisation, a process in which each hemisphere of the brain regulates movement on the opposite side of the body. Additionally, recent research indicates that up to 40 genes may contribute to this trait, potentially causing the right-left asymmetry in the body. Environmental factors can also play a significant role. For example, prenatal conditions, such as synthetic hormone exposure in the foetus, may impact brain development and hand preference. Another theory argues that ultrasound screenings during pregnancy could affect the dominant hand, potentially leading to higher rates of left-handed children. Moreover, it can also be determined by cultural norms; certain societies discourage or deem the use of the left hand inappropriate in specific social settings. In short, handedness can be the result of the complex interaction of various elements that collectively determine an individual’s preferential use of one hand.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 11,
+      "source_page": 135,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q012",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "The Cultural and Environmental Forces Shaping Handedness",
+        "B": "Unravelling the Mystery: Do Prenatal Factors Determine Handedness'",
+        "C": "Understanding Handedness: A Multifaceted Trait Beyond Genetics",
+        "D": "The Biological Foundations of Handedness: A Complex Interaction",
+        "E": "The Role of Neuroscience on the Hand Preference"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "133 TEST 25 Handedness, the tendency to prefer one hand over the other, is a characteristic that varies across individuals and is often defined by the hand one uses for writing. About 85–90% of people are right-handed, while around 10–15% are left-handed, and a very small percentage are ambidextrous—able to use both hands equally well. The hand preference typically emerges in early childhood and remains stable throughout a person’s life. Scientists suggest that a combination of biological, genetic, environmental, and social factors could influence handedness. It is thought to be closely tied to brain lateralisation, a process in which each hemisphere of the brain regulates movement on the opposite side of the body. Additionally, recent research indicates that up to 40 genes may contribute to this trait, potentially causing the right-left asymmetry in the body. Environmental factors can also play a significant role. For example, prenatal conditions, such as synthetic hormone exposure in the foetus, may impact brain development and hand preference. Another theory argues that ultrasound screenings during pregnancy could affect the dominant hand, potentially leading to higher rates of left-handed children. Moreover, it can also be determined by cultural norms; certain societies discourage or deem the use of the left hand inappropriate in specific social settings. In short, handedness can be the result of the complex interaction of various elements that collectively determine an individual’s preferential use of one hand.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 12,
+      "source_page": 135,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q013",
+      "type": "single",
+      "question": "The underlined word ‘attuned’ in the passage is closest in meaning to ----.",
+      "options": {
+        "A": "held",
+        "B": "set",
+        "C": "faded",
+        "D": "led",
+        "E": "bent"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "134 TEST 25 The circadian rhythm, an intrinsic 24-hour cycle, governs many physiological processes, aligning them with the natural progression of day and night. This internal clock, deeply attuned to sunlight, is pivotal in maintaining optimal health by regulating hormone secretion, sleep patterns, and energy levels. One of the key ways in which the circadian rhythm is influenced by sunlight is through its interaction with multiple wavelengths of light within the visible light spectrum. Blue light, for instance, is characterised by its relatively short wavelength and has the strongest impact on the circadian rhythm. Abundant in the early morning sunlight, it helps signal the brain’s master clock to adjust the body’s internal rhythms accordingly. Exposure to blue light stimulates the release of cortisol, a hormone necessary for alertness and energy mobilisation, supporting a state of wakefulness. As the day progresses and evening approaches, blue light diminishes, and red light becomes more prominent with its longer wavelength. At this time of the day, melatonin—a critical hormone that regulates sleep-wake cycles—begins to rise, facilitating the onset of sleep. Additionally, studies indicate that other hormones, such as insulin and growth hormone, follow circadian patterns as well. Insulin sensitivity peaks in the morning, making it an ideal time for carbohydrate-rich meals in healthy individuals, whereas growth hormone is primarily released during deep sleep at night, supporting tissue and muscle repair. Taking all of this into account, exposure to natural light and darkness is essential for having a well-synchronised circadian rhythm.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 13,
+      "source_page": 136,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q014",
+      "type": "single",
+      "question": "It can be inferred from the passage that ----.",
+      "options": {
+        "A": "living in a well-lit home that receives ample sunlight can increase melatonin production, potentially preventing sleep disorders like insomnia",
+        "B": "the more the wavelength of light increases, the more powerful its effect on the circadian rhythm becomes",
+        "C": "knowing how the circadian rhythm works enables one to determine the optimal times during the day for consuming certain foods",
+        "D": "growth hormone can be secreted throughout the entire day as long as sleep occurs in complete darkness",
+        "E": "light consists of two wavelengths, each activating a different hormone, thereby influencing many biological functions"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "134 TEST 25 The circadian rhythm, an intrinsic 24-hour cycle, governs many physiological processes, aligning them with the natural progression of day and night. This internal clock, deeply attuned to sunlight, is pivotal in maintaining optimal health by regulating hormone secretion, sleep patterns, and energy levels. One of the key ways in which the circadian rhythm is influenced by sunlight is through its interaction with multiple wavelengths of light within the visible light spectrum. Blue light, for instance, is characterised by its relatively short wavelength and has the strongest impact on the circadian rhythm. Abundant in the early morning sunlight, it helps signal the brain’s master clock to adjust the body’s internal rhythms accordingly. Exposure to blue light stimulates the release of cortisol, a hormone necessary for alertness and energy mobilisation, supporting a state of wakefulness. As the day progresses and evening approaches, blue light diminishes, and red light becomes more prominent with its longer wavelength. At this time of the day, melatonin—a critical hormone that regulates sleep-wake cycles—begins to rise, facilitating the onset of sleep. Additionally, studies indicate that other hormones, such as insulin and growth hormone, follow circadian patterns as well. Insulin sensitivity peaks in the morning, making it an ideal time for carbohydrate-rich meals in healthy individuals, whereas growth hormone is primarily released during deep sleep at night, supporting tissue and muscle repair. Taking all of this into account, exposure to natural light and darkness is essential for having a well-synchronised circadian rhythm.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 14,
+      "source_page": 136,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_25_q015",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The distinct working mechanisms of numerous hormones in the human body and their interdependence",
+        "B": "How a well-balanced circadian rhythm affects overall health, including hormone levels, energy, and sleep quality",
+        "C": "The interference of artificial lighting with the body’s hormonal regulation, particularly disrupting insulin levels",
+        "D": "Why blue light triggers hormonal changes, activating the cortisol while suppressing melatonin secretion",
+        "E": "What the circadian rhythm is and its role in regulating hormonal activity and various bodily processes"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "134 TEST 25 The circadian rhythm, an intrinsic 24-hour cycle, governs many physiological processes, aligning them with the natural progression of day and night. This internal clock, deeply attuned to sunlight, is pivotal in maintaining optimal health by regulating hormone secretion, sleep patterns, and energy levels. One of the key ways in which the circadian rhythm is influenced by sunlight is through its interaction with multiple wavelengths of light within the visible light spectrum. Blue light, for instance, is characterised by its relatively short wavelength and has the strongest impact on the circadian rhythm. Abundant in the early morning sunlight, it helps signal the brain’s master clock to adjust the body’s internal rhythms accordingly. Exposure to blue light stimulates the release of cortisol, a hormone necessary for alertness and energy mobilisation, supporting a state of wakefulness. As the day progresses and evening approaches, blue light diminishes, and red light becomes more prominent with its longer wavelength. At this time of the day, melatonin—a critical hormone that regulates sleep-wake cycles—begins to rise, facilitating the onset of sleep. Additionally, studies indicate that other hormones, such as insulin and growth hormone, follow circadian patterns as well. Insulin sensitivity peaks in the morning, making it an ideal time for carbohydrate-rich meals in healthy individuals, whereas growth hormone is primarily released during deep sleep at night, supporting tissue and muscle repair. Taking all of this into account, exposure to natural light and darkness is essential for having a well-synchronised circadian rhythm.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_25",
+      "source_question": 15,
+      "source_page": 136,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

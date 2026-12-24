@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_02",
+  "title": "Vocabulary Test 2",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_02_q001",
+      "type": "single",
+      "question": "The Uluburun shipwreck dating to the Late Bronze Age was discovered during an undersea ----, which revealed a wealth of ancient artefacts and trade goods.",
+      "options": {
+        "A": "invention",
+        "B": "expedition",
+        "C": "delivery",
+        "D": "industry",
+        "E": "collection"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 1,
+      "source_page": 13,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q002",
+      "type": "single",
+      "question": "A lingua franca, a common language, is ---- in foreign diplomacy, as it provides communication between individuals without a shared native language.",
+      "options": {
+        "A": "unlikely",
+        "B": "temporary",
+        "C": "essential",
+        "D": "damaging",
+        "E": "separate"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 2,
+      "source_page": 13,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q003",
+      "type": "single",
+      "question": "Only an accurate examination of the eye's unique shape, which allows for the correct prescription of corrective lenses, can ---- treat astigmatism.",
+      "options": {
+        "A": "hardly",
+        "B": "briefly",
+        "C": "curiously",
+        "D": "urgently",
+        "E": "properly"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 3,
+      "source_page": 13,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q004",
+      "type": "single",
+      "question": "Modern technologies often ---- physical effort and save time, but they also increase disease risk by promoting a lazy lifestyle with little to no activity.",
+      "options": {
+        "A": "delay",
+        "B": "improve",
+        "C": "require",
+        "D": "reduce",
+        "E": "include"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 4,
+      "source_page": 13,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q005",
+      "type": "single",
+      "question": "To enhance dietary habits, it is crucial to ---- unhealthy eating patterns and adopt more nutritious alternatives, according to health professionals.",
+      "options": {
+        "A": "give up",
+        "B": "come in",
+        "C": "take off",
+        "D": "turn into",
+        "E": "search out"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 5,
+      "source_page": 13,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q006",
+      "type": "single",
+      "question": "Travelling often brings a great sense of ---- since each new experience broadens one's perspective and deepens the understanding of the world.",
+      "options": {
+        "A": "memory",
+        "B": "abundance",
+        "C": "mystery",
+        "D": "security",
+        "E": "achievement"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 6,
+      "source_page": 13,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q007",
+      "type": "single",
+      "question": "Many global companies rely on a ---- distribution network so that their products can reach customers, even in the most remote locations.",
+      "options": {
+        "A": "tight",
+        "B": "weak",
+        "C": "close",
+        "D": "tidy",
+        "E": "wide"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 7,
+      "source_page": 13,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q008",
+      "type": "single",
+      "question": "In a Dutch community, people have the freedom to build their own homes, even without the assistance of an architect, using software ---- developed for the project.",
+      "options": {
+        "A": "badly",
+        "B": "sincerely",
+        "C": "unfortunately",
+        "D": "specially",
+        "E": "honestly"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 8,
+      "source_page": 13,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q009",
+      "type": "single",
+      "question": "People frequently find it challenging to ---- their fear of heights, yet regular practice and mental techniques can help decrease the anxiety level related to it.",
+      "options": {
+        "A": "manage",
+        "B": "admit",
+        "C": "explain",
+        "D": "decide",
+        "E": "refuse"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 9,
+      "source_page": 14,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q010",
+      "type": "single",
+      "question": "During their missions, astronauts must ---- specialised space suits to protect themselves from the vacuum and high temperatures in space.",
+      "options": {
+        "A": "go off",
+        "B": "turn over",
+        "C": "leave behind",
+        "D": "put on",
+        "E": "call for"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 10,
+      "source_page": 14,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q011",
+      "type": "single",
+      "question": "When preparing for a job interview, it is important to pay attention to overall ----, including clothing and grooming, as it can impact the first impression you make.",
+      "options": {
+        "A": "celebration",
+        "B": "explanation",
+        "C": "appearance",
+        "D": "opportunity",
+        "E": "instruction"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 11,
+      "source_page": 14,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q012",
+      "type": "single",
+      "question": "To solve water pollution issues, we need a ---- solution that includes stricter regulations and educating people about pollution's effects.",
+      "options": {
+        "A": "permanent",
+        "B": "willing",
+        "C": "difficult",
+        "D": "repeating",
+        "E": "casual"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 12,
+      "source_page": 14,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q013",
+      "type": "single",
+      "question": "Professional athletes ---- get long breaks during their competitive seasons because their training and match schedules are very demanding.",
+      "options": {
+        "A": "easily",
+        "B": "immediately",
+        "C": "gently",
+        "D": "approximately",
+        "E": "rarely"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 13,
+      "source_page": 14,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q014",
+      "type": "single",
+      "question": "Parents should always ---- their children's opinions and feelings because this helps to build their self-esteem and encourages open communication.",
+      "options": {
+        "A": "predict",
+        "B": "declare",
+        "C": "exchange",
+        "D": "choose",
+        "E": "respect"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 14,
+      "source_page": 14,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q015",
+      "type": "single",
+      "question": "In order to promote global peace and cooperation on specific issues, international organisations ---- detailed guidelines that countries must follow.",
+      "options": {
+        "A": "consist of",
+        "B": "set up",
+        "C": "keep on",
+        "D": "get off",
+        "E": "fill out"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 15,
+      "source_page": 14,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_02_q016",
+      "type": "single",
+      "question": "Researchers have created a new type of soil that can absorb water ---- the air to keep plants hydrated and regulate the amount ---- fertiliser.",
+      "options": {
+        "A": "to / in",
+        "B": "out of / for",
+        "C": "from / of",
+        "D": "through / by",
+        "E": "into / as"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_02",
+      "source_question": 16,
+      "source_page": 14,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

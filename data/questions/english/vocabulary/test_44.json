@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_44",
+  "title": "Vocabulary Test 44",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_44_q001",
+      "type": "single",
+      "question": "Reptiles are unable to adjust their body temperature internally, which is why it is a fundamental ---- for their survival to regulate it through behaviours such as basking in the sun or seeking shade.",
+      "options": {
+        "A": "constraint",
+        "B": "inheritance",
+        "C": "necessity",
+        "D": "superiority",
+        "E": "instinct"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 1,
+      "source_page": 97,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q002",
+      "type": "single",
+      "question": "Sumerian tablets are such ---- resources for studying ancient Mesopotamian civilisations that their absence would significantly limit our knowledge of early administrative and legal systems.",
+      "options": {
+        "A": "disqualified",
+        "B": "selective",
+        "C": "irreversible",
+        "D": "vigorous",
+        "E": "invaluable"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 2,
+      "source_page": 97,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q003",
+      "type": "single",
+      "question": "Prior to the Industrial Revolution, economic practices in Europe were ---- agricultural, which in turn led to a dependence on seasonal crops and frequent food shortages during poor harvests.",
+      "options": {
+        "A": "superficially",
+        "B": "predominantly",
+        "C": "consecutively",
+        "D": "arbitrarily",
+        "E": "promisingly"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 3,
+      "source_page": 97,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q004",
+      "type": "single",
+      "question": "In some parts of the world, social relations are ---- by rigid traditions, which makes it difficult for individuals to pursue relationships outside of these societal expectations.",
+      "options": {
+        "A": "eradicated",
+        "B": "speculated",
+        "C": "magnified",
+        "D": "constrained",
+        "E": "concealed"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 4,
+      "source_page": 97,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q005",
+      "type": "single",
+      "question": "Implementing strict environmental regulations in industrial practices ---- decreased emissions of harmful pollutants, after which considerable improvements in air quality can be observed.",
+      "options": {
+        "A": "passes for",
+        "B": "settles up",
+        "C": "puts forward",
+        "D": "backs down",
+        "E": "brings about"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 5,
+      "source_page": 97,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q006",
+      "type": "single",
+      "question": "Digital thermometers are widely regarded as more reliable than their conventional counterparts, mainly due to their ability to provide accurate results with minimal ---- from external factors.",
+      "options": {
+        "A": "interference",
+        "B": "accusation",
+        "C": "alliance",
+        "D": "corruption",
+        "E": "recognition"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 6,
+      "source_page": 97,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q007",
+      "type": "single",
+      "question": "---- learning materials incorporated into digital education platforms reinforce active learning by enabling users to engage with content in a more dynamic and participatory manner.",
+      "options": {
+        "A": "Disposable",
+        "B": "Fragile",
+        "C": "Interactive",
+        "D": "Obsolete",
+        "E": "Sustainable"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 7,
+      "source_page": 97,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q008",
+      "type": "single",
+      "question": "Empathy is often ---- developed in environments where emotional intelligence is not actively nurtured, which gives rise to reduced understanding and responsiveness to others' emotional states.",
+      "options": {
+        "A": "unconsciously",
+        "B": "inadequately",
+        "C": "notably",
+        "D": "irrationally",
+        "E": "utterly"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 8,
+      "source_page": 97,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q009",
+      "type": "single",
+      "question": "Many of the regions within the Ottoman Empire were ---- with tolerance; therefore, different religious and ethnic communities were able to maintain their own religious and cultural practices.",
+      "options": {
+        "A": "accumulated",
+        "B": "dedicated",
+        "C": "suppressed",
+        "D": "administered",
+        "E": "determined"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 9,
+      "source_page": 98,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q010",
+      "type": "single",
+      "question": "A great number of words have ---- Turkish from various languages, including Arabic, Persian, and French, while Turkish has also influenced other languages with its unique vocabulary and expressions.",
+      "options": {
+        "A": "searched out",
+        "B": "looked over",
+        "C": "passed into",
+        "D": "gone against",
+        "E": "held back"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 10,
+      "source_page": 98,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q011",
+      "type": "single",
+      "question": "A ---- of vitamin C can cause scurvy, a condition that impairs the body's ability to produce collagen and results in symptoms like bleeding gums and weakened connective tissues.",
+      "options": {
+        "A": "mediation",
+        "B": "deception",
+        "C": "diagnosis",
+        "D": "drawback",
+        "E": "deficiency"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 11,
+      "source_page": 98,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q012",
+      "type": "single",
+      "question": "Some people find the promotion of green energy as an eco-friendly solution ----, given that the sourcing of materials for its infrastructure, like concrete for wind turbines, also harms the environment.",
+      "options": {
+        "A": "stable",
+        "B": "ironic",
+        "C": "edible",
+        "D": "subtle",
+        "E": "abrupt"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 12,
+      "source_page": 98,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q013",
+      "type": "single",
+      "question": "Before initiating work, archaeologists must carefully evaluate excavation sites to decide whether they can ---- conduct their research without damaging any historical artefacts in the area.",
+      "options": {
+        "A": "tediously",
+        "B": "similarly",
+        "C": "persistently",
+        "D": "feasibly",
+        "E": "mistakenly"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 13,
+      "source_page": 98,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q014",
+      "type": "single",
+      "question": "In ancient Greece, when citizens moved to new regions, local leaders would ---- officials to oversee the settlement process and guarantee the smooth integration of newcomers.",
+      "options": {
+        "A": "appoint",
+        "B": "span",
+        "C": "elaborate",
+        "D": "provoke",
+        "E": "escalate"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 14,
+      "source_page": 98,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q015",
+      "type": "single",
+      "question": "When companies plan an online marketing campaign, they need to ---- factors such as customer preferences, digital platforms, and advertising costs to maximise their reach and increase sales.",
+      "options": {
+        "A": "set back",
+        "B": "rush into",
+        "C": "account for",
+        "D": "send out",
+        "E": "throw off"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 15,
+      "source_page": 98,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_44_q016",
+      "type": "single",
+      "question": "Social roles in a community place expectations on individuals that are ---- personal choices, creating tension when these expectations are ---- one's true identity and freedom.",
+      "options": {
+        "A": "via / around",
+        "B": "with / among",
+        "C": "over / against",
+        "D": "above / behind",
+        "E": "down / along"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_44",
+      "source_question": 16,
+      "source_page": 98,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

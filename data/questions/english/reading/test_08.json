@@ -1,0 +1,321 @@
+{
+  "test_id": "reading_test_08",
+  "title": "Reading Test 8",
+  "questions": [
+    {
+      "id": "ogm_reading_2026_test_08_q001",
+      "type": "single",
+      "question": "It is understood from the passage that the sense of taste ----.",
+      "options": {
+        "A": "functions efficiently even when not stimulated by smell",
+        "B": "depends totally on cells for identifying all flavour types",
+        "C": "is shaped by the involvement of different sensory systems",
+        "D": "increases if taste sensors are exposed to strong flavours",
+        "E": "is only activated through specific areas of the tongue"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "45 TEST 8 The tongue is essential to experiencing flavours in food, as we can distinguish diverse types of tastes thanks to taste sensors on it. The sensors help us decide if the food is fresh or has any possible risks, such as spoilt ingredients. Moreover, they contain cells, which are critical for noticing flavours and sending signals to the brain. Although certain areas of the tongue may be more sensitive to specific tastes, recent research has shown that the entire tongue can recognise all flavours. Interestingly, besides the tongue, the sense of smell greatly influences the understanding of taste. Smells from food travel up to the scent sensors in the nose, enhancing flavours and adding the overall tasting sensation. For example, when our nose is stuffy, our sense of smell becomes less effective, so food may seem to have less flavour. Altogether, the tongue and sense of smell cooperate to create a rich sensory experience and increase our enjoyment of food.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 1,
+      "source_page": 47,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q002",
+      "type": "single",
+      "question": "It can be inferred from the passage that those who experience a loss of smell may ----.",
+      "options": {
+        "A": "not have a problem with the taste signals sent to the brain",
+        "B": "become more sensitive to certain tastes over time",
+        "C": "produce fewer cells within their taste sensors",
+        "D": "be troubled with identifying potentially damaged food",
+        "E": "find that their ability to taste flavours remains unchanged"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "45 TEST 8 The tongue is essential to experiencing flavours in food, as we can distinguish diverse types of tastes thanks to taste sensors on it. The sensors help us decide if the food is fresh or has any possible risks, such as spoilt ingredients. Moreover, they contain cells, which are critical for noticing flavours and sending signals to the brain. Although certain areas of the tongue may be more sensitive to specific tastes, recent research has shown that the entire tongue can recognise all flavours. Interestingly, besides the tongue, the sense of smell greatly influences the understanding of taste. Smells from food travel up to the scent sensors in the nose, enhancing flavours and adding the overall tasting sensation. For example, when our nose is stuffy, our sense of smell becomes less effective, so food may seem to have less flavour. Altogether, the tongue and sense of smell cooperate to create a rich sensory experience and increase our enjoyment of food.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 2,
+      "source_page": 47,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q003",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The importance of taste sensors in identifying sour flavours",
+        "B": "The contribution of various senses to the taste function",
+        "C": "The role of the sense of scent in the tasting sensation",
+        "D": "The influence of taste cells on deciding the food quality",
+        "E": "The processes involved in sending taste signals to the brain"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "45 TEST 8 The tongue is essential to experiencing flavours in food, as we can distinguish diverse types of tastes thanks to taste sensors on it. The sensors help us decide if the food is fresh or has any possible risks, such as spoilt ingredients. Moreover, they contain cells, which are critical for noticing flavours and sending signals to the brain. Although certain areas of the tongue may be more sensitive to specific tastes, recent research has shown that the entire tongue can recognise all flavours. Interestingly, besides the tongue, the sense of smell greatly influences the understanding of taste. Smells from food travel up to the scent sensors in the nose, enhancing flavours and adding the overall tasting sensation. For example, when our nose is stuffy, our sense of smell becomes less effective, so food may seem to have less flavour. Altogether, the tongue and sense of smell cooperate to create a rich sensory experience and increase our enjoyment of food.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 3,
+      "source_page": 47,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q004",
+      "type": "single",
+      "question": "The relationship between rising temperatures and water availability is worrying because ----.",
+      "options": {
+        "A": "global warming will greatly reduce the demand for water worldwide",
+        "B": "even a minor increase in temperatures may severely affect water resources",
+        "C": "climate change is predicted to have a greater effect on developed countries",
+        "D": "much of North Africa’s population is facing an 83% decline in their water supply",
+        "E": "changing weather patterns can cause remarkable urban expansion"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "46 TEST 8 Billions globally lack access to adequate clean water due to water stress. This stress occurs when the demand for water is higher than the available supply or when poor water quality limits its use. For example, the Middle East and North Africa face severe water shortages because of low rainfall and urban growth. On the other hand, some developed countries encounter the same problem owing to old infrastructure and rising population. Climate change adds to the issue. As global temperatures rise, it can reduce water availability in many regions by changing rainfall patterns and increasing evaporation. Even with a limited temperature increase, 1 billion people are expected to endure extreme water stress by 2050. Currently, 4 billion people experience high water shortages for at least one month annually. Also, 83% of the population in the Middle East and North Africa suffers from extreme levels throughout the year. Weak efforts around the world to improve infrastructure and adopt sustainable management practices will, unfortunately, worsen the situation.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 4,
+      "source_page": 48,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q005",
+      "type": "single",
+      "question": "It can be inferred from the passage that Middle Eastern people ----.",
+      "options": {
+        "A": "face growing water challenges for similar reasons to those in developed nations",
+        "B": "suffer from water shortages only because of human-made factors",
+        "C": "will have a severe water crisis once a year by the middle of this century",
+        "D": "can avoid extreme water issues with better infrastructure management",
+        "E": "experience water stress due to a greater need than what is accessible"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "46 TEST 8 Billions globally lack access to adequate clean water due to water stress. This stress occurs when the demand for water is higher than the available supply or when poor water quality limits its use. For example, the Middle East and North Africa face severe water shortages because of low rainfall and urban growth. On the other hand, some developed countries encounter the same problem owing to old infrastructure and rising population. Climate change adds to the issue. As global temperatures rise, it can reduce water availability in many regions by changing rainfall patterns and increasing evaporation. Even with a limited temperature increase, 1 billion people are expected to endure extreme water stress by 2050. Currently, 4 billion people experience high water shortages for at least one month annually. Also, 83% of the population in the Middle East and North Africa suffers from extreme levels throughout the year. Weak efforts around the world to improve infrastructure and adopt sustainable management practices will, unfortunately, worsen the situation.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 5,
+      "source_page": 48,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q006",
+      "type": "single",
+      "question": "What is the author’s attitude towards the future of water availability globally'",
+      "options": {
+        "A": "Encouraging",
+        "B": "Neutral",
+        "C": "Pessimistic",
+        "D": "Hopeful",
+        "E": "Controversial"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "46 TEST 8 Billions globally lack access to adequate clean water due to water stress. This stress occurs when the demand for water is higher than the available supply or when poor water quality limits its use. For example, the Middle East and North Africa face severe water shortages because of low rainfall and urban growth. On the other hand, some developed countries encounter the same problem owing to old infrastructure and rising population. Climate change adds to the issue. As global temperatures rise, it can reduce water availability in many regions by changing rainfall patterns and increasing evaporation. Even with a limited temperature increase, 1 billion people are expected to endure extreme water stress by 2050. Currently, 4 billion people experience high water shortages for at least one month annually. Also, 83% of the population in the Middle East and North Africa suffers from extreme levels throughout the year. Weak efforts around the world to improve infrastructure and adopt sustainable management practices will, unfortunately, worsen the situation.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 6,
+      "source_page": 48,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q007",
+      "type": "single",
+      "question": "What has made certain kinds of cockroaches able to live for millions of years'",
+      "options": {
+        "A": "Their courage under challenging circumstances",
+        "B": "Their unusual ability to adjust to diverse situations",
+        "C": "Their tendency to act together in decision-making",
+        "D": "Their developed skills in making rapid choices",
+        "E": "Their high level of intelligence in problem-solving"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "47 TEST 8 Cockroaches are flat, brown, or black insects that can be found in warm places or where food is kept. Gene studies have provided interesting discoveries about them. The current species of these insects date back 235 million years, according to recent research. So, those species lived with dinosaurs and witnessed their extinction. They also saw the ice ages, the breaking up of the supercontinent ‘Pangea’, and even the first humans. Their remarkable adapting capacity has helped them survive many different periods. In another study, scientists examined 300 cockroaches for their ability to make quick decisions. The findings have shown that cockroaches can develop unique personalities, unlike other insects, such as ants. They can be brave or shy and have their own preferences. It has also been revealed that they are smarter, contrary to earlier beliefs. They can make group decisions, similar to humans and some animals, including birds. All these discoveries have proved that they are much more complex and stronger creatures than previously believed.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 7,
+      "source_page": 49,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q008",
+      "type": "single",
+      "question": "Which of the following is true according to the passage'",
+      "options": {
+        "A": "It is possible to come across cockroaches in mild environments.",
+        "B": "Scientists studied cockroaches to see if they are smart enough.",
+        "C": "Birds and cockroaches are the only animals that decide as a group.",
+        "D": "After the earliest people had appeared, cockroaches grew in number.",
+        "E": "Just like ants, cockroaches have distinct personalities of their own."
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "47 TEST 8 Cockroaches are flat, brown, or black insects that can be found in warm places or where food is kept. Gene studies have provided interesting discoveries about them. The current species of these insects date back 235 million years, according to recent research. So, those species lived with dinosaurs and witnessed their extinction. They also saw the ice ages, the breaking up of the supercontinent ‘Pangea’, and even the first humans. Their remarkable adapting capacity has helped them survive many different periods. In another study, scientists examined 300 cockroaches for their ability to make quick decisions. The findings have shown that cockroaches can develop unique personalities, unlike other insects, such as ants. They can be brave or shy and have their own preferences. It has also been revealed that they are smarter, contrary to earlier beliefs. They can make group decisions, similar to humans and some animals, including birds. All these discoveries have proved that they are much more complex and stronger creatures than previously believed.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 8,
+      "source_page": 49,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q009",
+      "type": "single",
+      "question": "What is the passage mainly about'",
+      "options": {
+        "A": "The adapting capacity of the current species of cockroaches",
+        "B": "The cockroaches’ ability to make their own choices",
+        "C": "The new findings from various cockroach studies",
+        "D": "The differences between cockroaches and other animals",
+        "E": "The nearly 200-million-year history of cockroaches"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "47 TEST 8 Cockroaches are flat, brown, or black insects that can be found in warm places or where food is kept. Gene studies have provided interesting discoveries about them. The current species of these insects date back 235 million years, according to recent research. So, those species lived with dinosaurs and witnessed their extinction. They also saw the ice ages, the breaking up of the supercontinent ‘Pangea’, and even the first humans. Their remarkable adapting capacity has helped them survive many different periods. In another study, scientists examined 300 cockroaches for their ability to make quick decisions. The findings have shown that cockroaches can develop unique personalities, unlike other insects, such as ants. They can be brave or shy and have their own preferences. It has also been revealed that they are smarter, contrary to earlier beliefs. They can make group decisions, similar to humans and some animals, including birds. All these discoveries have proved that they are much more complex and stronger creatures than previously believed.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 9,
+      "source_page": 49,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q010",
+      "type": "single",
+      "question": "Which could be understood from the passage'",
+      "options": {
+        "A": "Piri Reis benefited only from European maps to make his own unique map.",
+        "B": "All of the maps from the 1500s included animal figures from the local region.",
+        "C": "His expeditions to Africa helped Piri Reis draw its coasts in great detail.",
+        "D": "The other 16th-century maps provided less information than the Piri Reis map.",
+        "E": "The Piri Reis map was known globally and influenced many explorers of the time."
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "48 TEST 8 In 1929, a German scholar made a surprising discovery while scrutinising the documents in the Topkapı Palace library in İstanbul for his research. He found a map drawn on an animal skin from the early 16th century. The map was made by the Ottoman navy commander and mapmaker Piri Reis in 1513. It is quite remarkable since it reveals much more geographical information compared to other maps from that period. This could be because Piri Reis created it using more than 20 different maps, including the ones from India, Portugal, and ancient Greece. For instance, the map surprisingly shows the coasts of South America and Africa quite accurately. It also includes other details, such as exotic animals, sea monsters, and mythological figures. These figures provide information about seas and lands that were unknown at the time. Overall, this map proves how skilled Piri Reis was at drawing maps, and the science of mapping in the Ottoman Empire was way ahead of its time.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 10,
+      "source_page": 50,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q011",
+      "type": "single",
+      "question": "The underlined word ‘scrutinising’ is closest in meaning to ----.",
+      "options": {
+        "A": "examining",
+        "B": "presenting",
+        "C": "ruining",
+        "D": "manufacturing",
+        "E": "altering"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "48 TEST 8 In 1929, a German scholar made a surprising discovery while scrutinising the documents in the Topkapı Palace library in İstanbul for his research. He found a map drawn on an animal skin from the early 16th century. The map was made by the Ottoman navy commander and mapmaker Piri Reis in 1513. It is quite remarkable since it reveals much more geographical information compared to other maps from that period. This could be because Piri Reis created it using more than 20 different maps, including the ones from India, Portugal, and ancient Greece. For instance, the map surprisingly shows the coasts of South America and Africa quite accurately. It also includes other details, such as exotic animals, sea monsters, and mythological figures. These figures provide information about seas and lands that were unknown at the time. Overall, this map proves how skilled Piri Reis was at drawing maps, and the science of mapping in the Ottoman Empire was way ahead of its time.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 11,
+      "source_page": 50,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q012",
+      "type": "single",
+      "question": "Which of the following could be the best title for the passage'",
+      "options": {
+        "A": "Analysing the Mysterious Figures on Piri Reis Map",
+        "B": "Remarkable Discoveries in 16th-Century Maps",
+        "C": "A Secret From 1513: Piri Reis Map Beyond Its Time",
+        "D": "Exploring the World Through the Maps of Piri Reis",
+        "E": "Piri Reis: The 16th-Century Ottoman Mapmaker"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "48 TEST 8 In 1929, a German scholar made a surprising discovery while scrutinising the documents in the Topkapı Palace library in İstanbul for his research. He found a map drawn on an animal skin from the early 16th century. The map was made by the Ottoman navy commander and mapmaker Piri Reis in 1513. It is quite remarkable since it reveals much more geographical information compared to other maps from that period. This could be because Piri Reis created it using more than 20 different maps, including the ones from India, Portugal, and ancient Greece. For instance, the map surprisingly shows the coasts of South America and Africa quite accurately. It also includes other details, such as exotic animals, sea monsters, and mythological figures. These figures provide information about seas and lands that were unknown at the time. Overall, this map proves how skilled Piri Reis was at drawing maps, and the science of mapping in the Ottoman Empire was way ahead of its time.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 12,
+      "source_page": 50,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q013",
+      "type": "single",
+      "question": "According to the passage, people in ‘floating villages’ ----.",
+      "options": {
+        "A": "construct their homes similarly to those in other civilisations",
+        "B": "depend heavily on agriculture for their economic well-being",
+        "C": "have developed ways to adapt to the changing water levels",
+        "D": "frequently go on land to meet their basic needs, like food",
+        "E": "use bamboo boats as their primary means of transportation"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "49 TEST 8 Civilisations have developed around water globally, as it is crucial for various needs, such as farming and providing drinking water. However, today, in some parts of the world, there are communities that live on the water rather than next to it. People there live in ‘floating villages’, where homes are built directly on the water. The homes are constructed on floating platforms made of wood and bamboo. The villages float because water levels change throughout the year. During the rainy season, the houses rise with the water. But in the dry season, the water level drops, and the houses remain low. In floating villages, people travel by boat to go to work, school, or shop at the floating markets. They also use boats for fishing, which is the main source of income. While floating villages are fascinating, they have their own challenges. The biggest problem is that when water levels rise too high, houses can get damaged. Luckily, people in those villages know how to handle such situations. In a world filled with cities, floating villages provide us with a window into a completely different way of life.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 13,
+      "source_page": 51,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q014",
+      "type": "single",
+      "question": "It is pointed out in the passage that seasonal changes in water levels ----.",
+      "options": {
+        "A": "have a direct impact on the floating villages, affecting the height of homes",
+        "B": "make it quite difficult for people to travel by their boats in dry months",
+        "C": "cause enormous damage, particularly when water reaches its lowest point",
+        "D": "require the use of special equipment to keep houses from floating away",
+        "E": "lead to people temporarily leaving their villages during the wet season"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "49 TEST 8 Civilisations have developed around water globally, as it is crucial for various needs, such as farming and providing drinking water. However, today, in some parts of the world, there are communities that live on the water rather than next to it. People there live in ‘floating villages’, where homes are built directly on the water. The homes are constructed on floating platforms made of wood and bamboo. The villages float because water levels change throughout the year. During the rainy season, the houses rise with the water. But in the dry season, the water level drops, and the houses remain low. In floating villages, people travel by boat to go to work, school, or shop at the floating markets. They also use boats for fishing, which is the main source of income. While floating villages are fascinating, they have their own challenges. The biggest problem is that when water levels rise too high, houses can get damaged. Luckily, people in those villages know how to handle such situations. In a world filled with cities, floating villages provide us with a window into a completely different way of life.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 14,
+      "source_page": 51,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_reading_2026_test_08_q015",
+      "type": "single",
+      "question": "What is the main purpose of the author'",
+      "options": {
+        "A": "To explore why civilisations prefer to settle near water",
+        "B": "To describe the unique way of life in floating villages",
+        "C": "To explain how changing water levels affect communities",
+        "D": "To compare the lifestyle in floating villages with that in cities",
+        "E": "To discuss the challenges faced by people living on water"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "49 TEST 8 Civilisations have developed around water globally, as it is crucial for various needs, such as farming and providing drinking water. However, today, in some parts of the world, there are communities that live on the water rather than next to it. People there live in ‘floating villages’, where homes are built directly on the water. The homes are constructed on floating platforms made of wood and bamboo. The villages float because water levels change throughout the year. During the rainy season, the houses rise with the water. But in the dry season, the water level drops, and the houses remain low. In floating villages, people travel by boat to go to work, school, or shop at the floating markets. They also use boats for fishing, which is the main source of income. While floating villages are fascinating, they have their own challenges. The biggest problem is that when water levels rise too high, houses can get damaged. Luckily, people in those villages know how to handle such situations. In a world filled with cities, floating villages provide us with a window into a completely different way of life.",
+      "source_id": "ogm_reading_2026",
+      "source_test": "test_08",
+      "source_question": 15,
+      "source_page": 51,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}

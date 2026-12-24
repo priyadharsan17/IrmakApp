@@ -1,0 +1,342 @@
+{
+  "test_id": "vocab_test_13",
+  "title": "Vocabulary Test 13",
+  "questions": [
+    {
+      "id": "ogm_vocabulary_2026_test_13_q001",
+      "type": "single",
+      "question": "The ---- of the workplace safety regulations is to reduce possible accidents or to prevent diseases and health problems that may occur at work by setting standards.",
+      "options": {
+        "A": "advent",
+        "B": "penalty",
+        "C": "priority",
+        "D": "division",
+        "E": "urgency"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 1,
+      "source_page": 35,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q002",
+      "type": "single",
+      "question": "While many fossil species are unable to preserve their original structure in nature, it is still ---- to study their types to understand the stages that Earth has gone through.",
+      "options": {
+        "A": "memorable",
+        "B": "worthwhile",
+        "C": "additional",
+        "D": "wealthy",
+        "E": "decisive"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 2,
+      "source_page": 35,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q003",
+      "type": "single",
+      "question": "As global warming causes higher temperatures to rise across the world, the need for air conditioning and cooling increases ----, putting pressure on energy resources.",
+      "options": {
+        "A": "efficiently",
+        "B": "familiarly",
+        "C": "accurately",
+        "D": "reasonably",
+        "E": "excessively"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 3,
+      "source_page": 35,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q004",
+      "type": "single",
+      "question": "The growth in various business sectors owing to economic and technological developments could be a good reason to ---- new workplace policies.",
+      "options": {
+        "A": "capture",
+        "B": "endure",
+        "C": "counter",
+        "D": "implement",
+        "E": "influence"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 4,
+      "source_page": 35,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q005",
+      "type": "single",
+      "question": "One of the key atmospheric gases astronomers ---- in exoplanets is oxygen, which is abundant in Earth's atmosphere because of the process of photosynthesis.",
+      "options": {
+        "A": "carry out",
+        "B": "take over",
+        "C": "keep away",
+        "D": "catch up",
+        "E": "look for"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 5,
+      "source_page": 35,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q006",
+      "type": "single",
+      "question": "As a natural and common ----, taking a hot shower or bath has long been used to relax stiff muscles as well as provide relief from cold or respiratory symptoms.",
+      "options": {
+        "A": "extraction",
+        "B": "conversation",
+        "C": "observation",
+        "D": "remedy",
+        "E": "emotion"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 6,
+      "source_page": 35,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q007",
+      "type": "single",
+      "question": "---- protection of vast areas of land for plants and animals could play a crucial role in preventing the extinction of the world's most threatened species in the next few decades.",
+      "options": {
+        "A": "Strict",
+        "B": "Cosy",
+        "C": "Similar",
+        "D": "Weak",
+        "E": "Risky"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 7,
+      "source_page": 35,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q008",
+      "type": "single",
+      "question": "When learning a foreign language, you can also ---- acquire grammar rules in a natural language environment by focusing on reading, speaking, and listening skills.",
+      "options": {
+        "A": "annually",
+        "B": "passively",
+        "C": "honestly",
+        "D": "eligibly",
+        "E": "fiercely"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 8,
+      "source_page": 35,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q009",
+      "type": "single",
+      "question": "Healthcare providers must carefully ---- patients' medical histories, present symptoms, and underlying medical conditions to make a right evaluation.",
+      "options": {
+        "A": "pollute",
+        "B": "remove",
+        "C": "overcome",
+        "D": "examine",
+        "E": "suspect"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 9,
+      "source_page": 36,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q010",
+      "type": "single",
+      "question": "In order to avoid data loss in case of a system failure, you should ---- your files weekly and store them on an external drive or cloud service.",
+      "options": {
+        "A": "come down",
+        "B": "deal with",
+        "C": "back up",
+        "D": "leave out",
+        "E": "bring about"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 10,
+      "source_page": 36,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q011",
+      "type": "single",
+      "question": "In a busy office environment, even a minor ---- can significantly affect the workflow, decreasing overall productivity and impacting the company's performance.",
+      "options": {
+        "A": "measurement",
+        "B": "interruption",
+        "C": "approach",
+        "D": "commitment",
+        "E": "expectation"
+      },
+      "correct_answer": "B",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 11,
+      "source_page": 36,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q012",
+      "type": "single",
+      "question": "If you design a new product, you should take into consideration not only its aesthetic appeal but also its ---- applications to guarantee it meets the needs of consumers.",
+      "options": {
+        "A": "practical",
+        "B": "transparent",
+        "C": "adequate",
+        "D": "controversial",
+        "E": "respectable"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 12,
+      "source_page": 36,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q013",
+      "type": "single",
+      "question": "The Industrial Revolution introduced mass production with advanced machinery, which in turn boosted urbanisation and ---- changed social and economic structures.",
+      "options": {
+        "A": "currently",
+        "B": "traditionally",
+        "C": "briefly",
+        "D": "typically",
+        "E": "consequently"
+      },
+      "correct_answer": "E",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 13,
+      "source_page": 36,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q014",
+      "type": "single",
+      "question": "Modern imaging techniques enable diagnostic tools to ---- previously inaccessible regions of the human body, which enhances medical evaluations.",
+      "options": {
+        "A": "transform",
+        "B": "expand",
+        "C": "immerse",
+        "D": "penetrate",
+        "E": "convert"
+      },
+      "correct_answer": "D",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 14,
+      "source_page": 36,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q015",
+      "type": "single",
+      "question": "According to psychologists, when individuals have to ---- prolonged stressful environments, their mental and emotional stability can be affected negatively.",
+      "options": {
+        "A": "get out of",
+        "B": "come up to",
+        "C": "put up with",
+        "D": "make up for",
+        "E": "look down on"
+      },
+      "correct_answer": "C",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 15,
+      "source_page": 36,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    },
+    {
+      "id": "ogm_vocabulary_2026_test_13_q016",
+      "type": "single",
+      "question": "In 1954, a sponge diver ran into a shipwreck about 28 metres ---- the sea, which is now exhibited ---- the Bodrum Museum of Underwater Archaeology.",
+      "options": {
+        "A": "beneath / at",
+        "B": "around / by",
+        "C": "within / in",
+        "D": "beyond / inside",
+        "E": "under / via"
+      },
+      "correct_answer": "A",
+      "explanation": "",
+      "passage": "",
+      "source_id": "ogm_vocabulary_2026",
+      "source_test": "test_13",
+      "source_question": 16,
+      "source_page": 36,
+      "answer_key_verified": true,
+      "review_status": "extraction_review"
+    }
+  ]
+}
