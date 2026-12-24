@@ -5,9 +5,9 @@ from pathlib import Path
 
 
 class CategoryManager:
-    def __init__(self, base_dir: Path):
-        self.base_dir = Path(base_dir).resolve()
-        self.catalog_path = self.base_dir / "data" / "catalog.json"
+    def __init__(self, data_dir: Path):
+        self.data_dir = Path(data_dir).resolve()
+        self.catalog_path = self.data_dir / "catalog.json"
         self.errors = []
         self.subjects = []
         self._load()
@@ -56,8 +56,8 @@ class CategoryManager:
                     if not aid or aid in used_activities or not filename:
                         self.errors.append(f"Skipped invalid activity in {sid}/{cid}")
                         continue
-                    path = (self.base_dir / "data" / filename).resolve()
-                    questions_root = (self.base_dir / "data" / "questions").resolve()
+                    path = (self.data_dir / filename).resolve()
+                    questions_root = (self.data_dir / "questions").resolve()
                     if not path.is_relative_to(questions_root) or path.suffix.lower() != ".json":
                         self.errors.append(f"Skipped unsafe question file for {sid}/{cid}/{aid}")
                         continue

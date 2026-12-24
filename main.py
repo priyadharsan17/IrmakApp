@@ -1,3 +1,4 @@
+import os
 import sys
 from pathlib import Path
 
@@ -7,6 +8,7 @@ from PySide6.QtQml import QQmlApplicationEngine
 from PySide6.QtQuickControls2 import QQuickStyle
 
 from backend.exam_manager import ExamManager
+from backend.user_data import initialize_user_data
 
 
 def main():
@@ -17,7 +19,9 @@ def main():
     app.setApplicationName("Turkish English Exam Practice")
 
     base_dir = Path(__file__).resolve().parent
-    manager = ExamManager(base_dir)
+    user_data_dir = Path(os.environ.get("IRMAKAPP_USER_DATA_DIR", r"C:\IrmakApp\UserData"))
+    initialize_user_data(base_dir, user_data_dir)
+    manager = ExamManager(base_dir, user_data_dir)
 
     engine = QQmlApplicationEngine()
     engine.rootContext().setContextProperty("exam", manager)

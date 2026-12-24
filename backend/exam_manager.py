@@ -1,4 +1,5 @@
 import json
+import re
 import sqlite3
 from pathlib import Path
 
@@ -11,12 +12,15 @@ class ExamManager(QObject):
     pageChanged = Signal()
     noteChanged = Signal()
 
-    def __init__(self, base_dir: Path):
+    def __init__(self, base_dir: Path, user_data_dir: Path | None = None):
         super().__init__()
-        self.base_dir = base_dir
-        self.questions_dir = base_dir / "data" / "questions"
-        self.catalog = CategoryManager(base_dir)
-        self.db_path = base_dir / "database" / "exam_data.db"
+        self.base_dir = Path(base_dir).resolve()
+        self.user_data_dir = Path(user_data_dir).resolve() if user_data_dir else None
+        self.data_dir = self.user_data_dir / "data" if self.user_data_dir else self.base_dir / "data"
+        self.questions_dir = self.data_dir / "questions"
+        self.catalog = CategoryManager(self.data_dir)
+        self.db_path = (self.user_data_dir / "exam_data.db" if self.user_data_dir
+                        else self.base_dir / "database" / "exam_data.db")
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
 
         self._page = "dashboard"
@@ -30,6 +34,9 @@ class ExamManager(QObject):
         self._results = {}
         self._note_text = ""
         self._notes = []
+        self._notes_source = []
+        self._expanded_note_groups = set()
+        self._note_question_index = self._build_note_question_index()
         self._selected_subject = ""
         self._selected_category = ""
         self._selected_activity = ""
@@ -194,8 +201,8 @@ class ExamManager(QObject):
         items = data.get("questions", [])
         if "question_ids" in data:
             bank_name = str(data.get("question_bank", ""))
-            bank_path = (self.base_dir / "data" / bank_name).resolve()
-            questions_root = (self.base_dir / "data" / "questions").resolve()
+            bank_path = (self.data_dir / bank_name).resolve()
+            questions_root = (self.data_dir / "questions").resolve()
             if not bank_name or not bank_path.is_relative_to(questions_root) or bank_path.suffix.lower() != ".json":
                 raise ValueError("question_bank must point to a JSON file inside data/questions")
             bank_data = json.loads(bank_path.read_text(encoding="utf-8"))
@@ -421,19 +428,174 @@ class ExamManager(QObject):
         self.pageChanged.emit()
         self.changed.emit()
 
+    def _build_note_question_index(self):
+        index = {}
+        for subject in self.catalog.subjects:
+            for category in subject["categories"]:
+                for activity in category["activities"]:
+                    try:
+                        path = Path(activity["path"])
+                        data = json.loads(path.read_text(encoding="utf-8"))
+                        items = data.get("questions", [])
+                        if "question_ids" in data:
+                            bank_path = (self.data_dir / str(data.get("question_bank", ""))).resolve()
+                            questions_root = (self.data_dir / "questions").resolve()
+                            if not bank_path.is_relative_to(questions_root) or not bank_path.is_file():
+                                continue
+                            bank = json.loads(bank_path.read_text(encoding="utf-8"))
+                            bank_items = bank.get("questions", [])
+                            by_id = {}
+                            if not isinstance(bank_items, list):
+                                bank_items = []
+                            for bank_item in bank_items:
+                                if not isinstance(bank_item, dict):
+                                    continue
+                                if bank_item.get("type") == "passage":
+                                    for sub in bank_item.get("sub_questions", []):
+                                        if isinstance(sub, dict):
+                                            by_id[str(sub.get("id", ""))] = sub
+                                else:
+                                    by_id[str(bank_item.get("id", ""))] = bank_item
+                            requested_ids = data.get("question_ids", [])
+                            items = [by_id[str(qid)] for qid in requested_ids
+                                     if str(qid) in by_id] if isinstance(requested_ids, list) else []
+                    except (OSError, json.JSONDecodeError, TypeError, ValueError):
+                        continue
+
+                    if not isinstance(items, list):
+                        continue
+                    question_number = 0
+                    for item in items:
+                        if not isinstance(item, dict):
+                            continue
+                        sub_questions = item.get("sub_questions", []) if item.get("type") == "passage" else [item]
+                        if not isinstance(sub_questions, list):
+                            continue
+                        for question in sub_questions:
+                            if not isinstance(question, dict):
+                                continue
+                            question_number += 1
+                            question_id = str(question.get("id", ""))
+                            if not question_id:
+                                continue
+                            number = question.get("source_question")
+                            if not isinstance(number, int):
+                                match = re.search(r"_q(\d+)$", question_id, re.I)
+                                number = int(match.group(1)) if match else question_number
+                            index[question_id] = {
+                                "subject_id": subject["id"],
+                                "subject_name": subject["name"],
+                                "category_id": category["id"],
+                                "category_name": category["name"],
+                                "activity_id": activity["id"],
+                                "activity_name": activity["name"],
+                                "question_number": number,
+                            }
+        return index
+
     def _refresh_notes(self):
         with self._connect() as con:
             rows = con.execute("""
                 SELECT question_id, question_text, note_text, updated_at
                 FROM notes ORDER BY updated_at DESC
             """).fetchall()
-        self._notes = [
-            {"question_id": r[0], "question": r[1], "note": r[2], "updated_at": r[3]}
-            for r in rows
-        ]
+        self._notes_source = []
+        for row in rows:
+            question_id = row[0]
+            metadata = self._note_question_index.get(question_id, {})
+            self._notes_source.append({
+                "question_id": question_id,
+                "question": row[1],
+                "note": row[2],
+                "updated_at": row[3],
+                "subject_id": metadata.get("subject_id", "other"),
+                "subject_name": metadata.get("subject_name", "Other notes"),
+                "category_id": metadata.get("category_id", "unfiled"),
+                "category_name": metadata.get("category_name", "Unfiled"),
+                "activity_id": metadata.get("activity_id", "unfiled"),
+                "activity_name": metadata.get("activity_name", "Other questions"),
+                "question_number": metadata.get("question_number", 0),
+            })
+        self._expanded_note_groups = set()
+        for note in self._notes_source:
+            self._expanded_note_groups.update({
+                f"subject:{note['subject_id']}",
+                f"category:{note['subject_id']}:{note['category_id']}",
+                f"activity:{note['subject_id']}:{note['category_id']}:{note['activity_id']}",
+            })
+        self._rebuild_notes_tree()
+
+    def _rebuild_notes_tree(self):
+        roots = {}
+        for note in self._notes_source:
+            subject_id = note["subject_id"]
+            category_id = note["category_id"]
+            activity_id = note["activity_id"]
+            subject_key = f"subject:{subject_id}"
+            category_key = f"category:{subject_id}:{category_id}"
+            activity_key = f"activity:{subject_id}:{category_id}:{activity_id}"
+            subject = roots.setdefault(subject_key, {
+                "key": subject_key, "title": note["subject_name"], "categories": {}, "count": 0,
+            })
+            category = subject["categories"].setdefault(category_key, {
+                "key": category_key, "title": note["category_name"], "activities": {}, "count": 0,
+            })
+            activity = category["activities"].setdefault(activity_key, {
+                "key": activity_key, "title": note["activity_name"], "notes": [], "count": 0,
+            })
+            activity["notes"].append(note)
+            activity["count"] += 1
+            category["count"] += 1
+            subject["count"] += 1
+
+        visible = []
+        for subject in roots.values():
+            visible.append({"kind": "group", "key": subject["key"], "title": subject["title"],
+                            "level": 0, "count": subject["count"],
+                            "expanded": subject["key"] in self._expanded_note_groups})
+            if subject["key"] not in self._expanded_note_groups:
+                continue
+            for category in subject["categories"].values():
+                visible.append({"kind": "group", "key": category["key"], "title": category["title"],
+                                "level": 1, "count": category["count"],
+                                "expanded": category["key"] in self._expanded_note_groups})
+                if category["key"] not in self._expanded_note_groups:
+                    continue
+                for activity in category["activities"].values():
+                    visible.append({"kind": "group", "key": activity["key"],
+                                    "title": activity["title"], "level": 2,
+                                    "count": activity["count"],
+                                    "expanded": activity["key"] in self._expanded_note_groups})
+                    if activity["key"] not in self._expanded_note_groups:
+                        continue
+                    ordered_notes = sorted(
+                        activity["notes"],
+                        key=lambda note: (note["question_number"] or 100000, note["updated_at"]),
+                    )
+                    for note in ordered_notes:
+                        number = note["question_number"]
+                        visible.append({**note, "kind": "note", "level": 3,
+                                        "title": f"Question {number:03d}" if number else "Question"})
+        self._notes = visible
+
+    @Slot(str)
+    def toggleNoteGroup(self, group_key):
+        if group_key in self._expanded_note_groups:
+            self._expanded_note_groups.remove(group_key)
+        else:
+            self._expanded_note_groups.add(group_key)
+        self._rebuild_notes_tree()
+        self.changed.emit()
 
     @Slot(str)
     def openNoteQuestion(self, question_id):
+        metadata = self._note_question_index.get(question_id)
+        if metadata and (
+            self._selected_subject != metadata["subject_id"]
+            or self._selected_category != metadata["category_id"]
+            or self._selected_activity != metadata["activity_id"]
+        ):
+            self._select_activity(metadata["subject_id"], metadata["category_id"], metadata["activity_id"])
         for idx, q in enumerate(self._questions):
             if str(q.get("id")) == question_id:
                 self._active_indices = list(range(len(self._questions)))

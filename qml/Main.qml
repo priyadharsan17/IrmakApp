@@ -428,19 +428,58 @@ ApplicationWindow {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
                 clip: true
-                spacing: 10
+                spacing: 5
                 model: exam.notes
                 delegate: Rectangle {
                     required property var modelData
                     width: ListView.view.width
-                    height: noteCard.implicitHeight + 28
-                    radius: 13; color: panel; border.color: "#293650"
+                    height: modelData.kind === "group" ? 42 : noteCard.implicitHeight + 24
+                    radius: 10
+                    color: modelData.kind === "group" ? panelAlt : panel
+                    border.color: modelData.kind === "group" ? "#2C3956" : "#293650"
+
+                    RowLayout {
+                        id: groupRow
+                        visible: modelData.kind === "group"
+                        anchors.fill: parent
+                        anchors.leftMargin: 12 + modelData.level * 18
+                        anchors.rightMargin: 12
+                        spacing: 10
+                        Label {
+                            text: modelData.expanded ? "\u25BE" : "\u25B8"
+                            color: "#B9B1FF"
+                            font.family: "Segoe UI Symbol"
+                            font.pixelSize: 17
+                        }
+                        Label {
+                            text: modelData.title
+                            color: "white"
+                            font.bold: true
+                            Layout.fillWidth: true
+                        }
+                        Label {
+                            text: String(modelData.count)
+                            color: muted
+                            font.pixelSize: 11
+                        }
+                        MouseArea {
+                            anchors.fill: parent
+                            onClicked: exam.toggleNoteGroup(modelData.key)
+                        }
+                    }
+
                     ColumnLayout {
                         id: noteCard
-                        anchors.fill: parent; anchors.margins: 14; spacing: 8
+                        visible: modelData.kind === "note"
+                        anchors.fill: parent
+                        anchors.leftMargin: 14 + modelData.level * 18
+                        anchors.rightMargin: 14
+                        anchors.topMargin: 12
+                        anchors.bottomMargin: 12
+                        spacing: 8
                         RowLayout {
                             Layout.fillWidth: true
-                            Label { text: modelData.question_id; color: "#B8AEFF"; font.bold: true }
+                            Label { text: modelData.title; color: "#B8AEFF"; font.bold: true }
                             Item { Layout.fillWidth: true }
                             Label { text: modelData.updated_at; color: muted; font.pixelSize: 10 }
                         }

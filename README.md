@@ -52,12 +52,14 @@ Passage questions use a parent item with `type: "passage"`, `group_id`, `passage
 
 Malformed or missing catalog/question files are surfaced in the selected activity title; unavailable sets remain visible in the picker. Catalog question paths are constrained to JSON files inside `data/questions/`.
 
-## Persistence
+## Persistent user data
 
-The app creates `database/exam_data.db` automatically. Notes are keyed by stable question ID. Attempts and answer summaries are stored in SQLite with a subject/category/activity test ID.
+At startup, the app copies the bundled catalog and question files to `C:\IrmakApp\UserData\data` and reads them from there. New bundled files and category/activity IDs are added automatically when the app is updated. Bundled files replace their user-data copies only when those copies still match the last bundled version; user-edited files and user-added catalog entries are kept.
+
+Notes, attempts, and answer summaries are stored in `C:\IrmakApp\UserData\exam_data.db`, outside the app folder, so updates do not replace them. On first launch, an existing `database/exam_data.db` is copied there if the persistent database does not already exist. Set `IRMAKAPP_USER_DATA_DIR` to use a different location.
 
 ## Current practice content
 
 The catalog currently shows English with one category: **Full Practice Exams**. It contains 10 YDT tests with 80 questions each. The question text, options, and passages are stored in `data/questions/english/exams/`; stable question IDs and the existing answer keys are preserved. The workbook used to correct the question content did not include answer keys.
 
-The app creates the SQLite database locally at `database/exam_data.db`. Do not commit that file; it stores notes and attempt history for the local user.
+The notes screen groups saved notes by subject, category, practice test, and question. Expand or collapse each level to browse, and open a note to return to its question.
