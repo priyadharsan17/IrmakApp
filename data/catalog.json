@@ -29,80 +29,80 @@
   "subjects": [
     {
       "id": "english",
-      "name": "English",
+      "name": "İngilizce",
       "icon": "book",
       "description": "YDT grammar, vocabulary and reading practice",
       "categories": [
         {
           "id": "practice_exams",
-          "name": "Full Practice Exams",
+          "name": "Tam Deneme Sınavları",
           "activities": [
             {
               "id": "ydt_test_01",
-              "name": "YDT Practice Test 1",
+              "name": "YDT Deneme Sınavı 1",
               "file": "questions/english/exams/test_01.json",
               "kind": "exam",
               "expected_questions": 80
             },
             {
               "id": "ydt_test_02",
-              "name": "YDT Practice Test 2",
+              "name": "YDT Deneme Sınavı 2",
               "file": "questions/english/exams/test_02.json",
               "kind": "exam",
               "expected_questions": 80
             },
             {
               "id": "ydt_test_03",
-              "name": "YDT Practice Test 3",
+              "name": "YDT Deneme Sınavı 3",
               "file": "questions/english/exams/test_03.json",
               "kind": "exam",
               "expected_questions": 80
             },
             {
               "id": "ydt_test_04",
-              "name": "YDT Practice Test 4",
+              "name": "YDT Deneme Sınavı 4",
               "file": "questions/english/exams/test_04.json",
               "kind": "exam",
               "expected_questions": 80
             },
             {
               "id": "ydt_test_05",
-              "name": "YDT Practice Test 5",
+              "name": "YDT Deneme Sınavı 5",
               "file": "questions/english/exams/test_05.json",
               "kind": "exam",
               "expected_questions": 80
             },
             {
               "id": "ydt_test_06",
-              "name": "YDT Practice Test 6",
+              "name": "YDT Deneme Sınavı 6",
               "file": "questions/english/exams/test_06.json",
               "kind": "exam",
               "expected_questions": 80
             },
             {
               "id": "ydt_test_07",
-              "name": "YDT Practice Test 7",
+              "name": "YDT Deneme Sınavı 7",
               "file": "questions/english/exams/test_07.json",
               "kind": "exam",
               "expected_questions": 80
             },
             {
               "id": "ydt_test_08",
-              "name": "YDT Practice Test 8",
+              "name": "YDT Deneme Sınavı 8",
               "file": "questions/english/exams/test_08.json",
               "kind": "exam",
               "expected_questions": 80
             },
             {
               "id": "ydt_test_09",
-              "name": "YDT Practice Test 9",
+              "name": "YDT Deneme Sınavı 9",
               "file": "questions/english/exams/test_09.json",
               "kind": "exam",
               "expected_questions": 80
             },
             {
               "id": "ydt_test_10",
-              "name": "YDT Practice Test 10",
+              "name": "YDT Deneme Sınavı 10",
               "file": "questions/english/exams/test_10.json",
               "kind": "exam",
               "expected_questions": 80
@@ -113,3 +113,4 @@
     }
   ]
 }
+

@@ -1,4 +1,4 @@
-﻿import QtQuick
+import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
 import QtQuick.Window
@@ -10,7 +10,7 @@ ApplicationWindow {
     minimumWidth: 900
     minimumHeight: 640
     visible: true
-    title: "Turkish English Exam Practice"
+    title: "Türkçe İngilizce Sınavı"
     color: "#0B1020"
 
     property color panel: "#141B2D"
@@ -60,36 +60,36 @@ ApplicationWindow {
                     Rectangle {
                         width: 38; height: 38; radius: 12
                         color: accent
-                        Label { anchors.centerIn: parent; text: "EN"; color: "white"; font.bold: true }
+                        Label { anchors.centerIn: parent; text: "TR"; color: "white"; font.bold: true }
                     }
                     Column {
                         spacing: 2
-                        Label { text: "LANGUAGE LAB"; color: "white"; font.bold: true; font.pixelSize: 13 }
-                        Label { text: "Exam preparation"; color: muted; font.pixelSize: 11 }
+                        Label { text: "DİL ATÖLYESİ"; color: "white"; font.bold: true; font.pixelSize: 13 }
+                        Label { text: "Sınav hazırlığı"; color: muted; font.pixelSize: 11 }
                     }
                 }
 
                 Rectangle { Layout.fillWidth: true; height: 1; color: "#26314A" }
 
-                Label { text: "WORKSPACE"; color: "#667694"; font.pixelSize: 10; font.bold: true }
+                Label { text: "ÇALIŞMA ALANI"; color: "#667694"; font.pixelSize: 10; font.bold: true }
 
                 NavButton {
-                    text: "Dashboard"
+                    text: "Ana Sayfa"
                     iconText: "\u2302"
                     selected: exam.page === "dashboard"
                     onClicked: exam.backHome()
                 }
                 NavButton {
-                    text: "My notes"
+                    text: "Notlarım"
                     iconText: "\u270E"
                     selected: exam.page === "notes"
                     onClicked: exam.openNotes()
                 }
                 NavButton {
-                    text: "My scores"
+                    text: "Puanlarım"
                     iconText: "\u25A4"
                     selected: exam.page === "scores"
-                    onClicked: exam.openScores()
+                    onClicked: exam.openScores("all")
                 }
 
                 Item { Layout.fillHeight: true }
@@ -103,9 +103,9 @@ ApplicationWindow {
                         anchors.fill: parent
                         anchors.margins: 14
                         spacing: 6
-                        Label { text: "Study consistently"; color: "white"; font.bold: true }
+                        Label { text: "Düzenli çalışın"; color: "white"; font.bold: true }
                         Label {
-                            text: "Small daily practice adds up."
+                            text: "Her gün az da olsa çalışmak fark yaratır."
                             color: muted
                             font.pixelSize: 11
                             wrapMode: Text.WordWrap
@@ -131,18 +131,18 @@ ApplicationWindow {
                     ColumnLayout {
                         spacing: 3
                         Label {
-                            text: exam.page === "dashboard" ? "Welcome back" :
-                                  exam.page === "exam" ? "Examination" :
-                                  exam.page === "notes" ? "Your notes" :
-                                  exam.page === "scores" ? "Your scores" : "Test results"
+                            text: exam.page === "dashboard" ? "Tekrar hoş geldiniz" :
+                                  exam.page === "exam" ? "Sınav" :
+                                  exam.page === "notes" ? "Notlarınız" :
+                                  exam.page === "scores" ? "Puanlarınız" : "Test sonuçları"
                             color: "white"; font.pixelSize: 26; font.bold: true
                         }
                         Label {
-                            text: exam.page === "dashboard" ? "Choose a subject and category to begin." :
+                            text: exam.page === "dashboard" ? "Başlamak için ders ve kategori seçin." :
                                   exam.page === "exam" ? exam.testTitle :
-                                  exam.page === "notes" ? "Your saved notes, all in one place." :
-                                  exam.page === "scores" ? "Practice scores and exam scores, grouped for browsing." :
-                                  "Review your performance and learn from mistakes."
+                                  exam.page === "notes" ? "Kaydettiğiniz notlar burada." :
+                                  exam.page === "scores" ? "Alıştırma ve sınav denemelerinizi filtreleyin." :
+                                  "Sonuçlarınızı inceleyin ve hatalarınızdan öğrenin."
                             color: muted; font.pixelSize: 13
                         }
                     }
@@ -232,7 +232,38 @@ ApplicationWindow {
                 id: dashContent
                 width: parent.width
                 spacing: 18
-                Label { text: "Choose a subject"; color: "white"; font.pixelSize: 20; font.bold: true }
+                Label { text: "Puan özeti"; color: "white"; font.pixelSize: 20; font.bold: true }
+                RowLayout {
+                    Layout.fillWidth: true
+                    spacing: 12
+                    Rectangle {
+                        Layout.fillWidth: true
+                        Layout.preferredHeight: 118
+                        radius: 13; color: panel; border.color: "#2A3652"
+                        ColumnLayout {
+                            anchors.fill: parent; anchors.margins: 14; spacing: 5
+                            Label { text: "ALIŞTIRMA"; color: "#B8AEFF"; font.pixelSize: 10; font.bold: true }
+                            Label { text: exam.scoreSummary.practice.latest_score; color: "white"; font.pixelSize: 19; font.bold: true }
+                            Label { text: "En iyi: " + exam.scoreSummary.practice.best_score; color: muted; font.pixelSize: 11 }
+                            Label { text: "Deneme: " + exam.scoreSummary.practice.attempts; color: muted; font.pixelSize: 10 }
+                        }
+                        MouseArea { anchors.fill: parent; onClicked: exam.openScores("practice") }
+                    }
+                    Rectangle {
+                        Layout.fillWidth: true
+                        Layout.preferredHeight: 118
+                        radius: 13; color: panel; border.color: "#2A3652"
+                        ColumnLayout {
+                            anchors.fill: parent; anchors.margins: 14; spacing: 5
+                            Label { text: "SINAV"; color: "#B8AEFF"; font.pixelSize: 10; font.bold: true }
+                            Label { text: exam.scoreSummary.exam.latest_score; color: "white"; font.pixelSize: 19; font.bold: true }
+                            Label { text: "En iyi: " + exam.scoreSummary.exam.best_score; color: muted; font.pixelSize: 11 }
+                            Label { text: "Deneme: " + exam.scoreSummary.exam.attempts; color: muted; font.pixelSize: 10 }
+                        }
+                        MouseArea { anchors.fill: parent; onClicked: exam.openScores("exam") }
+                    }
+                }
+                Label { text: "Ders seçin"; color: "white"; font.pixelSize: 20; font.bold: true }
                 Flow {
                     Layout.fillWidth: true
                     spacing: 10
@@ -247,7 +278,7 @@ ApplicationWindow {
                         }
                     }
                 }
-                Label { text: "Choose a category"; color: "white"; font.pixelSize: 20; font.bold: true }
+                Label { text: "Kategori seçin"; color: "white"; font.pixelSize: 20; font.bold: true }
                 GridLayout {
                     Layout.fillWidth: true
                     columns: 3
@@ -266,7 +297,7 @@ ApplicationWindow {
                         }
                     }
                 }
-                Label { text: "Choose a set"; color: "white"; font.pixelSize: 20; font.bold: true }
+                Label { text: "Test seçin"; color: "white"; font.pixelSize: 20; font.bold: true }
                 Flow {
                     Layout.fillWidth: true
                     spacing: 10
@@ -274,7 +305,7 @@ ApplicationWindow {
                         model: exam.activities
                         delegate: Button {
                             required property var modelData
-                            text: modelData.name + (modelData.available ? "" : " · content pending")
+                            text: modelData.name + (modelData.available ? "" : " · içerik bekleniyor")
                             enabled: modelData.available
                             onClicked: exam.selectActivity(modelData.id)
                             background: Rectangle { radius: 10; color: exam.selectedActivity === modelData.id ? "#39356D" : panel; border.color: exam.selectedActivity === modelData.id ? accent : "#2A3652" }
@@ -282,14 +313,14 @@ ApplicationWindow {
                         }
                     }
                 }
-                Label { text: exam.testTitle + " · " + exam.totalQuestions + " questions"; color: muted; font.pixelSize: 13 }
+                Label { text: exam.testTitle + " · " + exam.totalQuestions + " soru"; color: muted; font.pixelSize: 13 }
                 RowLayout {
                     Layout.fillWidth: true
-                    PrimaryButton { text: "Start practice"; enabled: exam.totalQuestions > 0; onClicked: { exam.setMode("practice"); exam.startTest() } }
-                    PrimaryButton { text: "Start exam"; secondary: true; enabled: exam.totalQuestions > 0; onClicked: { exam.setMode("exam"); exam.startTest() } }
+                    PrimaryButton { text: "Alıştırmayı başlat"; enabled: exam.totalQuestions > 0; onClicked: { exam.setMode("practice"); exam.startTest() } }
+                    PrimaryButton { text: "Sınavı başlat"; secondary: true; enabled: exam.totalQuestions > 0; onClicked: { exam.setMode("exam"); exam.startTest() } }
                 }
                 Label {
-                    text: "Exam mode: 120 minutes. Each 4 incorrect answers deducts 1 mark; unanswered questions are not penalised."
+                    text: "Sınav süresi: 120 dakika. Her 4 yanlış 1 puan götürür; boş cevaplar puan düşürmez."
                     color: muted
                     font.pixelSize: 11
                     wrapMode: Text.WordWrap
@@ -304,7 +335,7 @@ ApplicationWindow {
             spacing: 15
             RowLayout {
                 Layout.fillWidth: true
-                Label { text: "QUESTION " + exam.currentQuestion.question_number + " OF " + exam.currentQuestion.total; color: "#B8AEFF"; font.pixelSize: 11; font.bold: true }
+                Label { text: "SORU " + exam.currentQuestion.question_number + " / " + exam.currentQuestion.total; color: "#B8AEFF"; font.pixelSize: 11; font.bold: true }
                 Item { Layout.fillWidth: true }
                 Rectangle {
                     visible: exam.mode === "exam"
@@ -314,13 +345,13 @@ ApplicationWindow {
                         anchors.leftMargin: 10
                         anchors.rightMargin: 10
                         spacing: 8
-                        Label { text: "TIME LEFT"; color: muted; font.pixelSize: 9; font.bold: true }
+                        Label { text: "KALAN SÜRE"; color: muted; font.pixelSize: 9; font.bold: true }
                         Item { Layout.fillWidth: true }
                         Label { text: exam.timeRemainingText; color: "white"; font.family: "Consolas"; font.pixelSize: 12; font.bold: true }
                     }
                 }
                 Rectangle { radius: 8; color: "#202B45"; height: 30; width: 105
-                    Label { anchors.centerIn: parent; text: exam.mode === "practice" ? "PRACTICE" : "EXAM"; color: "white"; font.pixelSize: 10; font.bold: true }
+                    Label { anchors.centerIn: parent; text: exam.mode === "practice" ? "ALIŞTIRMA" : "SINAV"; color: "white"; font.pixelSize: 10; font.bold: true }
                 }
             }
             Rectangle {
@@ -342,7 +373,7 @@ ApplicationWindow {
                         implicitHeight: passageText.implicitHeight + 38
                         ColumnLayout {
                             anchors.fill: parent; anchors.margins: 18; spacing: 8
-                            Label { text: "READING PASSAGE"; color: "#9F9AFF"; font.pixelSize: 10; font.bold: true }
+                            Label { text: "OKUMA PARÇASI"; color: "#9F9AFF"; font.pixelSize: 10; font.bold: true }
                             Text { id: passageText; text: exam.currentQuestion.passage || ""; color: "#DCE4F5"; font.pixelSize: 14; lineHeight: 1.35; wrapMode: Text.WordWrap; Layout.fillWidth: true }
                         }
                     }
@@ -383,7 +414,7 @@ ApplicationWindow {
                                 ColumnLayout {
                                     id: feedbackColumn
                                     anchors.fill: parent; anchors.margins: 12; spacing: 5
-                                    Label { text: exam.currentQuestion.is_correct ? "Correct answer" : "Not quite \u2014 correct answer: " + exam.currentQuestion.correct_answer; color: exam.currentQuestion.is_correct ? good : "#FF9AA5"; font.bold: true }
+                                    Label { text: exam.currentQuestion.is_correct ? "Doğru cevap" : "Yanlış — doğru cevap: " + exam.currentQuestion.correct_answer; color: exam.currentQuestion.is_correct ? good : "#FF9AA5"; font.bold: true }
                                     Label { text: exam.currentQuestion.explanation || ""; color: "#D7E1F0"; wrapMode: Text.WordWrap; Layout.fillWidth: true; font.pixelSize: 12 }
                                 }
                             }
@@ -399,16 +430,16 @@ ApplicationWindow {
                             anchors.fill: parent; anchors.margins: 14; spacing: 8
                             RowLayout {
                                 Layout.fillWidth: true
-                                Label { text: "\u270E  My notes"; color: "white"; font.family: "Segoe UI Symbol"; font.bold: true }
+                                Label { text: "\u270E  Notlarım"; color: "white"; font.family: "Segoe UI Symbol"; font.bold: true }
                                 Item { Layout.fillWidth: true }
-                                Label { text: "Auto-saved"; color: good; font.pixelSize: 10 }
+                                Label { text: "Otomatik kaydedildi"; color: good; font.pixelSize: 10 }
                             }
                             TextArea {
                                 id: noteEditor
                                 Component.onCompleted: window.rootNoteArea = noteEditor
                                 Layout.fillWidth: true
                                 implicitHeight: 72
-                                placeholderText: "Write a reminder or explanation for this question..."
+                                placeholderText: "Bu soru için not veya açıklama yazın..."
                                 text: exam.noteText
                                 color: "white"
                                 wrapMode: TextArea.Wrap
@@ -428,10 +459,10 @@ ApplicationWindow {
             }
             RowLayout {
                 Layout.fillWidth: true
-                PrimaryButton { text: "\u2190 Previous"; secondary: true; enabled: exam.canGoPrevious; onClicked: exam.previousQuestion() }
+                PrimaryButton { text: "\u2190 Önceki"; secondary: true; enabled: exam.canGoPrevious; onClicked: exam.previousQuestion() }
                 Item { Layout.fillWidth: true }
                 PrimaryButton {
-                    text: exam.canGoNext ? "Next question  \u2192" : (exam.mode === "exam" ? "Submit test" : "Finish")
+                    text: exam.canGoNext ? "Sonraki soru  \u2192" : (exam.mode === "exam" ? "Sınavı bitir" : "Bitir")
                     onClicked: {
                         if (exam.canGoNext) exam.nextQuestion()
                         else exam.submitTest()
@@ -459,9 +490,9 @@ ApplicationWindow {
             spacing: 14
             RowLayout {
                 Layout.fillWidth: true
-                Label { text: "Saved notes"; color: "white"; font.pixelSize: 18; font.bold: true }
+                Label { text: "Kaydedilen notlar"; color: "white"; font.pixelSize: 18; font.bold: true }
                 Item { Layout.fillWidth: true }
-                PrimaryButton { text: "Refresh"; secondary: true; onClicked: exam.refreshNotes() }
+                PrimaryButton { text: "Yenile"; secondary: true; onClicked: exam.refreshNotes() }
             }
             ListView {
                 Layout.fillWidth: true
@@ -520,7 +551,7 @@ ApplicationWindow {
                         }
                         Label { text: modelData.question || ""; color: "white"; font.bold: true; wrapMode: Text.WordWrap; Layout.fillWidth: true }
                         Label { text: modelData.note || ""; color: "#C5D0E4"; wrapMode: Text.WordWrap; Layout.fillWidth: true }
-                        PrimaryButton { text: "Open question"; secondary: true; onClicked: exam.openNoteQuestion(modelData.question_id) }
+                        PrimaryButton { text: "Soruyu aç"; secondary: true; onClicked: exam.openNoteQuestion(modelData.question_id) }
                     }
                     MouseArea {
                         anchors.fill: parent
@@ -531,7 +562,7 @@ ApplicationWindow {
                 Label {
                     anchors.centerIn: parent
                     visible: exam.notes.length === 0
-                    text: "No notes yet. Add notes while practising questions."
+                    text: "Henüz not yok. Alıştırma sırasında not ekleyebilirsiniz."
                     color: muted
                 }
             }
@@ -544,72 +575,69 @@ ApplicationWindow {
             spacing: 14
             RowLayout {
                 Layout.fillWidth: true
-                Label { text: "Score history"; color: "white"; font.pixelSize: 18; font.bold: true }
+                Label { text: "Puan geçmişi"; color: "white"; font.pixelSize: 18; font.bold: true }
                 Item { Layout.fillWidth: true }
-                PrimaryButton { text: "Refresh"; secondary: true; onClicked: exam.refreshScores() }
+                Button {
+                    text: "Tümü"
+                    onClicked: exam.setScoreFilter("all")
+                    background: Rectangle { radius: 9; color: exam.scoreFilter === "all" ? accent : panelAlt; border.color: "#34415F" }
+                    contentItem: Text { text: parent.text; color: "white"; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
+                }
+                Button {
+                    text: "Alıştırma"
+                    onClicked: exam.setScoreFilter("practice")
+                    background: Rectangle { radius: 9; color: exam.scoreFilter === "practice" ? accent : panelAlt; border.color: "#34415F" }
+                    contentItem: Text { text: parent.text; color: "white"; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
+                }
+                Button {
+                    text: "Sınav"
+                    onClicked: exam.setScoreFilter("exam")
+                    background: Rectangle { radius: 9; color: exam.scoreFilter === "exam" ? accent : panelAlt; border.color: "#34415F" }
+                    contentItem: Text { text: parent.text; color: "white"; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
+                }
             }
             ListView {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
                 clip: true
-                spacing: 5
+                spacing: 8
                 model: exam.scores
                 delegate: Rectangle {
                     required property var modelData
                     width: ListView.view.width
-                    height: modelData.kind === "group" ? 42 : scoreCard.implicitHeight + 24
+                    height: scoreCard.implicitHeight + 24
                     radius: 10
-                    color: modelData.kind === "group" ? panelAlt : panel
-                    border.color: modelData.kind === "group" ? "#2C3956" : "#293650"
-
-                    RowLayout {
-                        visible: modelData.kind === "group"
-                        anchors.fill: parent
-                        anchors.leftMargin: 12 + modelData.level * 18
-                        anchors.rightMargin: 12
-                        spacing: 10
-                        Label {
-                            text: modelData.expanded ? "\u25BE" : "\u25B8"
-                            color: "#B9B1FF"
-                            font.family: "Segoe UI Symbol"
-                            font.pixelSize: 17
-                        }
-                        Label { text: modelData.title || ""; color: "white"; font.bold: true; Layout.fillWidth: true }
-                        Label { text: String(modelData.count || 0); color: muted; font.pixelSize: 11 }
-                    }
+                    color: panel
+                    border.color: "#293650"
                     ColumnLayout {
                         id: scoreCard
-                        visible: modelData.kind === "score"
                         anchors.fill: parent
-                        anchors.leftMargin: 14 + modelData.level * 18
-                        anchors.rightMargin: 14
-                        anchors.topMargin: 12
-                        anchors.bottomMargin: 12
-                        spacing: 6
+                        anchors.margins: 14
+                        spacing: 7
                         RowLayout {
                             Layout.fillWidth: true
-                            Label { text: modelData.title || ""; color: "#B8AEFF"; font.bold: true }
-                            Item { Layout.fillWidth: true }
-                            Label { text: modelData.score_text || ""; color: accent; font.bold: true }
+                            Label { text: modelData.test_title || ""; color: "white"; font.bold: true; Layout.fillWidth: true }
+                            Label { text: modelData.score_text || ""; color: "#B8AEFF"; font.bold: true }
                         }
-                        Label { text: modelData.summary_text || ""; color: "white"; font.pixelSize: 12 }
+                        RowLayout {
+                            Layout.fillWidth: true
+                            Label { text: modelData.created_at || ""; color: muted; font.pixelSize: 10 }
+                            Item { Layout.fillWidth: true }
+                            Label { text: modelData.summary_text || ""; color: "#D7E1F0"; font.pixelSize: 12 }
+                        }
                         Label {
                             visible: modelData.mode === "exam"
-                            text: "Time used: " + (modelData.duration_text || "00:00:00")
+                            text: "Harcanan süre: " + (modelData.duration_text || "Kaydedilmedi")
                             color: muted
                             font.pixelSize: 11
                         }
-                    }
-                    MouseArea {
-                        anchors.fill: parent
-                        visible: modelData.kind === "group"
-                        onClicked: exam.toggleScoreGroup(modelData.key)
                     }
                 }
                 Label {
                     anchors.centerIn: parent
                     visible: exam.scoreCount === 0
-                    text: "No practice or exam scores yet. Completed tests will appear here."
+                    text: exam.scoreFilter === "all" ? "Henüz puan yok. Tamamlanan testler burada görünür." :
+                          "Henüz " + (exam.scoreFilter === "practice" ? "alıştırma" : "sınav") + " puanı yok."
                     color: muted
                 }
             }
@@ -622,29 +650,29 @@ ApplicationWindow {
             spacing: 16
             RowLayout {
                 Layout.fillWidth: true
-                StatCard { caption: "CORRECT"; value: String(exam.results.correct || 0); valueColor: good }
-                StatCard { caption: "INCORRECT"; value: String(exam.results.incorrect || 0); valueColor: bad }
-                StatCard { caption: "ACCURACY"; value: String(exam.results.accuracy || 0) + "%" }
-                StatCard { caption: "UNANSWERED"; value: String(exam.results.unanswered || 0); valueColor: "#F6C66A" }
+                StatCard { caption: "DOĞRU"; value: String(exam.results.correct || 0); valueColor: good }
+                StatCard { caption: "YANLIŞ"; value: String(exam.results.incorrect || 0); valueColor: bad }
+                StatCard { caption: "DOĞRULUK"; value: String(exam.results.accuracy || 0) + "%" }
+                StatCard { caption: "BOŞ"; value: String(exam.results.unanswered || 0); valueColor: "#F6C66A" }
                 StatCard {
                     visible: !!exam.results.negative_marking
-                    caption: "NET SCORE"
+                    caption: "NET PUAN"
                     value: exam.results.score || "0"
                     valueColor: accent
                 }
             }
             Label {
                 visible: !!exam.results.negative_marking
-                text: "Exam scoring: correct - (incorrect / 4). Time used: " + window.formatDuration(exam.results.time_used_seconds)
+                text: "Puan hesabı: doğru - (yanlış / 4). Harcanan süre: " + window.formatDuration(exam.results.time_used_seconds)
                 color: muted
                 font.pixelSize: 11
             }
             RowLayout {
                 Layout.fillWidth: true
-                Label { text: "Answer review"; color: "white"; font.pixelSize: 18; font.bold: true }
+                Label { text: "Cevapların incelenmesi"; color: "white"; font.pixelSize: 18; font.bold: true }
                 Item { Layout.fillWidth: true }
-                PrimaryButton { text: "Retest incorrect"; secondary: true; onClicked: exam.retestIncorrect() }
-                PrimaryButton { text: "Dashboard"; onClicked: exam.backHome() }
+                PrimaryButton { text: "Yanlışları tekrar çöz"; secondary: true; onClicked: exam.retestIncorrect() }
+                PrimaryButton { text: "Ana Sayfa"; onClicked: exam.backHome() }
             }
             ListView {
                 Layout.fillWidth: true
@@ -663,9 +691,9 @@ ApplicationWindow {
                         RowLayout {
                             Layout.fillWidth: true
                             Label { text: modelData.id + "  " + modelData.question; color: "white"; font.bold: true; wrapMode: Text.WordWrap; Layout.fillWidth: true }
-                            Label { text: modelData.is_correct ? "CORRECT" : "REVIEW"; color: modelData.is_correct ? good : bad; font.bold: true; font.pixelSize: 10 }
+                            Label { text: modelData.is_correct ? "DOĞRU" : "İNCELE"; color: modelData.is_correct ? good : bad; font.bold: true; font.pixelSize: 10 }
                         }
-                        Label { text: "Your answer: " + modelData.selected + "     Correct answer: " + modelData.correct; color: "#C4D0E5"; font.pixelSize: 12 }
+                        Label { text: "Cevabınız: " + modelData.selected + "     Doğru cevap: " + modelData.correct; color: "#C4D0E5"; font.pixelSize: 12 }
                         Label { text: modelData.explanation; color: muted; font.pixelSize: 11; wrapMode: Text.WordWrap; Layout.fillWidth: true }
                     }
                 }
@@ -676,7 +704,7 @@ ApplicationWindow {
     Dialog {
     id: modeDialog
 
-    title: "Choose a study mode"
+    title: "Çalışma modunu seçin"
     modal: true
 
     width: 360
@@ -696,14 +724,14 @@ ApplicationWindow {
         spacing: 12
 
         Label {
-            text: "How would you like to take this test?"
+            text: "Bu testi hangi modda çözmek istersiniz?"
             color: "white"
             wrapMode: Text.WordWrap
             Layout.fillWidth: true
         }
 
         PrimaryButton {
-            text: "Practice mode"
+            text: "Alıştırma modu"
             Layout.fillWidth: true
             onClicked: {
                 modeDialog.close()
@@ -713,7 +741,7 @@ ApplicationWindow {
         }
 
         PrimaryButton {
-            text: "Exam mode"
+            text: "Sınav modu"
             secondary: true
             Layout.fillWidth: true
             onClicked: {
@@ -725,3 +753,7 @@ ApplicationWindow {
     }
 }
 }
+
+
+
+

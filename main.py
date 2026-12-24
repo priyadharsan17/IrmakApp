@@ -16,7 +16,7 @@ def main():
     QQuickStyle.setStyle("Basic")
 
     app = QGuiApplication(sys.argv)
-    app.setApplicationName("Turkish English Exam Practice")
+    app.setApplicationName("Türkçe İngilizce Sınavı")
 
     base_dir = Path(__file__).resolve().parent
     user_data_dir = Path(os.environ.get("IRMAKAPP_USER_DATA_DIR", r"C:\IrmakApp\UserData"))
@@ -34,3 +34,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
