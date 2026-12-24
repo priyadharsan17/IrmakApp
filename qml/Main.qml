@@ -462,10 +462,6 @@ ApplicationWindow {
                             color: muted
                             font.pixelSize: 11
                         }
-                        MouseArea {
-                            anchors.fill: parent
-                            onClicked: exam.toggleNoteGroup(modelData.key)
-                        }
                     }
 
                     ColumnLayout {
@@ -481,11 +477,16 @@ ApplicationWindow {
                             Layout.fillWidth: true
                             Label { text: modelData.title; color: "#B8AEFF"; font.bold: true }
                             Item { Layout.fillWidth: true }
-                            Label { text: modelData.updated_at; color: muted; font.pixelSize: 10 }
+                            Label { text: modelData.updated_at || ""; color: muted; font.pixelSize: 10 }
                         }
-                        Label { text: modelData.question; color: "white"; font.bold: true; wrapMode: Text.WordWrap; Layout.fillWidth: true }
-                        Label { text: modelData.note; color: "#C5D0E4"; wrapMode: Text.WordWrap; Layout.fillWidth: true }
+                        Label { text: modelData.question || ""; color: "white"; font.bold: true; wrapMode: Text.WordWrap; Layout.fillWidth: true }
+                        Label { text: modelData.note || ""; color: "#C5D0E4"; wrapMode: Text.WordWrap; Layout.fillWidth: true }
                         PrimaryButton { text: "Open question"; secondary: true; onClicked: exam.openNoteQuestion(modelData.question_id) }
+                    }
+                    MouseArea {
+                        anchors.fill: parent
+                        visible: modelData.kind === "group"
+                        onClicked: exam.toggleNoteGroup(modelData.key)
                     }
                 }
                 Label {
