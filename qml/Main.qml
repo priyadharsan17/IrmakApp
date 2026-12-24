@@ -85,6 +85,12 @@ ApplicationWindow {
                     selected: exam.page === "notes"
                     onClicked: exam.openNotes()
                 }
+                NavButton {
+                    text: "My scores"
+                    iconText: "\u25A4"
+                    selected: exam.page === "scores"
+                    onClicked: exam.openScores()
+                }
 
                 Item { Layout.fillHeight: true }
 
@@ -127,13 +133,15 @@ ApplicationWindow {
                         Label {
                             text: exam.page === "dashboard" ? "Welcome back" :
                                   exam.page === "exam" ? "Examination" :
-                                  exam.page === "notes" ? "Your notes" : "Test results"
+                                  exam.page === "notes" ? "Your notes" :
+                                  exam.page === "scores" ? "Your scores" : "Test results"
                             color: "white"; font.pixelSize: 26; font.bold: true
                         }
                         Label {
                             text: exam.page === "dashboard" ? "Choose a subject and category to begin." :
                                   exam.page === "exam" ? exam.testTitle :
                                   exam.page === "notes" ? "Your saved notes, all in one place." :
+                                  exam.page === "scores" ? "Practice scores and exam scores, grouped for browsing." :
                                   "Review your performance and learn from mistakes."
                             color: muted; font.pixelSize: 13
                         }
@@ -154,7 +162,8 @@ ApplicationWindow {
                     Layout.fillHeight: true
                     sourceComponent: exam.page === "dashboard" ? dashboardPage :
                                     exam.page === "exam" ? examPage :
-                                    exam.page === "notes" ? notesPage : resultsPage
+                                    exam.page === "notes" ? notesPage :
+                                    exam.page === "scores" ? scoresPage : resultsPage
                 }
             }
         }
@@ -523,6 +532,84 @@ ApplicationWindow {
                     anchors.centerIn: parent
                     visible: exam.notes.length === 0
                     text: "No notes yet. Add notes while practising questions."
+                    color: muted
+                }
+            }
+        }
+    }
+
+    Component {
+        id: scoresPage
+        ColumnLayout {
+            spacing: 14
+            RowLayout {
+                Layout.fillWidth: true
+                Label { text: "Score history"; color: "white"; font.pixelSize: 18; font.bold: true }
+                Item { Layout.fillWidth: true }
+                PrimaryButton { text: "Refresh"; secondary: true; onClicked: exam.refreshScores() }
+            }
+            ListView {
+                Layout.fillWidth: true
+                Layout.fillHeight: true
+                clip: true
+                spacing: 5
+                model: exam.scores
+                delegate: Rectangle {
+                    required property var modelData
+                    width: ListView.view.width
+                    height: modelData.kind === "group" ? 42 : scoreCard.implicitHeight + 24
+                    radius: 10
+                    color: modelData.kind === "group" ? panelAlt : panel
+                    border.color: modelData.kind === "group" ? "#2C3956" : "#293650"
+
+                    RowLayout {
+                        visible: modelData.kind === "group"
+                        anchors.fill: parent
+                        anchors.leftMargin: 12 + modelData.level * 18
+                        anchors.rightMargin: 12
+                        spacing: 10
+                        Label {
+                            text: modelData.expanded ? "\u25BE" : "\u25B8"
+                            color: "#B9B1FF"
+                            font.family: "Segoe UI Symbol"
+                            font.pixelSize: 17
+                        }
+                        Label { text: modelData.title || ""; color: "white"; font.bold: true; Layout.fillWidth: true }
+                        Label { text: String(modelData.count || 0); color: muted; font.pixelSize: 11 }
+                    }
+                    ColumnLayout {
+                        id: scoreCard
+                        visible: modelData.kind === "score"
+                        anchors.fill: parent
+                        anchors.leftMargin: 14 + modelData.level * 18
+                        anchors.rightMargin: 14
+                        anchors.topMargin: 12
+                        anchors.bottomMargin: 12
+                        spacing: 6
+                        RowLayout {
+                            Layout.fillWidth: true
+                            Label { text: modelData.title || ""; color: "#B8AEFF"; font.bold: true }
+                            Item { Layout.fillWidth: true }
+                            Label { text: modelData.score_text || ""; color: accent; font.bold: true }
+                        }
+                        Label { text: modelData.summary_text || ""; color: "white"; font.pixelSize: 12 }
+                        Label {
+                            visible: modelData.mode === "exam"
+                            text: "Time used: " + (modelData.duration_text || "00:00:00")
+                            color: muted
+                            font.pixelSize: 11
+                        }
+                    }
+                    MouseArea {
+                        anchors.fill: parent
+                        visible: modelData.kind === "group"
+                        onClicked: exam.toggleScoreGroup(modelData.key)
+                    }
+                }
+                Label {
+                    anchors.centerIn: parent
+                    visible: exam.scoreCount === 0
+                    text: "No practice or exam scores yet. Completed tests will appear here."
                     color: muted
                 }
             }

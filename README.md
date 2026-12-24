@@ -9,6 +9,7 @@ A desktop practice app built with Python, PySide6, QML, JSON question banks and 
 - Practice and exam modes with one question per screen
 - 120-minute exam timer with automatic submission at time expiry
 - Exam scoring deducts one mark for every four incorrect answers; unanswered questions are not penalised
+- Persistent score history with separate expandable practice and exam trees
 - Shared passages with multiple associated questions
 - Per-question notes saved automatically to SQLite
 - Results summary, answer review and incorrect-question retests

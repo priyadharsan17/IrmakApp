@@ -36,7 +36,11 @@ class ExamManager(QObject):
         self._notes = []
         self._notes_source = []
         self._expanded_note_groups = set()
+        self._scores = []
+        self._scores_source = []
+        self._expanded_score_groups = set()
         self._note_question_index = self._build_note_question_index()
+        self._score_test_index = self._build_score_test_index()
         self._selected_subject = ""
         self._selected_category = ""
         self._selected_activity = ""
@@ -99,8 +103,17 @@ class ExamManager(QObject):
             attempt_columns = {row[1] for row in con.execute("PRAGMA table_info(attempts)")}
             if "score" not in attempt_columns:
                 con.execute("ALTER TABLE attempts ADD COLUMN score REAL NOT NULL DEFAULT 0")
+                con.execute("""
+                    UPDATE attempts
+                    SET score = CASE WHEN mode = 'exam' THEN correct - (incorrect / 4.0) ELSE correct END
+                """)
             if "duration_seconds" not in attempt_columns:
                 con.execute("ALTER TABLE attempts ADD COLUMN duration_seconds INTEGER NOT NULL DEFAULT 0")
+            con.execute("""
+                UPDATE attempts
+                SET score = CASE WHEN mode = 'exam' THEN correct - (incorrect / 4.0) ELSE correct END
+                WHERE score = 0 AND duration_seconds = 0
+            """)
 
     @Property("QVariantList", notify=changed)
     def subjects(self):
@@ -344,6 +357,14 @@ class ExamManager(QObject):
     def notes(self):
         return self._notes
 
+    @Property("QVariantList", notify=changed)
+    def scores(self):
+        return self._scores
+
+    @Property(int, notify=changed)
+    def scoreCount(self):
+        return len(self._scores_source)
+
     @Property(int, notify=changed)
     def currentIndex(self):
         return self._index
@@ -526,6 +547,22 @@ class ExamManager(QObject):
                             }
         return index
 
+    def _build_score_test_index(self):
+        index = {}
+        for subject in self.catalog.subjects:
+            for category in subject["categories"]:
+                for activity in category["activities"]:
+                    test_id = f"{subject['id']}_{category['id']}_{activity['id']}"
+                    index[test_id] = {
+                        "subject_id": subject["id"],
+                        "subject_name": subject["name"],
+                        "category_id": category["id"],
+                        "category_name": category["name"],
+                        "activity_id": activity["id"],
+                        "activity_name": activity["name"],
+                    }
+        return index
+
     def _refresh_notes(self):
         with self._connect() as con:
             rows = con.execute("""
@@ -618,6 +655,143 @@ class ExamManager(QObject):
         else:
             self._expanded_note_groups.add(group_key)
         self._rebuild_notes_tree()
+        self.changed.emit()
+
+    @Slot()
+    def openScores(self):
+        self._refresh_scores()
+        self._page = "scores"
+        self.pageChanged.emit()
+        self.changed.emit()
+
+    @Slot()
+    def refreshScores(self):
+        self._refresh_scores()
+        self.changed.emit()
+
+    def _refresh_scores(self):
+        with self._connect() as con:
+            rows = con.execute("""
+                SELECT id, test_id, test_title, mode, total, correct, incorrect, unanswered,
+                       created_at, score, duration_seconds
+                FROM attempts ORDER BY created_at DESC, id DESC
+            """).fetchall()
+        self._scores_source = []
+        for row in rows:
+            attempt_id, test_id, title, mode, total, correct, incorrect, unanswered, created, score, duration = row
+            mode = mode if mode in ("practice", "exam") else "practice"
+            metadata = self._score_test_index.get(test_id, {})
+            if score is None:
+                score = correct - (incorrect / 4 if mode == "exam" else 0)
+            score_text = f"Net score {score:.2f} / {total}" if mode == "exam" else f"Score {correct} / {total}"
+            duration = max(0, int(duration or 0))
+            hours, remainder = divmod(duration, 3600)
+            minutes, seconds = divmod(remainder, 60)
+            self._scores_source.append({
+                "attempt_id": attempt_id,
+                "test_id": test_id,
+                "test_title": title,
+                "mode": mode,
+                "total": total,
+                "correct": correct,
+                "incorrect": incorrect,
+                "unanswered": unanswered,
+                "created_at": created,
+                "score": score,
+                "score_text": score_text,
+                "summary_text": f"{correct} correct | {incorrect} incorrect | {unanswered} unanswered",
+                "duration_text": (f"{hours:02d}:{minutes:02d}:{seconds:02d}" if duration else "Not recorded")
+                                 if mode == "exam" else "",
+                "subject_id": metadata.get("subject_id", "other"),
+                "subject_name": metadata.get("subject_name", "Other"),
+                "category_id": metadata.get("category_id", "unfiled"),
+                "category_name": metadata.get("category_name", "Unfiled"),
+                "activity_id": metadata.get("activity_id", test_id),
+                "activity_name": metadata.get("activity_name", title),
+            })
+        self._expanded_score_groups = set()
+        for attempt in self._scores_source:
+            mode = attempt["mode"]
+            subject_id = attempt["subject_id"]
+            category_id = attempt["category_id"]
+            activity_id = attempt["activity_id"]
+            self._expanded_score_groups.update({
+                f"score-mode:{mode}",
+                f"score-subject:{mode}:{subject_id}",
+                f"score-category:{mode}:{subject_id}:{category_id}",
+                f"score-activity:{mode}:{subject_id}:{category_id}:{activity_id}",
+            })
+        self._rebuild_scores_tree()
+
+    def _rebuild_scores_tree(self):
+        roots = {
+            mode: {"mode": mode, "title": "Practice scores" if mode == "practice" else "Exam scores",
+                   "subjects": {}, "count": 0}
+            for mode in ("practice", "exam")
+        }
+        for attempt in self._scores_source:
+            mode = attempt["mode"]
+            subject_id = attempt["subject_id"]
+            category_id = attempt["category_id"]
+            activity_id = attempt["activity_id"]
+            root = roots[mode]
+            subject_key = f"score-subject:{mode}:{subject_id}"
+            category_key = f"score-category:{mode}:{subject_id}:{category_id}"
+            activity_key = f"score-activity:{mode}:{subject_id}:{category_id}:{activity_id}"
+            subject = root["subjects"].setdefault(subject_key, {
+                "key": subject_key, "title": attempt["subject_name"], "categories": {}, "count": 0,
+            })
+            category = subject["categories"].setdefault(category_key, {
+                "key": category_key, "title": attempt["category_name"], "activities": {}, "count": 0,
+            })
+            activity = category["activities"].setdefault(activity_key, {
+                "key": activity_key, "title": attempt["activity_name"], "attempts": [], "count": 0,
+            })
+            activity["attempts"].append(attempt)
+            activity["count"] += 1
+            category["count"] += 1
+            subject["count"] += 1
+            root["count"] += 1
+
+        visible = []
+        for mode, root in roots.items():
+            root_key = f"score-mode:{mode}"
+            visible.append({"kind": "group", "key": root_key, "title": root["title"],
+                            "level": 0, "count": root["count"],
+                            "expanded": root_key in self._expanded_score_groups})
+            if root_key not in self._expanded_score_groups:
+                continue
+            for subject in root["subjects"].values():
+                visible.append({"kind": "group", "key": subject["key"], "title": subject["title"],
+                                "level": 1, "count": subject["count"],
+                                "expanded": subject["key"] in self._expanded_score_groups})
+                if subject["key"] not in self._expanded_score_groups:
+                    continue
+                for category in subject["categories"].values():
+                    visible.append({"kind": "group", "key": category["key"], "title": category["title"],
+                                    "level": 2, "count": category["count"],
+                                    "expanded": category["key"] in self._expanded_score_groups})
+                    if category["key"] not in self._expanded_score_groups:
+                        continue
+                    for activity in category["activities"].values():
+                        visible.append({"kind": "group", "key": activity["key"],
+                                        "title": activity["title"], "level": 3,
+                                        "count": activity["count"],
+                                        "expanded": activity["key"] in self._expanded_score_groups})
+                        if activity["key"] not in self._expanded_score_groups:
+                            continue
+                        for attempt in activity["attempts"]:
+                            visible.append({**attempt, "kind": "score", "level": 4,
+                                            "title": attempt["created_at"]})
+        self._scores = visible
+
+    @Slot(str)
+    def toggleScoreGroup(self, group_key):
+        if group_key in self._expanded_score_groups:
+            self._expanded_score_groups.remove(group_key)
+        else:
+            self._expanded_score_groups.add(group_key)
+        self._rebuild_scores_tree()
         self.changed.emit()
 
     @Slot(str)
