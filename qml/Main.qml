@@ -25,6 +25,16 @@ ApplicationWindow {
         else if (pageName === "notes") exam.openNotes()
     }
 
+    function formatDuration(totalSeconds) {
+        const safeSeconds = Math.max(0, Number(totalSeconds) || 0)
+        const hours = Math.floor(safeSeconds / 3600)
+        const minutes = Math.floor((safeSeconds % 3600) / 60)
+        const seconds = Math.floor(safeSeconds % 60)
+        return (hours < 10 ? "0" : "") + hours + ":" +
+               (minutes < 10 ? "0" : "") + minutes + ":" +
+               (seconds < 10 ? "0" : "") + seconds
+    }
+
     Connections {
         target: exam
         function onPageChanged() { }
@@ -269,6 +279,13 @@ ApplicationWindow {
                     PrimaryButton { text: "Start practice"; enabled: exam.totalQuestions > 0; onClicked: { exam.setMode("practice"); exam.startTest() } }
                     PrimaryButton { text: "Start exam"; secondary: true; enabled: exam.totalQuestions > 0; onClicked: { exam.setMode("exam"); exam.startTest() } }
                 }
+                Label {
+                    text: "Exam mode: 120 minutes. Each 4 incorrect answers deducts 1 mark; unanswered questions are not penalised."
+                    color: muted
+                    font.pixelSize: 11
+                    wrapMode: Text.WordWrap
+                    Layout.fillWidth: true
+                }
             }
         }
     }
@@ -280,6 +297,19 @@ ApplicationWindow {
                 Layout.fillWidth: true
                 Label { text: "QUESTION " + exam.currentQuestion.question_number + " OF " + exam.currentQuestion.total; color: "#B8AEFF"; font.pixelSize: 11; font.bold: true }
                 Item { Layout.fillWidth: true }
+                Rectangle {
+                    visible: exam.mode === "exam"
+                    radius: 8; color: "#202B45"; height: 30; width: 156
+                    RowLayout {
+                        anchors.fill: parent
+                        anchors.leftMargin: 10
+                        anchors.rightMargin: 10
+                        spacing: 8
+                        Label { text: "TIME LEFT"; color: muted; font.pixelSize: 9; font.bold: true }
+                        Item { Layout.fillWidth: true }
+                        Label { text: exam.timeRemainingText; color: "white"; font.family: "Consolas"; font.pixelSize: 12; font.bold: true }
+                    }
+                }
                 Rectangle { radius: 8; color: "#202B45"; height: 30; width: 105
                     Label { anchors.centerIn: parent; text: exam.mode === "practice" ? "PRACTICE" : "EXAM"; color: "white"; font.pixelSize: 10; font.bold: true }
                 }
@@ -509,6 +539,18 @@ ApplicationWindow {
                 StatCard { caption: "INCORRECT"; value: String(exam.results.incorrect || 0); valueColor: bad }
                 StatCard { caption: "ACCURACY"; value: String(exam.results.accuracy || 0) + "%" }
                 StatCard { caption: "UNANSWERED"; value: String(exam.results.unanswered || 0); valueColor: "#F6C66A" }
+                StatCard {
+                    visible: !!exam.results.negative_marking
+                    caption: "NET SCORE"
+                    value: exam.results.score || "0"
+                    valueColor: accent
+                }
+            }
+            Label {
+                visible: !!exam.results.negative_marking
+                text: "Exam scoring: correct - (incorrect / 4). Time used: " + window.formatDuration(exam.results.time_used_seconds)
+                color: muted
+                font.pixelSize: 11
             }
             RowLayout {
                 Layout.fillWidth: true

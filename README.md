@@ -7,6 +7,8 @@ A desktop practice app built with Python, PySide6, QML, JSON question banks and 
 - Subjects and categories loaded dynamically from `data/catalog.json`
 - Separate JSON question bank for each category
 - Practice and exam modes with one question per screen
+- 120-minute exam timer with automatic submission at time expiry
+- Exam scoring deducts one mark for every four incorrect answers; unanswered questions are not penalised
 - Shared passages with multiple associated questions
 - Per-question notes saved automatically to SQLite
 - Results summary, answer review and incorrect-question retests
@@ -57,6 +59,8 @@ Malformed or missing catalog/question files are surfaced in the selected activit
 At startup, the app copies the bundled catalog and question files to `C:\IrmakApp\UserData\data` and reads them from there. New bundled files and category/activity IDs are added automatically when the app is updated. Bundled files replace their user-data copies only when those copies still match the last bundled version; user-edited files and user-added catalog entries are kept.
 
 Notes, attempts, and answer summaries are stored in `C:\IrmakApp\UserData\exam_data.db`, outside the app folder, so updates do not replace them. On first launch, an existing `database/exam_data.db` is copied there if the persistent database does not already exist. Set `IRMAKAPP_USER_DATA_DIR` to use a different location.
+
+Exam attempts record the net score and time used along with the correct, incorrect, and unanswered counts. Practice-mode results do not use negative marking or a timer.
 
 ## Current practice content
 

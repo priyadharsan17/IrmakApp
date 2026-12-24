@@ -3,7 +3,7 @@ import re
 import sqlite3
 from pathlib import Path
 
-from PySide6.QtCore import QObject, Property, Signal, Slot
+from PySide6.QtCore import QObject, Property, Signal, Slot, QTimer
 from backend.category_manager import CategoryManager
 
 
@@ -40,6 +40,11 @@ class ExamManager(QObject):
         self._selected_subject = ""
         self._selected_category = ""
         self._selected_activity = ""
+        self._time_limit_seconds = 120 * 60
+        self._remaining_seconds = 0
+        self._exam_timer = QTimer(self)
+        self._exam_timer.setInterval(1000)
+        self._exam_timer.timeout.connect(self._tick_exam_timer)
         self._init_db()
         for subject in self.catalog.subjects:
             for category in subject["categories"]:
@@ -91,6 +96,11 @@ class ExamManager(QObject):
                     FOREIGN KEY(attempt_id) REFERENCES attempts(id) ON DELETE CASCADE
                 )
             """)
+            attempt_columns = {row[1] for row in con.execute("PRAGMA table_info(attempts)")}
+            if "score" not in attempt_columns:
+                con.execute("ALTER TABLE attempts ADD COLUMN score REAL NOT NULL DEFAULT 0")
+            if "duration_seconds" not in attempt_columns:
+                con.execute("ALTER TABLE attempts ADD COLUMN duration_seconds INTEGER NOT NULL DEFAULT 0")
 
     @Property("QVariantList", notify=changed)
     def subjects(self):
@@ -354,10 +364,19 @@ class ExamManager(QObject):
     def submitted(self):
         return self._submitted
 
+    @Property(str, notify=changed)
+    def timeRemainingText(self):
+        hours, remaining = divmod(self._remaining_seconds, 3600)
+        minutes, seconds = divmod(remaining, 60)
+        return f"{hours:02d}:{minutes:02d}:{seconds:02d}"
+
     @Slot(str)
     def setMode(self, mode):
         if mode not in ("practice", "exam"):
             return
+        if mode != self._mode:
+            self._exam_timer.stop()
+            self._remaining_seconds = 0
         self._mode = mode
         self.changed.emit()
 
@@ -370,11 +389,25 @@ class ExamManager(QObject):
         self._answers = {}
         self._submitted = False
         self._results = {}
+        self._exam_timer.stop()
+        self._remaining_seconds = self._time_limit_seconds if self._mode == "exam" else 0
         self._refresh_note()
         self._page = "exam"
+        if self._mode == "exam":
+            self._exam_timer.start()
         self.pageChanged.emit()
         self.changed.emit()
         self.noteChanged.emit()
+
+    def _tick_exam_timer(self):
+        if self._mode != "exam" or self._submitted:
+            self._exam_timer.stop()
+            return
+        self._remaining_seconds = max(0, self._remaining_seconds - 1)
+        if self._remaining_seconds == 0:
+            self.submitTest()
+        else:
+            self.changed.emit()
 
     @Slot(str)
     def chooseAnswer(self, answer):
@@ -613,6 +646,9 @@ class ExamManager(QObject):
     def submitTest(self):
         if self._submitted or not self._active_indices:
             return
+        remaining_seconds = self._remaining_seconds if self._mode == "exam" else 0
+        duration_seconds = self._time_limit_seconds - remaining_seconds if self._mode == "exam" else 0
+        self._exam_timer.stop()
         correct = incorrect = unanswered = 0
         answer_rows = []
         review = []
@@ -638,11 +674,15 @@ class ExamManager(QObject):
                 "explanation": q.get("explanation", "")
             })
         total = len(self._active_indices)
+        negative_marking = self._mode == "exam"
+        score = correct - (incorrect / 4 if negative_marking else 0)
         with self._connect() as con:
             cur = con.execute("""
-                INSERT INTO attempts(test_id, test_title, mode, total, correct, incorrect, unanswered)
-                VALUES (?, ?, ?, ?, ?, ?, ?)
-            """, (self._test_id, self._test_title, self._mode, total, correct, incorrect, unanswered))
+                INSERT INTO attempts(test_id, test_title, mode, total, correct, incorrect, unanswered,
+                                     score, duration_seconds)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """, (self._test_id, self._test_title, self._mode, total, correct, incorrect,
+                  unanswered, score, duration_seconds))
             attempt_id = cur.lastrowid
             con.executemany("""
                 INSERT INTO attempt_answers(attempt_id, question_id, selected_answer,
@@ -656,6 +696,9 @@ class ExamManager(QObject):
             "incorrect": incorrect,
             "unanswered": unanswered,
             "accuracy": round((correct / total) * 100) if total else 0,
+            "score": f"{score:.2f}" if negative_marking else str(correct),
+            "negative_marking": negative_marking,
+            "time_used_seconds": duration_seconds,
             "review": review
         }
         self._page = "results"
@@ -677,6 +720,8 @@ class ExamManager(QObject):
         self._index = 0
         self._submitted = False
         self._mode = "practice"
+        self._exam_timer.stop()
+        self._remaining_seconds = 0
         self._refresh_note()
         self._page = "exam"
         self.pageChanged.emit()
@@ -685,6 +730,8 @@ class ExamManager(QObject):
 
     @Slot()
     def backHome(self):
+        self._exam_timer.stop()
+        self._remaining_seconds = 0
         self._page = "dashboard"
         self.pageChanged.emit()
         self.changed.emit()
