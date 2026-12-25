@@ -11,14 +11,14 @@ ApplicationWindow {
     minimumHeight: 640
     visible: true
     title: "Türkçe İngilizce Sınavı"
-    color: "#0B1020"
+    color: "#F6F5F1"
 
-    property color panel: "#141B2D"
-    property color panelAlt: "#1B2540"
-    property color muted: "#9AA8C2"
-    property color accent: "#8B7CFF"
-    property color good: "#35C991"
-    property color bad: "#FF6B7A"
+    property color panel: "#FFFFFF"
+    property color panelAlt: "#EEEDE8"
+    property color muted: "#696B66"
+    property color accent: "#536B73"
+    property color good: "#36745A"
+    property color bad: "#A34848"
 
     function go(pageName) {
         if (pageName === "dashboard") exam.backHome()
@@ -48,7 +48,7 @@ ApplicationWindow {
         Rectangle {
             Layout.preferredWidth: 238
             Layout.fillHeight: true
-            color: "#10172A"
+            color: "#EEEDE8"
 
             ColumnLayout {
                 anchors.fill: parent
@@ -60,18 +60,18 @@ ApplicationWindow {
                     Rectangle {
                         width: 38; height: 38; radius: 12
                         color: accent
-                        Label { anchors.centerIn: parent; text: "TR"; color: "white"; font.bold: true }
+                        Label { anchors.centerIn: parent; text: "TR"; color: "#FFFFFF"; font.bold: true }
                     }
                     Column {
                         spacing: 2
-                        Label { text: "DİL ATÖLYESİ"; color: "white"; font.bold: true; font.pixelSize: 13 }
+                        Label { text: "DİL ATÖLYESİ"; color: "#242522"; font.bold: true; font.pixelSize: 13 }
                         Label { text: "Sınav hazırlığı"; color: muted; font.pixelSize: 11 }
                     }
                 }
 
-                Rectangle { Layout.fillWidth: true; height: 1; color: "#26314A" }
+                Rectangle { Layout.fillWidth: true; height: 1; color: "#D8D7D0" }
 
-                Label { text: "ÇALIŞMA ALANI"; color: "#667694"; font.pixelSize: 10; font.bold: true }
+                Label { text: "ÇALIŞMA ALANI"; color: "#73756F"; font.pixelSize: 10; font.bold: true }
 
                 NavButton {
                     text: "Ana Sayfa"
@@ -97,13 +97,13 @@ ApplicationWindow {
                 Rectangle {
                     Layout.fillWidth: true
                     radius: 14
-                    color: "#1A2440"
+                    color: "#F0EFEA"
                     implicitHeight: 92
                     Column {
                         anchors.fill: parent
                         anchors.margins: 14
                         spacing: 6
-                        Label { text: "Düzenli çalışın"; color: "white"; font.bold: true }
+                        Label { text: "Düzenli çalışın"; color: "#242522"; font.bold: true }
                         Label {
                             text: "Her gün az da olsa çalışmak fark yaratır."
                             color: muted
@@ -119,7 +119,7 @@ ApplicationWindow {
         Rectangle {
             Layout.fillWidth: true
             Layout.fillHeight: true
-            color: "#0B1020"
+            color: "#F6F5F1"
 
             ColumnLayout {
                 anchors.fill: parent
@@ -135,7 +135,7 @@ ApplicationWindow {
                                   exam.page === "exam" ? "Sınav" :
                                   exam.page === "notes" ? "Notlarınız" :
                                   exam.page === "scores" ? "Puanlarınız" : "Test sonuçları"
-                            color: "white"; font.pixelSize: 26; font.bold: true
+                            color: "#242522"; font.pixelSize: 26; font.bold: true
                         }
                         Label {
                             text: exam.page === "dashboard" ? "Başlamak için ders ve kategori seçin." :
@@ -151,8 +151,8 @@ ApplicationWindow {
                         text: "\u270E"
                         font.pixelSize: 20
                         onClicked: exam.openNotes()
-                        background: Rectangle { radius: 12; color: panel; border.color: "#2A3652" }
-                        contentItem: Text { text: parent.text; color: "white"; font.family: "Segoe UI Symbol"; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
+                        background: Rectangle { radius: 12; color: panel; border.color: "#D9D8D1" }
+                        contentItem: Text { text: parent.text; color: "#242522"; font.family: "Segoe UI Symbol"; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
                     }
                 }
 
@@ -177,13 +177,13 @@ ApplicationWindow {
         implicitHeight: 46
         background: Rectangle {
             radius: 11
-            color: selected ? "#27264D" : "transparent"
-            border.color: selected ? "#514A9B" : "transparent"
+            color: selected ? "#E2E9E8" : "transparent"
+            border.color: selected ? "#B5C4C4" : "transparent"
         }
         contentItem: RowLayout {
             spacing: 12
-            Label { text: iconText; color: selected ? "#B9B1FF" : muted; font.family: "Segoe UI Symbol"; font.pixelSize: 18 }
-            Label { text: navRoot.text; color: navRoot.selected ? "white" : "#AAB6CD"; font.pixelSize: 13; font.weight: navRoot.selected ? Font.DemiBold : Font.Normal }
+            Label { text: iconText; color: selected ? "#526B73" : muted; font.family: "Segoe UI Symbol"; font.pixelSize: 18 }
+            Label { text: navRoot.text; color: navRoot.selected ? "#242522" : "#5B5D58"; font.pixelSize: 13; font.weight: navRoot.selected ? Font.DemiBold : Font.Normal }
         }
     }
 
@@ -192,7 +192,7 @@ ApplicationWindow {
         implicitHeight: 46
         contentItem: Text {
             text: parent.text
-            color: "white"
+            color: secondary ? "#242522" : "#FFFFFF"
             font.pixelSize: 13
             font.bold: true
             horizontalAlignment: Text.AlignHCenter
@@ -200,20 +200,20 @@ ApplicationWindow {
         }
         background: Rectangle {
             radius: 11
-            color: secondary ? "#202B45" : accent
-            border.color: secondary ? "#34415F" : accent
+            color: secondary ? "#EEEDE8" : accent
+            border.color: secondary ? "#D0CFC8" : accent
         }
     }
 
     component StatCard: Rectangle {
         property string caption: ""
         property string value: ""
-        property color valueColor: "white"
+        property color valueColor: "#242522"
         Layout.fillWidth: true
         Layout.preferredHeight: 100
         radius: 15
         color: panel
-        border.color: "#25314B"
+        border.color: "#D9D8D1"
         Column {
             anchors.fill: parent
             anchors.margins: 17
@@ -232,18 +232,18 @@ ApplicationWindow {
                 id: dashContent
                 width: parent.width
                 spacing: 18
-                Label { text: "Puan özeti"; color: "white"; font.pixelSize: 20; font.bold: true }
+                Label { text: "Puan özeti"; color: "#242522"; font.pixelSize: 20; font.bold: true }
                 RowLayout {
                     Layout.fillWidth: true
                     spacing: 12
                     Rectangle {
                         Layout.fillWidth: true
                         Layout.preferredHeight: 118
-                        radius: 13; color: panel; border.color: "#2A3652"
+                        radius: 13; color: panel; border.color: "#D9D8D1"
                         ColumnLayout {
                             anchors.fill: parent; anchors.margins: 14; spacing: 5
-                            Label { text: "ALIŞTIRMA"; color: "#B8AEFF"; font.pixelSize: 10; font.bold: true }
-                            Label { text: exam.scoreSummary.practice.latest_score; color: "white"; font.pixelSize: 19; font.bold: true }
+                            Label { text: "ALIŞTIRMA"; color: "#526B73"; font.pixelSize: 10; font.bold: true }
+                            Label { text: exam.scoreSummary.practice.latest_score; color: "#242522"; font.pixelSize: 19; font.bold: true }
                             Label { text: "En iyi: " + exam.scoreSummary.practice.best_score; color: muted; font.pixelSize: 11 }
                             Label { text: "Deneme: " + exam.scoreSummary.practice.attempts; color: muted; font.pixelSize: 10 }
                         }
@@ -252,18 +252,18 @@ ApplicationWindow {
                     Rectangle {
                         Layout.fillWidth: true
                         Layout.preferredHeight: 118
-                        radius: 13; color: panel; border.color: "#2A3652"
+                        radius: 13; color: panel; border.color: "#D9D8D1"
                         ColumnLayout {
                             anchors.fill: parent; anchors.margins: 14; spacing: 5
-                            Label { text: "SINAV"; color: "#B8AEFF"; font.pixelSize: 10; font.bold: true }
-                            Label { text: exam.scoreSummary.exam.latest_score; color: "white"; font.pixelSize: 19; font.bold: true }
+                            Label { text: "SINAV"; color: "#526B73"; font.pixelSize: 10; font.bold: true }
+                            Label { text: exam.scoreSummary.exam.latest_score; color: "#242522"; font.pixelSize: 19; font.bold: true }
                             Label { text: "En iyi: " + exam.scoreSummary.exam.best_score; color: muted; font.pixelSize: 11 }
                             Label { text: "Deneme: " + exam.scoreSummary.exam.attempts; color: muted; font.pixelSize: 10 }
                         }
                         MouseArea { anchors.fill: parent; onClicked: exam.openScores("exam") }
                     }
                 }
-                Label { text: "Ders seçin"; color: "white"; font.pixelSize: 20; font.bold: true }
+                Label { text: "Ders seçin"; color: "#242522"; font.pixelSize: 20; font.bold: true }
                 Flow {
                     Layout.fillWidth: true
                     spacing: 10
@@ -273,12 +273,12 @@ ApplicationWindow {
                             required property var modelData
                             text: modelData.name
                             onClicked: exam.selectSubject(modelData.id)
-                            background: Rectangle { radius: 10; color: exam.selectedSubject === modelData.id ? "#39356D" : panel; border.color: exam.selectedSubject === modelData.id ? accent : "#2A3652" }
-                            contentItem: Text { text: parent.text; color: "white"; padding: 12; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
+                            background: Rectangle { radius: 10; color: exam.selectedSubject === modelData.id ? "#DDE6E5" : panel; border.color: exam.selectedSubject === modelData.id ? accent : "#D9D8D1" }
+                            contentItem: Text { text: parent.text; color: secondary ? "#242522" : "#FFFFFF"; padding: 12; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
                         }
                     }
                 }
-                Label { text: "Kategori seçin"; color: "white"; font.pixelSize: 20; font.bold: true }
+                Label { text: "Kategori seçin"; color: "#242522"; font.pixelSize: 20; font.bold: true }
                 GridLayout {
                     Layout.fillWidth: true
                     columns: 3
@@ -292,12 +292,12 @@ ApplicationWindow {
                             implicitHeight: 76
                             text: modelData.name
                             onClicked: exam.selectCategory(modelData.id)
-                            background: Rectangle { radius: 12; color: exam.selectedCategory === modelData.id ? "#27264D" : panel; border.color: exam.selectedCategory === modelData.id ? accent : "#2A3652" }
-                            contentItem: Text { text: parent.text; color: "white"; padding: 14; horizontalAlignment: Text.AlignLeft; verticalAlignment: Text.AlignVCenter }
+                            background: Rectangle { radius: 12; color: exam.selectedCategory === modelData.id ? "#E2E9E8" : panel; border.color: exam.selectedCategory === modelData.id ? accent : "#D9D8D1" }
+                            contentItem: Text { text: parent.text; color: "#242522"; padding: 14; horizontalAlignment: Text.AlignLeft; verticalAlignment: Text.AlignVCenter }
                         }
                     }
                 }
-                Label { text: "Test seçin"; color: "white"; font.pixelSize: 20; font.bold: true }
+                Label { text: "Test seçin"; color: "#242522"; font.pixelSize: 20; font.bold: true }
                 Flow {
                     Layout.fillWidth: true
                     spacing: 10
@@ -308,8 +308,8 @@ ApplicationWindow {
                             text: modelData.name + (modelData.available ? "" : " · içerik bekleniyor")
                             enabled: modelData.available
                             onClicked: exam.selectActivity(modelData.id)
-                            background: Rectangle { radius: 10; color: exam.selectedActivity === modelData.id ? "#39356D" : panel; border.color: exam.selectedActivity === modelData.id ? accent : "#2A3652" }
-                            contentItem: Text { text: parent.text; color: parent.enabled ? "white" : "#77839A"; padding: 10; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
+                            background: Rectangle { radius: 10; color: exam.selectedActivity === modelData.id ? "#DDE6E5" : panel; border.color: exam.selectedActivity === modelData.id ? accent : "#D9D8D1" }
+                            contentItem: Text { text: parent.text; color: parent.enabled ? "#242522" : "#92938D"; padding: 10; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
                         }
                     }
                 }
@@ -335,11 +335,11 @@ ApplicationWindow {
             spacing: 15
             RowLayout {
                 Layout.fillWidth: true
-                Label { text: "SORU " + exam.currentQuestion.question_number + " / " + exam.currentQuestion.total; color: "#B8AEFF"; font.pixelSize: 11; font.bold: true }
+                Label { text: "SORU " + exam.currentQuestion.question_number + " / " + exam.currentQuestion.total; color: "#526B73"; font.pixelSize: 11; font.bold: true }
                 Item { Layout.fillWidth: true }
                 Rectangle {
                     visible: exam.mode === "exam"
-                    radius: 8; color: "#202B45"; height: 30; width: 156
+                    radius: 8; color: "#E8E7E1"; height: 30; width: 156
                     RowLayout {
                         anchors.fill: parent
                         anchors.leftMargin: 10
@@ -347,15 +347,15 @@ ApplicationWindow {
                         spacing: 8
                         Label { text: "KALAN SÜRE"; color: muted; font.pixelSize: 9; font.bold: true }
                         Item { Layout.fillWidth: true }
-                        Label { text: exam.timeRemainingText; color: "white"; font.family: "Consolas"; font.pixelSize: 12; font.bold: true }
+                        Label { text: exam.timeRemainingText; color: "#242522"; font.family: "Consolas"; font.pixelSize: 12; font.bold: true }
                     }
                 }
-                Rectangle { radius: 8; color: "#202B45"; height: 30; width: 105
-                    Label { anchors.centerIn: parent; text: exam.mode === "practice" ? "ALIŞTIRMA" : "SINAV"; color: "white"; font.pixelSize: 10; font.bold: true }
+                Rectangle { radius: 8; color: "#E8E7E1"; height: 30; width: 105
+                    Label { anchors.centerIn: parent; text: exam.mode === "practice" ? "ALIŞTIRMA" : "SINAV"; color: "#242522"; font.pixelSize: 10; font.bold: true }
                 }
             }
             Rectangle {
-                Layout.fillWidth: true; height: 5; radius: 3; color: "#202B45"
+                Layout.fillWidth: true; height: 5; radius: 3; color: "#E8E7E1"
                 Rectangle { width: parent.width * (exam.currentQuestion.question_number / Math.max(1, exam.currentQuestion.total)); height: parent.height; radius: 3; color: accent }
             }
             ScrollView {
@@ -369,24 +369,24 @@ ApplicationWindow {
                     Rectangle {
                         Layout.fillWidth: true
                         visible: !!exam.currentQuestion.passage
-                        radius: 15; color: "#17223A"; border.color: "#2A3B5D"
+                        radius: 15; color: "#F0EFEA"; border.color: "#D9D8D1"
                         implicitHeight: passageText.implicitHeight + 38
                         ColumnLayout {
                             anchors.fill: parent; anchors.margins: 18; spacing: 8
-                            Label { text: "OKUMA PARÇASI"; color: "#9F9AFF"; font.pixelSize: 10; font.bold: true }
-                            Text { id: passageText; text: exam.currentQuestion.passage || ""; color: "#DCE4F5"; font.pixelSize: 14; lineHeight: 1.35; wrapMode: Text.WordWrap; Layout.fillWidth: true }
+                            Label { text: "OKUMA PARÇASI"; color: "#526B73"; font.pixelSize: 10; font.bold: true }
+                            Text { id: passageText; text: exam.currentQuestion.passage || ""; color: "#242522"; font.pixelSize: 14; lineHeight: 1.35; wrapMode: Text.WordWrap; Layout.fillWidth: true }
                         }
                     }
 
                     Rectangle {
                         Layout.fillWidth: true
-                        radius: 15; color: panel; border.color: "#2A3652"
+                        radius: 15; color: panel; border.color: "#D9D8D1"
                         implicitHeight: questionColumn.implicitHeight + 38
                         ColumnLayout {
                             id: questionColumn
                             anchors.fill: parent; anchors.margins: 20; spacing: 17
                             Label { text: exam.currentQuestion.id || ""; color: muted; font.pixelSize: 11 }
-                            Label { text: exam.currentQuestion.question || ""; color: "white"; font.pixelSize: 19; font.bold: true; wrapMode: Text.WordWrap; Layout.fillWidth: true }
+                            Label { text: exam.currentQuestion.question || ""; color: "#242522"; font.pixelSize: 19; font.bold: true; wrapMode: Text.WordWrap; Layout.fillWidth: true }
                             Repeater {
                                 model: Object.keys(exam.currentQuestion.options || {})
                                 delegate: Button {
@@ -395,12 +395,12 @@ ApplicationWindow {
                                     implicitHeight: 48
                                     enabled: !exam.submitted
                                     text: modelData + "    " + (exam.currentQuestion.options ? (exam.currentQuestion.options[modelData] || "") : "")
-                                    contentItem: Text { text: parent.text; color: "white"; font.pixelSize: 13; verticalAlignment: Text.AlignVCenter; leftPadding: 14; wrapMode: Text.WordWrap }
+                                    contentItem: Text { text: parent.text; color: "#242522"; font.pixelSize: 13; verticalAlignment: Text.AlignVCenter; leftPadding: 14; wrapMode: Text.WordWrap }
                                     background: Rectangle {
                                         radius: 10
-                                        color: exam.currentQuestion.selected_answer === modelData ? "#39356D" : "#1A2540"
+                                        color: exam.currentQuestion.selected_answer === modelData ? "#DDE6E5" : "#F6F5F1"
                                         border.width: exam.currentQuestion.selected_answer === modelData ? 2 : 1
-                                        border.color: exam.currentQuestion.selected_answer === modelData ? accent : "#2C3956"
+                                        border.color: exam.currentQuestion.selected_answer === modelData ? accent : "#D9D8D1"
                                     }
                                     onClicked: exam.chooseAnswer(modelData)
                                 }
@@ -409,13 +409,13 @@ ApplicationWindow {
                                 Layout.fillWidth: true
                                 visible: exam.mode === "practice" && exam.currentQuestion.show_result
                                 radius: 10
-                                color: exam.currentQuestion.is_correct ? "#173A35" : "#3A202C"
+                                color: exam.currentQuestion.is_correct ? "#E8F2EC" : "#F5E8E5"
                                 implicitHeight: feedbackColumn.implicitHeight + 20
                                 ColumnLayout {
                                     id: feedbackColumn
                                     anchors.fill: parent; anchors.margins: 12; spacing: 5
-                                    Label { text: exam.currentQuestion.is_correct ? "Doğru cevap" : "Yanlış — doğru cevap: " + exam.currentQuestion.correct_answer; color: exam.currentQuestion.is_correct ? good : "#FF9AA5"; font.bold: true }
-                                    Label { text: exam.currentQuestion.explanation || ""; color: "#D7E1F0"; wrapMode: Text.WordWrap; Layout.fillWidth: true; font.pixelSize: 12 }
+                                    Label { text: exam.currentQuestion.is_correct ? "Doğru cevap" : "Yanlış — doğru cevap: " + exam.currentQuestion.correct_answer; color: exam.currentQuestion.is_correct ? good : "#A34848"; font.bold: true }
+                                    Label { text: exam.currentQuestion.explanation || ""; color: "#50534E"; wrapMode: Text.WordWrap; Layout.fillWidth: true; font.pixelSize: 12 }
                                 }
                             }
                         }
@@ -423,14 +423,14 @@ ApplicationWindow {
 
                     Rectangle {
                         Layout.fillWidth: true
-                        radius: 15; color: panel; border.color: "#2A3652"
+                        radius: 15; color: panel; border.color: "#D9D8D1"
                         implicitHeight: noteColumn.implicitHeight + 28
                         ColumnLayout {
                             id: noteColumn
                             anchors.fill: parent; anchors.margins: 14; spacing: 8
                             RowLayout {
                                 Layout.fillWidth: true
-                                Label { text: "\u270E  Notlarım"; color: "white"; font.family: "Segoe UI Symbol"; font.bold: true }
+                                Label { text: "\u270E  Notlarım"; color: "#242522"; font.family: "Segoe UI Symbol"; font.bold: true }
                                 Item { Layout.fillWidth: true }
                                 Label { text: "Otomatik kaydedildi"; color: good; font.pixelSize: 10 }
                             }
@@ -441,9 +441,9 @@ ApplicationWindow {
                                 implicitHeight: 72
                                 placeholderText: "Bu soru için not veya açıklama yazın..."
                                 text: exam.noteText
-                                color: "white"
+                                color: "#242522"
                                 wrapMode: TextArea.Wrap
-                                background: Rectangle { radius: 9; color: "#0F182B"; border.color: "#2B3855" }
+                                background: Rectangle { radius: 9; color: "#F7F6F2"; border.color: "#D0CFC8" }
                                 onTextChanged: if (activeFocus) noteSaveTimer.restart()
                             }
                             Connections {
@@ -490,7 +490,7 @@ ApplicationWindow {
             spacing: 14
             RowLayout {
                 Layout.fillWidth: true
-                Label { text: "Kaydedilen notlar"; color: "white"; font.pixelSize: 18; font.bold: true }
+                Label { text: "Kaydedilen notlar"; color: "#242522"; font.pixelSize: 18; font.bold: true }
                 Item { Layout.fillWidth: true }
                 PrimaryButton { text: "Yenile"; secondary: true; onClicked: exam.refreshNotes() }
             }
@@ -506,7 +506,7 @@ ApplicationWindow {
                     height: modelData.kind === "group" ? 42 : noteCard.implicitHeight + 24
                     radius: 10
                     color: modelData.kind === "group" ? panelAlt : panel
-                    border.color: modelData.kind === "group" ? "#2C3956" : "#293650"
+                    border.color: modelData.kind === "group" ? "#D9D8D1" : "#D9D8D1"
 
                     RowLayout {
                         id: groupRow
@@ -517,13 +517,13 @@ ApplicationWindow {
                         spacing: 10
                         Label {
                             text: modelData.expanded ? "\u25BE" : "\u25B8"
-                            color: "#B9B1FF"
+                            color: "#526B73"
                             font.family: "Segoe UI Symbol"
                             font.pixelSize: 17
                         }
                         Label {
                             text: modelData.title
-                            color: "white"
+                            color: "#242522"
                             font.bold: true
                             Layout.fillWidth: true
                         }
@@ -545,12 +545,12 @@ ApplicationWindow {
                         spacing: 8
                         RowLayout {
                             Layout.fillWidth: true
-                            Label { text: modelData.title; color: "#B8AEFF"; font.bold: true }
+                            Label { text: modelData.title; color: "#526B73"; font.bold: true }
                             Item { Layout.fillWidth: true }
                             Label { text: modelData.updated_at || ""; color: muted; font.pixelSize: 10 }
                         }
-                        Label { text: modelData.question || ""; color: "white"; font.bold: true; wrapMode: Text.WordWrap; Layout.fillWidth: true }
-                        Label { text: modelData.note || ""; color: "#C5D0E4"; wrapMode: Text.WordWrap; Layout.fillWidth: true }
+                        Label { text: modelData.question || ""; color: "#242522"; font.bold: true; wrapMode: Text.WordWrap; Layout.fillWidth: true }
+                        Label { text: modelData.note || ""; color: "#53554F"; wrapMode: Text.WordWrap; Layout.fillWidth: true }
                         PrimaryButton { text: "Soruyu aç"; secondary: true; onClicked: exam.openNoteQuestion(modelData.question_id) }
                     }
                     MouseArea {
@@ -575,25 +575,25 @@ ApplicationWindow {
             spacing: 14
             RowLayout {
                 Layout.fillWidth: true
-                Label { text: "Puan geçmişi"; color: "white"; font.pixelSize: 18; font.bold: true }
+                Label { text: "Puan geçmişi"; color: "#242522"; font.pixelSize: 18; font.bold: true }
                 Item { Layout.fillWidth: true }
                 Button {
                     text: "Tümü"
                     onClicked: exam.setScoreFilter("all")
-                    background: Rectangle { radius: 9; color: exam.scoreFilter === "all" ? accent : panelAlt; border.color: "#34415F" }
-                    contentItem: Text { text: parent.text; color: "white"; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
+                    background: Rectangle { radius: 9; color: exam.scoreFilter === "all" ? accent : panelAlt; border.color: "#D0CFC8" }
+                    contentItem: Text { text: parent.text; color: exam.scoreFilter === "all" ? "#FFFFFF" : "#242522"; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
                 }
                 Button {
                     text: "Alıştırma"
                     onClicked: exam.setScoreFilter("practice")
-                    background: Rectangle { radius: 9; color: exam.scoreFilter === "practice" ? accent : panelAlt; border.color: "#34415F" }
-                    contentItem: Text { text: parent.text; color: "white"; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
+                    background: Rectangle { radius: 9; color: exam.scoreFilter === "practice" ? accent : panelAlt; border.color: "#D0CFC8" }
+                    contentItem: Text { text: parent.text; color: exam.scoreFilter === "practice" ? "#FFFFFF" : "#242522"; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
                 }
                 Button {
                     text: "Sınav"
                     onClicked: exam.setScoreFilter("exam")
-                    background: Rectangle { radius: 9; color: exam.scoreFilter === "exam" ? accent : panelAlt; border.color: "#34415F" }
-                    contentItem: Text { text: parent.text; color: "white"; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
+                    background: Rectangle { radius: 9; color: exam.scoreFilter === "exam" ? accent : panelAlt; border.color: "#D0CFC8" }
+                    contentItem: Text { text: parent.text; color: exam.scoreFilter === "exam" ? "#FFFFFF" : "#242522"; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
                 }
             }
             ListView {
@@ -608,7 +608,7 @@ ApplicationWindow {
                     height: scoreCard.implicitHeight + 24
                     radius: 10
                     color: panel
-                    border.color: "#293650"
+                    border.color: "#D9D8D1"
                     ColumnLayout {
                         id: scoreCard
                         anchors.fill: parent
@@ -616,14 +616,14 @@ ApplicationWindow {
                         spacing: 7
                         RowLayout {
                             Layout.fillWidth: true
-                            Label { text: modelData.test_title || ""; color: "white"; font.bold: true; Layout.fillWidth: true }
-                            Label { text: modelData.score_text || ""; color: "#B8AEFF"; font.bold: true }
+                            Label { text: modelData.test_title || ""; color: "#242522"; font.bold: true; Layout.fillWidth: true }
+                            Label { text: modelData.score_text || ""; color: "#526B73"; font.bold: true }
                         }
                         RowLayout {
                             Layout.fillWidth: true
                             Label { text: modelData.created_at || ""; color: muted; font.pixelSize: 10 }
                             Item { Layout.fillWidth: true }
-                            Label { text: modelData.summary_text || ""; color: "#D7E1F0"; font.pixelSize: 12 }
+                            Label { text: modelData.summary_text || ""; color: "#50534E"; font.pixelSize: 12 }
                         }
                         Label {
                             visible: modelData.mode === "exam"
@@ -653,7 +653,7 @@ ApplicationWindow {
                 StatCard { caption: "DOĞRU"; value: String(exam.results.correct || 0); valueColor: good }
                 StatCard { caption: "YANLIŞ"; value: String(exam.results.incorrect || 0); valueColor: bad }
                 StatCard { caption: "DOĞRULUK"; value: String(exam.results.accuracy || 0) + "%" }
-                StatCard { caption: "BOŞ"; value: String(exam.results.unanswered || 0); valueColor: "#F6C66A" }
+                StatCard { caption: "BOŞ"; value: String(exam.results.unanswered || 0); valueColor: "#9A6A1C" }
                 StatCard {
                     visible: !!exam.results.negative_marking
                     caption: "NET PUAN"
@@ -669,7 +669,7 @@ ApplicationWindow {
             }
             RowLayout {
                 Layout.fillWidth: true
-                Label { text: "Cevapların incelenmesi"; color: "white"; font.pixelSize: 18; font.bold: true }
+                Label { text: "Cevapların incelenmesi"; color: "#242522"; font.pixelSize: 18; font.bold: true }
                 Item { Layout.fillWidth: true }
                 PrimaryButton { text: "Yanlışları tekrar çöz"; secondary: true; onClicked: exam.retestIncorrect() }
                 PrimaryButton { text: "Ana Sayfa"; onClicked: exam.backHome() }
@@ -684,16 +684,16 @@ ApplicationWindow {
                     required property var modelData
                     width: ListView.view.width
                     height: reviewCol.implicitHeight + 24
-                    radius: 12; color: panel; border.color: "#293650"
+                    radius: 12; color: panel; border.color: "#D9D8D1"
                     ColumnLayout {
                         id: reviewCol
                         anchors.fill: parent; anchors.margins: 12; spacing: 6
                         RowLayout {
                             Layout.fillWidth: true
-                            Label { text: modelData.id + "  " + modelData.question; color: "white"; font.bold: true; wrapMode: Text.WordWrap; Layout.fillWidth: true }
+                            Label { text: modelData.id + "  " + modelData.question; color: "#242522"; font.bold: true; wrapMode: Text.WordWrap; Layout.fillWidth: true }
                             Label { text: modelData.is_correct ? "DOĞRU" : "İNCELE"; color: modelData.is_correct ? good : bad; font.bold: true; font.pixelSize: 10 }
                         }
-                        Label { text: "Cevabınız: " + modelData.selected + "     Doğru cevap: " + modelData.correct; color: "#C4D0E5"; font.pixelSize: 12 }
+                        Label { text: "Cevabınız: " + modelData.selected + "     Doğru cevap: " + modelData.correct; color: "#50534E"; font.pixelSize: 12 }
                         Label { text: modelData.explanation; color: muted; font.pixelSize: 11; wrapMode: Text.WordWrap; Layout.fillWidth: true }
                     }
                 }
@@ -717,7 +717,7 @@ ApplicationWindow {
     background: Rectangle {
         color: panel
         radius: 16
-        border.color: "#34415F"
+        border.color: "#D0CFC8"
     }
 
     contentItem: ColumnLayout {
@@ -725,7 +725,7 @@ ApplicationWindow {
 
         Label {
             text: "Bu testi hangi modda çözmek istersiniz?"
-            color: "white"
+            color: "#242522"
             wrapMode: Text.WordWrap
             Layout.fillWidth: true
         }
@@ -753,7 +753,3 @@ ApplicationWindow {
     }
 }
 }
-
-
-
-
