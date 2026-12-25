@@ -274,7 +274,7 @@ ApplicationWindow {
                             text: modelData.name
                             onClicked: exam.selectSubject(modelData.id)
                             background: Rectangle { radius: 10; color: exam.selectedSubject === modelData.id ? "#DDE6E5" : panel; border.color: exam.selectedSubject === modelData.id ? accent : "#D9D8D1" }
-                            contentItem: Text { text: parent.text; color: secondary ? "#242522" : "#FFFFFF"; padding: 12; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
+                            contentItem: Text { text: parent.text; color: "#242522"; padding: 12; horizontalAlignment: Text.AlignHCenter; verticalAlignment: Text.AlignVCenter }
                         }
                     }
                 }
@@ -753,3 +753,4 @@ ApplicationWindow {
     }
 }
 }
+
