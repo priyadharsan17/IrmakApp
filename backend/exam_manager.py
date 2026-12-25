@@ -42,6 +42,11 @@ class ExamManager(QObject):
             "practice": {"attempts": 0, "latest": "No attempts yet", "best": "No scores yet", "latest_test": ""},
             "exam": {"attempts": 0, "latest": "No attempts yet", "best": "No scores yet", "latest_test": ""},
         }
+        self._stats_subject_id = next((s["id"] for s in self.catalog.subjects if s["id"] == "english"),
+                                      self.catalog.subjects[0]["id"] if self.catalog.subjects else "")
+        self._stats_mode = "all"
+        self._subject_stats = {"subject_id": self._stats_subject_id, "subject_name": "", "attempts": 0,
+                               "answered": 0, "correct": 0, "accuracy": 0, "skills": []}
         self._note_question_index = self._build_note_question_index()
         self._score_test_index = self._build_score_test_index()
         self._selected_subject = ""
@@ -54,6 +59,7 @@ class ExamManager(QObject):
         self._exam_timer.timeout.connect(self._tick_exam_timer)
         self._init_db()
         self._refresh_scores()
+        self._refresh_subject_stats()
         for subject in self.catalog.subjects:
             for category in subject["categories"]:
                 for activity in category["activities"]:
@@ -379,6 +385,18 @@ class ExamManager(QObject):
     def scoreSummary(self):
         return self._score_summary
 
+    @Property("QVariantList", notify=changed)
+    def statsSubjects(self):
+        return [{"id": subject["id"], "name": subject["name"]} for subject in self.catalog.subjects]
+
+    @Property("QVariantMap", notify=changed)
+    def subjectStats(self):
+        return self._subject_stats
+
+    @Property(str, notify=changed)
+    def statsMode(self):
+        return self._stats_mode
+
     @Property(int, notify=changed)
     def currentIndex(self):
         return self._index
@@ -680,6 +698,111 @@ class ExamManager(QObject):
         self.changed.emit()
 
     @Slot()
+    def openStats(self):
+        self._refresh_subject_stats()
+        self._page = "stats"
+        self.pageChanged.emit()
+        self.changed.emit()
+
+    @Slot(str)
+    def selectStatsSubject(self, subject_id):
+        if not any(subject["id"] == subject_id for subject in self.catalog.subjects):
+            return
+        self._stats_subject_id = subject_id
+        self._refresh_subject_stats()
+        self.changed.emit()
+
+    @Slot(str)
+    def setStatsMode(self, mode):
+        if mode not in ("all", "practice", "exam"):
+            return
+        self._stats_mode = mode
+        self._refresh_subject_stats()
+        self.changed.emit()
+
+    @staticmethod
+    def _english_skill(question_number):
+        groups = [
+            (1, 8, "vocabulary", "Kelime bilgisi"),
+            (9, 15, "grammar", "Dil bilgisi"),
+            (16, 20, "cloze", "Boşluk doldurma"),
+            (21, 26, "sentence_completion", "Cümle tamamlama"),
+            (27, 43, "reading", "Okuma"),
+            (44, 48, "dialogue", "Diyalog tamamlama"),
+            (49, 53, "paragraph_completion", "Paragraf tamamlama"),
+            (54, 58, "situational_language", "Durumsal dil"),
+            (59, 70, "reading", "Okuma"),
+            (71, 75, "translation", "Çeviri"),
+            (76, 80, "paragraph_cohesion", "Paragraf akışı"),
+        ]
+        for first, last, skill_id, label in groups:
+            if first <= question_number <= last:
+                return skill_id, label
+        return "other", "Diğer"
+
+    def _refresh_subject_stats(self):
+        subject = next((item for item in self.catalog.subjects if item["id"] == self._stats_subject_id), None)
+        if not subject:
+            self._subject_stats = {"subject_id": "", "subject_name": "", "attempts": 0,
+                                   "answered": 0, "correct": 0, "accuracy": 0, "skills": []}
+            return
+
+        if subject["id"] == "english":
+            skill_defs = [
+                ("vocabulary", "Kelime bilgisi"), ("grammar", "Dil bilgisi"), ("cloze", "Boşluk doldurma"),
+                ("sentence_completion", "Cümle tamamlama"), ("reading", "Okuma"),
+                ("dialogue", "Diyalog tamamlama"), ("paragraph_completion", "Paragraf tamamlama"),
+                ("situational_language", "Durumsal dil"), ("translation", "Çeviri"),
+                ("paragraph_cohesion", "Paragraf akışı"),
+            ]
+        else:
+            skill_defs = [(category["id"], category["name"]) for category in subject["categories"]]
+
+        counts = {skill_id: {"answered": 0, "correct": 0} for skill_id, _ in skill_defs}
+        subject_test_ids = {test_id for test_id, info in self._score_test_index.items()
+                            if info["subject_id"] == subject["id"]}
+        with self._connect() as con:
+            attempt_rows = con.execute("SELECT id, test_id FROM attempts WHERE mode = ? OR ? = 'all'",
+                                       (self._stats_mode, self._stats_mode)).fetchall()
+            attempt_ids = {attempt_id for attempt_id, test_id in attempt_rows if test_id in subject_test_ids}
+            answer_rows = []
+            if attempt_ids:
+                placeholders = ",".join("?" for _ in attempt_ids)
+                answer_rows = con.execute(
+                    f"SELECT question_id, selected_answer, is_correct FROM attempt_answers "
+                    f"WHERE attempt_id IN ({placeholders}) AND selected_answer IS NOT NULL "
+                    f"AND selected_answer != ''", tuple(attempt_ids)
+                ).fetchall()
+
+        for question_id, _selected, is_correct in answer_rows:
+            question_meta = self._note_question_index.get(question_id, {})
+            if question_meta.get("subject_id") != subject["id"]:
+                continue
+            if subject["id"] == "english":
+                skill_id, _label = self._english_skill(int(question_meta.get("question_number", 0)))
+            else:
+                skill_id = question_meta.get("category_id", "")
+            if skill_id not in counts:
+                continue
+            counts[skill_id]["answered"] += 1
+            counts[skill_id]["correct"] += int(bool(is_correct))
+
+        skill_rows = []
+        for skill_id, label in skill_defs:
+            answered = counts[skill_id]["answered"]
+            correct = counts[skill_id]["correct"]
+            skill_rows.append({"id": skill_id, "name": label, "answered": answered,
+                               "correct": correct, "accuracy": round(correct * 100 / answered) if answered else 0})
+        answered_total = sum(row["answered"] for row in skill_rows)
+        correct_total = sum(row["correct"] for row in skill_rows)
+        self._subject_stats = {
+            "subject_id": subject["id"], "subject_name": subject["name"],
+            "attempts": len(attempt_ids), "answered": answered_total, "correct": correct_total,
+            "accuracy": round(correct_total * 100 / answered_total) if answered_total else 0,
+            "skills": skill_rows,
+        }
+
+    @Slot()
     def refreshScores(self):
         self._refresh_scores()
         self.changed.emit()
@@ -743,6 +866,7 @@ class ExamManager(QObject):
                 "best_score": best["score_text"] if best else "No scores yet",
                 "best_test": best["test_title"] if best else "",
             }
+        self._refresh_subject_stats()
 
     @Slot(str)
     def openNoteQuestion(self, question_id):

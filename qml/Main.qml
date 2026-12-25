@@ -91,6 +91,12 @@ ApplicationWindow {
                     selected: exam.page === "scores"
                     onClicked: exam.openScores("all")
                 }
+                NavButton {
+                    text: "İstatistikler"
+                    iconText: "\u25CE"
+                    selected: exam.page === "stats"
+                    onClicked: exam.openStats()
+                }
 
                 Item { Layout.fillHeight: true }
 
@@ -134,7 +140,8 @@ ApplicationWindow {
                             text: exam.page === "dashboard" ? "Tekrar hoş geldiniz" :
                                   exam.page === "exam" ? "Sınav" :
                                   exam.page === "notes" ? "Notlarınız" :
-                                  exam.page === "scores" ? "Puanlarınız" : "Test sonuçları"
+                                  exam.page === "scores" ? "Puanlarınız" :
+                                  exam.page === "stats" ? "İstatistikler" : "Test sonuçları"
                             color: "#242522"; font.pixelSize: 26; font.bold: true
                         }
                         Label {
@@ -142,6 +149,7 @@ ApplicationWindow {
                                   exam.page === "exam" ? exam.testTitle :
                                   exam.page === "notes" ? "Kaydettiğiniz notlar burada." :
                                   exam.page === "scores" ? "Alıştırma ve sınav denemelerinizi filtreleyin." :
+                                  exam.page === "stats" ? "Ders alanlarına göre gelişiminizi görün." :
                                   "Sonuçlarınızı inceleyin ve hatalarınızdan öğrenin."
                             color: muted; font.pixelSize: 13
                         }
@@ -163,7 +171,8 @@ ApplicationWindow {
                     sourceComponent: exam.page === "dashboard" ? dashboardPage :
                                     exam.page === "exam" ? examPage :
                                     exam.page === "notes" ? notesPage :
-                                    exam.page === "scores" ? scoresPage : resultsPage
+                                    exam.page === "scores" ? scoresPage :
+                                    exam.page === "stats" ? statsPage : resultsPage
                 }
             }
         }
@@ -639,6 +648,203 @@ ApplicationWindow {
                     text: exam.scoreFilter === "all" ? "Henüz puan yok. Tamamlanan testler burada görünür." :
                           "Henüz " + (exam.scoreFilter === "practice" ? "alıştırma" : "sınav") + " puanı yok."
                     color: muted
+                }
+            }
+        }
+    }
+
+    Component {
+        id: statsPage
+        Flickable {
+            clip: true
+            contentHeight: statsContent.implicitHeight
+            ColumnLayout {
+                id: statsContent
+                width: parent.width
+                spacing: 14
+
+                Label { text: "Ders seçin"; color: "#242522"; font.pixelSize: 17; font.bold: true }
+                Flow {
+                    Layout.fillWidth: true
+                    spacing: 8
+                    Repeater {
+                        model: exam.statsSubjects
+                        delegate: Button {
+                            required property var modelData
+                            text: modelData.name
+                            onClicked: exam.selectStatsSubject(modelData.id)
+                            background: Rectangle {
+                                radius: 10
+                                color: exam.subjectStats.subject_id === modelData.id ? "#DDE6E5" : panel
+                                border.color: exam.subjectStats.subject_id === modelData.id ? accent : "#D9D8D1"
+                            }
+                            contentItem: Text {
+                                text: parent.text
+                                color: "#242522"
+                                padding: 10
+                                horizontalAlignment: Text.AlignHCenter
+                                verticalAlignment: Text.AlignVCenter
+                            }
+                        }
+                    }
+                }
+
+                RowLayout {
+                    Layout.fillWidth: true
+                    Label { text: "Sonuç türü"; color: muted; font.pixelSize: 12 }
+                    Item { Layout.fillWidth: true }
+                    Repeater {
+                        model: [{id: "all", label: "Tümü"}, {id: "practice", label: "Alıştırma"}, {id: "exam", label: "Sınav"}]
+                        delegate: Button {
+                            required property var modelData
+                            text: modelData.label
+                            onClicked: exam.setStatsMode(modelData.id)
+                            background: Rectangle {
+                                radius: 9
+                                color: exam.statsMode === modelData.id ? accent : panelAlt
+                                border.color: "#D0CFC8"
+                            }
+                            contentItem: Text {
+                                text: parent.text
+                                color: exam.statsMode === modelData.id ? "#FFFFFF" : "#242522"
+                                horizontalAlignment: Text.AlignHCenter
+                                verticalAlignment: Text.AlignVCenter
+                            }
+                        }
+                    }
+                }
+
+                RowLayout {
+                    Layout.fillWidth: true
+                    StatCard { caption: "DOĞRULUK"; value: String(exam.subjectStats.accuracy || 0) + "%"; valueColor: accent }
+                    StatCard { caption: "CEVAPLANAN"; value: String(exam.subjectStats.answered || 0) }
+                    StatCard { caption: "TAMAMLANAN TEST"; value: String(exam.subjectStats.attempts || 0) }
+                }
+
+                Label { text: "Yetenek haritası"; color: "#242522"; font.pixelSize: 17; font.bold: true }
+                Rectangle {
+                    Layout.fillWidth: true
+                    Layout.preferredHeight: 360
+                    radius: 14
+                    color: panel
+                    border.color: "#D9D8D1"
+                    Item {
+                        id: radarPlot
+                        anchors.fill: parent
+                        anchors.margins: 8
+                        Canvas {
+                            id: radarCanvas
+                            anchors.fill: parent
+                            onPaint: {
+                                const skills = exam.subjectStats.skills || []
+                                if (skills.length < 3) return
+                                const ctx = getContext("2d")
+                                ctx.clearRect(0, 0, width, height)
+                                const cx = width / 2
+                                const cy = height / 2
+                                const radius = Math.min(width, height) * 0.29
+                                const count = skills.length
+                                for (let ring = 1; ring <= 4; ring++) {
+                                    const ringRadius = radius * ring / 4
+                                    ctx.beginPath()
+                                    for (let i = 0; i < count; i++) {
+                                        const angle = -Math.PI / 2 + i * 2 * Math.PI / count
+                                        const x = cx + Math.cos(angle) * ringRadius
+                                        const y = cy + Math.sin(angle) * ringRadius
+                                        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y)
+                                    }
+                                    ctx.closePath()
+                                    ctx.strokeStyle = "#D9D8D1"
+                                    ctx.lineWidth = 1
+                                    ctx.stroke()
+                                }
+                                ctx.beginPath()
+                                for (let i = 0; i < count; i++) {
+                                    const angle = -Math.PI / 2 + i * 2 * Math.PI / count
+                                    ctx.moveTo(cx, cy)
+                                    ctx.lineTo(cx + Math.cos(angle) * radius, cy + Math.sin(angle) * radius)
+                                }
+                                ctx.strokeStyle = "#D9D8D1"
+                                ctx.stroke()
+                                ctx.beginPath()
+                                for (let i = 0; i < count; i++) {
+                                    const angle = -Math.PI / 2 + i * 2 * Math.PI / count
+                                    const valueRadius = radius * Math.max(0, Math.min(100, skills[i].accuracy || 0)) / 100
+                                    const x = cx + Math.cos(angle) * valueRadius
+                                    const y = cy + Math.sin(angle) * valueRadius
+                                    if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y)
+                                }
+                                ctx.closePath()
+                                ctx.fillStyle = "rgba(83, 107, 115, 0.22)"
+                                ctx.strokeStyle = "#536B73"
+                                ctx.lineWidth = 2
+                                ctx.fill()
+                                ctx.stroke()
+                                for (let i = 0; i < count; i++) {
+                                    const angle = -Math.PI / 2 + i * 2 * Math.PI / count
+                                    const valueRadius = radius * Math.max(0, Math.min(100, skills[i].accuracy || 0)) / 100
+                                    ctx.beginPath()
+                                    ctx.arc(cx + Math.cos(angle) * valueRadius, cy + Math.sin(angle) * valueRadius, 3, 0, 2 * Math.PI)
+                                    ctx.fillStyle = "#536B73"
+                                    ctx.fill()
+                                }
+                            }
+                            Connections {
+                                target: exam
+                                function onChanged() { radarCanvas.requestPaint() }
+                            }
+                        }
+                        Repeater {
+                            model: exam.subjectStats.skills || []
+                            delegate: Label {
+                                required property var modelData
+                                required property int index
+                                property real axisAngle: -Math.PI / 2 + index * 2 * Math.PI / Math.max(1, exam.subjectStats.skills.length)
+                                width: 90
+                                height: 34
+                                x: radarPlot.width / 2 + Math.cos(axisAngle) * Math.min(radarPlot.width, radarPlot.height) * 0.40 - width / 2
+                                y: radarPlot.height / 2 + Math.sin(axisAngle) * Math.min(radarPlot.width, radarPlot.height) * 0.40 - height / 2
+                                text: modelData.name + "\n" + modelData.accuracy + "%"
+                                color: "#50534E"
+                                font.pixelSize: 9
+                                horizontalAlignment: Text.AlignHCenter
+                                verticalAlignment: Text.AlignVCenter
+                                wrapMode: Text.WordWrap
+                            }
+                        }
+                        Label {
+                            anchors.centerIn: parent
+                            visible: (exam.subjectStats.answered || 0) === 0
+                            text: "Tamamlanmış cevap yok\nÖnce bir test çözün."
+                            color: muted
+                            font.pixelSize: 12
+                            horizontalAlignment: Text.AlignHCenter
+                        }
+                    }
+                }
+
+                Label { text: "Alanlara göre doğruluk"; color: "#242522"; font.pixelSize: 17; font.bold: true }
+                Repeater {
+                    model: exam.subjectStats.skills || []
+                    delegate: RowLayout {
+                        required property var modelData
+                        Layout.fillWidth: true
+                        spacing: 10
+                        Label { text: modelData.name; color: "#50534E"; font.pixelSize: 11; Layout.preferredWidth: 142 }
+                        Rectangle {
+                            Layout.fillWidth: true
+                            height: 7
+                            radius: 4
+                            color: "#E8E7E1"
+                            Rectangle {
+                                width: parent.width * Math.max(0, Math.min(100, modelData.accuracy || 0)) / 100
+                                height: parent.height
+                                radius: 4
+                                color: accent
+                            }
+                        }
+                        Label { text: modelData.answered > 0 ? modelData.accuracy + "%  ·  " + modelData.answered : "Veri yok"; color: muted; font.pixelSize: 10; Layout.preferredWidth: 82; horizontalAlignment: Text.AlignRight }
+                    }
                 }
             }
         }
