@@ -1,5 +1,7 @@
 param(
-    [switch]$Clean
+    [switch]$Clean,
+    [string]$CertificateThumbprint,
+    [string]$TimestampUrl = 'http://timestamp.digicert.com'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -41,7 +43,29 @@ try {
 
     & $Python @PyInstallerArgs
     if ($LASTEXITCODE -ne 0) { throw 'PyInstaller failed to build IrmakApp.exe.' }
-    Write-Host "Build complete: $(Join-Path $ProjectRoot 'dist\IrmakApp.exe')"
+    $Executable = Join-Path $ProjectRoot 'dist\IrmakApp.exe'
+
+    if ($CertificateThumbprint) {
+        $SignTool = Get-Command 'signtool.exe' -ErrorAction SilentlyContinue
+        if (-not $SignTool) {
+            throw 'SignTool was not found. Install the Windows SDK or add signtool.exe to PATH.'
+        }
+        $NormalizedThumbprint = $CertificateThumbprint.Replace(' ', '').ToUpperInvariant()
+        $Certificate = Get-ChildItem 'Cert:\CurrentUser\My', 'Cert:\LocalMachine\My' -ErrorAction SilentlyContinue |
+            Where-Object { $_.Thumbprint -eq $NormalizedThumbprint } |
+            Select-Object -First 1
+        if (-not $Certificate) {
+            throw 'The requested signing certificate was not found in the Windows personal certificate stores.'
+        }
+
+        & $SignTool.Source sign /fd SHA256 /tr $TimestampUrl /td SHA256 /sha1 $NormalizedThumbprint $Executable
+        if ($LASTEXITCODE -ne 0) { throw 'Signing IrmakApp.exe failed.' }
+        Write-Host "Signed build complete: $Executable"
+    }
+    else {
+        Write-Warning 'This build is unsigned. Smart App Control may block it on other PCs.'
+        Write-Host "Build complete: $Executable"
+    }
 }
 finally {
     Pop-Location

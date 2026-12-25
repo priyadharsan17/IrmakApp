@@ -36,6 +36,14 @@ Run the PowerShell build script from the project folder. It installs PyInstaller
 
 The output is `dist/IrmakApp.exe`. The app keeps notes and score history in `C:\IrmakApp\UserData`, outside the executable, so rebuilding or replacing the app does not overwrite that data. Add `-Clean` to ask PyInstaller for a clean rebuild.
 
+Unsigned builds can be blocked by Windows Smart App Control on another PC. For distribution, use a code-signing certificate trusted by Windows and available in the Current User or Local Machine personal certificate store, then build with its thumbprint:
+
+```powershell
+./tools/build_windows.ps1 -CertificateThumbprint "YOUR_CERTIFICATE_THUMBPRINT"
+```
+
+The script uses SignTool from the Windows SDK and timestamps the signature. A self-signed certificate is not trusted by Smart App Control on your friend's PC.
+
 ## Add a subject or category
 
 Edit `data/catalog.json`. Categories contain selectable activities. Each activity points to a JSON file under `data/questions/`; legacy categories with a `file` field are still accepted as a single activity:
