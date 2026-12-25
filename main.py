@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 
 from PySide6.QtCore import QObject, Property, Signal, Slot, QUrl
-from PySide6.QtGui import QGuiApplication
+from PySide6.QtGui import QGuiApplication, QIcon
 from PySide6.QtQml import QQmlApplicationEngine
 from PySide6.QtQuickControls2 import QQuickStyle
 
@@ -19,6 +19,9 @@ def main():
     app.setApplicationName("Türkçe İngilizce Sınavı")
 
     base_dir = Path(__file__).resolve().parent
+    app_icon = base_dir / "assets" / "irmak-book.ico"
+    if app_icon.is_file():
+        app.setWindowIcon(QIcon(str(app_icon)))
     user_data_dir = Path(os.environ.get("IRMAKAPP_USER_DATA_DIR", r"C:\IrmakApp\UserData"))
     initialize_user_data(base_dir, user_data_dir)
     manager = ExamManager(base_dir, user_data_dir)

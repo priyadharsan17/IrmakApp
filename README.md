@@ -25,6 +25,16 @@ pip install -r requirements.txt
 python main.py
 ```
 
+## Build a standalone Windows executable
+
+Run the PowerShell build script from the project folder. It installs PyInstaller into the project virtual environment and creates a one-file, windowed executable with the PySide6/Qt libraries, QML files, question catalog, question banks, and book icon bundled inside:
+
+```powershell
+./tools/build_windows.ps1
+```
+
+The output is `dist/IrmakApp.exe`. The app keeps notes and score history in `C:\IrmakApp\UserData`, outside the executable, so rebuilding or replacing the app does not overwrite that data. Add `-Clean` to ask PyInstaller for a clean rebuild.
+
 ## Add a subject or category
 
 Edit `data/catalog.json`. Categories contain selectable activities. Each activity points to a JSON file under `data/questions/`; legacy categories with a `file` field are still accepted as a single activity:
