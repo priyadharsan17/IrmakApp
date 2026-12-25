@@ -35,6 +35,14 @@ ApplicationWindow {
                (seconds < 10 ? "0" : "") + seconds
     }
 
+    function jumpToQuestion(questionNumber) {
+        if (noteSaveTimer.running) {
+            noteSaveTimer.stop()
+            if (rootNoteArea) exam.saveNote(rootNoteArea.text)
+        }
+        exam.goToQuestion(questionNumber)
+    }
+
     Connections {
         target: exam
         function onPageChanged() { }
@@ -344,7 +352,35 @@ ApplicationWindow {
             spacing: 15
             RowLayout {
                 Layout.fillWidth: true
-                Label { text: "SORU " + exam.currentQuestion.question_number + " / " + exam.currentQuestion.total; color: "#526B73"; font.pixelSize: 11; font.bold: true }
+                Label { text: "SORU"; color: "#526B73"; font.pixelSize: 11; font.bold: true }
+                TextField {
+                    id: questionJump
+                    Layout.preferredWidth: 54
+                    Layout.preferredHeight: 32
+                    text: String(exam.currentQuestion.question_number || 1)
+                    horizontalAlignment: Text.AlignHCenter
+                    verticalAlignment: Text.AlignVCenter
+                    selectByMouse: true
+                    maximumLength: 3
+                    inputMethodHints: Qt.ImhDigitsOnly
+                    validator: IntValidator { bottom: 1; top: Math.max(1, exam.currentQuestion.total || 1) }
+                    color: "#242522"
+                    selectionColor: accent
+                    selectedTextColor: "#FFFFFF"
+                    background: Rectangle { radius: 7; color: panel; border.color: questionJump.activeFocus ? accent : "#D0CFC8" }
+                    onEditingFinished: {
+                        window.jumpToQuestion(Number(text))
+                        text = String(exam.currentQuestion.question_number || 1)
+                    }
+                    Connections {
+                        target: exam
+                        function onChanged() {
+                            if (!questionJump.activeFocus)
+                                questionJump.text = String(exam.currentQuestion.question_number || 1)
+                        }
+                    }
+                }
+                Label { text: "/ " + exam.currentQuestion.total; color: muted; font.pixelSize: 11 }
                 Item { Layout.fillWidth: true }
                 Rectangle {
                     visible: exam.mode === "exam"

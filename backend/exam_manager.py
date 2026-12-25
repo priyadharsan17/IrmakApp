@@ -487,6 +487,18 @@ class ExamManager(QObject):
             self.changed.emit()
             self.noteChanged.emit()
 
+    @Slot(int)
+    def goToQuestion(self, question_number):
+        if self._submitted or not self._active_indices:
+            return
+        if question_number < 1 or question_number > len(self._active_indices):
+            self.changed.emit()
+            return
+        self._index = question_number - 1
+        self._refresh_note()
+        self.changed.emit()
+        self.noteChanged.emit()
+
     @Slot(str)
     def saveNote(self, value):
         q = self._current()
