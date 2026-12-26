@@ -1330,11 +1330,11 @@
       "type": "single",
       "question": "Since wind turbines harness the power of the wind to generate clean and renewable energy, they will soon become an increasingly popular alternative to fossil fuels.",
       "options": {
-        "A": "Temiz ve yenilenebilir enerji üretmek için rüzgârın gücünden yararlanan rüzgâr türbinleri, gün geçtikçe fosil yakıtlara karşı daha popüler bir alternatif hâline geliyor.",
-        "B": "Rüzgâr türbinleri temiz ve yenilenebilir enerji üretmek için rüzgârın gücünden yararlansa da, fosil yakıtlara karşı popüler bir alternatif hâline gelmesi uzun zaman alabilir.",
-        "C": "Rüzgâr türbinleri temiz ve yenilenebilir enerji üretmek için rüzgârın sonsuz gücünden yararlanıyor, ancak yakında fosil yakıtlara karşı daha popüler bir alternatif ortaya çıkabilir.",
-        "D": "Rüzgâr türbinleri temiz ve sınırsız enerji üretmek için rüzgârın doğal gücünden yararlandığından, yakında fosil yakıtlara karşı daha güçlü ve popüler bir alternatif olacaktır.",
-        "E": "Rüzgâr türbinleri temiz ve yenilenebilir enerji üretmek için rüzgârın gücünden yararlandığından, yakında fosil yakıtlara karşı giderek daha popüler bir alternatif hâline gelecektir."
+        "A": "Temiz ve yenilenebilir enerji üretmek için rüzgarın gücünden yararlanan rüzgar türbinleri, gün geçtikçe fosil yakıtlara karşı daha popüler bir alternatif haline geliyor.",
+        "B": "Rüzgar türbinleri temiz ve yenilenebilir enerji üretmek için rüzgarın gücünden yararlansa da, fosil yakıtlara karşı popüler bir alternatif haline gelmesi uzun zaman alabilir.",
+        "C": "Rüzgar türbinleri temiz ve yenilenebilir enerji üretmek için rüzgarın sonsuz gücünden yararlanıyor, ancak yakında fosil yakıtlara karşı daha popüler bir alternatif ortaya çıkabilir.",
+        "D": "Rüzgar türbinleri temiz ve sınırsız enerji üretmek için rüzgarın doğal gücünden yararlandığından, yakında fosil yakıtlara karşı daha güçlü ve popüler bir alternatif olacaktır.",
+        "E": "Rüzgar türbinleri temiz ve yenilenebilir enerji üretmek için rüzgarın gücünden yararlandığından, yakında fosil yakıtlara karşı giderek daha popüler bir alternatif haline gelecektir."
       },
       "correct_answer": "E",
       "explanation": "",
@@ -1354,7 +1354,7 @@
         "A": "Öğrencileri değişmekte olan bir dünyanın karmaşık zorluklarıyla başa çıkmaya iyi hazırlamak için geleceğin üniversitelerinin yenilikçi öğretim yöntemlerine, en son araştırmalara ve disiplinler arası işbirliğine odaklanması beklenmektedir.",
         "B": "Öğrencileri sürekli değişen bir dünyanın karmaşık zorluklarıyla başa çıkmaya hazırlamak için geleceğin üniversiteleri yenilikçi öğretim yöntemlerine, en son araştırmalara ve disiplinler arası işbirliğine odaklanmalıdır.",
         "C": "Geleceğin üniversiteleri, öğrencilerinin sürekli değişmekte olan bir dünyanın karmaşık zorluklarıyla başa çıkabilmeleri için yenilikçi öğretim yöntemlerine, en son araştırmalara ve disiplinler arası işbirliğine odaklanmalıdır.",
-        "D": "Öğrencileri durmadan değişen bir dünyanın karmaşık zorluklarıyla başa çıkmaya hazırlamak, geleceğin üniversiteleri için olmazsa olmazdır, bu nedenle yenilikçi öğretim yöntemlerine, en son araştırmalara ve disiplinler arası işbirliğine odaklanmalıdırlar.",
+        "D": "Öğrencileri durmadan değişen bir dünyanın karmaşık zorluklarıyla başa çıkmaya hazırlamak, geleceğin üniversiteleri için olmazsa olmazdır, bu nedenle yenilikçi öğretim yöntemlerine, en son araştırmalara ve disiplinler arası işbirliğine odaklanırlar.",
         "E": "Hızla değişmekte olan bir dünyanın karmaşık zorluklarıyla başa çıkmaya hazırlanmak için öğrenciler, geleceğin üniversitelerinden yenilikçi öğretim yöntemlerine, en son araştırmalara ve disiplinler arası işbirliğine odaklanmalarını beklemelidir."
       },
       "correct_answer": "B",
@@ -1376,7 +1376,7 @@
         "B": "Turizm endüstrisinin istihdam yaratmasından ve büyümeyi desteklemesinden dolayı dünya çapında ekonomiler üzerinde önemli bir etkisi vardır, yine de pandemiler ve doğal afetler gibi küresel olaylar ve krizlerle ilgili zorluklarla karşılaşabilir.",
         "C": "İstihdam yaratmayı ve büyümeyi destekleyen turizm endüstrisi dünya çapında ekonomiler üzerinde önemli bir etkiye sahiptir, maalesef zaman zaman pandemiler ve doğal afetler gibi küresel olaylar ve krizlerle ilgili zorluklarla da karşı karşıya kalır.",
         "D": "Turizm endüstrisi, istihdam yaratarak ve büyümeyi destekleyerek dünya çapında ekonomiler üzerinde önemli bir etkiye sahip olsa da zaman zaman pandemiler ve doğal afetler gibi küresel olaylar nedeniyle zorluklarla karşılaşmaktadır.",
-        "E": "Turizm endüstrisi pandemiler ve doğal afetler gibi küresel olaylar ve krizlerle ilgili zorluklarla karşı karşıyadır ancak aynı zamanda istihdam yaratarak ve büyümeyi destekleyerek dünya çapında ekonomiler üzerinde önemli bir etkiye de sahiptir."
+        "E": "Turizm endüstrisi, pandemiler ve doğal afetler gibi küresel olaylar ve krizlerle ilgili zorluklarla karşı karşıyadır ancak aynı zamanda istihdam yaratarak ve büyümeyi destekleyerek dünya çapında ekonomiler üzerinde önemli bir etkiye de sahiptir."
       },
       "correct_answer": "A",
       "explanation": "",
@@ -1393,10 +1393,10 @@
       "type": "single",
       "question": "Health insurance can provide individuals and families with access to essential healthcare services and financial protection against unexpected medical expenses; however, the high cost of premiums makes it difficult for many people to obtain the coverage they need.",
       "options": {
-        "A": "Sağlık sigortası, bireylere ve ailelere çeşitli sağlık hizmetlerine erişim ve tıbbi harcamalara karşı mali koruma sağlasa da, primlerin yüksek maliyeti, birçok kişinin ihtiyaç duyduğu sigortayı almasını zorlaştırıyor.",
+        "A": "Sağlık sigortası, bireylere ve ailelere çeşitli sağlık hizmetlerine erişim ve tıbbi harcamalara karşı mali koruma sağlasa da primlerin yüksek maliyeti, birçok kişinin ihtiyaç duyduğu sigortayı almasını zorlaştırıyor.",
         "B": "Sağlık sigortası, bireylere ve ailelere çeşitli sağlık hizmetlerine erişim ve tıbbi harcamalara karşı mali koruma sağlamasına rağmen, primlerin yüksek maliyeti birçok kişinin ihtiyaç duyduğu sigortayı almasını zorlaştırıyor.",
         "C": "Sağlık sigortası, bireylere ve ailelere temel sağlık hizmetlerine erişim ve beklenmedik tıbbi harcamalara karşı mali koruma sağlayabilir, ancak primlerin yüksek maliyeti birçok kişinin ihtiyaç duyduğu sigortayı almasını zorlaştırıyor.",
-        "D": "Sadece bireylere değil ailelerine de kapsamlı sağlık sigortası ve ani gelişen tıbbi harcamalara karşı mali koruma sağlayan sağlık sigortası, primlerin yüksek maliyeti nedeniyle birçok kişinin ihtiyaç duyduğu sigortayı almasını zorlaştırıyor.",
+        "D": "Sadece bireylere değil ailelerine de kapsamlı sağlık hizmetlerine erişim ve ani gelişen tıbbi harcamalara karşı mali koruma sağlayan sağlık sigortası, primlerin yüksek maliyeti nedeniyle, birçok kişinin ihtiyaç duyduğu sigortayı almasını zorlaştırıyor.",
         "E": "Bireylere ve ailelerine sağlık hizmetlerine erişimin yanında beklenmedik tıbbi harcamalara karşı mali koruma sağlayabilen sağlık sigortası, primlerin yüksek maliyeti nedeniyle birçok kişinin ihtiyaç duyduğu sigortayı almasını zorlaştırıyor."
       },
       "correct_answer": "C",
@@ -1538,7 +1538,7 @@
     {
       "id": "ogm_practice_exams_2024_test_08_q074",
       "type": "single",
-      "question": "Geliştirdiği yeşil mutfak konseptiyle mutfaklarda döngüsel ekonomiyi sağlayan ünlü mobilya markası, mutfaklara yerleştirilen atık makinesiyle gıda atıklarını hayvan mamasına dönüştürüyor.",
+      "question": "Geliştirdiği yeşil mutfak konseptiyle mutfaklarda döngüsel ekonomiyi sağlayan ünlü mobilya markası, mutfaklara yerleştirilen atık makinesiyle de gıda atıklarını hayvan mamasına dönüştürüyor.",
       "options": {
         "A": "By implementing the waste machine in kitchens, the renowned furniture brand achieves a circular economy and transforms food waste into animal feed, complementing its green kitchen concept.",
         "B": "With its green kitchen concept, the renowned furniture brand provides a circular economy in kitchens and converts food waste into animal feed with the waste machine installed.",

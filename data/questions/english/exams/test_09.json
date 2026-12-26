@@ -1333,8 +1333,8 @@
         "A": "Bir turist rehberi için merak uyandıran hikayelerle ziyaretçilerin ilgisini çekmek kadar onlara doğru bilgi vermek de çok önemlidir.",
         "B": "İyi bir turist rehberinin ilgi çekici hikayelerle ziyaretçilerin ilgisini çekmesi, doğru bilgiler vermesi kadar önem taşımaktadır.",
         "C": "Yetkin bir turist rehberinin doğru bilgi sağlaması, anlatımlarını ilgi çekici kılarak ziyaretçileri büyülemesi kadar önemlidir.",
-        "D": "Merak uyandıran hikayeler yoluyla ziyaretçileri cezbederken iyi bir turist rehberinin doğru bilgiler vermesi çok önemlidir.",
-        "E": "Yetkin bir turist rehberi için sadece doğru bilgi vermek değil, aynı zamanda ilgi çekici anlatımlarla ziyaretçileri cezbetmek de önemlidir."
+        "D": "Merak uyandıran hikayeler yoluyla ziyaretçileri cezbeden iyi bir turist rehberinin doğru bilgiler vermesi çok önemlidir.",
+        "E": "Yetkin bir turist rehberi için sadece doğru bilgi vermek değil, aynı zamanda ilgi çekici anlatımlarla ziyaretçileri cezbetmek de çok önemlidir."
       },
       "correct_answer": "E",
       "explanation": "",
@@ -1373,7 +1373,7 @@
       "question": "Roman cuisine embraced a wide range of ingredients, whether they were sourced locally or imported from distant regions.",
       "options": {
         "A": "Roma mutfağında, yerel kaynaklardan veya uzak yerlerden ithal edilip edilmediğine bakılmaksızın geniş bir malzeme yelpazesi benimsenmiştir.",
-        "B": "Roma mutfağı, yerel kaynaklardan temin edilen ya da uzak bölgelerden ithal edilen çok geniş bir malzeme çeşitliliğini benimsemiştir.",
+        "B": "Roma mutfağı, yerel kaynaklardan temin edilen ya da uzak bölgelerden ithal edilen çok geniş bir malzeme çeşitliliği benimsemiştir.",
         "C": "Geniş bir malzeme çeşitliliğinin kucaklandığı Roma mutfağında, ürünler ya yerel kaynaklardan ya da uzak bölgelerden temin edilmiştir.",
         "D": "Roma mutfağı, ister yerel olarak temin edilsin ister uzak bölgelerden ithal edilsin, geniş bir malzeme yelpazesini benimsemiştir.",
         "E": "Roma mutfağı, içerdiği çok çeşitli malzemeleri, yerel kaynaklardan temin ettiği kadar uzak bölgelerden de ithal etmiştir."
@@ -1496,7 +1496,7 @@
     {
       "id": "ogm_practice_exams_2024_test_09_q072",
       "type": "single",
-      "question": "Yangına karşı dayanıklılığı nedeniyle antik çağlardan beri değer gören asbest, neredeyse pamuk veya yün gibi bükülebilen, dokunulabilen veya keçeleşebilen doğal bir mineral elyaftır.",
+      "question": "Yangına karşı dayanıklılığı nedeniyle antik çağlardan beri değer gören asbest, neredeyse pamuk veya yün gibi bükülebilen, dokunulabilen veya keçelenebilen doğal bir mineral elyaftır.",
       "options": {
         "A": "Asbestos, which has been prized for its resistance to fire for a long time, is a natural mineral fibre that may be spun, woven, or felted in a manner very similar to that of cotton or wool.",
         "B": "Asbestos, which has been valued since ancient times for its resistance to fire, is a natural mineral fibre that can be spun, woven, or felted, almost like cotton or wool.",
@@ -1559,7 +1559,7 @@
     {
       "id": "ogm_practice_exams_2024_test_09_q075",
       "type": "single",
-      "question": "Yeni teknolojinin en iyi yanlarından biri, engelli bireyler için dünyayı daha erişilebilir hâle getirmesidir.",
+      "question": "Yeni teknolojinin en iyi yanlarından biri, engelli bireyler için dünyayı daha erişilebilir hale getirmesidir.",
       "options": {
         "A": "New technology makes the world more accessible to individuals with disabilities, and this is one of the best aspects of it.",
         "B": "The fact that technology makes the world a better place for individuals with disabilities is one of the best aspects of new technology.",

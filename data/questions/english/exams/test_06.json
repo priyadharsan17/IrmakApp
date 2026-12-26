@@ -1334,7 +1334,7 @@
         "B": "Göç, daha iyi bir yaşam veya daha parlak bir gelecek umudu için kişinin tanıdık çevresini, kültürünü ve çoğu zaman sevdiklerini geride bırakmasını içeren karmaşık ve son derece insani bir olgudur.",
         "C": "Göç, başka bir yere gitmek için çoğu zaman daha iyi bir yaşam ve daha parlak bir gelecek umuduyla insanların aileleriyle tekrar bir araya gelmek için yer değiştirmesi olarak tanımlanır.",
         "D": "Daha iyi bir hayat ve parlak bir gelecek umudunu içeren göç kavramı tanıdık ortam, kültür ve sıklıkla sevdiklerin geride bırakıldığı karmaşık ve son derece insani bir olgudur.",
-        "E": "Daha iyi bir yaşam ya da daha parlak bir gelecek umudu için kişinin tanıdık çevresini, kültürünü ve genellikle sevdiklerini geride bırakmayı içeren göç kavramı, karmaşık ve derin bir insani olgudur."
+        "E": "Daha iyi bir yaşam ya da daha parlak bir gelecek umudu için kişinin tanıdık çevresini, kültürünü ve genellikle sevdiklerini geride bırakmayı içeren göç kavramı, karmaşık ve derin bir insani bir olgudur."
       },
       "correct_answer": "B",
       "explanation": "",
@@ -1351,11 +1351,11 @@
       "type": "single",
       "question": "According to the uncertainty principle in quantum physics, it is impossible to measure both the position and momentum of a particle with complete accuracy at the same time.",
       "options": {
-        "A": "Kuantum fiziğindeki belirsizlik ilkesine göre, bir parçacığın konumunu ölçmek mümkün olmasına rağmen momentumunu aynı anda tam kesinlikle ölçmek imkânsızdır.",
-        "B": "Kuantum fiziğindeki belirsizlik ilkesine göre belirli koşullar sağlanmadığı takdirde bir parçacığın konumunu ve momentumunu aynı anda tam olarak ölçmek mümkün değildir.",
-        "C": "Kuantum fiziğindeki belirsizlik ilkesine göre, bir parçacığın konumunu ve momentumunu aynı anda tam kesinlikle ölçmek imkânsızdır.",
+        "A": "Kuantum fiziğindeki belirsizlik ilkesine göre, bir parçacığın konumunu ölçmek mümkün olmasına rağmen momentumunu aynı anda tam kesinlikle ölçmek imkansızdır.",
+        "B": "Kuantum fiziğindeki belirsizlik ilkesine göre belirli koşullar sağlanamadığı takdirde bir parçacığın konumunu ve momentumunu aynı anda tam olarak ölçmek mümkün değildir.",
+        "C": "Kuantum fiziğindeki belirsizlik ilkesine göre, bir parçacığın konumunu ve momentumunu aynı anda tam kesinlikle ölçmek imkansızdır.",
         "D": "Eşzamanlı olarak bir parçacığın konumunu ve momentumunu kuantum fiziğindeki belirsizlik ilkesine göre tam olarak ölçmek mümkün değildir.",
-        "E": "Bir parçacığın hem konumunu ve hem de momentumunu aynı anda doğru bir şekilde ölçmek kuantum fiziğindeki belirsizlik ilkesine göre imkânsızdır."
+        "E": "Bir parçacığın hem konumunu ve hem de momentumunu aynı anda doğru bir şekilde ölçmek kuantum fiziğindeki belirsizlik ilkesine göre imkansızdır."
       },
       "correct_answer": "C",
       "explanation": "",
@@ -1370,12 +1370,12 @@
     {
       "id": "ogm_practice_exams_2024_test_06_q066",
       "type": "single",
-      "question": "Mastering effective note-taking is a transformative skill that fuels learning, comprehension, organisation, and recall, ultimately leading to success across professional and personal domains.",
+      "question": "Mastering effective note-taking is a transformative skill that fuels learning, comprehension, organisation, and recall, ultimately leading to success across professional, and personal domains.",
       "options": {
         "A": "Hem profesyonel hem de kişisel alanlarda başarı, öğrenmeyi, kavramayı, düzenlemeyi ve hatırlamayı harekete geçiren etkili not alma konusunda uzmanlaşarak elde edilebilir.",
         "B": "Etkili not alma konusunda uzmanlaşma becerisi, öğrenmeyi, kavramayı, düzenlemeyi ve hatırlamayı destekleyen ve nihayetinde profesyonel ve kişisel alanlarda başarıya götüren dönüştürücü bir beceridir.",
         "C": "Etkili not alma konusunda uzmanlaşmak, öğrenmeyi, kavramayı, düzenlemeyi ve hatırlamayı besleyen ve sonuçta profesyonel ve kişisel alanlarda başarıya götüren dönüştürücü bir beceridir.",
-        "D": "Etkili not tutma, öğrenmeyi, düzenlemeyi ve hatırlamayı gerçekleştiren ve sonuç olarakta kişisel alanlarda başarıya götüren dönüştürücü bir beceridir.",
+        "D": "Etkili not tutma, öğrenmeyi, kavramayı, düzenlemeyi ve hatırlamayı gerçekleştiren ve sonuç olarakta kişisel alanlarda başarıya götüren dönüştürücü bir beceridir.",
         "E": "Etkili not alma konusunda uzmanlaşma kişiyi profesyonel alanlarda başarıya götüren, öğrenmeyi, kavramayı, düzenlemeyi ve hatırlamayı geliştiren dönüştürücü bir beceridir."
       },
       "correct_answer": "C",
@@ -1393,7 +1393,7 @@
       "type": "single",
       "question": "Postmodern art challenges norms by blending forms, referencing cultures, and blurring art boundaries for a dynamic and thought-provoking landscape.",
       "options": {
-        "A": "Postmodern sanat, dinamik ve düşündürücü bir manzara için formları harmanlayarak, kültürlere atıfta bulunarak ve sanatın sınırlarını bulanıklaştırarak normlara meydan okur.",
+        "A": "Postmodern sanat, dinamik ve düşündürücü bir manzara için formları harmanlayarak, kültürlere atıfta bulunarak, ve sanatın sınırlarını bulanıklaştırarak normlara meydan okur.",
         "B": "Postmodern sanat, meydan okuyucu normlara kültürlere atıfta bulunarak, dinamik ve düşündürücü manzaralar için sanatın sınırlarını bulanıklaştırarak meydan okuyor.",
         "C": "Formları birleştirerek, kültürlere atıfta bulunarak ve sanatsal sınırları silerek postmodern sanat, dinamik ve düşündürücü bir manzara yaratmak için geleneklere meydan okur.",
         "D": "Postmodern sanat, dinamik ve düşündürücü bir manzara yaratmak için farklı sanat biçimlerini kaynaştırarak, farklı medeniyetlere atıfta bulunarak ve sanatsal sınırları silerek geleneklere meydan okur.",

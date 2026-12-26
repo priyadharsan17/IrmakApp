@@ -1354,7 +1354,7 @@
         "A": "Türkiye dünya somonunun %16’sını üretir ve son beş yıldır somon ihracatında ilk dört ülke arasında yer almaktadır.",
         "B": "Dünya somonunun %16’sını üreten Türkiye, son beş yıldır somon ihracat sıralamasında ilk dört ülke arasında yer almaktadır.",
         "C": "Son beş yıldır somon ihracat sıralamasında ilk dört ülke arasında yer alan Türkiye, dünya somonunun %16’sını üretiyor.",
-        "D": "Dünya somonunun %16’sını üreten Türkiye aynı zamanda son beş yıldır somon ihracat sıralamasında ilk dört ülke arasında yer alıyor.",
+        "D": "Dünya somonunun %16’sını üreten Türkiye, aynı zamanda son beş yıldır somon ihracat sıralamasında ilk dört ülke arasında yer alıyor.",
         "E": "Türkiye son beş yıldır somon ihracatında ilk dört ülke arasında yer almakta ve dünya somonunun %16’sını üretmektedir."
       },
       "correct_answer": "B",
@@ -1373,10 +1373,10 @@
       "question": "Led by Dutch artist Wilfred Stijger, a team of 30 sand sculptors constructed the world’s tallest sandcastle in July 2021 at the annual sand-sculpting festival held in Denmark using 4860 tonnes of sand, mixed with a bit of clay for stability.",
       "options": {
         "A": "Temmuz 2021’de, Danimarka’da her yıl düzenlenmekte olan kum heykel festivaline, Hollandalı sanatçı Wilfred Stijger 30 kişilik ekibiyle katılarak dünyanın en yüksek kumdan kalesini inşa etti; kalenin yapımında 4860 ton kum ve dayanıklılık için bir miktar kil kullanıldı.",
-        "B": "Hollandalı sanatçı Wilfred Stijger ve 30 kum heykeltıraşından oluşan ekip Temmuz 2021’de Danimarka’da bir araya gelerek her yıl düzenlenen kum heykel festivaline katıldı ve 4860 ton kum ve bir miktar alçı kullanarak dünyanın en yüksek ve sağlam kalesini inşa etti.",
-        "C": "Danimarka Temmuz 2021’de her yıl ev sahipliği yaptığı kum heykel festivalinde, Hollandalı sanatçı Wilfred Stijger liderliğinde 30 kum heykeltıraşından oluşan bir ekibi ağırladı ve ekip 4860 ton kum ile dayanıklı olması için bir miktar kili birleştirerek dünyanın en yüksek kumdan kalesini yaptı.",
-        "D": "Temmuz 2021’de, Danimarka’da her yıl düzenlenen kum heykel festivalinde Hollandalı sanatçı Wilfred Stijger 30 diğer kum heykeltıraşı ile birlikte 4860 ton kum kullanarak dünyanın en yüksek kalesini oluşturdu ve içine dayanıklılık için bir miktar kil ilavesi yaptı.",
-        "E": "Hollandalı sanatçı Wilfred Stijger liderliğindeki 30 kum heykeltıraşından oluşan bir ekip, Temmuz 2021’de Danimarka’da her yıl düzenlenen kum heykel festivalinde, 4860 ton kumu dayanıklılık için bir miktar kil ile karıştırarak dünyanın en yüksek kumdan kalesini inşa etti."
+        "B": "Hollandalı sanatçı Wilfred Stijger ve 30 kum heykeltraşından oluşan ekip Temmuz 2021’de Danimarka’da bir araya gelerek her yıl düzenlenen kum heykel festivaline katıldı ve 4860 ton kum ve bir miktar alçı kullanarak dünyanın en yüksek ve sağlam kalesini inşa etti.",
+        "C": "Danimarka Temmuz 2021’de her yıl ev sahipliği yaptığı kum heykel festivalinde, Hollandalı sanatçı Wilfred Stijger liderliğinde 30 kum heykeltraşından oluşan bir ekibi ağırladı ve ekip 4860 ton kum ile dayanıklı olması için bir miktar kili birleştirerek dünyanın en yüksek kumdan kalesini yaptı.",
+        "D": "Temmuz 2021’de, Danimarka’da her yıl düzenlenen kum heykel festivalinde Hollandalı sanatçı Wilfred Stijger 30 diğer kum heykeltraşı ile birlikte 4860 ton kum kullanarak dünyanın en yüksek kalesini oluşturdu ve içine dayanıklılık için bir miktar kil ilavesi yaptı.",
+        "E": "Hollandalı sanatçı Wilfred Stijger liderliğindeki 30 kum heykeltraşından oluşan bir ekip, Temmuz 2021’de Danimarka’da her yıl düzenlenen kum heykel festivalinde, 4860 ton kumu dayanıklılık için bir miktar kil ile karıştırarak dünyanın en yüksek kumdan kalesini inşa etti."
       },
       "correct_answer": "E",
       "explanation": "",
@@ -1418,7 +1418,7 @@
         "B": "İnsanlar, çok eski zamanlardan bu yana bir iletişim aracı olan şiir sayesinde fikirlerini ve hikayelerini nesiller boyunca aktarmışlardır.",
         "C": "Şiir, insanların fikirlerini ve hikayelerini nesiller boyu aktarmak için kullandıkları çok eski bir iletişim aracıdır.",
         "D": "Çok eski zamanlardan bu yana insanlar, bir iletişim aracı olan şiiri kullanarak fikirlerini ve hikayelerini paylaşmaktadır.",
-        "E": "İnsanlar çok eski zamanlardan bu yana, bir iletişim aracı olan şiiri kullanmış, fikir ve hikayelerin nesiller boyu aktarılmasına izin vermişlerdir."
+        "E": "İnsanlar, çok eski zamanlardan bu yana, bir iletişim aracı olan şiiri kullanmış, fikir ve hikayelerinin nesiller boyu aktarılmasına izin vermişlerdir."
       },
       "correct_answer": "A",
       "explanation": "",

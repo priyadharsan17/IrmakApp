@@ -1331,9 +1331,9 @@
       "question": "Renowned psychotherapist Alfred Adler, who lived in the early 20th century, defined the human being as an entity with a tendency to develop goals that can be not only self-serving but also beneficial to others.",
       "options": {
         "A": "İnsanın yalnız kendisi için değil, başkaları için de yararlı olabilecek amaçlar geliştirme eğiliminde olan bir varlık olduğunu ileri süren ünlü psikoterapist Alfred Adler, 20. yüzyılın başında yaşamıştır.",
-        "B": "20. yüzyılın başlarında yaşamış olan ünlü psikoterapist Alfred Adler'e göre insan sadece kendisine değil, başkalarına da yararı olabilecek amaçlar geliştirme eğiliminde olan bir varlıktır.",
+        "B": "20. yüzyılın başında yaşamış olan ünlü psikoterapist Alfred Adler’e göre insan sadece kendisine değil, başkalarına da yararlı olabilecek amaçlar geliştirme eğiliminde olan bir varlıktır.",
         "C": "İnsanı kendisine olduğu kadar, başkalarına da yararlı olabilecek amaçlar geliştirme eğiliminde olan bir varlık olarak tanımlayan ünlü psikoterapist Alfred Adler 20. yüzyılın başında yaşamıştır.",
-        "D": "20. yüzyılın başlarında yaşamış olan ünlü psikoterapist Alfred Adler, insanı yalnız kendisine değil, başkalarına da yararlı olabilecek amaçlar geliştirme eğiliminde olan bir varlık olarak tanımlamıştır.",
+        "D": "20. yüzyılın başında yaşamış olan ünlü psikoterapist Alfred Adler, insanı yalnız kendisine değil, başkalarına da yararlı olabilecek amaçlar geliştirme eğiliminde olan bir varlık olarak tanımlamıştır.",
         "E": "20. yüzyılın başında yaşamış olan ünlü psikoterapist Alfred Adler, insanı kendisinden çok başkalarına yararlı olabilecek amaçlar geliştirme eğiliminde olan bir varlık olarak tanımlamıştır."
       },
       "correct_answer": "D",
@@ -1372,9 +1372,9 @@
       "type": "single",
       "question": "It is difficult to imagine what Asian and European food would be like today without tomatoes, potatoes, and chilli peppers, which were introduced after Europeans began exploring America.",
       "options": {
-        "A": "Avrupalılar Amerika'yı keşfetmeye başladıktan sonra bilinen domates, patates ve acı biber olmadan Asya ve Avrupa yemeklerinin bugün nasıl olacağını düşünmek hayli zordur.",
-        "B": "Avrupalılar Amerika'yı keşfetmeye başladıktan sonra tanıtılan domates, patates ve acı biber olmadan Asya ve Avrupa yemeklerinin bugün nasıl olacağını hayal etmek zordur.",
-        "C": "Avrupalıların Amerika'yı keşfetmeye başlamasından sonra ortaya çıkan domates, patates ve acı biber olmadan Asya ve Avrupa yemeklerinin bugün ne durumda olacağını hayal etmek zordur.",
+        "A": "Avrupalılar Amerika’yı keşfetmeye başladıktan sonra bilinen domates, patates ve acı biber olmadan Asya ve Avrupa yemeklerinin bugün nasıl olacağını düşünmek hayli zordur.",
+        "B": "Avrupalılar Amerika’yı keşfetmeye başladıktan sonra tanıtılan domates, patates ve acı biber olmadan Asya ve Avrupa yemeklerinin bugün nasıl olacağını hayal etmek zordur.",
+        "C": "Avrupalıların Amerika’yı keşfetmeye başlamasından sonra ortaya çıkan domates, patates ve acı biber olmadan Asya ve Avrupa yemeklerinin bugün ne durumda olacağını hayal etmek zordur.",
         "D": "Bugünkü Asya ve Avrupa mutfağını, Avrupalılar Amerika’yı keşfetmeye başladıktan sonra tanıtılan domates, patates ve acı biber olmadan hayal etmek hayli zordur.",
         "E": "Bugünkü Asya ve Avrupa mutfağını, Avrupalılar Amerika’yı keşfettikten sonra ortaya çıkan domates, patates ve acı biber olmadan imgelemek zordur."
       },
@@ -1418,7 +1418,7 @@
         "B": "Eğitime erişimin toplumun zengin ve seçkin üyeleriyle sınırlı olduğu ve kızların okula kabul edilmediği Antik Roma’da, eğitim entelektüel ve fiziksel gelişimde yetkin bireylerin geliştirilmesine odaklanmıştı.",
         "C": "Antik Roma’da eğitim, entelektüel ve fiziksel gelişimde yetkin olan çok yönlü bireylerin geliştirilmesine odaklanmakla birlikte sadece zengin ve seçkin toplum üyeleriyle sınırlandırılmıştı ve kızların eğitimi sıklıkla ihmal edilirdi.",
         "D": "Antik Roma’da eğitim, hem entelektüel hem de fiziksel uğraşlarda yetkin olan çok yönlü bireylerin gelişimine odaklanmıştı; ancak eğitime erişim, toplumun zengin ve seçkin üyeleriyle sınırlıydı ve kız çocuklarının eğitimi genellikle ihmal edilirdi.",
-        "E": "Hem entelektüel hem de fiziksel uğraşlarda yetkin ve çok yönlü bireylerin gelişimine odaklanan Antik Roma'da kızların eğitimi çoğunlukla ihmal edilirdi ve eğitime erişim toplumun sadece zengin ve seçkin bireylerle sınırlıydı."
+        "E": "Hem entelektüel hem de fiziksel uğraşlarda yetkin ve çok yönlü bireylerin gelişimine odaklanan Antik Roma’da, kızların eğitimi çoğunlukla ihmal edilirdi ve eğitime erişim toplumun sadece zengin ve seçkin bireylerle sınırlıydı."
       },
       "correct_answer": "D",
       "explanation": "",
@@ -1433,10 +1433,10 @@
     {
       "id": "ogm_practice_exams_2024_test_01_q069",
       "type": "single",
-      "question": "A healthy diet includes a balanced and diverse variety of nutritious foods in the appropriate amounts necessary to meet the body's daily energy and nutrient requirements while limiting the intake of processed and packaged foods.",
+      "question": "A healthy diet includes a balanced and diverse variety of nutritious foods in the appropriate amounts necessary to meet the body’s daily energy and nutrient requirements while limiting the intake of processed and packaged foods.",
       "options": {
-        "A": "Sağlıklı bir beslenme düzeni, işlenmiş ve paketlenmiş yiyeceklerin alımını sınırlarken vücudun günlük enerji ve besin gereksinimlerini karşılamak için gerekli olan uygun miktarlarda dengeli ve çeşitli besleyici gıdalar içerir.",
-        "B": "Sağlıklı bir beslenme düzeni, sadece vücudun günlük enerji ve besin gereksinimlerini karşılamak için gerekli olan dengeli ve çeşitli besleyici gıdaları içermekle kalmaz, aynı zamanda işlenmiş ve paketlenmiş yiyeceklerin alımını da sınırlar.",
+        "A": "Sağlıklı bir beslenme düzeni, işlenmiş ve paketlenmiş yiyeceklerin alımını sınırlarken vücudun günlük enerji ve besin gereksinimlerini karşılamak için gerekli olan uygun miktarlarda dengeli ve çeşitli besleyici gıdaları içerir.",
+        "B": "Sağlıklı bir beslenme düzeni, sadece vücudun günlük enerji ve besin gereksinimlerini karşılamak için gerekli olan dengeli ve çeşitli besleyici gıdaları içermekle kalmaz, aynı zamanda işlenmiş ve paketlenmiş yiyeceklerin alımını sınırlar.",
         "C": "Vücudun günlük enerji ve besin gereksinimlerini karşılamak için gereken miktarlarda dengeli ve çeşitli besleyici gıdaları içeren sağlıklı bir beslenme düzeninde işlenmiş ve paketlenmiş yiyeceklerin alımı sınırlıdır.",
         "D": "İşlenmiş ve paketlenmiş yiyeceklerin alımının sınırlı olduğu sağlıklı bir beslenme düzeni, vücudun günlük enerji ve besin gereksinimlerini karşılamak için gerekli olan uygun miktarlarda dengeli ve çeşitli besleyici gıdaları içermelidir.",
         "E": "Sağlıklı bir beslenme düzeni, işlenmiş ve paketlenmiş yiyeceklerin tüketimine sınırlama getirerek vücudun günlük enerji ve besin gereksinimlerini karşılamak için gerekli olan uygun miktarlarda dengeli ve çeşitli besleyici gıdaları içerir."
@@ -1517,10 +1517,10 @@
     {
       "id": "ogm_practice_exams_2024_test_01_q073",
       "type": "single",
-      "question": "Hepimiz ömrümüzün kısalığından şikâyet ederiz; fakat gün denen şeyi bir an evvel ve farkına varmadan harcamak için neler yapmayız?",
+      "question": "Hepimiz ömrümüzün kısalığından şikayet ederiz; fakat gün denen şeyi bir an evvel ve farkına varmadan harcamak için neler yapmayız?",
       "options": {
         "A": "What do we not do to spend our days as quickly as possible although we all complain about our longevity?",
-        "B": "While all praise the shortness of our lives, but what do we not do to spend what we call a day as quickly as possible and without even realising it?",
+        "B": "We all praise the shortness of our lives, but what do we not do to spend what we call a day as quickly as possible and without even realising it?",
         "C": "What do we do to spend a day as fast as possible and without realising the fact that we all complain about the shortness of our lives?",
         "D": "We all complain about the duration of our lives, but what do we do to spend a day as quickly as possible and without even realising it?",
         "E": "We all complain about the shortness of our lives, but what do we not do to spend what we call a day as quickly as possible and without realising it?"
@@ -1565,7 +1565,7 @@
         "B": "Admitting your own mistakes is actually a kind of critical feedback, but no one understands that!",
         "C": "Admitting your own mistakes is actually a form of constructive criticism, even though no one realises it!",
         "D": "Admitting your own mistakes is actually a kind of constructive criticism, but no one understands that!",
-        "E": "Admitting your own mistakes is actually a kind of destructive criticism and furthermore everybody knows it!"
+        "E": "Admitting your own mistakes is actually a kind of destructive criticism and furthermore, everybody knows it."
       },
       "correct_answer": "D",
       "explanation": "",

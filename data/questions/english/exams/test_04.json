@@ -1328,17 +1328,17 @@
     {
       "id": "ogm_practice_exams_2024_test_04_q064",
       "type": "single",
-      "question": "Choose the Turkish translation of the given sentence.",
+      "question": "Although it takes millions of years for fossil fuels like coal, oil, and natural gas to come about, they burn in just a few minutes.",
       "options": {
-        "A": "Fosil yakıtlar, ilk başta kömür, petrol ve doğalgaz olmak üzere, milyonlarca yılda oluşurlar, ancak bir kaç dakika içinde yanıp sönerler.",
-        "B": "Bir kaç dakika içinde yok olmalarına rağmen kömür, petrol ve doğalgaz gibi fosil yakıtlar milyonlarca yıldır doğada var olmuşlardır.",
-        "C": "Kömür, petrol ve doğalgaz gibi fosil yakıtların oluşması milyonlarca yıl almasına rağmen sadece birkaç dakika içinde yanarlar.",
+        "A": "Fosil yakıtlar; ilk başta kömür, petrol ve doğalgaz olmak üzere, milyonlarca yılda oluşurlar, ancak bir kaç dakika içinde yanıp sönerler.",
+        "B": "Birkaç dakika içinde yok olmalarına rağmen kömür, petrol ve doğalgaz gibi fosil yakıtlar milyonlarca yıldır doğada var olmuşlardır.",
+        "C": "Kömür, petrol ve doğalgaz gibi fosil yakıtların oluşması milyonlarca yıl almasına rağmen, sadece birkaç dakika içinde yanarlar.",
         "D": "Oluşumları milyonlarca yıl süren kömür, petrol ve doğalgaz gibi fosil yakıtlar sadece bir kaç dakika içinde tüketilirler.",
         "E": "Milyonlarca yıldır oluşumları süren kömür, petrol ve doğalgaz gibi fosil yakıtlar birkaç dakika içinde yanarlar."
       },
       "correct_answer": "C",
       "explanation": "",
-      "passage": "Although it takes millions of years for fossil fuels like coal, oil, and natural gas to come about, they burn in just a few minutes.",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 64,
@@ -1349,17 +1349,17 @@
     {
       "id": "ogm_practice_exams_2024_test_04_q065",
       "type": "single",
-      "question": "Choose the Turkish translation of the given sentence.",
+      "question": "Globalisation, which is undoubtedly about development, helps to produce more quality goods affordable for everyone.",
       "options": {
         "A": "Kuşkusuz, kalkınma ile ilgili olan küreselleşme, herkesin satın alabileceği daha kaliteli malların üretilmesine yardımcı olur.",
-        "B": "Kalkınmayla ilgili kuşkusuz olarak görülen küreselleşme, daha kaliteli malları daha ucuza mal etmeye katkı sağlar.",
+        "B": "Kalkınmayla ilgisi kuşkusuz olarak görülen küreselleşme, daha kaliteli malları daha ucuza mal etmeye katkı sağlar.",
         "C": "Daha kaliteli malları herkesin satın alabilmesine yardımcı olan küreselleşme şüphesiz ki kalkınmayla ilgilidir.",
         "D": "Üretilen kaliteli malların herkese ulaşmasını sağlayan küreselleşme doğrudan kalkınmayla ilişkilendirilir.",
-        "E": "Kuşkusuz ki küreselleşme ile kalkınma yakından ilgilidir, bu da daha kaliteli malların herkes tarafından satın alınabilmesine yardım eder."
+        "E": "Kuşkusuz ki küreselleşme ile kalkınma yakından ilişkilidir, bu da daha kaliteli malların herkes tarafından satın alınabilmesine yardım eder."
       },
       "correct_answer": "A",
       "explanation": "",
-      "passage": "Globalisation, which is undoubtedly about development, helps to produce more quality goods affordable for everyone.",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 65,
@@ -1370,7 +1370,7 @@
     {
       "id": "ogm_practice_exams_2024_test_04_q066",
       "type": "single",
-      "question": "Choose the Turkish translation of the given sentence.",
+      "question": "Since human actions have been identified as the main cause of the current climate change, neither the rise in global temperatures nor the changes in precipitation patterns can be completely attributed to natural causes.",
       "options": {
         "A": "İnsan etkinlikleri, bugünün iklim değişikliğinin ana nedeni sayıldığından beri hem küresel sıcaklık artışı hem de yağış tiplerindeki değişiklikler doğal sebeplere bağlanabilmiştir.",
         "B": "İnsan faaliyetleri, mevcut iklim değişikliğinin ana nedeni olarak belirlendiğinden dolayı, ne küresel sıcaklık artışı ne de yağış modellerindeki değişiklikler tamamen doğal nedenlere atfedilebilir.",
@@ -1380,7 +1380,7 @@
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Since human actions have been identified as the main cause of the current climate change, neither the rise in global temperatures nor the changes in precipitation patterns can be completely attributed to natural causes.",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 66,
@@ -1391,17 +1391,17 @@
     {
       "id": "ogm_practice_exams_2024_test_04_q067",
       "type": "single",
-      "question": "Choose the Turkish translation of the given sentence.",
+      "question": "Cultural diversity encourages mutual respect and understanding among people from different cultural backgrounds, promoting peaceful coexistence and harmony.",
       "options": {
         "A": "Kültürel farklılıklar, çeşitli geçmişe sahip insanlar arasında hoşgörü ve karşılıklı saygıyla bir arada yaşamayı destekler.",
         "B": "Kültürel çeşitlilik, farklı kültürel kökenlere sahip bireyler arasında saygı ve anlayışı teşvik ederek, huzur ve uyumu destekler.",
-        "C": "Barışçıl ve uyumlu bir arada yaşam ancak farklı kültürlerden gelen insanların karşılıklı saygı ve anlayışı teşvik etmesiyle desteklenir.",
+        "C": "Barışçıl ve uyumlu bir bir arada yaşam ancak farklı kültürlerden gelen insanların karşılıklı saygı ve anlayışı teşvik etmesiyle desteklenir.",
         "D": "Kültürel çeşitlilik, farklı kültürel geçmişlere sahip insanlar arasında karşılıklı saygı ve anlayışı destekleyerek, barışçıl birlikte varoluşu ve uyumu teşvik eder.",
-        "E": "Barış içinde bir arada yaşama ve uyum, farklı kültürel kökenlerden gelen bireylerin karşılıklı saygı ve hoşgörüsüyle sağlanır."
+        "E": "Barış içinde bir arada yaşama ve uyum, farklı kültürel köklerden gelen bireylerin karşılıklı saygı ve hoşgörüsüyle sağlanır."
       },
       "correct_answer": "D",
       "explanation": "",
-      "passage": "Cultural diversity encourages mutual respect and understanding among people from different cultural backgrounds, promoting peaceful coexistence and harmony.",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 67,
@@ -1412,7 +1412,7 @@
     {
       "id": "ogm_practice_exams_2024_test_04_q068",
       "type": "single",
-      "question": "Choose the Turkish translation of the given sentence.",
+      "question": "Gaudi’s avant-garde architectural masterpieces, characterised by their intricate details, vibrant colours, and organic forms, are considered awe-inspiring works of art that defy traditional conventions.",
       "options": {
         "A": "Gaudi’nin yenilikçi mimari eserleri çok karmaşık, fazla sıcak renkli ve doğal bulunmasına rağmen mimari otoriteler tarafından geleneksel tarza meydan okuyan büyüleyici sanat eserleri olarak kabul edilir.",
         "B": "Gaudi’nin ileri görüşlü mimari eserlerinin zengin detayları, canlı renkleri ve organik formları, geleneksel beklentilerinde üzerinde büyüleyici sanat eserleri olarak kabul edilir.",
@@ -1422,7 +1422,7 @@
       },
       "correct_answer": "C",
       "explanation": "",
-      "passage": "Gaudi's avant-garde architectural masterpieces, characterised by their intricate details, vibrant colours, and organic forms, are considered awe-inspiring works of art that defy traditional conventions.",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 68,
@@ -1433,17 +1433,17 @@
     {
       "id": "ogm_practice_exams_2024_test_04_q069",
       "type": "single",
-      "question": "Choose the Turkish translation of the given sentence.",
+      "question": "Although each child develops at their own unique pace, there are general milestones and patterns of development that can be observed and studied by experts in the field of child development.",
       "options": {
-        "A": "Her çocuk kendi benzersiz hızında gelişse de, çocuk gelişimi alanında uzmanlar tarafından gözlemlenebilen ve incelenebilen genel kilometre taşları ve modeller bulunmaktadır.",
+        "A": "Her çocuk kendi benzersiz hızında gelişse de, çocuk gelişimi alanında uzmanlar tarafından gözlemlenebilen ve incelenebilen genel kilometre taşları ve modelleri bulunmaktadır.",
         "B": "Her çocuk aynı hızda gelişmediği içindir ki, çocuk gelişimi alanında uzmanlar tarafından genel kilometre taşları ve gelişim modelleri gözlemlenmektedir.",
         "C": "Çocuk gelişimindeki uzmanlar tarafından gözlemlenen ve incelenen genel kilometre taşları ve gelişim modelleri her çocuğun farklı hızda geliştiğini göstermektedir.",
         "D": "Her çocuk farklı bir hızla gelişir ve bunlar sadece çocuk gelişimi alanında uzmanlar tarafından incelenir ve farklı kilometre taşları ve modelleri olarak kayıt edilir.",
-        "E": "Her çocuk için gözlemlenebilen ve incelenebilen genel kilometre taşları ve modeller olmasına rağmen her çocuk kendine özgü bir hızla gelişir."
+        "E": "Her çocuk için gözlemlenebilen ve incelenebilen genel kilometre taşları ve modelleri olmasına rağmen her çocuk kendine özgü bir hızla gelişir."
       },
       "correct_answer": "A",
       "explanation": "",
-      "passage": "Although each child develops at their own unique pace, there are general milestones and patterns of development that can be observed and studied by experts in the field of child development.",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 69,
@@ -1456,15 +1456,15 @@
       "type": "single",
       "question": "Türk edebiyatının önemli bir romancı, oyun yazarı ve düşünürü olarak kabul edilen Reşat Nuri Güntekin eserlerinde insan psikolojisi, toplumsal yapı ve tarihsel dönüşümleri karmaşık bir şekilde ele alarak, edebi zenginlik, sosyal eleştiri ve derin düşünceyi ustalıkla harmanlamıştır.",
       "options": {
-        "A": "Reşat Nuri Güntekin, who successfully blends literary richness, social criticism, and profound reflection by intricately addressing human psychology, social structure, and historical transformations in his works, is an important novelist, playwright, and thinker in Turkish literature.",
-        "B": "Reşat Nuri Güntekin, recognised as an important novelist, playwright, and thinker in Turkish literature, skilfully blends literary richness, social criticism, and profound reflection by intricately addressing human psychology, social structure, and historical transformations in his works.",
-        "C": "Reşat Nuri Güntekin is considered as an important novelist, playwright, and thinker who skilfully blends literary richness, social criticism, and profound reflection by intricately addressing human psychology, social structure, and historical transformations in his works.",
+        "A": "Reşat Nuri Güntekin who successfully blends literary richness, social criticism, and profound reflection by intricately addressing human psychology, social structure, and historical transformations in his works is an important novelist, playwright, and thinker in Turkish literature.",
+        "B": "Reşat Nuri Güntekin, recognized as an important novelist, playwright, and thinker in Turkish literature, skillfully blends literary richness, social criticism, and profound reflection by intricately addressing human psychology, social structure, and historical transformations in his works.",
+        "C": "Reşat Nuri Güntekin is considered as an important novelist, playwright, and thinker who skillfully blends literary richness, social criticism, and profound reflection by intricately addressing human psychology, social structure, and historical transformations in his works.",
         "D": "Reşat Nuri Güntekin intricately addressed human psychology, social structure, and historical transformations in his works and gained a reputation of being an important novelist, playwright, and thinker in Turkish literature.",
-        "E": "Skillfully blended literary richness, social criticism, and profound reflection through addressing human psychology, social structure, and historical transformations made Reşat Nuri Güntekin recognised as an important novelist, playwright, and thinker in Turkish literature."
+        "E": "Skillfully blended literary richness, social criticism, and profound reflection through addressing human psychology, social structure, and historical transformations made Reşat Nuri Güntekin recognized as an important novelist, playwright, and thinker in Turkish literature."
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Türk edebiyatının önemli bir romancı, oyun yazarı ve düşünürü olarak kabul edilen Reşat Nuri Güntekin eserlerinde insan psikolojisi, toplumsal yapı ve tarihsel dönüşümleri karmaşık bir şekilde ele alarak, edebi zenginlik, sosyal eleştiri ve derin düşünceyi ustalıkla harmanlamıştır.",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 70,
@@ -1477,11 +1477,11 @@
       "type": "single",
       "question": "Hedef odaklı bir yaklaşım, yalnızca belirli sonuçlara ulaşmakla ilgili değil, aynı zamanda kişinin yaşamında bir amaç ve tatmin duygusu geliştirmesiyle de ilgilidir.",
       "options": {
-        "A": "A goal-oriented approach, which is about achieving specific outcomes, cultivates a sense of purpose and fulfilment in one's life.",
-        "B": "A goal-oriented approach is not just about achieving specific outcomes but also about cultivating a sense of purpose and fulfilment in one's life.",
-        "C": "Achieving specific outcomes is not only about a goal-oriented approach but also about cultivating a sense of purpose and fulfilment in one's life.",
-        "D": "Cultivating a sense of purpose and fulfilment in one's life only depends on having a goal-oriented approach that leads to specific outcomes.",
-        "E": "While a goal-oriented approach is about achieving specific outcomes, it is also more about cultivating a sense of purpose and fulfilment in one's life."
+        "A": "A goal-oriented approach, which is about achieving specific outcomes, cultivates a sense of purpose and fulfilment in one’s life.",
+        "B": "A goal-oriented approach is not just about achieving specific outcomes but also about cultivating a sense of purpose and fulfilment in one’s life.",
+        "C": "Achieving specific outcomes is not only about a goal-oriented approach but also about cultivating a sense of purpose and fulfilment in one’s life.",
+        "D": "Cultivating a sense of purpose and fulfilment in one’s life only depends on having a goal-oriented approach that leads to specific outcomes.",
+        "E": "While a goal-oriented approach is about achieving specific outcomes, it is also more about cultivating a sense of purpose and fulfilment in one’s life."
       },
       "correct_answer": "B",
       "explanation": "",
@@ -1506,7 +1506,7 @@
       },
       "correct_answer": "E",
       "explanation": "",
-      "passage": "Yerçekimi yasası, inşaat ve yapı mühendisliği gibi pratik alanlarda kullanılır çünkü binaların ve yapıların güvenliğini sağlamak için kuvvetleri ve gerilmeleri hesaplamak önemlidir.",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 72,
@@ -1523,11 +1523,11 @@
         "B": "Since the human self, which is at the centre of philosophy, has a multifaceted and complex structure, philosophy deals with this structure in different dimensions by developing a wide variety of theories, methods, and philosophical systems to understand the human self.",
         "C": "The human self, which is at the core of philosophy, is diverse and complex, leading to the development of a vast variety of ideas, methods, and philosophical systems in philosophy to understand the human self.",
         "D": "Because the human self, which is at the centre of philosophy, is diverse and complex, philosophy has developed a wide range of concepts, procedures, and philosophical frameworks to comprehend the human self.",
-        "E": "The human self, as a numerous and complex structure, is at the centre of philosophy, and that's why philosophy has developed a broad spectrum of theories, approaches, and philosophical systems to comprehend it."
+        "E": "The human self, as a numerous and complex structure, is at the centre of philosophy, and that’s why philosophy has developed a broad spectrum of theories, approaches, and philosophical systems to comprehend it."
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Felsefenin merkezinde yer alan insan benliği, çok yönlü ve karmaşık bir yapıya sahip olduğu için felsefe insanın kendisini anlamak için çok çeşitli teoriler, yöntemler ve felsefi sistemler geliştirerek, bu yapıyı farklı boyutlarda ele alır.",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 73,
@@ -1540,15 +1540,15 @@
       "type": "single",
       "question": "Eğitimde öğrenme sürecini anlamak ve iyileştirmek için bir yöntem olarak kullanılan modelleme sayesinde öğretmenler, öğrencilerin davranışlarını ve performanslarını izleyerek, öğrencilerin nasıl öğrendiğini ve öğrenme süreçlerinde hangi faktörlerin etkili olduğunu anlamaya çalışırlar.",
       "options": {
-        "A": "In order to understand and improve the learning process, teachers use modelling, where they watch students' behaviours and accomplishments to understand how they learn and what factors are helpful.",
-        "B": "Teachers use modelling, where they observe students' behaviours and accomplishments to understand how they learn and what aspects are useful, in order to better understand and enhance the learning process.",
-        "C": "Teachers try to understand how students learn and which factors are effective in their learning processes by monitoring students' behaviour and performance thanks to modelling, which is used as one of the best methods of understanding and improving the learning process in education.",
-        "D": "Thanks to modelling, which is used as a method to understand and improve the learning process in education, teachers try to understand how students learn and which factors are effective in learning processes by monitoring students' behaviour and performance.",
-        "E": "Thanks to modelling, which is used as one of the best methods of understanding and improving the learning process in education, teachers try to understand how students learn and which factors are effective in their learning processes by monitoring students' behaviour and performance."
+        "A": "In order to understand and improve the learning process, teachers use modelling, where they watch students’ behaviours and accomplishments to understand how they learn and what factors are helpful.",
+        "B": "Teachers use modelling, where they observe students’ behaviours and accomplishments to understand how they learn and what aspects are useful, in order to better understand and enhance the learning process.",
+        "C": "Teachers try to understand how students learn and which factors are effective in their learning processes by monitoring students’ behaviour and performance thanks to modelling, which is used as one of the best methods of understanding and improving the learning process in education.",
+        "D": "Thanks to modelling, which is used as a method to understand and improve the learning process in education, teachers try to understand how students learn and which factors are effective in learning processes by monitoring students’ behaviour and performance.",
+        "E": "Thanks to modelling, which is used as one of the best methods of understanding and improving the learning process in education, teachers try to understand how students learn and which factors are effective in their learning processes by monitoring students’ behaviour and performance."
       },
       "correct_answer": "D",
       "explanation": "",
-      "passage": "Eğitimde öğrenme sürecini anlamak ve iyileştirmek için bir yöntem olarak kullanılan modelleme sayesinde öğretmenler, öğrencilerin davranışlarını ve performanslarını izleyerek, öğrencilerin nasıl öğrendiğini ve öğrenme süreçlerinde hangi faktörlerin etkili olduğunu anlamaya çalışırlar.",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 74,
@@ -1569,7 +1569,7 @@
       },
       "correct_answer": "A",
       "explanation": "",
-      "passage": "Vitamin takviyeleri satışındaki patlama, daha sağlıklı yaşam sürdürmek için üzerimize yüklenen baskının doğrudan bir sonucudur.",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 75,
