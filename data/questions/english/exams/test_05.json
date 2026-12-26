@@ -1023,7 +1023,7 @@
       },
       "correct_answer": "A",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_05",
       "source_question": 49,
@@ -1044,7 +1044,7 @@
       },
       "correct_answer": "C",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_05",
       "source_question": 50,
@@ -1065,7 +1065,7 @@
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_05",
       "source_question": 51,
@@ -1086,7 +1086,7 @@
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_05",
       "source_question": 52,
@@ -1107,7 +1107,7 @@
       },
       "correct_answer": "E",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_05",
       "source_question": 53,
@@ -1330,11 +1330,11 @@
       "type": "single",
       "question": "Choose the Turkish translation of the given sentence: “Maria Tallchief, who spent part of her childhood on a land reserved for Native Americans because she was the daughter of an Indian, founded the Chicago City Ballet in 1980.”",
       "options": {
-        "A": "Bir kızlderilinin kızı olduğu için çocukluğunun bir bölümünü kızlderililer için ayrılmış olan bir arazide geçiren Maria Tallchief, 1980 yılında Chicago Şehir Balesi’ni kurmuştur.",
-        "B": "Bir kızlderilinin kızı olan Maria Tallchief, çocukluğunun çoğunu kızlderililer için ayrılmış olan bir alanda geçirdi ve 1980’de Chicago Şehir Balesi’ne seçildi.",
-        "C": "1980 yılında Chicago City Balesi’ni kuran Maria Tallchief, çocukluğunun büyük kısmını bir kızlderilinin kızı olduğu için kızlderililere ayrılmış bir arazide geçirdi.",
-        "D": "1980 yılında Chicago City Balesi’ni kuran Maria Tallchief, bir kızlderilinin kızıydı, bu yüzden çocukluğunu kızlderililer için ayrılmış topraklarda geçirdi.",
-        "E": "Chicago şehir balesinin kurucusu Maria Tallchief, çocukluğundan 1980 yılına kadar kızlderililere ayrılmış bir bölgede, bir kızlderilinin kızı olarak yaşadı."
+        "A": "Bir kızılderilinin kızı olduğu için çocukluğunun bir bölümünü kızılderililer için ayrılmış olan bir arazide geçiren Maria Tallchief, 1980 yılında Chicago Şehir Balesi’ni kurmuştur.",
+        "B": "Bir kızılderilinin kızı olan Maria Tallchief, çocukluğunun çoğunu kızılderililer için ayrılmış olan bir alanda geçirdi ve 1980’de Chicago Şehir Balesi’ne seçildi.",
+        "C": "1980 yılında Chicago City Balesi’ni kuran Maria Tallchief, çocukluğunun büyük bir kısmını bir kızılderilinin kızı olduğu için kızılderililere ayrılmış bir arazide geçirdi.",
+        "D": "1980 yılında Chicago City Balesi’ni kuran Maria Tallchief, bir kızılderilinin kızıydı, bu yüzden çocukluğunu kızılderililer için ayrılmış topraklarda geçirdi.",
+        "E": "Chicago şehir balesinin kurucusu Maria Tallchief, çocukluğundan 1980 yılına kadar kızılderililere ayrılmış bir bölgede, bir kızılderilinin kızı olarak yaşadı."
       },
       "correct_answer": "A",
       "explanation": "",
@@ -1435,7 +1435,7 @@
       "type": "single",
       "question": "Choose the Turkish translation of the given sentence: “Over the centuries, microscopes have continued to evolve, with advances in lens-making, illumination, and other technologies enabling scientists to see ever-smaller structures and organisms.”",
       "options": {
-        "A": "Yüzyıllar boyunca mikroskoplar, mercek yapımında, aydınlatmada ve diğer teknolojilerdeki ilerlemeler sayesinde bilim adamlarının daha da küçük yapıları ve organizmaları görmelerini sağlayarak gelişmeye devam etti.",
+        "A": "Yüzyıllar boyunca mikroskoplar, mercek yapımında, aydınlatmada ve diğer teknolojilerdeki ilerlemelerle bilim adamlarının daha da küçük yapıları ve organizmaları görmelerini sağlayarak gelişmeye devam etti.",
         "B": "Yüzyıllar boyunca bilim adamlarının çok küçük yapıları ve organizmaları görmelerini sağlayan mikroskoplar, mercek yapımında, aydınlatmada ve diğer teknolojilerdeki ilerlemeler sayesinde gelişmeye devam etti.",
         "C": "Mercek yapımında, aydınlatmada ve diğer teknolojilerdeki yüzyıllar boyu süren gelişmeler sayesinde mikroskoplar, bilim adamlarının daha küçük yapıları ve organizmaları görmelerini sağlamıştır.",
         "D": "Mikroskopların, mercek yapımında, aydınlatmada ve diğer teknolojilerde yüzyıllar boyunca meydana gelen gelişimi sayesinde bilim adamları daha da küçük yapıları ve organizmaları görebilmektedir.",
@@ -1454,7 +1454,7 @@
     {
       "id": "ogm_practice_exams_2024_test_05_q070",
       "type": "single",
-      "question": "Choose the English translation of the given sentence: “Daha önce de beyan edildiği gibi iki şirket arasındaki sözleşme ancak kurulların ön onayından sonra kamuoyuna duyurulacak.”",
+      "question": "Daha önce de beyan edildiği gibi iki şirket arasındaki sözleşme ancak kurulların ön onayından sonra kamuoyuna duyurulacak.",
       "options": {
         "A": "It was previously stated that the contract between the two companies would be announced to the public without the need for the pre-approval of the boards.",
         "B": "As declared before, the contract between the two companies will only be announced to the public after the pre-approval of the boards.",
@@ -1475,7 +1475,7 @@
     {
       "id": "ogm_practice_exams_2024_test_05_q071",
       "type": "single",
-      "question": "Choose the English translation of the given sentence: “İş dünyasında rutin bir hale getirilebilen tüm işler ya ucuz iş gücünün olduğu dış kaynaklara aktarılıyor ya da robotlar kullanılarak otomatikleştiriliyor.”",
+      "question": "İş dünyasında rutin bir hale getirilebilen tüm işler ya ucuz iş gücünün olduğu dış kaynaklara aktarılıyor ya da robotlar kullanılarak otomatikleştiriliyor.",
       "options": {
         "A": "All of the routine work that can be done in the business world is either outsourced to places with cheap labour or done by robots.",
         "B": "All the work that can be made routine in the business world is either transferred to external resources where there is cheap labour or automated using robots.",
@@ -1496,7 +1496,7 @@
     {
       "id": "ogm_practice_exams_2024_test_05_q072",
       "type": "single",
-      "question": "Choose the English translation of the given sentence: “Küresel bir vatandaş olmak için sadece akademik olarak yüksek nitelikli olmanız değil, aynı zamanda iletişimde kültürler arası anlayışa sahip olmanız ve bunu göstermeniz gerekir ki sınırsız bir kariyer yapabilesiniz.”",
+      "question": "Küresel bir vatandaş olmak için sadece akademik olarak yüksek nitelikli olmanız değil, aynı zamanda iletişimde kültürler arası anlayışa sahip olmanız ve bunu göstermeniz gerekir ki sınırsız bir kariyer yapabilesiniz.",
       "options": {
         "A": "In order to become a global citizen, you not only need to be academically highly qualified, but you must also acquire and demonstrate cross-cultural understanding in communication so that you can pursue a borderless career.",
         "B": "As a global citizen, you need to be not only academically highly qualified, but also you need to acquire and demonstrate broad cross-cultural communication in order to be able to pursue a borderless career.",
@@ -1517,7 +1517,7 @@
     {
       "id": "ogm_practice_exams_2024_test_05_q073",
       "type": "single",
-      "question": "Choose the English translation of the given sentence: “Nümismatik, eski para, madalya, pullar ve diğer materyallerin incelenmesi ve tarihi ve kültürel önemlerinin anlaşılması için kullanılan bir bilim dalıdır.”",
+      "question": "Nümismatik, eski para, madalya, pullar ve diğer materyallerin incelenmesi ve tarihi ve kültürel önemlerinin anlaşılması için kullanılan bir bilim dalıdır.",
       "options": {
         "A": "Numismatics, a scientific discipline that focuses on coins, medals, stamps, and other materials, is the examination and understanding of historical and cultural significance.",
         "B": "Numismatics is a field of science used to examine old coins, medals, stamps, and other materials and comprehend in terms of their historical and cultural significance.",
@@ -1538,7 +1538,7 @@
     {
       "id": "ogm_practice_exams_2024_test_05_q074",
       "type": "single",
-      "question": "Choose the English translation of the given sentence: “Çevre koruma ve sürdürülebilir kentleşme konularının önem kazanmasıyla birlikte özellikle son yıllarda kent bahçeciliği kavramı yaygın bir şekilde kullanılmaya başlanmıştır.”",
+      "question": "Çevre koruma ve sürdürülebilir kentleşme konularının önem kazanmasıyla birlikte özellikle son yıllarda kent bostancılığı kavramı yaygın bir şekilde kullanılmaya başlanmıştır.",
       "options": {
         "A": "With the increasing importance of environmental protection and sustainable urbanisation, the concept of urban gardening has become widely used, especially in recent years.",
         "B": "Especially in recent years, the widespread use of urban gardening has become an important issue, due to the increasing importance of environmental pollution and unsustainable urbanisation.",
@@ -1559,7 +1559,7 @@
     {
       "id": "ogm_practice_exams_2024_test_05_q075",
       "type": "single",
-      "question": "Choose the English translation of the given sentence: “Yaşamdaki zorlukları kabul etmek ve üstesinden gelmek, gençlere özgüven ve özsaygı kazandırır ve bu kişisel gelişimleri için önemlidir.”",
+      "question": "Yaşamdaki zorlukları kabul etmek ve üstesinden gelmek, gençlere özsaygı ve özgüven kazandırır ki bu da kişisel gelişimleri için çok önemlidir.",
       "options": {
         "A": "To accept and be able to overcome challenges gives youngsters self-esteem and self-confidence and this is essential for their personal growth in life.",
         "B": "As long as youngsters accept and overcome challenges in life, they gain self-esteem and confidence, which is essential for their personal growth.",

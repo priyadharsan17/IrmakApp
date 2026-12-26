@@ -435,7 +435,7 @@
       },
       "correct_answer": "D",
       "explanation": "",
-      "passage": "Sentence completion",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 21,
@@ -456,7 +456,7 @@
       },
       "correct_answer": "C",
       "explanation": "",
-      "passage": "Sentence completion",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 22,
@@ -477,7 +477,7 @@
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Sentence completion",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 23,
@@ -498,7 +498,7 @@
       },
       "correct_answer": "D",
       "explanation": "",
-      "passage": "Sentence completion",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 24,
@@ -519,7 +519,7 @@
       },
       "correct_answer": "D",
       "explanation": "",
-      "passage": "Sentence completion",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 25,
@@ -533,14 +533,14 @@
       "question": "Although Osman Hamdi Bey is best known for his painting, The Tortoise Trainer, ----.",
       "options": {
         "A": "he was heavily influenced by the realist movement and incorporated this style into his own works",
-        "B": "his work depicts a young boy training tortoises to perform tricks and is now in the Pera Museum in Istanbul",
-        "C": "his most significant contribution was his work as the founder and first director of the Istanbul Archaeology Museum",
+        "B": "his work depicts a young boy training tortoises to perform tricks and is now in the Pera Museum in İstanbul",
+        "C": "his most significant contribution was his work as the founder and first director of the İstanbul Archaeology Museum",
         "D": "his contributions to the field had a slight impact on Turkish art history",
-        "E": "he was born in 1842 in Istanbul, Türkiye, and he served as an artist until his death in 1910"
+        "E": "he was born in 1842 in İstanbul, Türkiye, and he served as an artist until his death in 1910"
       },
       "correct_answer": "C",
       "explanation": "",
-      "passage": "Sentence completion",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 26,
@@ -561,7 +561,7 @@
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Sentence completion",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 27,
@@ -582,7 +582,7 @@
       },
       "correct_answer": "E",
       "explanation": "",
-      "passage": "Sentence completion",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 28,
@@ -1023,7 +1023,7 @@
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Sentence equivalence / translation",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 49,
@@ -1044,7 +1044,7 @@
       },
       "correct_answer": "C",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 50,
@@ -1065,7 +1065,7 @@
       },
       "correct_answer": "A",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 51,
@@ -1086,7 +1086,7 @@
       },
       "correct_answer": "E",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 52,
@@ -1107,7 +1107,7 @@
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 53,
@@ -1349,13 +1349,13 @@
     {
       "id": "ogm_practice_exams_2024_test_02_q065",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "The human body works through a complex and interconnected network of systems, organs, tissues, and cells that carry out various functions to maintain homeostasis or the body’s internal balance, and keep us alive and healthy.",
       "options": {
-        "A": "The human body works through a complex and interconnected network of systems, organs, tissues, and cells that carry out various functions to maintain homeostasis or the body's internal balance, and keep us alive and healthy.",
-        "B": "The human body is a network of complex systems and organs that maintains homeostasis and keeps us healthy through cells and tissues.",
-        "C": "Systems, organs, tissues and cells work together in the human body to maintain internal balance and keep us alive and healthy.",
-        "D": "The human body works through various complex and interconnected systems, organs, tissues and cells to maintain homeostasis, or internal balance, and keep us alive and healthy.",
-        "E": "To maintain homeostasis and keep us alive and healthy, the human body uses a complex network of systems, organs, tissues and cells."
+        "A": "İnsan vücudu, homeostazı veya vücudun iç dengesini korumak ve bizi canlı ve sağlıklı tutmak için çeşitli işlevleri yerine getiren karmaşık ve birbirine bağlı sistemler, organlar, dokular ve hücreler ağı aracılığıyla çalışır.",
+        "B": "İnsan vücudu bizi canlı ve sağlıklı tutmak için homeostazı ve vücudun iç dengesini korumak suretiyle çeşitli işlevleri yerine getiren karmaşık ve birbirine bağlı sistemler, organlar, dokular ve hücreler ağı aracılığıyla çalışır.",
+        "C": "Karmaşık ve birbirine bağlı sistemler, organlar, dokular ve hücreler ağı aracılığıyla homeostazı veya vücudun iç dengesini koruyarak bizi canlı ve hayatta tutmak için çeşitli işlevleri yerine getiren insan vücudu çalışır.",
+        "D": "Homeostazı veya vücudun iç dengesini korumak ve bizi canlı ve sağlıklı tutmak için çeşitli işlevleri yerine getiren insan vücudu karmaşık ve birbirine bağlı sistemler, organlar, dokular ve hücreler ağı aracılığıyla çalışır.",
+        "E": "İnsan vücudu çeşitli işlevlerini yerine getiren karmaşık ve birbirine bağlı sistemler, organlar, dokular ve hücreler ağı aracılığıyla homeostazı veya vücudun iç dengesini korumak amacıyla bizi canlı ve sağlıklı tutmak için çalışır."
       },
       "correct_answer": "A",
       "explanation": "",
@@ -1393,11 +1393,11 @@
       "type": "single",
       "question": "Choose the Turkish translation of the given sentence.",
       "options": {
-        "A": "'Sahte haber' kavramı son yıllarda giderek daha belirgin hale gelmiştir, bu da yanlış veya eksik bilgi yayarak kamuoyunun görüşlerinin manipüle edilmesine yönelik kaygılara sebep olmaktadır.",
-        "B": "'Sahte haber' kavramı son yıllarda öne çıkmaktadır ve bu da yanlış veya yanıltıcı bilgi yayarak kamuoyunun manipüle edilmesi konusunda kaygılar yaratmaktadır.",
-        "C": "Son yıllarda 'sahte haber' kavramı giderek daha öne çıkmakta ve yanıltıcı veya yanlış bilgi yayarak kamuoyunun manipüle edilmesi konusunda endişelerden önem almaktadır.",
-        "D": "'Sahte haber' kavramı son yıllarda giderek daha önemli hale gelmiş olup, yanlış veya yanıltıcı bilgi yayarak kamuoyunun manipüle edilmesi kaygısını beraberinde getirmektedir.",
-        "E": "Son yıllarda 'sahte haber' kavramı giderek daha önem kazanmıştır ve yanıltıcı veya yanlış bilgilerin yayılması yoluyla kamuoyunun manipüle edilmesi konusunda endişelere yer açmaktadır."
+        "A": "‘Sahte haber’ kavramı son yıllarda giderek daha belirgin hale gelmiştir, bu da yanlış veya eksik bilgi yayarak kamuoyu görüşlerinin manipüle edilmesine yönelik kaygılara sebep olmaktadır.",
+        "B": "‘Sahte haber’ kavramı son yıllarda öne çıkmaktadır ve bu da yanlış veya yanıltıcı bilgi yayarak kamuoyunun manipüle edilmesi konusunda kaygıları artırmaktadır.",
+        "C": "Son yıllarda ‘sahte haber’ kavramı giderek daha öne çıkmakta ve yanıltıcı veya yanlış bilgi yayarak kamuoyunun manipüle edilmesi konusunda endişelere neden olmaktadır.",
+        "D": "‘Sahte haber’ kavramı son yıllarda giderek daha önemli hale gelmiş olup, yanlış veya yanıltıcı bilgi yayarak kamuoyu manipülasyonundan kaynaklanan endişeleri beraberinde getirmektedir.",
+        "E": "Son yıllarda ‘sahte haber’ kavramı giderek daha önem kazanmıştır ve yanıltıcı veya yanlış bilgilerin yayılması yoluyla kamuoyunun manipüle edilmesi konusunda endişelere yol açmaktadır."
       },
       "correct_answer": "D",
       "explanation": "",
@@ -1436,7 +1436,7 @@
       "question": "Choose the Turkish translation of the given sentence.",
       "options": {
         "A": "Yapay zeka birçok sektörde devrim yaratabilir ve hayatımızı sayısız şekilde iyileştirebilir, ancak iş kaybı ve gizlilik endişeleri gibi potansiyel olumsuz sonuçlarına da dikkat etmemiz gerekmektedir.",
-        "B": "Yapay zekâ birçok endüstride devrim yaratma ve hayatımızı iyileştirme potansiyeline sahiptir, ancak iş kaybı ve gizlilik endişeleri gibi olası olumsuz sonuçları da göz önünde bulundurmalıyız.",
+        "B": "Yapay zeka birçok endüstride devrim yaratma ve hayatımızı sayısız şekilde geliştirme potansiyeline sahiptir, ancak iş kaybı ve gizlilik endişeleri gibi olası olumsuz sonuçları da göz önünde bulundurmalıyız.",
         "C": "Birçok sektörde devrim yaratma potansiyeli olan yapay zekâ, iş kaybı ve gizlilik endişeleri gibi olası olumsuz sonuçlara dikkat edilmesi gereken birçok yararlı uygulama sunmaktadır.",
         "D": "Yapay zekâ var olan çok sayıda sektörde devrim yaratabilir ve hayatımızı sayısız şekilde geliştirebilir, ancak iş kaybı ve gizlilik endişeleri gibi olası olumsuz sonuçlarına da dikkat etmemiz gerekiyor.",
         "E": "Yapay zekâ birçok endüstride devrim yaratabilir ve hayatımızı sayısız şekilde iyileştirebilir, fakat iş kaybı ve gizlilik endişeleri gibi olumsuz sonuçları da göz önünde bulundurmalıyız."
@@ -1454,7 +1454,7 @@
     {
       "id": "ogm_practice_exams_2024_test_02_q070",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "Sadece konunuzla değil, aynı zamanda üzerinde konuşmakla ilgili de kendinizi rahat hissedebilmek için herhangi bir sunumda prova yapmanız gerekliliği doğru olmakla birlikte, aşırı hazırlık pek de iyi olmayabilir.",
       "options": {
         "A": "While it is true that you need to practise any presentation in order to feel comfortable not just with your subject but also about speaking on it, over-preparation may not be very good.",
         "B": "Although it is true that you need to try out any presentation in order to feel comfortable not only with your topic, but also about speaking on it, over-preparation may be too bad.",
@@ -1475,7 +1475,7 @@
     {
       "id": "ogm_practice_exams_2024_test_02_q071",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "Günümüzde insanlar teknolojinin bağımlısı haline gelmişlerdir, ancak bu durumun uzun vadede ne tür etkileri olacağını kestirmek zordur.",
       "options": {
         "A": "Although people have become addicted to technology nowadays, it’s hard to estimate what type of effects this will have in the long run.",
         "B": "People have become addicted to technology nowadays, but it’s difficult to predict what kind of effects this will have in the long term.",
@@ -1496,7 +1496,7 @@
     {
       "id": "ogm_practice_exams_2024_test_02_q072",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "Araştırmalar psikolojik stresin zaman içinde bağışıklık sistemini zayıflatabildiğini ve bu yüzden öksürüğe, soğuk algınlığına ve diğer virüslere daha yatkın hale geldiğimizi göstermektedir.",
       "options": {
         "A": "Studies indicate that psychological stress weakens the immune system over time; consequently, you become more prone to coughs, colds, and other bugs.",
         "B": "Studies have shown that as psychological stress weakens the immune system, people are more prone to coughs, colds, and other bugs.",
@@ -1517,7 +1517,7 @@
     {
       "id": "ogm_practice_exams_2024_test_02_q073",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "Başka bir dilde okuma, yazma, dinleme ve konuşma becerilerindeki bilinçli süreç, kişinin ana dilindeki karmaşık detayları daha iyi gözlemlemesine yardım eder, ayrıca kişinin ana dili ve ikinci dili arasındaki farklılık ve benzerliklerin daha da farkına varmasını sağlar.",
       "options": {
         "A": "The conscious process of reading, writing, listening, and speaking skills in another language can make people more observant of the intricacies of their first language; therefore, it also helps them become more aware of the differences and similarities between their first and second languages.",
         "B": "The conscious process of reading, writing, listening to, and speaking in another language helps you become more observant of the intricacies of your first language; moreover, it makes you more aware of the differences and similarities between your first and second languages.",
@@ -1527,7 +1527,7 @@
       },
       "correct_answer": "E",
       "explanation": "",
-      "passage": "Başka bir dilde okuma, yazma, dinleme ve konuşma becerilerindeki bilinçli süreç, kişinin ana dilindeki karmaşıklıkları daha iyi gözlemlemesine yardımcı eder, ayrıca kişinin ana dili ve ikinci dili arasındaki farklılık ve benzerliklerin daha da farkına varmasını sağlar.",
+      "passage": "Başka bir dilde okuma, yazma, dinleme ve konuşma becerilerindeki bilinçli süreç, kişinin ana dilindeki karmaşık detayları daha iyi gözlemlemesine yardım eder, ayrıca kişinin ana dili ve ikinci dili arasındaki farklılık ve benzerliklerin daha da farkına varmasını sağlar.",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_02",
       "source_question": 73,
@@ -1538,7 +1538,7 @@
     {
       "id": "ogm_practice_exams_2024_test_02_q074",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "Hikâyenin başkahramanı herkesten farklı olma arzusuyla bir gruba ait olma ihtiyacı arasında kalmıştı.",
       "options": {
         "A": "The protagonist in the story was torn between the desire to be different from anybody else and the need to belong to a group.",
         "B": "The protagonist's desire to be different from anybody saved him from the need to belong to a group in the story.",
@@ -1559,7 +1559,7 @@
     {
       "id": "ogm_practice_exams_2024_test_02_q075",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "Daha ciddi önlemler alınmadığı sürece iklim değişikliğinin yok edici etkileri kaçınılmazdır.",
       "options": {
         "A": "It is inevitable for climate change to have devastating impacts although more serious precautions are to be taken.",
         "B": "Unless more serious measures are taken, it is inevitable for climate change to have devastating impacts.",

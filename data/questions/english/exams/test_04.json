@@ -1023,7 +1023,7 @@
       },
       "correct_answer": "D",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 49,
@@ -1044,7 +1044,7 @@
       },
       "correct_answer": "C",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 50,
@@ -1065,7 +1065,7 @@
       },
       "correct_answer": "E",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 51,
@@ -1086,7 +1086,7 @@
       },
       "correct_answer": "D",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 52,
@@ -1107,7 +1107,7 @@
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 53,
@@ -1351,10 +1351,10 @@
       "type": "single",
       "question": "Choose the Turkish translation of the given sentence.",
       "options": {
-        "A": "Küreselleşme, kalkınma ile ilgili olan küreselleşme, herkesin satın alabileceği daha kaliteli malların üretilmesine yardımcı olur.",
+        "A": "Kuşkusuz, kalkınma ile ilgili olan küreselleşme, herkesin satın alabileceği daha kaliteli malların üretilmesine yardımcı olur.",
         "B": "Kalkınmayla ilgili kuşkusuz olarak görülen küreselleşme, daha kaliteli malları daha ucuza mal etmeye katkı sağlar.",
         "C": "Daha kaliteli malları herkesin satın alabilmesine yardımcı olan küreselleşme şüphesiz ki kalkınmayla ilgilidir.",
-        "D": "Üretilen kaliteli malların herkese ulaşmasını sağlayan küreselleşme doğrudan kalkınmayla ilgilendirir.",
+        "D": "Üretilen kaliteli malların herkese ulaşmasını sağlayan küreselleşme doğrudan kalkınmayla ilişkilendirilir.",
         "E": "Kuşkusuz ki küreselleşme ile kalkınma yakından ilgilidir, bu da daha kaliteli malların herkes tarafından satın alınabilmesine yardım eder."
       },
       "correct_answer": "A",
@@ -1372,10 +1372,10 @@
       "type": "single",
       "question": "Choose the Turkish translation of the given sentence.",
       "options": {
-        "A": "İnsan etkinlikleri, bugünün iklim değişikliğinin ana nedeni sayıldığından beri hem küresel sıcaklık artışının hem de yağışlardaki değişiklikler doğal sebeplere bağlanabilir.",
+        "A": "İnsan etkinlikleri, bugünün iklim değişikliğinin ana nedeni sayıldığından beri hem küresel sıcaklık artışı hem de yağış tiplerindeki değişiklikler doğal sebeplere bağlanabilmiştir.",
         "B": "İnsan faaliyetleri, mevcut iklim değişikliğinin ana nedeni olarak belirlendiğinden dolayı, ne küresel sıcaklık artışı ne de yağış modellerindeki değişiklikler tamamen doğal nedenlere atfedilebilir.",
         "C": "Mevcut iklim değişikliğinin sebep olduğu küresel sıcaklık artışı veya yağış modellerindeki değişiklikler doğal nedenlerden ziyade insan faaliyetlerine bağlanabilir.",
-        "D": "İnsan faaliyetlerinin mevcut iklim değişikliğine sebep olduğu bilindiğinden beri, ne küresel sıcaklık artışı ne de yağış değişiklikleri tamamen doğal nedenlere bağlanabilir.",
+        "D": "İnsan faaliyetlerinin mevcut iklim değişikliğine sebep olduğu bilindiğinden beri, ne küresel ısı artışı ne de yağış çeşitlerindeki değişiklikler tamamen doğal nedenlere bağlanabilir.",
         "E": "Küresel sıcaklık ve yağış türlerindeki değişikliklerin mevcut iklim değişikliğine sebep olduğu bilindiğinden beri insan faaliyetleri doğal nedenlerin önüne geçmiştir."
       },
       "correct_answer": "B",
@@ -1414,11 +1414,11 @@
       "type": "single",
       "question": "Choose the Turkish translation of the given sentence.",
       "options": {
-        "A": "Gaudi’nin yenilikçi mimari eserleri çok karmaşık, fazla canlı renkli ve doğal formlarından dolayı geleneksel mimari otoriteler tarafından geleneksel tarza meydan okuyan büyüleyici sanat eserleri olarak kabul edilir.",
-        "B": "Gaudi'nin ileri görüşlü mimari eserlerinin zengin detayları, canlı renkleri ve organik formları, geleneksel beklentilerinin üzerinde büyüleyici sanat eserleri olarak kabul edilir.",
+        "A": "Gaudi’nin yenilikçi mimari eserleri çok karmaşık, fazla sıcak renkli ve doğal bulunmasına rağmen mimari otoriteler tarafından geleneksel tarza meydan okuyan büyüleyici sanat eserleri olarak kabul edilir.",
+        "B": "Gaudi’nin ileri görüşlü mimari eserlerinin zengin detayları, canlı renkleri ve organik formları, geleneksel beklentilerinde üzerinde büyüleyici sanat eserleri olarak kabul edilir.",
         "C": "Gaudi’nin girift işlemeleri, canlı renkleri ve organik formlarıyla karakterize edilen yenilikçi mimari eserleri, geleneksel üsluplara meydan okuyan büyük hayranlık uyandıran sanat eserleri olarak kabul edilir.",
-        "D": "Yenilikçi akımın öncüsü Gaudi detaylı eserleri, canlı renkleri ve organik formlarıyla, geleneksel mimariye karşı tutum, büyük hayranlık uyandırmıştır.",
-        "E": "Geleneksel üsluplara meydan okuyan Gaudi, detaylı işlemeleri, göz alıcı renkleri ve doğal formlarıyla karakterize edilen eserleri büyüleyici sanat eserleri olarak kabul edilir."
+        "D": "Yenilikçi akımın öncüsü Gaudi detaylı işlemeleri, canlı renkleri ve organik formlarıyla, geleneksel mimariye kafa tutup, büyük hayranlık uyandırmıştır.",
+        "E": "Geleneksel üsluplara meydan okuyan Gaudi, detaylı işlemeleri, göz alıcı renkleri ve doğal formlarıyla karakterize edilen eserleri büyük şaşkınlık uyandıran eserler olarak kabul edilir."
       },
       "correct_answer": "C",
       "explanation": "",
@@ -1436,9 +1436,9 @@
       "question": "Choose the Turkish translation of the given sentence.",
       "options": {
         "A": "Her çocuk kendi benzersiz hızında gelişse de, çocuk gelişimi alanında uzmanlar tarafından gözlemlenebilen ve incelenebilen genel kilometre taşları ve modeller bulunmaktadır.",
-        "B": "Her çocuk aynı hızda gelişmediği için, çocuk gelişimi alanında uzmanlar tarafından genel kilometre taşları ve gelişim modelleri gözlemlenmemektedir.",
+        "B": "Her çocuk aynı hızda gelişmediği içindir ki, çocuk gelişimi alanında uzmanlar tarafından genel kilometre taşları ve gelişim modelleri gözlemlenmektedir.",
         "C": "Çocuk gelişimindeki uzmanlar tarafından gözlemlenen ve incelenen genel kilometre taşları ve gelişim modelleri her çocuğun farklı hızda geliştiğini göstermektedir.",
-        "D": "Her çocuk farklı bir hızla gelişir ve bu nedenle sadece çocuk gelişimi alanında uzmanlar tarafından incelenen genel kilometre taşları ve modeller olarak kayıt edilir.",
+        "D": "Her çocuk farklı bir hızla gelişir ve bunlar sadece çocuk gelişimi alanında uzmanlar tarafından incelenir ve farklı kilometre taşları ve modelleri olarak kayıt edilir.",
         "E": "Her çocuk için gözlemlenebilen ve incelenebilen genel kilometre taşları ve modeller olmasına rağmen her çocuk kendine özgü bir hızla gelişir."
       },
       "correct_answer": "A",
@@ -1454,7 +1454,7 @@
     {
       "id": "ogm_practice_exams_2024_test_04_q070",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "Türk edebiyatının önemli bir romancı, oyun yazarı ve düşünürü olarak kabul edilen Reşat Nuri Güntekin eserlerinde insan psikolojisi, toplumsal yapı ve tarihsel dönüşümleri karmaşık bir şekilde ele alarak, edebi zenginlik, sosyal eleştiri ve derin düşünceyi ustalıkla harmanlamıştır.",
       "options": {
         "A": "Reşat Nuri Güntekin, who successfully blends literary richness, social criticism, and profound reflection by intricately addressing human psychology, social structure, and historical transformations in his works, is an important novelist, playwright, and thinker in Turkish literature.",
         "B": "Reşat Nuri Güntekin, recognised as an important novelist, playwright, and thinker in Turkish literature, skilfully blends literary richness, social criticism, and profound reflection by intricately addressing human psychology, social structure, and historical transformations in his works.",
@@ -1464,7 +1464,7 @@
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Türk edebiyatının önemli bir romancı, oyun yazarı ve düşünürü olarak kabul edilen Reşat Nuri Güntekin eserlerinde insan psikolojisi, toplumsal yapı ve tarihsel dönüşümleri karmaşık bir şekilde ele alarak, edebi zenginlik, sosyal eleştiri ve derin düşünce ustalıkla harmanlamıştır.",
+      "passage": "Türk edebiyatının önemli bir romancı, oyun yazarı ve düşünürü olarak kabul edilen Reşat Nuri Güntekin eserlerinde insan psikolojisi, toplumsal yapı ve tarihsel dönüşümleri karmaşık bir şekilde ele alarak, edebi zenginlik, sosyal eleştiri ve derin düşünceyi ustalıkla harmanlamıştır.",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 70,
@@ -1485,7 +1485,7 @@
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 71,
@@ -1496,7 +1496,7 @@
     {
       "id": "ogm_practice_exams_2024_test_04_q072",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "Yerçekimi yasası, inşaat ve yapı mühendisliği gibi pratik alanlarda kullanılır çünkü binaların ve yapıların güvenliğini sağlamak için kuvvetleri ve gerilmeleri hesaplamak önemlidir.",
       "options": {
         "A": "The law of gravity is used in practical fields such as civil and structural engineering as it is important to ensure the safety of buildings and structures by calculating forces and stresses.",
         "B": "Unless the law of gravity was used in practical fields such as civil and structural engineering, calculating forces and stresses to ensure the safety of the structures would not be possible.",
@@ -1527,7 +1527,7 @@
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Felsefenin merkezinde yer alan insan benliği, çok yönlü ve karmaşık bir yapıya sahip olduğu için felsefe insanın kendisini anlamak için çok çeşitli teoriler, yöntemler ve felsefi sistemler geliştirmiştir.",
+      "passage": "Felsefenin merkezinde yer alan insan benliği, çok yönlü ve karmaşık bir yapıya sahip olduğu için felsefe insanın kendisini anlamak için çok çeşitli teoriler, yöntemler ve felsefi sistemler geliştirerek, bu yapıyı farklı boyutlarda ele alır.",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_04",
       "source_question": 73,
@@ -1538,7 +1538,7 @@
     {
       "id": "ogm_practice_exams_2024_test_04_q074",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "Eğitimde öğrenme sürecini anlamak ve iyileştirmek için bir yöntem olarak kullanılan modelleme sayesinde öğretmenler, öğrencilerin davranışlarını ve performanslarını izleyerek, öğrencilerin nasıl öğrendiğini ve öğrenme süreçlerinde hangi faktörlerin etkili olduğunu anlamaya çalışırlar.",
       "options": {
         "A": "In order to understand and improve the learning process, teachers use modelling, where they watch students' behaviours and accomplishments to understand how they learn and what factors are helpful.",
         "B": "Teachers use modelling, where they observe students' behaviours and accomplishments to understand how they learn and what aspects are useful, in order to better understand and enhance the learning process.",
@@ -1559,7 +1559,7 @@
     {
       "id": "ogm_practice_exams_2024_test_04_q075",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "Vitamin takviyeleri satışındaki patlama, daha sağlıklı yaşam sürdürmek için üzerimize yüklenen baskının doğrudan bir sonucudur.",
       "options": {
         "A": "The boom in the sales of vitamin supplements is a direct result of the pressure which we are put under to lead healthier lives.",
         "B": "We tend to use more and more vitamin supplements, which is the direct result of the pressure we are put under in order to lead healthier lives.",

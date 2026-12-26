@@ -1023,7 +1023,7 @@
       },
       "correct_answer": "E",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_03",
       "source_question": 49,
@@ -1044,7 +1044,7 @@
       },
       "correct_answer": "B",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_03",
       "source_question": 50,
@@ -1065,7 +1065,7 @@
       },
       "correct_answer": "D",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_03",
       "source_question": 51,
@@ -1086,7 +1086,7 @@
       },
       "correct_answer": "C",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_03",
       "source_question": 52,
@@ -1107,7 +1107,7 @@
       },
       "correct_answer": "E",
       "explanation": "",
-      "passage": "Sentence equivalence / paraphrase",
+      "passage": "",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_03",
       "source_question": 53,
@@ -1331,10 +1331,10 @@
       "question": "Choose the Turkish translation of the given sentence.",
       "options": {
         "A": "Hormon replasman tedavisi, sıcak basmasından gece terlemelerine ve ruh hâli dalgalanmalarına kadar şiddetli menopoz semptomlarını iyileştirdiği bilinmektedir, beyin sağlığı üzerindeki etkisi de bir o kadar nettir.",
-        "B": "Hormon replasman tedavisi, sıcak basmasından gece terlemelerine ve ruh hâli dalgalanmalarına kadar şiddetli menopoz semptomlarını iyileştirebilir, ancak beyin sağlığı üzerindeki etkisi o kadar net değildir.",
+        "B": "Hormon replasman tedavisi, sıcak basmasından gece terlemelerine ve ruh hali dalgalanmalarına kadar hafif şiddetli menopoz semptomlarını iyileştirebilir, ancak beyin sağlığı üzerindeki etkisi o kadar net değildir.",
         "C": "Hormon replasman tedavisi, sıcak basmasından gece terlemelerine ve ruh hâli dalgalanmalarına kadar şiddetli menopoz semptomlarını iyileştirebilir, ancak beyin sağlığı üzerindeki etkisi o kadar net değildir.",
         "D": "Hormon replasman tedavisi, sıcak basmasından gece terlemelerine ve ruh hâli dalgalanmalarına kadar güçlü menopoz semptomlarını iyileştirebilir, ancak beyin sağlığı üzerindeki etkisi net değildir.",
-        "E": "Sıcak basmalarından gece terlemelerine ve ruh hâli dalgalanmalarına kadar şiddetli menopoz semptomlarını iyileştirmek hormon replasman tedavisinin beyin sağlığı üzerindeki etkisi o kadar açık ve net değildir."
+        "E": "Sıcak basmalarından gece terlemelerine ve ruh hali dalgalanmalarına kadar şiddetli menopoz semptomlarını iyileştirebilen hormon replasman tedavisinin beyin sağlığı üzerindeki etkisi o kadar güçlü değildir."
       },
       "correct_answer": "C",
       "explanation": "",
@@ -1355,7 +1355,7 @@
         "B": "Pigmentleri bir arada tutmak için yumurta kullanan bir boya türü olan Egg tempera, uzun bir geçmişe sahiptir ve Nestor Sarayı’nı süsleyen MÖ 1200 fresk duvar resimleri gibi eserlerde görülür.",
         "C": "Pigmentleri bir arada tutmak için yumurtayı bağlayıcı olarak kullanan bir teknik olan Egg tempera, uzun bir geçmişe sahiptir ve Pylos’taki Nestor Sarayı’nı süsleyen MÖ 1200 fresk duvar resimlerinde görülebilir.",
         "D": "Uzun bir geçmişe sahip olan ve pigmentleri bir arada tutarak yumurtayı bağlayan Egg tempera, Pylos’taki Nestor Sarayı’nı süsleyen MÖ 1200 duvar resimlerinde görülmektedir.",
-        "E": "Pigmentleri bir arada tutmak için yumurta bağlayıcı olarak kullanılan bir boya türü olan Egg tempera, uzun bir geçmişe sahiptir ve Pylos'taki Nestor Sarayı'nın MÖ 1200 duvar resimleri gibi eserlerde izlerine rastlanır."
+        "E": "Pigmentleri bir arada tutmak için yumurtayı bağlayıcı olarak kullanan bir boya türü olan Egg tempera, uzun bir geçmişe sahiptir ve Pylos’taki Nestor Sarayı’nı süsleyen MÖ 1200 duvar resimleri gibi eserlerde izlerine rastlanır."
       },
       "correct_answer": "A",
       "explanation": "",
@@ -1372,11 +1372,11 @@
       "type": "single",
       "question": "Choose the Turkish translation of the given sentence.",
       "options": {
-        "A": "Kızıl sincaplar, daha büyük olmalarının yanı sıra, genellikle onlara nadiren etki eden ancak sıklıkla kızıl sincapları öldüren virüsü taşırlar; sonuç olarak, artık İngiltere'de bir zararlı olarak kabul edilirler.",
-        "B": "Gri sincaplar, daha büyük olmalarının yanı sıra, genellikle onları çok etkilemeyen ve kızıl sincapları öldüren virüsü taşırlar; sonuç olarak, artık İngiltere'de bir zararlı olarak kabul edilirler.",
-        "C": "Gri sincaplar daha büyük olmalarının yanı sıra, genellikle onlara nadiren etkileyen ancak sıklıkla kızıl sincapları öldüren virüsü taşırlar; sonuç olarak, artık İngiltere'de bir zararlı olarak kabul edilirler.",
-        "D": "Gri sincaplar, daha büyük olmalarının yanı sıra, genellikle onlara etki etmeyen ancak nadiren kızıl sincapları öldüren virüsü taşırlar; sonuç olarak, artık İngiltere'de bir zararlı olarak kabul edilirler.",
-        "E": "Kızıl sincaplar daha büyük olmalarının yanı sıra, genellikle onları etkileyen ancak sıklıkla gri sincapları öldüren virüsü taşırlar; sonuç olarak, artık İngiltere'de bir zararlı olarak kabul edilirler."
+        "A": "Kızıl sincaplar, daha büyük olmalarının yanı sıra, genellikle onları nadiren etkileyen ancak sıklıkla gri sincapları öldüren virüsü taşırlar; sonuç olarak, artık İngiltere’de bir zararlı olarak kabul edilebilirler.",
+        "B": "Gri sincaplar, daha büyük olmalarının yanı sıra, genellikle onları çok etkilemeyen ve kızıl sincapları da öldüren virüsü taşırlar; sonuç olarak, artık İngiltere’de bir zararlı olarak kabul edilebilirler.",
+        "C": "Gri sincaplar daha büyük olmalarının yanı sıra genellikle onları nadiren etkileyen ancak sıklıkla kızıl sincapları öldüren virüsü taşırlar; sonuç olarak, artık İngiltere’de bir zararlı olarak kabul ediliyorlar.",
+        "D": "Gri sincaplar, daha büyük olmalarının yanı sıra, genellikle onları etkileyen ancak nadiren kırmızı sincapları öldüren virüsü bulaştırırlar; sonuç olarak, artık İngiltere’de bir zararlı olarak kabul edildiler.",
+        "E": "Kızıl sincaplar daha büyük olmalarının yanı sıra onları nadiren etkileyen ancak sıklıkla gri sincapları öldüren virüsü taşırlar; sonuç olarak, artık İngiltere’de bir zararlı olarak kabul edilmeleri gerekir."
       },
       "correct_answer": "C",
       "explanation": "",
@@ -1393,11 +1393,11 @@
       "type": "single",
       "question": "Choose the Turkish translation of the given sentence.",
       "options": {
-        "A": "40 ile 80 kHz arasındaki sesler, maksimum frekans aralığı yaklaşık 20 kHz olan insan kulağı için çok yüksek frekanslıdır; ancak güveler ve fareler gibi memeliler bu tür frekansları algılar ve bu da seslerin davranışlarını etkileme olasılığını artırır.",
-        "B": "40 ile 80 kHz arasındaki sesler, minimum frekans aralığı yaklaşık 20 kHz olan insan kulağı için çok yüksek frekanslıdır; güveler ve farelerin bu tür frekansları algılayabilmesi, seslerin davranışlarını etkileme olasılığını artırması demektir.",
-        "C": "40 ile 80 kHz arasındaki sesler, maksimum frekans aralığı yaklaşık 20 kHz olan insan kulağı için çok yüksek frekanslıdır; güveler ve fareler bu tür frekansları algılayabilir, seslerin davranışlarını etkileme olasılığını artırır.",
-        "D": "40 ile 80 kHz arasındaki sesler, maksimum frekans aralığı yaklaşık 20 kHz olan insan kulağı için çok yüksek frekanslıdır; ancak güveler ve fareler bu tür frekansları duymasalar da seslerin davranışlarını etkileme olasılığını artırmıştır.",
-        "E": "40 ile 80 kHz arasındaki sesler, maksimum frekans aralığı yaklaşık 20 kHz olan insan kulağı için çok yüksek frekanslıdır; güveler ve farelerin bu tür frekansları algılayabilmesi, seslerin davranışlarını etkileme olasılığını artırır."
+        "A": "40 ile 80 kHz arasındaki sesler, maksimum frekans aralığı yaklaşık 20 kHz olan insan kulağı için çok tizdir; bununla birlikte, güveler gibi böcekler ve fareler gibi memeliler bu tür frekansları algılar ve bu da seslerin davranışlarını etkileme olasılığını yükseltir.",
+        "B": "40 ile 80 kHz arasındaki sesler, minimum frekans aralığı yaklaşık 20 kHz olan insan kulağı için çok tizdir; bununla birlikte, güveler ve farelerin bu tür frekansları algılayabilmesi, seslerin davranışlarını etkileme olasılığını arttırması kesindir.",
+        "C": "40 ile 80 kHz arasındaki sesler, maksimum frekans aralığı yaklaşık 20 kHz olan insan kulağı için çok tizdir; bununla birlikte, güve ve böceklerin bu tür frekansları algılayabilmesi, seslerin davranışlarını etkileme olasılığını artırır.",
+        "D": "40 ile 80 kHz arasındaki sesler, maksimum frekans aralığı yaklaşık 20 kHz olan insan kulağı için çok tizdir; ayrıca, güveler ve farelerin bu tür frekansları duyması, seslerin davranışlarını etkileme olasılığını arttırmıştır.",
+        "E": "40 ile 80 kHz arasındaki sesler, maksimum frekans aralığı yaklaşık 20 kHz olan insan kulağı için çok tizdir; bununla birlikte, güveler ve farelerin bu tür frekansları algılayabilmesi, seslerin davranışlarını etkileme olasılığını artırır."
       },
       "correct_answer": "E",
       "explanation": "",
@@ -1412,13 +1412,13 @@
     {
       "id": "ogm_practice_exams_2024_test_03_q068",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "The best thing that you should do to relieve exam stress is to develop your academic skills so that you are able to cope with the demands of your course and make steady progress throughout the semester.",
       "options": {
-        "A": "The best thing that you should do to relieve exam stress is to develop your academic skills so that you are able to cope with the demands of your course and make steady progress throughout the semester.",
-        "B": "Exam stress can be reduced by improving your academic skills, which will enable you to fulfil the requirements of your course and show consistent progress.",
-        "C": "To reduce exam stress, you should develop your academic skills and fulfil the requirements of your course, which will enable you to show consistent progress.",
-        "D": "If you want to show consistent progress and meet the requirements of your course, the best thing to do is to develop your academic skills to reduce exam stress.",
-        "E": "In order to reduce exam stress, you need to develop your academic skills and fulfil the requirements of your course, thereby making steady progress throughout the semester."
+        "A": "Sınav stresini azaltmak için yapman gereken en iyi şey akademik becerilerini geliştirmektir, böylece dersin gereklilikleri ile baş edebilir ve dönem boyunca istikrarlı bir gelişim gösterebilirsin.",
+        "B": "Sınav stresini yenebilmek, dersin gereklilikleri ile baş edebilmek ve dönem boyunca istikrarlı bir gelişim gösterebilmek için yapabileceğin en iyi şey akademik becerilerini geliştirmektir.",
+        "C": "Akademik becerilerini geliştirmek adına senden beklenen en iyi şey sınav stresini azaltmaya çalışmak, dersin gerekliliklerini karşılamak ve dönem boyunca istikrarlı bir gelişim göstermektir.",
+        "D": "Sınav stresini yenmek için yapman gereken şeyler arasında dersin gerekliliklerini yerine getirmek ve dönem boyunca istikrarlı gelişim göstermek gelir ki bu da akademik becerilerinin gelişmesi demektir.",
+        "E": "Dönem boyunca istikrarlı bir gelişim gösterebilmeyi ve dersin gerekliliklerini yerine getirebilmeyi istiyorsan, yapman gereken en iyi şey sınav stresi ile baş etmeyi öğrenerek akademik becerilerini geliştirmektir."
       },
       "correct_answer": "A",
       "explanation": "",
@@ -1435,8 +1435,8 @@
       "type": "single",
       "question": "Choose the Turkish translation of the given sentence.",
       "options": {
-        "A": "Fransa'da yapılan bir araştırmanın sonucuna göre, klasik müzik eşliğinde ders dinleyen öğrencilerin testte diğer öğrencilere göre daha iyi notlar aldıkları belirlendi.",
-        "B": "Yapılan bir çalışmada, Fransız araştırmacılar klasik müzik eşliğinde dersi dinleyen öğrencilerin sınavlarda diğer öğrencilere göre daha yüksek notlar alabildiklerini ortaya çıkardı.",
+        "A": "Fransa’da yapılan bir araştırmanın sonucuna göre, klasik müzik eşliğinde ders dinleyen öğrencilerin dinletilmeyenlere göre sınavlarda daha yüksek notlar aldıkları belirlendi.",
+        "B": "Yaptıkları bir çalışmada, Fransız araştırmacılar klasik müzik eşliğinde dersi dinleyen öğrencilerin sınavlarda çok daha yüksek notlar alabildiklerini ortaya çıkardı.",
         "C": "Fransız araştırmacılar bir çalışmada, arka fonda klasik müzik çalarken dersi dinleyen öğrencilerin, sınavda diğer öğrencilere göre daha iyi notlar aldıklarını ortaya çıkardı.",
         "D": "Fransız araştırmacılar yaptıkları bir çalışmada, klasik müzik dinletilerek sınav sorularını çözen çocukların, dinletilmeyenlere göre daha yüksek notlar aldıklarını buldular.",
         "E": "Fransa'da yapılan bir çalışmada, dersleri klasik müzik eşliğinde dinleyen öğrencilerin dinlemeyenlere oranla çok daha başarılı sonuçlar aldıkları belirlendi."
@@ -1454,7 +1454,7 @@
     {
       "id": "ogm_practice_exams_2024_test_03_q070",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "Sinir sistemi zekâ, idrak, hafıza ve bilinç gibi özelliklerin yanında, endokrin sistemle birlikte iç ve dış ortamlarda oluşan değişikliklere ani yanıt oluşturur.",
       "options": {
         "A": "In addition to features such as intelligence, awareness, memory and consciousness, the nervous system reacts suddenly to changes in the external and internal environment along with the endocrine system.",
         "B": "The nervous system, in addition to features such as intelligence, awareness, memory, and consciousness, responds quickly to changes in the internal and external environment, along with the endocrine system.",
@@ -1475,7 +1475,7 @@
     {
       "id": "ogm_practice_exams_2024_test_03_q071",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "İnsanların ve toplumların kendilerini ifade edebilmelerinin en etkin yollarından biri olan edebiyat, toplum yaşantısından doğan bütün olay, duygu ve düşünceleri kapsayan bir sanat dalıdır.",
       "options": {
         "A": "Literature, which is one of the most effective ways for people and societies to express themselves, is a branch of art that covers all events, feelings and thoughts arising from social life.",
         "B": "Literature, which is one of the most efficient methods for individuals and cultures to express themselves, is a type of art that encompasses all social events, emotions, and ideas.",
@@ -1485,7 +1485,7 @@
       },
       "correct_answer": "A",
       "explanation": "",
-      "passage": "İnsanların ve toplumların kendilerini ifade edebilmenin en etkin yollarından biri olan edebiyat, toplum yaşamından doğan bütün olay, duygu ve düşünceleri kapsayan bir sanat dalıdır.",
+      "passage": "İnsanların ve toplumların kendilerini ifade edebilmelerinin en etkin yollarından biri olan edebiyat, toplum yaşantısından doğan bütün olay, duygu ve düşünceleri kapsayan bir sanat dalıdır.",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_03",
       "source_question": 71,
@@ -1496,7 +1496,7 @@
     {
       "id": "ogm_practice_exams_2024_test_03_q072",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "‘Kültür’ teriminin birkaç anlamı vardır, ancak en genel anlamıyla, belirli bir grup insanın, toplumun veya ulusun kimliğine katkıda bulunan her şeyi ifade eder.",
       "options": {
         "A": "As the term 'culture' has different meanings, it mostly refers to everything that demonstrates a specific group of people's, society's, or nation's identity.",
         "B": "The term 'culture' has several meanings, but in its most general sense, it refers to everything that contributes to a specific group of people's, society's, or nation's identity.",
@@ -1517,7 +1517,7 @@
     {
       "id": "ogm_practice_exams_2024_test_03_q073",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "Telefonun dünya nüfusunun büyük bir bölümü tarafından benimsenmesi uzun yıllar alırken, cep telefonu bunu sadece bir kaç yıl içinde yaptı.",
       "options": {
         "A": "Whereas the telephone took many years to be adopted by a large portion of the world's population, the mobile phone did this in just a few years.",
         "B": "Despite the fact that it took many years for the phone to be accepted by most of the world's population, only the mobile phone did it in a few years.",
@@ -1538,7 +1538,7 @@
     {
       "id": "ogm_practice_exams_2024_test_03_q074",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "İyi bir dijital okuryazar birey; bilgiye ihtiyaç duymalı, bilgiye verimli bir şekilde erişebilmeli, bilgileri eleştirel bir şekilde değerlendirebilmeli ve bilgileri doğru ve yaratıcı bir şekilde kullanmalıdır.",
       "options": {
         "A": "A good digitally literate individual should need information, be able to access information efficiently, evaluate information critically, and use information correctly or creatively.",
         "B": "A good digitally literate individual should need information, be able to access information rapidly, evaluate information critically, and use information correctly or creatively.",
@@ -1548,7 +1548,7 @@
       },
       "correct_answer": "A",
       "explanation": "",
-      "passage": "İyi bir dijital okuryazar birey; bilgiye ihtiyaç duymalı, bilgiye verimli bir şekilde erişebilmeli, bilgileri eleştirebilmeli ve bilgileri doğru ve yaratıcı bir şekilde kullanmalıdır.",
+      "passage": "İyi bir dijital okuryazar birey; bilgiye ihtiyaç duymalı, bilgiye verimli bir şekilde erişebilmeli, bilgileri eleştirel bir şekilde değerlendirebilmeli ve bilgileri doğru ve yaratıcı bir şekilde kullanmalıdır.",
       "source_id": "ogm_practice_exams_2024",
       "source_test": "test_03",
       "source_question": 74,
@@ -1559,7 +1559,7 @@
     {
       "id": "ogm_practice_exams_2024_test_03_q075",
       "type": "single",
-      "question": "Choose the English translation of the given sentence.",
+      "question": "Türkiye’nin İzmir ilinin Bergama ilçesi yakınlarında yer alan Allianoi antik kenti, özellikle Roma döneminde termal banyoları ile bir şifa merkezi olarak ünlenmiş olup sağlık ve turizm merkezi olarak hizmet vermiştir.",
       "options": {
         "A": "The historic Turkish city of Allianoi, which is close to the Bergama neighbourhood of İzmir province, rose to fame for its thermal baths during the Roman era as a centre for healing and tourism.",
         "B": "The ancient city of Allianoi is an ancient city located near the Bergama district of İzmir, Türkiye and continued its existence especially in the Roman Period as a famous healing centre with its thermal baths.",
