@@ -1,3 +1,4 @@
+import json
 import os
 import sys
 from pathlib import Path
@@ -19,6 +20,8 @@ def main():
     app.setApplicationName("Türkçe İngilizce Sınavı")
 
     base_dir = Path(__file__).resolve().parent
+    version = json.loads((base_dir / "version.json").read_text(encoding="utf-8"))
+    app.setApplicationVersion(f"{version['major']}.{version['minor']}.{version['patch']}")
     app_icon = base_dir / "assets" / "irmak-book.ico"
     if app_icon.is_file():
         app.setWindowIcon(QIcon(str(app_icon)))

@@ -34,7 +34,7 @@ Run the PowerShell build script from the project folder. It installs PyInstaller
 ./tools/build_windows.ps1
 ```
 
-The output is `dist/IrmakApp.exe`. The app keeps notes and score history in `C:\IrmakApp\UserData`, outside the executable, so rebuilding or replacing the app does not overwrite that data. Add `-Clean` to ask PyInstaller for a clean rebuild.
+The build reads `version.json` and writes a versioned executable such as `dist/IrmakApp-1.1.0.exe`. Change its `major`, `minor`, or `patch` values before a release. The app keeps notes and score history in `C:\IrmakApp\UserData`, outside the executable, so rebuilding or replacing the app does not overwrite that data. Add `-Clean` to ask PyInstaller for a clean rebuild.
 
 Unsigned builds can be blocked by Windows Smart App Control on another PC. For distribution, use a code-signing certificate trusted by Windows and available in the Current User or Local Machine personal certificate store, then build with its thumbprint:
 

@@ -8,6 +8,7 @@ $ErrorActionPreference = 'Stop'
 $ProjectRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $Python = Join-Path $ProjectRoot '.venv\Scripts\python.exe'
 $Icon = Join-Path $ProjectRoot 'assets\irmak-book.ico'
+$VersionFile = Join-Path $ProjectRoot 'version.json'
 
 if (-not (Test-Path -LiteralPath $Python)) {
     throw "Project virtual environment not found. Create it with: py -m venv .venv"
@@ -15,6 +16,21 @@ if (-not (Test-Path -LiteralPath $Python)) {
 if (-not (Test-Path -LiteralPath $Icon)) {
     throw "App icon not found: $Icon"
 }
+if (-not (Test-Path -LiteralPath $VersionFile)) {
+    throw "Version file not found: $VersionFile"
+}
+
+$Version = Get-Content -LiteralPath $VersionFile -Raw -Encoding utf8 | ConvertFrom-Json
+$VersionParts = @()
+foreach ($PartName in @('major', 'minor', 'patch')) {
+    $PartValue = 0
+    if (-not [int]::TryParse([string]$Version.$PartName, [ref]$PartValue) -or $PartValue -lt 0) {
+        throw "Version field '$PartName' must be a non-negative integer."
+    }
+    $VersionParts += $PartValue
+}
+$AppVersion = $VersionParts -join '.'
+$AppName = "IrmakApp-$AppVersion"
 
 Push-Location $ProjectRoot
 try {
@@ -27,12 +43,13 @@ try {
         '--clean',
         '--onefile',
         '--windowed',
-        '--name', 'IrmakApp',
+        '--name', $AppName,
         '--icon', $Icon,
         '--collect-all', 'PySide6',
         '--add-data', "$ProjectRoot\qml;qml",
         '--add-data', "$ProjectRoot\data;data",
         '--add-data', "$Icon;assets",
+        '--add-data', "$VersionFile;.",
         '--distpath', (Join-Path $ProjectRoot 'dist'),
         '--workpath', (Join-Path $ProjectRoot 'build\pyinstaller'),
         '--specpath', (Join-Path $ProjectRoot 'build'),
@@ -42,8 +59,8 @@ try {
     if (-not $Clean) { $PyInstallerArgs = $PyInstallerArgs | Where-Object { $_ -ne '--clean' } }
 
     & $Python @PyInstallerArgs
-    if ($LASTEXITCODE -ne 0) { throw 'PyInstaller failed to build IrmakApp.exe.' }
-    $Executable = Join-Path $ProjectRoot 'dist\IrmakApp.exe'
+    if ($LASTEXITCODE -ne 0) { throw "PyInstaller failed to build $AppName.exe." }
+    $Executable = Join-Path $ProjectRoot "dist\$AppName.exe"
 
     if ($CertificateThumbprint) {
         $SignTool = Get-Command 'signtool.exe' -ErrorAction SilentlyContinue
